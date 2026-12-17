@@ -5,6 +5,7 @@ import { useMarcarAlVer } from '../hooks/useMarcarAlVer';
 import Texto, { type Modo } from './Texto';
 import Items from './Items';
 import Tabla from './Tabla';
+import Ilustracion from './ilustraciones/Ilustracion';
 import estilos from './Bloque.module.css';
 
 interface Props {
@@ -42,6 +43,7 @@ export default function Bloque({ bloque, visto }: Props) {
 
       {bloque.transcripcion ? <blockquote className={estilos.transcripcion}>🔊 {bloque.transcripcion}</blockquote> : null}
       {bloque.items ? <Items tipo={bloque.tipo} items={bloque.items} modo={modo} /> : null}
+      {bloque.ilustracion ? <Ilustracion id={bloque.ilustracion} /> : null}
       {bloque.tabla ? <Tabla tabla={bloque.tabla} /> : null}
       {bloque.ejemplo ? <p className={estilos.ejemplo}>💡 <strong>Ejemplo:</strong> {bloque.ejemplo}</p> : null}
       {bloque.nota ? <p className={estilos.nota}>ℹ️ {bloque.nota}</p> : null}

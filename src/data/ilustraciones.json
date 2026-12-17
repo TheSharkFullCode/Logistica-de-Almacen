@@ -1,0 +1,210 @@
+[
+  {
+    "id": "ilu-almacen-4-funciones",
+    "tipo": "rueda",
+    "titulo": "Las 4 cosas que hace un almacén",
+    "centro": { "emoji": "🏭", "texto": "Almacén" },
+    "nodos": [
+      { "emoji": "📥", "texto": "Recibir", "detalle": "Entra la mercancía", "color": "azul" },
+      { "emoji": "🔒", "texto": "Guardar", "detalle": "Custodia", "color": "verde" },
+      { "emoji": "🤲", "texto": "Manipular", "detalle": "Mover y preparar", "color": "naranja" },
+      { "emoji": "📤", "texto": "Expedir", "detalle": "Sale hacia el cliente", "color": "morado" }
+    ]
+  },
+  {
+    "id": "ilu-funciones-almacen",
+    "tipo": "rueda",
+    "titulo": "Para qué sirve un almacén",
+    "centro": { "emoji": "🏭", "texto": "Funciones" },
+    "nodos": [
+      { "emoji": "⚖️", "texto": "Regula", "detalle": "Fabricación ↔ ventas", "color": "azul" },
+      { "emoji": "🔄", "texto": "Consolida", "detalle": "Junta y separa cargas", "color": "cian" },
+      { "emoji": "✨", "texto": "Añade valor", "detalle": "Etiqueta, embala, monta", "color": "ambar" },
+      { "emoji": "🎯", "texto": "Estrategia", "detalle": "Compra barato, aguanta fallos", "color": "rosa" }
+    ]
+  },
+  {
+    "id": "ilu-recorrido-6-zonas",
+    "tipo": "flujo",
+    "titulo": "El viaje de la mercancía por las zonas",
+    "nodos": [
+      { "emoji": "🚚", "texto": "Carga y descarga", "detalle": "Llega", "color": "azul" },
+      { "emoji": "🔍", "texto": "Recepción y control", "detalle": "Se revisa", "color": "cian" },
+      { "emoji": "🏬", "texto": "Almacenaje", "detalle": "Se guarda", "color": "verde" },
+      { "emoji": "🧺", "texto": "Picking", "detalle": "Se prepara", "color": "ambar" },
+      { "emoji": "📤", "texto": "Expedición", "detalle": "Sale", "color": "naranja" }
+    ],
+    "pie": "🏢 Oficinas y servicios: dan soporte a todas las zonas."
+  },
+  {
+    "id": "ilu-4-elementos",
+    "tipo": "rueda",
+    "titulo": "Los 4 elementos materiales",
+    "centro": { "emoji": "🧰", "texto": "Elementos" },
+    "nodos": [
+      { "emoji": "🗄️", "texto": "Almacenaje", "detalle": "Donde se GUARDA", "color": "verde" },
+      { "emoji": "🚜", "texto": "Manutención", "detalle": "Lo que MUEVE", "color": "naranja" },
+      { "emoji": "🚪", "texto": "Acceso", "detalle": "Por donde ENTRA y SALE", "color": "azul" },
+      { "emoji": "💻", "texto": "Información", "detalle": "Lo que CONTROLA", "color": "morado" }
+    ]
+  },
+  {
+    "id": "ilu-metodo-abc",
+    "tipo": "comparar",
+    "titulo": "Método ABC: lo importante, más a mano",
+    "nodos": [
+      { "emoji": "🅰️", "texto": "Artículos A", "detalle": "Mucho valor o mucha demanda → mejor sitio, cerca de la salida", "color": "verde" },
+      { "emoji": "🅱️", "texto": "Artículos B", "detalle": "Valor y demanda medios → zona intermedia", "color": "ambar" },
+      { "emoji": "©️", "texto": "Artículos C", "detalle": "Poco valor o poca demanda → al fondo o arriba", "color": "rojo" }
+    ]
+  },
+  {
+    "id": "ilu-objetivos",
+    "tipo": "flujo",
+    "titulo": "3 formas de ver el almacén, de menos a más",
+    "nodos": [
+      { "emoji": "⏳", "texto": "Espera", "detalle": "La mercancía aguarda a salir", "color": "azul" },
+      { "emoji": "🛠️", "texto": "Trabajo", "detalle": "Recibir, mover, guardar, preparar", "color": "verde" },
+      { "emoji": "✨", "texto": "Valor añadido", "detalle": "Etiquetar, envasar, montar", "color": "morado" }
+    ]
+  },
+  {
+    "id": "ilu-fabricar-esperar-consumir",
+    "tipo": "flujo",
+    "titulo": "Por qué almacenamos",
+    "nodos": [
+      { "emoji": "🏭", "texto": "Se fabrica", "detalle": "A su ritmo", "color": "azul" },
+      { "emoji": "⏳", "texto": "Espera en el almacén", "detalle": "El hueco de tiempo", "color": "ambar" },
+      { "emoji": "🛒", "texto": "Se consume", "detalle": "A otro ritmo", "color": "verde" }
+    ],
+    "pie": "Ese tiempo de espera nunca es cero: por eso existe el almacén."
+  },
+  {
+    "id": "ilu-consecuencias",
+    "tipo": "rueda",
+    "titulo": "Si clasificas mal…",
+    "centro": { "emoji": "⚠️", "texto": "Mala clasificación" },
+    "nodos": [
+      { "emoji": "💸", "texto": "Más costes", "color": "rojo" },
+      { "emoji": "🐢", "texto": "Retrasos", "color": "naranja" },
+      { "emoji": "🗑️", "texto": "Producto caducado", "color": "ambar" },
+      { "emoji": "🔄", "texto": "Stock descompensado", "color": "morado" },
+      { "emoji": "🏃", "texto": "Clientes que se van", "color": "rosa" }
+    ]
+  },
+  {
+    "id": "ilu-factores-materia-prima",
+    "tipo": "rueda",
+    "titulo": "¿Cuánta materia prima guardar?",
+    "centro": { "emoji": "🌾", "texto": "Materia prima" },
+    "nodos": [
+      { "emoji": "📋", "texto": "Política de inventarios", "color": "azul" },
+      { "emoji": "🏭", "texto": "Sector", "color": "cian" },
+      { "emoji": "🛒", "texto": "Política de compras", "color": "verde" },
+      { "emoji": "🌦️", "texto": "Temporadas", "color": "ambar" },
+      { "emoji": "📈", "texto": "Precios del mercado", "color": "naranja" },
+      { "emoji": "📆", "texto": "Contratos de producción", "color": "morado" }
+    ]
+  },
+  {
+    "id": "ilu-tipos-existencias",
+    "tipo": "flujo",
+    "titulo": "Del material al producto",
+    "nodos": [
+      { "emoji": "🌾", "texto": "Materia prima", "detalle": "Entra a fabricarse", "color": "verde" },
+      { "emoji": "⚙️", "texto": "Producto en curso", "detalle": "A medio hacer", "color": "ambar" },
+      { "emoji": "✅", "texto": "Producto terminado", "detalle": "Listo para vender", "color": "azul" }
+    ],
+    "pie": "Aparte: 🛒 mercaderías (se revenden tal cual) · 🔧 otros aprovisionamientos (ayudan, pero no forman parte) · ♻️ subproductos (lo que sobra)."
+  },
+  {
+    "id": "ilu-6-clasificaciones",
+    "tipo": "rueda",
+    "titulo": "6 formas de clasificar un almacén",
+    "centro": { "emoji": "🏭", "texto": "Tipos de almacén" },
+    "nodos": [
+      { "emoji": "☂️", "texto": "Estructura", "detalle": "¿Tiene techo?", "color": "cian" },
+      { "emoji": "📦", "texto": "Mercancía", "detalle": "¿Qué guarda?", "color": "verde" },
+      { "emoji": "🧭", "texto": "Localización", "detalle": "¿Dónde está?", "color": "azul" },
+      { "emoji": "🏢", "texto": "Función", "detalle": "¿Para qué sirve?", "color": "morado" },
+      { "emoji": "🤖", "texto": "Automatización", "detalle": "¿Máquinas o personas?", "color": "naranja" },
+      { "emoji": "🔑", "texto": "Propiedad", "detalle": "¿De quién es?", "color": "rosa" }
+    ]
+  },
+  {
+    "id": "ilu-estructura",
+    "tipo": "comparar",
+    "titulo": "¿Con techo o sin techo?",
+    "nodos": [
+      { "emoji": "🌤️", "texto": "Al aire libre", "detalle": "Solo vallas, postes o líneas en el suelo", "color": "cian" },
+      { "emoji": "🏠", "texto": "Cubierto", "detalle": "Protege del sol, la lluvia y otros riesgos", "color": "azul" }
+    ]
+  },
+  {
+    "id": "ilu-red-almacenes",
+    "tipo": "flujo",
+    "titulo": "De la fábrica a la tienda",
+    "nodos": [
+      { "emoji": "🏭", "texto": "Fábrica", "color": "azul" },
+      { "emoji": "🏬", "texto": "Almacén central", "detalle": "Pegado a la fábrica, palés completos", "color": "morado" },
+      { "emoji": "🔀", "texto": "Tránsito o plataforma", "detalle": "Rutas largas, poco tiempo", "color": "ambar" },
+      { "emoji": "📍", "texto": "Almacén regional", "detalle": "Cerca de las tiendas", "color": "verde" },
+      { "emoji": "🛍️", "texto": "Tiendas", "color": "rosa" }
+    ]
+  },
+  {
+    "id": "ilu-funcion-empresarial",
+    "tipo": "rueda",
+    "titulo": "Almacenes según su función",
+    "centro": { "emoji": "🏢", "texto": "Función" },
+    "nodos": [
+      { "emoji": "🛠️", "texto": "De servicio", "detalle": "Abastece a producción", "color": "azul" },
+      { "emoji": "🚦", "texto": "Regulador y distribución", "detalle": "Reagrupa para minoristas", "color": "verde" },
+      { "emoji": "🏦", "texto": "General de depósito", "detalle": "Guarda lo de otros y cobra", "color": "ambar" },
+      { "emoji": "🔁", "texto": "Logístico", "detalle": "Cross-docking y consolidación", "color": "morado" }
+    ]
+  },
+  {
+    "id": "ilu-alturas-almacen",
+    "tipo": "dibujo",
+    "dibujo": "alturas",
+    "titulo": "Más automático = más alto y pasillos más estrechos",
+    "nodos": [
+      { "emoji": "🧑‍🔧", "texto": "Convencional", "detalle": "Hasta 10 m", "color": "verde" },
+      { "emoji": "⚙️", "texto": "Automatizado", "detalle": "15 a 40+ m", "color": "azul" },
+      { "emoji": "🤖", "texto": "Automático", "detalle": "Alta densidad", "color": "morado" }
+    ]
+  },
+  {
+    "id": "ilu-titularidad",
+    "tipo": "comparar",
+    "titulo": "¿De quién es el almacén?",
+    "nodos": [
+      { "emoji": "🏠", "texto": "Propiedad", "detalle": "Es tuyo: pagas todo. Compensa si lo usas siempre", "color": "azul" },
+      { "emoji": "🔑", "texto": "Alquiler", "detalle": "Sin inversión, pagas según uses", "color": "verde" },
+      { "emoji": "📝", "texto": "Leasing", "detalle": "Alquiler largo con derecho a compra", "color": "morado" }
+    ]
+  },
+  {
+    "id": "ilu-13-operaciones",
+    "tipo": "flujo",
+    "titulo": "Las 13 operaciones en 4 grupos",
+    "nodos": [
+      { "emoji": "📥", "texto": "Recepción", "detalle": "1 Descarga · 2 Paletización", "color": "azul" },
+      { "emoji": "🏬", "texto": "Almacenaje", "detalle": "3 Llevar · 4 Colocar · 5 Sacar", "color": "verde" },
+      { "emoji": "🧺", "texto": "Preparación", "detalle": "6 Reaprovisionar · 7 Picking · 8 Embalar · 9 Agrupar", "color": "ambar" },
+      { "emoji": "📤", "texto": "Expedición", "detalle": "10 Trasladar · 11 Enrutar · 12 Cargar · 13 Salir", "color": "naranja" }
+    ]
+  },
+  {
+    "id": "ilu-paleta-entradas",
+    "tipo": "dibujo",
+    "dibujo": "paleta",
+    "titulo": "Palé de 2 entradas y de 4 entradas",
+    "nodos": [
+      { "emoji": "↔️", "texto": "2 entradas", "detalle": "Las horquillas entran solo por 2 lados", "color": "azul" },
+      { "emoji": "✳️", "texto": "4 entradas", "detalle": "Entran por los 4 lados: más fácil de mover", "color": "verde" }
+    ],
+    "pie": "Europalé: 800 × 1200 × 144 mm."
+  }
+]

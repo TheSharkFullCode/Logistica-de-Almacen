@@ -2,7 +2,7 @@
 <p align="center">🚀   🎓   🐸👑   🪝   🏆   ✨</p>
 
 ## 📍 Estado
-Web funcionando: portada, Mi curso, temario, tema 1.1 con desbloqueo por scroll y repasos, evaluación inicial, glosario y materiales. Progreso guardado en el navegador. 50 tests en verde. Siguiente: Fase 8 (ilustraciones propias) y Fase 9 (Vercel).
+Web funcionando: portada, Mi curso, temario, tema 1.1 con desbloqueo por scroll y repasos, evaluación inicial, glosario y materiales. Progreso guardado en el navegador. 50 tests en verde. Ilustraciones propias en los bloques. Siguiente: Fase 9 (Vercel).
 
 ## ✨ Qué es
 Web-curso de «Organización del almacén» (COML0045): portada + interior estilo Moodle, temario explicado fácil, repasos y evaluaciones, y progreso real.
@@ -36,6 +36,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | cómo se pinta un bloque (en corto / texto oficial, tarjetas, pestañas, pasos, tabla) | src/features/temario/components/Bloque.tsx, Items.tsx, Texto.tsx, Tabla.tsx | Tema, Materiales |
 | cuándo cuenta un bloque como visto | src/features/temario/hooks/useMarcarAlVer.ts | progreso de toda la web |
 | tests y repasos (barajar, corregir, explicación) | src/features/evaluacion/components/Cuestionario.tsx, PreguntaCard.tsx | Tema (repasos), Evaluación |
+| ilustraciones de los bloques (textos, colores, tipo) | src/data/ilustraciones.json · se pintan con src/features/temario/components/ilustraciones/ | Tema, Materiales |
 | glosario con buscador | src/features/glosario/GlosarioPage.tsx | Glosario |
 | materiales del tutor | src/features/materiales/ | Materiales |
 | comprobar que los datos están bien | src/lib/validarCurso.ts + src/data/indice.test.ts | npm run check |
@@ -60,6 +61,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | 2026-12-17 | Degradados con tonos oscurecidos (contraste ≥ 4,99 con texto blanco); los tonos vivos quedan como `--brillo-m*` | Legibilidad (AA) |
 | 2026-12-17 | ~~Paleta suave: grafito y crema, degradados apagados~~ | Sustituida el mismo día |
 | 2026-12-17 | Paleta final: **modo claro con fondo blanco por defecto**, degradado azul para lo importante; módulos en **tarjeta blanca con franja de color** (azul M1, naranja M2, verde M3); modo oscuro en gris neutro | Oscar: fondo blanco y colores vivos bien elegidos |
+| 2026-12-17 | Ilustraciones como diagramas en HTML/CSS + SVG propio, descritas en JSON | Se adaptan al móvil, respetan claro/oscuro y se crean sin tocar código |
 | 2026-12-17 | react-router para las rutas | Estándar, ya usado por Oscar en otros proyectos |
 | 2026-12-17 | Progreso en localStorage con `version: 1` (store propio con useSyncExternalStore). Supabase pendiente de decidir | Funciona sin cuentas ni servidor; si Oscar quiere guardarlo en la nube, se migra |
 | 2026-12-17 | Un bloque cuenta como visto tras 1 s dentro del 70 % superior de la pantalla | Saltar o hacer scroll rápido no debe subir el progreso |
@@ -117,8 +119,8 @@ Cuando Oscar repase el tema 1.1 o el Módulo 1, recordarle que puede pasar esto 
 - 💡 Desplegable «Imagina...» de la consolidación de cargas.
 - 🚜 Equipos de manutención: bloques 2-4 (estanterías, maquinaria, otros elementos), si el tutor los sube.
 
-## 🖼️ Ilustraciones propias pendientes
-ilu-almacen-4-funciones · ilu-recorrido-6-zonas · ilu-fabricar-esperar-consumir · ilu-tipos-existencias · ilu-6-clasificaciones · ilu-red-almacenes · ilu-13-operaciones · ilu-paleta-entradas
+## 🖼️ Ilustraciones
+Todas en `src/data/ilustraciones.json`. Para añadir una: crearla ahí (tipo flujo/rueda/comparar/dibujo, nodos con emoji, texto, detalle y color) y poner su id en el campo `ilustracion` del bloque. El test avisa si falta o está mal.
 
 ## 🛣️ Hoja de ruta (una fase = un commit)
 - [x] **Fase 0 · Base:** tipos, contenido en JSON, lib (progreso, corrección, validación), tests y docs.
@@ -130,7 +132,7 @@ ilu-almacen-4-funciones · ilu-recorrido-6-zonas · ilu-fabricar-esperar-consumi
 - [x] **Fase 6 · Repasos y evaluaciones** (opciones barajadas, corrección explicada, mejor nota).
 - [x] **Fase 7 · Glosario y materiales del tutor.**
 - [ ] **Decidir:** guardar el progreso en Supabase (nube) o seguir en el navegador.
-- [ ] **Fase 8 · Ilustraciones propias (SVG).**
+- [x] **Fase 8 · Ilustraciones propias:** 18 diagramas (flujo, rueda, comparar) y 2 dibujos SVG (palé, alturas).
 - [ ] **Fase 9 · Publicar en Vercel.**
 - 🔁 **Continuo:** cada sección nueva del curso → su JSON + repaso + test en verde.
 

@@ -2,6 +2,7 @@
 // La forma de cada JSON la garantiza el test indice.test.ts (validarCurso), por eso aquí se tipan con "as".
 import type { Leccion, Tema } from '../types/curso';
 import type { Evaluacion, FichaCurso, MaterialExtra, Semana, Termino } from '../types/plataforma';
+import type { Ilustracion } from '../types/ilustracion';
 
 import cursoJson from './curso.json';
 import planJson from './plan-semanal.json';
@@ -15,6 +16,7 @@ import t11l4 from './modulo-1/tema-1-1/leccion-4.json';
 import operacionesJson from './materiales/operaciones-almacen.json';
 import sgaJson from './materiales/sga-datatec.json';
 import manutencionJson from './materiales/equipos-manutencion.json';
+import ilustracionesJson from './ilustraciones.json';
 
 export const fichaCurso = cursoJson as FichaCurso;
 export const planSemanal = planJson as Semana[];
@@ -27,3 +29,5 @@ export const temas: Tema[] = [
 ];
 
 export const materiales = [operacionesJson, sgaJson, manutencionJson] as MaterialExtra[];
+
+export const ilustraciones = ilustracionesJson as Ilustracion[];

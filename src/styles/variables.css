@@ -35,6 +35,24 @@
   --texto-m3: #15803d;
   --grosor-franja: 0.5rem;
 
+  /* 🖼️ Colores de las ilustraciones: --ilu-X (borde y texto) y --ilu-X-fondo (relleno suave) */
+  --ilu-azul: #1d4ed8;
+  --ilu-azul-fondo: #dbeafe;
+  --ilu-cian: #0e7490;
+  --ilu-cian-fondo: #cffafe;
+  --ilu-verde: #15803d;
+  --ilu-verde-fondo: #dcfce7;
+  --ilu-ambar: #b45309;
+  --ilu-ambar-fondo: #fef3c7;
+  --ilu-naranja: #c2410c;
+  --ilu-naranja-fondo: #ffedd5;
+  --ilu-rojo: #b91c1c;
+  --ilu-rojo-fondo: #fee2e2;
+  --ilu-rosa: #be185d;
+  --ilu-rosa-fondo: #fce7f3;
+  --ilu-morado: #6d28d9;
+  --ilu-morado-fondo: #ede9fe;
+
   /* 🔤 Tipografía */
   --fuente-base: 'Poppins', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --peso-normal: 400;
@@ -98,6 +116,22 @@
   --texto-m1: #93c5fd;
   --texto-m2: #fdba74;
   --texto-m3: #86efac;
+  --ilu-azul: #93c5fd;
+  --ilu-azul-fondo: rgba(147, 197, 253, 0.14);
+  --ilu-cian: #67e8f9;
+  --ilu-cian-fondo: rgba(103, 232, 249, 0.14);
+  --ilu-verde: #86efac;
+  --ilu-verde-fondo: rgba(134, 239, 172, 0.14);
+  --ilu-ambar: #fcd34d;
+  --ilu-ambar-fondo: rgba(252, 211, 77, 0.14);
+  --ilu-naranja: #fdba74;
+  --ilu-naranja-fondo: rgba(253, 186, 116, 0.14);
+  --ilu-rojo: #fca5a5;
+  --ilu-rojo-fondo: rgba(252, 165, 165, 0.14);
+  --ilu-rosa: #f9a8d4;
+  --ilu-rosa-fondo: rgba(249, 168, 212, 0.14);
+  --ilu-morado: #c4b5fd;
+  --ilu-morado-fondo: rgba(196, 181, 253, 0.14);
   --sombra: 0 10px 26px rgba(0, 0, 0, 0.35);
   --sombra-brillo: 0 0 0 3px rgba(96, 165, 250, 0.45);
 }

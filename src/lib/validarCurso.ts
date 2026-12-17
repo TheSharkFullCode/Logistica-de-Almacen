@@ -3,6 +3,7 @@ import { ESTADOS_CONTENIDO, TIPOS_BLOQUE } from '../types/curso';
 import type { Bloque, Pregunta, Tema, TipoBloque } from '../types/curso';
 import type { Evaluacion, FichaCurso, MaterialExtra, Termino } from '../types/plataforma';
 import { corregir, NOTA_MAXIMA } from './corregir';
+import { COLORES_ILUSTRACION, DIBUJOS, TIPOS_ILUSTRACION, type Ilustracion } from '../types/ilustracion';
 
 const TIPOS_CON_ITEMS: readonly TipoBloque[] = ['tarjetas', 'pestanas', 'pasos'];
 const SUMA_PESOS = 100;
@@ -117,4 +118,19 @@ export function validarGlosario(glosario: Termino[], idsValidos: string[]): stri
 
 export function validarMaterial(material: MaterialExtra): string[] {
   return [...validarIdsUnicos(material.bloques.map((b) => b.id)), ...material.bloques.flatMap(validarBloque)];
+}
+
+/** Cada ilustración está bien formada y cada bloque que la pide la encuentra. */
+export function validarIlustraciones(ilustraciones: Ilustracion[], idsPedidos: string[]): string[] {
+  const ids = ilustraciones.map((i) => i.id);
+  return [
+    ...validarIdsUnicos(ids),
+    ...idsPedidos.filter((id) => !ids.includes(id)).map((id) => `ilustración «${id}» pedida por un bloque pero no existe`),
+    ...ilustraciones.flatMap((i) => [
+      ...(TIPOS_ILUSTRACION.includes(i.tipo) ? [] : [`ilustración ${i.id}: tipo desconocido`]),
+      ...(i.nodos.length === 0 ? [`ilustración ${i.id}: sin nodos`] : []),
+      ...(i.tipo === 'dibujo' && !(i.dibujo && DIBUJOS.includes(i.dibujo)) ? [`ilustración ${i.id}: dibujo desconocido`] : []),
+      ...i.nodos.filter((n) => !COLORES_ILUSTRACION.includes(n.color)).map((n) => `ilustración ${i.id}: color «${n.color}» desconocido`),
+    ]),
+  ];
 }

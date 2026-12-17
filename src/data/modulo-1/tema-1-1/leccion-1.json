@@ -84,7 +84,8 @@
             "Un buen almacén permite: comprar barato cuando hay oferta, aguantar si un proveedor falla y entregar rápido."
           ]
         }
-      ]
+      ],
+      "ilustracion": "ilu-funciones-almacen"
     },
     {
       "id": "t1-1-l1-tipos-intro",
@@ -269,7 +270,8 @@
             "RFID, códigos de barras y terminales RECOGEN los datos; el WMS los GESTIONA."
           ]
         }
-      ]
+      ],
+      "ilustracion": "ilu-4-elementos"
     },
     {
       "id": "t1-1-l1-elementos-clave",
@@ -340,7 +342,8 @@
             "Con el WMS se sigue cada unidad desde que entra hasta que sale."
           ]
         }
-      ]
+      ],
+      "ilustracion": "ilu-metodo-abc"
     },
     {
       "id": "t1-1-l1-objetivos",
@@ -391,7 +394,8 @@
             "Just in time = llega justo cuando se necesita, sin acumular stock."
           ]
         }
-      ]
+      ],
+      "ilustracion": "ilu-objetivos"
     },
     {
       "id": "t1-1-l1-por-que",

@@ -1,7 +1,7 @@
 // Comprueba que TODOS los datos reales del curso son correctos y coherentes.
 import { describe, expect, it } from 'vitest';
-import { evaluaciones, fichaCurso, glosario, materiales, planSemanal, temas } from './indice';
-import { validarEvaluacion, validarFicha, validarGlosario, validarIdsUnicos, validarMaterial, validarTema } from '../lib/validarCurso';
+import { evaluaciones, fichaCurso, glosario, ilustraciones, materiales, planSemanal, temas } from './indice';
+import { validarEvaluacion, validarFicha, validarGlosario, validarIdsUnicos, validarIlustraciones, validarMaterial, validarTema } from '../lib/validarCurso';
 
 describe('datos del curso', () => {
   it('ficha del curso coherente', () => expect(validarFicha(fichaCurso, temas)).toEqual([]));
@@ -25,6 +25,13 @@ describe('datos del curso', () => {
       const tieneTest = semana.tareas.some((t) => t.cuentaPara === 'parcial' && t.texto.includes('evaluación'));
       if (tieneTest) expect(modulo?.semanasTest).toContain(semana.numero);
     });
+  });
+
+  it('ilustraciones bien formadas y todas las que piden los bloques existen', () => {
+    const bloques = [...temas.flatMap((t) => t.lecciones.flatMap((l) => l.bloques)), ...materiales.flatMap((m) => m.bloques)];
+    const pedidas = bloques.flatMap((b) => (b.ilustracion ? [b.ilustracion] : []));
+    expect(pedidas.length).toBeGreaterThan(0);
+    expect(validarIlustraciones(ilustraciones, pedidas)).toEqual([]);
   });
 
   it('plan semanal apunta a módulos que existen', () => {

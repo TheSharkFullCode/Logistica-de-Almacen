@@ -1,0 +1,183 @@
+/* Estilos de las ilustraciones propias: diagramas de flujo, rueda, comparación y dibujos SVG. */
+.figura {
+  margin: var(--espacio-4) 0;
+  padding: var(--espacio-5);
+  border-radius: var(--radio-lg);
+  background: var(--color-superficie-alta);
+  border: var(--grosor-borde) dashed var(--color-borde-fuerte);
+}
+
+.titulo {
+  font-weight: var(--peso-fuerte);
+  margin-bottom: var(--espacio-4);
+  text-align: center;
+}
+
+.pie {
+  margin: var(--espacio-4) 0 0;
+  text-align: center;
+  font-size: var(--texto-sm);
+  color: var(--color-texto-suave);
+}
+
+.nodo {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  gap: var(--espacio-1);
+}
+
+.circulo {
+  display: grid;
+  place-items: center;
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  font-size: 2rem;
+  background: var(--ilu-fondo);
+  border: var(--grosor-acento) solid var(--ilu);
+}
+
+.nodoTexto {
+  color: var(--ilu);
+  font-size: var(--texto-sm);
+}
+
+.nodoDetalle {
+  font-size: var(--texto-xs);
+  color: var(--color-texto-suave);
+  max-width: 14rem;
+}
+
+/* Flujo: pasos con flechas (en vertical en el móvil) */
+.flujo {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: var(--espacio-3);
+}
+
+.paso {
+  position: relative;
+  flex: 0 1 9rem;
+}
+
+.numero {
+  position: absolute;
+  top: calc(var(--espacio-1) * -1);
+  left: 50%;
+  transform: translateX(1.1rem);
+  min-width: 1.5rem;
+  height: 1.5rem;
+  border-radius: var(--radio-pildora);
+  background: var(--color-texto);
+  color: var(--color-fondo);
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-fuerte);
+  display: grid;
+  place-items: center;
+}
+
+.flecha {
+  align-self: center;
+  margin-top: calc(var(--espacio-6) * -1);
+  font-size: var(--texto-xl);
+  color: var(--color-texto-tenue);
+}
+
+/* Rueda: idea central y sus partes */
+.rueda {
+  display: grid;
+  justify-items: center;
+  gap: var(--espacio-4);
+}
+
+.centro {
+  display: grid;
+  justify-items: center;
+  gap: var(--espacio-1);
+  padding: var(--espacio-3) var(--espacio-5);
+  border-radius: var(--radio-pildora);
+  background: var(--degradado-principal);
+  color: var(--color-sobre-degradado);
+}
+
+.centroEmoji {
+  font-size: 2.25rem;
+}
+
+.radios,
+.comparar {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+  gap: var(--espacio-4);
+}
+
+.radios > li,
+.columna {
+  background: var(--color-superficie);
+  border: var(--grosor-borde) solid var(--color-borde);
+  border-radius: var(--radio-md);
+  padding: var(--espacio-4) var(--espacio-3);
+  display: grid;
+  justify-items: center;
+  gap: var(--espacio-2);
+}
+
+/* Dibujos SVG */
+.svg {
+  width: 100%;
+  max-width: 13rem;
+}
+
+.svgAlto {
+  width: 100%;
+  max-width: 7rem;
+}
+
+.trazo {
+  fill: var(--ilu-fondo);
+  stroke: var(--ilu);
+  stroke-width: 2;
+}
+
+.trazoClaro {
+  fill: var(--color-superficie);
+  stroke: var(--ilu);
+  stroke-width: 2;
+}
+
+.linea {
+  stroke: var(--ilu);
+  stroke-width: 1;
+}
+
+.suelo {
+  stroke: var(--color-texto-tenue);
+  stroke-width: 3;
+}
+
+.svgTexto {
+  fill: var(--color-texto-suave);
+  font-size: 11px;
+}
+
+@media (max-width: 40rem) {
+  .flujo {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .flecha {
+    margin-top: 0;
+    transform: rotate(90deg);
+  }
+}
