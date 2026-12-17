@@ -2,11 +2,11 @@
 <p align="center">🚀   🎓   🐸👑   🪝   🏆   ✨</p>
 
 ## 📍 Estado
-Fase 0 terminada: tema 1.1 completo en JSON, tipos, lógica de progreso y corrección, y 37 tests en verde. **Aún no se pinta nada**: la pantalla sigue siendo la plantilla de Vite. Siguiente: Fase 1 (estilos).
+Fase 1 terminada: estilo A (Neón logístico) en `src/styles/`; la pantalla muestra una **muestra temporal** de estilos. Tema 1.1 completo en JSON y 37 tests en verde. Siguiente: Fase 2 (esqueleto y rutas).
 
 ## ✨ Qué es
 Web-curso de «Organización del almacén» (COML0045): portada + interior estilo Moodle, temario explicado fácil, repasos y evaluaciones, y progreso real.
-🧰 **Stack:** React 19 + TypeScript + Vite 8 · Vitest · ▶️ **Cómo arrancar:** `npm install` → `npm run dev` · comprobar todo: `npm run check`
+🧰 **Stack:** React 19 + TypeScript + Vite 8 · Vitest · CSS con variables (estilo A) · ▶️ **Cómo arrancar:** `npm install` → `npm run dev` · comprobar todo: `npm run check`
 
 ## 🗺️ Mapa del código
 | Si Oscar habla de… | Archivo(s) | Lo usan (impacto) |
@@ -22,6 +22,9 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | forma de los datos (tipos) | src/types/curso.ts · src/types/plataforma.ts | indice.ts, lib/, todo |
 | porcentaje de progreso, barra | src/lib/progreso.ts → progresoCurso(idsTemasCurso, temas, vistos) | (futuro) portada, Mi curso, temas |
 | nota de un test, aprobado | src/lib/corregir.ts | lib/validarCurso.ts, (futuro) evaluación y repasos |
+| colores, degradados por módulo, fuentes, espacios, modo claro | src/styles/variables.css | TODA la web |
+| estilos base de la página | src/styles/global.css (importado en src/main.tsx) | TODA la web |
+| pantalla actual (muestra de estilos, temporal) | src/App.tsx + src/App.css | se sustituye en la Fase 2 |
 | comprobar que los datos están bien | src/lib/validarCurso.ts + src/data/indice.test.ts | npm run check |
 
 ## 📏 Reglas propias
@@ -39,6 +42,9 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | Fecha | Decisión | Por qué |
 |---|---|---|
 | 2026-12-17 | Contenido en JSON por lección, validado por test (ADR-001) | Pedido por Oscar; no se pierde nada y la web solo lo lee |
+| 2026-12-17 | Proyecto en la carpeta `Logistica-de-Almacen` (su repo); la carpeta `almacen-and-logistica` queda obsoleta | Pedido por Oscar |
+| 2026-12-17 | Estilo A · Neón logístico: oscuro por defecto + modo claro, Poppins (Google Fonts) | Elegido por Oscar entre 3 propuestas |
+| 2026-12-17 | Degradados con tonos oscurecidos (contraste ≥ 4,99 con texto blanco); los tonos vivos quedan como `--brillo-m*` | Legibilidad (AA) |
 | 2026-12-17 | Vitest para los tests | Mismo motor que Vite, sin configuración extra |
 | 2026-12-17 | `resolveJsonModule` en tsconfig.app.json | Para importar los JSON con tipos |
 | 2026-12-17 | `semanasTest` por módulo según el plan de evaluación: M1 [1,2], M2 [3,4], M3 [5] | Es lo que dice COML0045_PLAN_EValuacion |
@@ -97,7 +103,7 @@ ilu-almacen-4-funciones · ilu-recorrido-6-zonas · ilu-fabricar-esperar-consumi
 
 ## 🛣️ Hoja de ruta (una fase = un commit)
 - [x] **Fase 0 · Base:** tipos, contenido en JSON, lib (progreso, corrección, validación), tests y docs.
-- [ ] **Fase 1 · Estilos:** `src/styles/variables.css` (paleta, degradados por módulo, tipografía, espacios, modo noche) + `global.css`. Oscar elige entre 2-3 propuestas.
+- [x] **Fase 1 · Estilos:** `src/styles/variables.css` + `global.css`, estilo A elegido por Oscar.
 - [ ] **Fase 2 · Esqueleto:** `src/app/` (router y layout), quitar la plantilla de Vite, rutas vacías navegables. Decidir librería de rutas.
 - [ ] **Fase 3 · Progreso:** `src/store/` con bloques vistos y respuestas (con `version`), persistencia; decidir Supabase.
 - [ ] **Fase 4 · Portada y Mi curso:** portada, barra de progreso, plan semanal con casillas, reparto de la nota.

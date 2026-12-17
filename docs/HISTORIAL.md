@@ -6,3 +6,5 @@
 | 2026-12-17 | T-03 | Base de lógica: `lib/progreso`, `lib/corregir`, `lib/validarCurso`, índice de datos, vitest y `npm run check` (37 tests, tras la revisión independiente). |
 | 2026-12-17 | T-04 | Fuera el contenido no recibido (vídeo, audio de objetivos, «Imagina...», manutención 2-4); tema 1.1 marcado completo. |
 | 2026-12-17 | T-05 | Sección «🔔 Recordar a Oscar cuando haga el repaso» en el CEREBRO con el contenido opcional. |
+| 2026-12-17 | T-06 | Proyecto trasladado a `Logistica-de-Almacen` con sus 3 commits (contenido verificado idéntico). |
+| 2026-12-17 | T-07 | Fase 1: `styles/variables.css` y `global.css` (estilo A), fuente Poppins, muestra temporal en App, fuera la plantilla de Vite. |

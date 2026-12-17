@@ -1,0 +1,92 @@
+/* Variables de diseño (estilo A · Neón logístico): colores, degradados, tipografía, espacios y modo claro. */
+
+:root {
+  /* 🎨 Colores base (modo oscuro, el de por defecto) */
+  --color-fondo: #0f1226;
+  --color-superficie: #1a1e3a;
+  --color-superficie-alta: #232852;
+  --color-borde: #2c3160;
+  --color-borde-fuerte: #454b8a;
+  --color-texto: #eef0ff;
+  --color-texto-suave: #c9cbe8;
+  --color-texto-tenue: #8f93c4;
+  --color-sobre-degradado: #ffffff;
+
+  /* 🚦 Colores con significado */
+  --color-acento: #a78bfa;
+  --color-exito: #4ade80;
+  --color-exito-fondo: rgba(74, 222, 128, 0.14);
+  --color-error: #fb7185;
+  --color-error-fondo: rgba(251, 113, 133, 0.14);
+  --color-aviso: #fbbf24;
+  --color-aviso-fondo: rgba(251, 191, 36, 0.14);
+
+  /* 🌈 Degradados (tonos oscuros para que el texto blanco se lea bien) */
+  --degradado-principal: linear-gradient(135deg, #0e7490, #7c3aed);
+  --degradado-boton: linear-gradient(135deg, #7c3aed, #be185d);
+  --degradado-m1: linear-gradient(135deg, #0e7490, #7c3aed);
+  --degradado-m2: linear-gradient(135deg, #c2410c, #be185d);
+  --degradado-m3: linear-gradient(135deg, #4d7c0f, #0f766e);
+
+  /* ✨ Brillos por módulo (bordes, iconos, barras) */
+  --brillo-m1: #22d3ee;
+  --brillo-m2: #fb923c;
+  --brillo-m3: #a3e635;
+
+  /* 🔤 Tipografía */
+  --fuente-base: 'Poppins', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --peso-normal: 400;
+  --peso-medio: 600;
+  --peso-fuerte: 800;
+  --texto-xs: 0.8125rem;
+  --texto-sm: 0.9375rem;
+  --texto-md: 1rem;
+  --texto-lg: 1.25rem;
+  --texto-xl: 1.75rem;
+  --texto-xxl: 2.5rem;
+  --interlineado: 1.65;
+  --interlineado-titulo: 1.15;
+
+  /* 📏 Espacios */
+  --espacio-1: 0.25rem;
+  --espacio-2: 0.5rem;
+  --espacio-3: 0.75rem;
+  --espacio-4: 1rem;
+  --espacio-5: 1.5rem;
+  --espacio-6: 2rem;
+  --espacio-7: 3rem;
+  --espacio-8: 4rem;
+  --ancho-contenido: 72rem;
+  --ancho-lectura: 46rem;
+
+  /* 🔲 Formas, sombras y movimiento */
+  --radio-sm: 0.5rem;
+  --radio-md: 0.875rem;
+  --radio-lg: 1.375rem;
+  --radio-pildora: 999px;
+  --grosor-borde: 1px;
+  --sombra: 0 12px 30px rgba(0, 0, 0, 0.35);
+  --sombra-brillo: 0 0 0 3px rgba(167, 139, 250, 0.45);
+  --transicion: 180ms ease;
+}
+
+/* ☀️ Modo claro */
+:root[data-tema='claro'] {
+  --color-fondo: #f5f6ff;
+  --color-superficie: #ffffff;
+  --color-superficie-alta: #eef0ff;
+  --color-borde: #dde0f7;
+  --color-borde-fuerte: #b8bde8;
+  --color-texto: #14173a;
+  --color-texto-suave: #3d4270;
+  --color-texto-tenue: #5d6290;
+  --color-acento: #6d28d9;
+  --color-exito: #15803d;
+  --color-error: #be123c;
+  --color-aviso: #a16207;
+  --brillo-m1: #0e7490;
+  --brillo-m2: #c2410c;
+  --brillo-m3: #4d7c0f;
+  --sombra: 0 12px 30px rgba(20, 23, 58, 0.12);
+  --sombra-brillo: 0 0 0 3px rgba(109, 40, 217, 0.35);
+}
