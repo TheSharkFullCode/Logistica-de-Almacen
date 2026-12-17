@@ -8,3 +8,6 @@
 | 2026-12-17 | T-05 | Sección «🔔 Recordar a Oscar cuando haga el repaso» en el CEREBRO con el contenido opcional. |
 | 2026-12-17 | T-06 | Proyecto trasladado a `Logistica-de-Almacen` con sus 3 commits (contenido verificado idéntico). |
 | 2026-12-17 | T-07 | Fase 1: `styles/variables.css` y `global.css` (estilo A), fuente Poppins, muestra temporal en App, fuera la plantilla de Vite. |
+| 2026-12-17 | T-08 | Fase 2: react-router, Layout con menú, modo claro/oscuro y 404. |
+| 2026-12-17 | T-09 | Fase 3: store de progreso (vistos, tareas, notas, tema) con persistencia versionada y tests. |
+| 2026-12-17 | T-10 | Fases 4-7: portada, Mi curso, temario, tema con bloques y repasos, evaluación, glosario y materiales; 8 arreglos tras la revisión independiente. |

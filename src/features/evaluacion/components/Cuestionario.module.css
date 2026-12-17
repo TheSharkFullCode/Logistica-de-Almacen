@@ -1,0 +1,115 @@
+/* Estilos de los cuestionarios: preguntas, opciones, corrección y resultado. */
+.cuestionario {
+  display: grid;
+  gap: var(--espacio-4);
+}
+
+.pregunta {
+  border: var(--grosor-borde) solid var(--color-borde);
+  border-radius: var(--radio-lg);
+  background: var(--color-superficie);
+  padding: var(--espacio-5);
+}
+
+.enunciado {
+  font-weight: var(--peso-medio);
+  margin: 0 0 var(--espacio-3);
+}
+
+.opciones {
+  display: grid;
+  gap: var(--espacio-2);
+}
+
+.opcion {
+  text-align: left;
+  background: var(--color-fondo);
+  border: var(--grosor-borde) solid var(--color-borde-fuerte);
+  border-radius: var(--radio-md);
+  padding: var(--espacio-3) var(--espacio-4);
+  transition: border-color var(--transicion), background var(--transicion);
+}
+
+.opcion:hover:not(:disabled) {
+  border-color: var(--color-acento);
+}
+
+.opcion:disabled {
+  cursor: default;
+}
+
+.elegida {
+  border-color: var(--color-acento);
+  background: var(--color-superficie-alta);
+}
+
+.correcta {
+  border-color: var(--color-exito);
+  background: var(--color-exito-fondo);
+}
+
+.incorrecta {
+  border-color: var(--color-error);
+  background: var(--color-error-fondo);
+}
+
+.explicacionBien,
+.explicacionMal {
+  margin: var(--espacio-3) 0 0;
+  padding: var(--espacio-3) var(--espacio-4);
+  border-radius: var(--radio-md);
+  font-size: var(--texto-sm);
+}
+
+.explicacionBien {
+  background: var(--color-exito-fondo);
+}
+
+.explicacionMal {
+  background: var(--color-error-fondo);
+}
+
+.acciones {
+  display: flex;
+  align-items: center;
+  gap: var(--espacio-4);
+  flex-wrap: wrap;
+}
+
+.comprobar,
+.repetir {
+  background: var(--degradado-boton);
+  color: var(--color-sobre-degradado);
+  border: none;
+  border-radius: var(--radio-md);
+  padding: var(--espacio-3) var(--espacio-5);
+  font-weight: var(--peso-medio);
+}
+
+.aviso {
+  margin: 0;
+  color: var(--color-error);
+  font-size: var(--texto-sm);
+}
+
+.resultadoBien,
+.resultadoMal {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--espacio-4);
+  flex-wrap: wrap;
+  padding: var(--espacio-4) var(--espacio-5);
+  border-radius: var(--radio-lg);
+  font-size: var(--texto-lg);
+}
+
+.resultadoBien {
+  background: var(--color-exito-fondo);
+  border: var(--grosor-borde) solid var(--color-exito);
+}
+
+.resultadoMal {
+  background: var(--color-aviso-fondo);
+  border: var(--grosor-borde) solid var(--color-aviso);
+}

@@ -1,0 +1,87 @@
+/* Piezas de interfaz compartidas: tarjetas, rejillas, botones e insignias. */
+.rejilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: var(--espacio-4);
+}
+
+.tarjeta {
+  background: var(--color-superficie);
+  border: var(--grosor-borde) solid var(--color-borde);
+  border-radius: var(--radio-lg);
+  padding: var(--espacio-5);
+}
+
+.tarjeta p:last-child,
+.tarjeta ul:last-child {
+  margin-bottom: 0;
+}
+
+.seccion {
+  margin-top: var(--espacio-7);
+}
+
+.boton {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--espacio-2);
+  background: var(--degradado-boton);
+  color: var(--color-sobre-degradado);
+  border: none;
+  border-radius: var(--radio-md);
+  padding: var(--espacio-3) var(--espacio-5);
+  font-weight: var(--peso-medio);
+  text-decoration: none;
+  transition: transform var(--transicion);
+}
+
+.boton:hover {
+  transform: var(--elevar);
+}
+
+.botonSecundario {
+  background: var(--color-superficie-alta);
+  color: var(--color-texto);
+  border: var(--grosor-borde) solid var(--color-borde-fuerte);
+  border-radius: var(--radio-md);
+  padding: var(--espacio-2) var(--espacio-4);
+  font-weight: var(--peso-medio);
+  text-decoration: none;
+}
+
+.insignia {
+  display: inline-block;
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-medio);
+  padding: var(--espacio-1) var(--espacio-3);
+  border-radius: var(--radio-pildora);
+  background: var(--color-superficie-alta);
+  color: var(--color-texto-suave);
+}
+
+.insigniaExito {
+  background: var(--color-exito-fondo);
+  color: var(--color-exito);
+}
+
+
+.suave {
+  color: var(--color-texto-suave);
+}
+
+.tenue {
+  color: var(--color-texto-tenue);
+  font-size: var(--texto-sm);
+}
+
+a.tarjeta {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  transition: border-color var(--transicion), transform var(--transicion);
+}
+
+a.tarjeta:hover {
+  border-color: var(--color-acento);
+  transform: var(--elevar);
+}

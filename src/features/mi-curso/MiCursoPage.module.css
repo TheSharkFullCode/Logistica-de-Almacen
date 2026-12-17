@@ -1,0 +1,44 @@
+/* Estilos de Mi curso. */
+.porcentaje {
+  font-size: var(--texto-xxl);
+  font-weight: var(--peso-fuerte);
+  margin: 0;
+  color: var(--color-acento);
+}
+
+.lista {
+  margin: 0;
+  padding-left: var(--espacio-5);
+  color: var(--color-texto-suave);
+}
+
+.criterios {
+  margin-top: var(--espacio-4);
+}
+
+.tareas {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--espacio-3);
+}
+
+.tarea {
+  display: flex;
+  gap: var(--espacio-3);
+  align-items: flex-start;
+  cursor: pointer;
+}
+
+.tarea input {
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-top: var(--espacio-1);
+  accent-color: var(--color-acento);
+}
+
+.hecha {
+  text-decoration: line-through;
+  color: var(--color-texto-tenue);
+}

@@ -1,0 +1,34 @@
+/* Estilos de la barra de progreso. */
+.caja {
+  display: grid;
+  gap: var(--espacio-2);
+  font-size: var(--texto-sm);
+}
+
+.cabecera {
+  display: flex;
+  justify-content: space-between;
+}
+
+.pista {
+  height: var(--espacio-3);
+  border-radius: var(--radio-pildora);
+  background: var(--color-superficie-alta);
+  overflow: hidden;
+}
+
+.relleno {
+  display: block;
+  height: 100%;
+  border-radius: var(--radio-pildora);
+  background: var(--degradado-principal);
+  transition: width var(--transicion);
+}
+
+.sobreDegradado .pista {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.sobreDegradado .relleno {
+  background: var(--color-sobre-degradado);
+}

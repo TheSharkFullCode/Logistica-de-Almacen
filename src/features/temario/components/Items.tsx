@@ -1,0 +1,66 @@
+// Pinta los items de un bloque según su tipo: tarjetas, pasos numerados o pestañas.
+import { useState, type KeyboardEvent } from 'react';
+import type { Item, TipoBloque } from '../../../types/curso';
+import Texto, { type Modo } from './Texto';
+import estilos from './Bloque.module.css';
+
+interface Props {
+  tipo: TipoBloque;
+  items: Item[];
+  modo: Modo;
+}
+
+function Pestanas({ items, modo }: Omit<Props, 'tipo'>) {
+  const [activa, setActiva] = useState(items[0]?.id);
+  const item = items.find((i) => i.id === activa) ?? items[0];
+
+  // Flechas izquierda/derecha para cambiar de pestaña con el teclado.
+  const mover = (evento: KeyboardEvent<HTMLButtonElement>) => {
+    const paso = evento.key === 'ArrowRight' ? 1 : evento.key === 'ArrowLeft' ? -1 : 0;
+    if (paso === 0) return;
+    const indice = (items.findIndex((i) => i.id === item.id) + paso + items.length) % items.length;
+    setActiva(items[indice].id);
+    document.getElementById(`pestana-${items[indice].id}`)?.focus();
+  };
+
+  return (
+    <div>
+      <div className={estilos.pestanas} role="tablist">
+        {items.map((i) => (
+          <button
+            key={i.id}
+            id={`pestana-${i.id}`}
+            type="button"
+            role="tab"
+            aria-selected={i.id === item.id}
+            aria-controls={`panel-${i.id}`}
+            tabIndex={i.id === item.id ? 0 : -1}
+            className={i.id === item.id ? `${estilos.pestana} ${estilos.pestanaActiva}` : estilos.pestana}
+            onClick={() => setActiva(i.id)}
+            onKeyDown={mover}
+          >
+            {i.emoji} {i.titulo}
+          </button>
+        ))}
+      </div>
+      <div role="tabpanel" id={`panel-${item.id}`} aria-labelledby={`pestana-${item.id}`} className={estilos.panel}>
+        <Texto modo={modo} textoOficial={item.textoOficial} enCorto={item.enCorto} />
+      </div>
+    </div>
+  );
+}
+
+export default function Items({ tipo, items, modo }: Props) {
+  if (tipo === 'pestanas') return <Pestanas items={items} modo={modo} />;
+  const clase = tipo === 'pasos' ? estilos.pasos : estilos.tarjetas;
+  return (
+    <div className={clase}>
+      {items.map((item) => (
+        <article key={item.id} className={estilos.item}>
+          <h4 className={estilos.itemTitulo}>{item.emoji} {item.titulo}</h4>
+          <Texto modo={modo} textoOficial={item.textoOficial} enCorto={item.enCorto} />
+        </article>
+      ))}
+    </div>
+  );
+}

@@ -2,7 +2,7 @@
 <p align="center">🚀   🎓   🐸👑   🪝   🏆   ✨</p>
 
 ## 📍 Estado
-Fase 1 terminada: estilo A (Neón logístico) en `src/styles/`; la pantalla muestra una **muestra temporal** de estilos. Tema 1.1 completo en JSON y 37 tests en verde. Siguiente: Fase 2 (esqueleto y rutas).
+Web funcionando: portada, Mi curso, temario, tema 1.1 con desbloqueo por scroll y repasos, evaluación inicial, glosario y materiales. Progreso guardado en el navegador. 50 tests en verde. Siguiente: Fase 8 (ilustraciones propias) y Fase 9 (Vercel).
 
 ## ✨ Qué es
 Web-curso de «Organización del almacén» (COML0045): portada + interior estilo Moodle, temario explicado fácil, repasos y evaluaciones, y progreso real.
@@ -24,7 +24,20 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | nota de un test, aprobado | src/lib/corregir.ts | lib/validarCurso.ts, (futuro) evaluación y repasos |
 | colores, degradados por módulo, fuentes, espacios, modo claro | src/styles/variables.css | TODA la web |
 | estilos base de la página | src/styles/global.css (importado en src/main.tsx) | TODA la web |
-| pantalla actual (muestra de estilos, temporal) | src/App.tsx + src/App.css | se sustituye en la Fase 2 |
+| rutas de la web | src/app/App.tsx | toda la web |
+| menú, botón claro/oscuro, pie con la firma | src/app/Layout.tsx + Layout.module.css · entradas en src/data/menu.ts | todas las páginas |
+| progreso guardado (vistos, tareas, notas, tema) | src/store/progresoStore.ts (acciones) · lógica en progresoLogica.ts · guardado en persistencia.ts | portada, mi curso, temario, tema, evaluación |
+| tarjetas, botones, insignias, rejillas | src/components/comun.module.css | todas las páginas |
+| cabecera con degradado / barra de progreso | src/components/Hero.tsx · BarraProgreso.tsx | todas las páginas |
+| portada, textos de bienvenida | src/features/portada/ · src/data/portada.ts | Inicio |
+| cómo se aprueba, plan semanal, mis notas | src/features/mi-curso/MiCursoPage.tsx | Mi curso |
+| lista de módulos y temas | src/features/temario/TemarioPage.tsx | Temario |
+| página de un tema, lecciones, repaso | src/features/temario/TemaPage.tsx | Tema |
+| cómo se pinta un bloque (en corto / texto oficial, tarjetas, pestañas, pasos, tabla) | src/features/temario/components/Bloque.tsx, Items.tsx, Texto.tsx, Tabla.tsx | Tema, Materiales |
+| cuándo cuenta un bloque como visto | src/features/temario/hooks/useMarcarAlVer.ts | progreso de toda la web |
+| tests y repasos (barajar, corregir, explicación) | src/features/evaluacion/components/Cuestionario.tsx, PreguntaCard.tsx | Tema (repasos), Evaluación |
+| glosario con buscador | src/features/glosario/GlosarioPage.tsx | Glosario |
+| materiales del tutor | src/features/materiales/ | Materiales |
 | comprobar que los datos están bien | src/lib/validarCurso.ts + src/data/indice.test.ts | npm run check |
 
 ## 📏 Reglas propias
@@ -45,6 +58,10 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | 2026-12-17 | Proyecto en la carpeta `Logistica-de-Almacen` (su repo); la carpeta `almacen-and-logistica` queda obsoleta | Pedido por Oscar |
 | 2026-12-17 | Estilo A · Neón logístico: oscuro por defecto + modo claro, Poppins (Google Fonts) | Elegido por Oscar entre 3 propuestas |
 | 2026-12-17 | Degradados con tonos oscurecidos (contraste ≥ 4,99 con texto blanco); los tonos vivos quedan como `--brillo-m*` | Legibilidad (AA) |
+| 2026-12-17 | react-router para las rutas | Estándar, ya usado por Oscar en otros proyectos |
+| 2026-12-17 | Progreso en localStorage con `version: 1` (store propio con useSyncExternalStore). Supabase pendiente de decidir | Funciona sin cuentas ni servidor; si Oscar quiere guardarlo en la nube, se migra |
+| 2026-12-17 | Un bloque cuenta como visto tras 1 s dentro del 70 % superior de la pantalla | Saltar o hacer scroll rápido no debe subir el progreso |
+| 2026-12-17 | Por defecto se lee «En corto»; el texto oficial está a un clic en cada bloque | Lectura rápida sin perder el temario |
 | 2026-12-17 | Vitest para los tests | Mismo motor que Vite, sin configuración extra |
 | 2026-12-17 | `resolveJsonModule` en tsconfig.app.json | Para importar los JSON con tipos |
 | 2026-12-17 | `semanasTest` por módulo según el plan de evaluación: M1 [1,2], M2 [3,4], M3 [5] | Es lo que dice COML0045_PLAN_EValuacion |
@@ -74,8 +91,8 @@ _(ninguno)_ · Siguiente: **Fase 1 · Estilos** (ver 🛣️ Hoja de ruta).
 9. **v1 terminada:** Módulo 1 completo con repasos y test, portada y progreso funcionando.
 10. **Restricciones:** nada de imágenes de los PDFs; textos cortos y claros; todo explicado.
 
-## 🗺️ Rutas (previstas)
-`/` portada · `/mi-curso` · `/modulo/:moduloId` · `/tema/:temaId` · `/tema/:temaId/repaso` · `/evaluacion/:evaluacionId` · `/glosario` · `/materiales/:materialId`
+## 🗺️ Rutas
+`/` portada · `/mi-curso` · `/temario` · `/tema/:temaId` (repasos en `#leccion`) · `/evaluacion` · `/evaluacion/:cuestionarioId` · `/glosario` · `/materiales` · `/materiales/:materialId`
 
 ## 💾 Datos (forma)
 - **FichaCurso** (`curso.json`): código, horas, semanas, tutor, notaMinima, resumen[], evaluacion[{porcentaje…}], criteriosParticipacion[], modulos[{id, temas[{id, codigo, titulo, estado}]}].
@@ -104,12 +121,13 @@ ilu-almacen-4-funciones · ilu-recorrido-6-zonas · ilu-fabricar-esperar-consumi
 ## 🛣️ Hoja de ruta (una fase = un commit)
 - [x] **Fase 0 · Base:** tipos, contenido en JSON, lib (progreso, corrección, validación), tests y docs.
 - [x] **Fase 1 · Estilos:** `src/styles/variables.css` + `global.css`, estilo A elegido por Oscar.
-- [ ] **Fase 2 · Esqueleto:** `src/app/` (router y layout), quitar la plantilla de Vite, rutas vacías navegables. Decidir librería de rutas.
-- [ ] **Fase 3 · Progreso:** `src/store/` con bloques vistos y respuestas (con `version`), persistencia; decidir Supabase.
-- [ ] **Fase 4 · Portada y Mi curso:** portada, barra de progreso, plan semanal con casillas, reparto de la nota.
-- [ ] **Fase 5 · Visor de temas:** un componente por tipo de bloque, «En corto» / «Texto oficial», desbloqueo por scroll, salto libre.
-- [ ] **Fase 6 · Repasos y evaluaciones:** test y verdadero/falso con corrección, explicación e historial de intentos.
-- [ ] **Fase 7 · Glosario y materiales del tutor.**
+- [x] **Fase 2 · Esqueleto:** rutas, layout con menú, modo claro/oscuro, 404.
+- [x] **Fase 3 · Progreso:** store con vistos, tareas, notas y tema, guardado en el navegador.
+- [x] **Fase 4 · Portada y Mi curso.**
+- [x] **Fase 5 · Visor de temas** con desbloqueo por scroll y salto libre.
+- [x] **Fase 6 · Repasos y evaluaciones** (opciones barajadas, corrección explicada, mejor nota).
+- [x] **Fase 7 · Glosario y materiales del tutor.**
+- [ ] **Decidir:** guardar el progreso en Supabase (nube) o seguir en el navegador.
 - [ ] **Fase 8 · Ilustraciones propias (SVG).**
 - [ ] **Fase 9 · Publicar en Vercel.**
 - 🔁 **Continuo:** cada sección nueva del curso → su JSON + repaso + test en verde.

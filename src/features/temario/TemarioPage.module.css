@@ -1,0 +1,40 @@
+/* Estilos del temario. */
+.cabeceraModulo {
+  color: var(--color-sobre-degradado);
+  border-radius: var(--radio-lg);
+  padding: var(--espacio-5);
+  margin-bottom: var(--espacio-4);
+  font-size: var(--texto-sm);
+}
+
+.tituloModulo {
+  margin: var(--espacio-2) 0 0;
+}
+
+.listaTemas {
+  display: grid;
+  gap: var(--espacio-4);
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+}
+
+.tema {
+  display: grid;
+  gap: var(--espacio-2);
+  color: var(--color-texto);
+  text-decoration: none;
+  transition: border-color var(--transicion), transform var(--transicion);
+}
+
+.tema:hover {
+  border-color: var(--color-acento);
+  transform: var(--elevar);
+}
+
+.tema h3,
+.bloqueado h3 {
+  margin: 0;
+}
+
+.bloqueado {
+  opacity: 0.6;
+}

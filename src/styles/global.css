@@ -9,7 +9,6 @@
 
 html {
   color-scheme: dark;
-  scroll-behavior: smooth;
 }
 
 :root[data-tema='claro'] {
@@ -38,7 +37,7 @@ h4 {
 }
 
 h1 {
-  font-size: var(--texto-xxl);
+  font-size: clamp(var(--texto-xl), 6vw, var(--texto-xxl));
 }
 
 h2 {
@@ -88,10 +87,6 @@ button {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-
   *,
   *::before,
   *::after {

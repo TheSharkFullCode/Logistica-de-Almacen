@@ -1,0 +1,26 @@
+/* Estilos del glosario. */
+.buscador {
+  display: block;
+  margin: var(--espacio-5) 0;
+}
+
+.buscador input {
+  width: 100%;
+  font: inherit;
+  color: var(--color-texto);
+  background: var(--color-superficie);
+  border: var(--grosor-borde) solid var(--color-borde-fuerte);
+  border-radius: var(--radio-pildora);
+  padding: var(--espacio-3) var(--espacio-5);
+}
+
+.termino {
+  font-weight: var(--peso-fuerte);
+  color: var(--color-acento);
+  margin-bottom: var(--espacio-2);
+}
+
+.definicion {
+  margin: 0;
+  color: var(--color-texto-suave);
+}

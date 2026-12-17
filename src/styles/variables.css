@@ -11,6 +11,7 @@
   --color-texto-suave: #c9cbe8;
   --color-texto-tenue: #8f93c4;
   --color-sobre-degradado: #ffffff;
+  --color-sobre-blanco: #14173a;
 
   /* 🚦 Colores con significado */
   --color-acento: #a78bfa;
@@ -65,9 +66,14 @@
   --radio-lg: 1.375rem;
   --radio-pildora: 999px;
   --grosor-borde: 1px;
+  --grosor-borde-fuerte: 2px;
+  --grosor-acento: 3px;
+  --elevar: translateY(-2px);
+  --opacidad-por-ver: 0.75;
   --sombra: 0 12px 30px rgba(0, 0, 0, 0.35);
   --sombra-brillo: 0 0 0 3px rgba(167, 139, 250, 0.45);
   --transicion: 180ms ease;
+  --transicion-lenta: 500ms ease;
 }
 
 /* ☀️ Modo claro */
