@@ -1,0 +1,34 @@
+// Arranque de la web: rutas y layout común.
+import { BrowserRouter, Route, Routes } from 'react-router';
+import Layout from './Layout';
+import PortadaPage from '../features/portada/PortadaPage';
+import MiCursoPage from '../features/mi-curso/MiCursoPage';
+import TemarioPage from '../features/temario/TemarioPage';
+import TemaPage from '../features/temario/TemaPage';
+import EvaluacionesPage from '../features/evaluacion/EvaluacionesPage';
+import CuestionarioPage from '../features/evaluacion/CuestionarioPage';
+import GlosarioPage from '../features/glosario/GlosarioPage';
+import MaterialesPage from '../features/materiales/MaterialesPage';
+import MaterialPage from '../features/materiales/MaterialPage';
+import NoEncontradaPage from './NoEncontradaPage';
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route element={<Layout />}>
+          <Route index element={<PortadaPage />} />
+          <Route path="mi-curso" element={<MiCursoPage />} />
+          <Route path="temario" element={<TemarioPage />} />
+          <Route path="tema/:temaId" element={<TemaPage />} />
+          <Route path="evaluacion" element={<EvaluacionesPage />} />
+          <Route path="evaluacion/:cuestionarioId" element={<CuestionarioPage />} />
+          <Route path="glosario" element={<GlosarioPage />} />
+          <Route path="materiales" element={<MaterialesPage />} />
+          <Route path="materiales/:materialId" element={<MaterialPage />} />
+          <Route path="*" element={<NoEncontradaPage />} />
+        </Route>
+      </Routes>
+    </BrowserRouter>
+  );
+}

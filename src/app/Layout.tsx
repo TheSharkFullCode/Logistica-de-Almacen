@@ -1,0 +1,50 @@
+// Marco común de todas las páginas: menú, botón de tema claro/oscuro, contenido y pie con la firma.
+import { useEffect } from 'react';
+import { NavLink, Outlet, useLocation } from 'react-router';
+import { acciones, useProgreso } from '../store/progresoStore';
+import { MENU } from '../data/menu';
+import estilos from './Layout.module.css';
+
+export default function Layout() {
+  const { tema } = useProgreso();
+  const { pathname, hash } = useLocation();
+
+  // Al cambiar de página: arriba del todo, o a la sección del enlace (#leccion, #modulo).
+  useEffect(() => {
+    const destino = hash ? document.getElementById(decodeURIComponent(hash.slice(1))) : null;
+    if (destino) destino.scrollIntoView({ behavior: 'instant' });
+    else window.scrollTo({ top: 0, behavior: 'instant' });
+  }, [pathname, hash]);
+
+  return (
+    <div className={estilos.marco}>
+      <header className={estilos.cabecera}>
+        <NavLink to="/" className={estilos.marca}>📦 Almacén & Logística</NavLink>
+        <nav className={estilos.menu} aria-label="Principal">
+          {MENU.map((item) => (
+            <NavLink
+              key={item.ruta}
+              to={item.ruta}
+              end={item.ruta === '/'}
+              className={({ isActive }) => (isActive ? `${estilos.enlace} ${estilos.activo}` : estilos.enlace)}
+            >
+              <span aria-hidden="true">{item.emoji}</span> {item.texto}
+            </NavLink>
+          ))}
+        </nav>
+        <button
+          type="button"
+          className={estilos.botonTema}
+          onClick={acciones.alternarTema}
+          aria-label={tema === 'oscuro' ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro'}
+        >
+          {tema === 'oscuro' ? '☀️' : '🌙'}
+        </button>
+      </header>
+      <main className={estilos.contenido}>
+        <Outlet />
+      </main>
+      <footer className={estilos.pie}>Hecho por <strong>Oscar Rodríguez</strong></footer>
+    </div>
+  );
+}
