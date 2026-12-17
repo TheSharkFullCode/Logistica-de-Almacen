@@ -1,0 +1,70 @@
+{
+  "id": "mat-sga",
+  "titulo": "El SGA: Sistema de Gestión de Almacén",
+  "emoji": "💻",
+  "origen": "Foro del tutor · SGA DATATEC.pdf (Libro blanco del SGA, empresa DATATEC)",
+  "temaRelacionado": "t1-1",
+  "estado": "completo",
+  "nota": "Documento comercial de una empresa de software. Aquí van las ideas clave explicadas; el original está en el foro.",
+  "bloques": [
+    {
+      "id": "sga-que-es",
+      "tipo": "texto",
+      "titulo": "Qué es un SGA",
+      "emoji": "🧠",
+      "estado": "completo",
+      "textoOficial": [
+        "Las siglas SGA son el acrónimo de Sistema de Gestión de Almacén, en inglés: WMS Warehouse Management System.",
+        "El SGA es el sistema informático que da soporte a toda la organización y gestión del almacén con el objetivo de mejorar sus procesos para optimizar sus recursos (tiempo y dinero) y mejorar el sistema de información para la toma de decisiones, dentro del marco de la directrices del plan logístico."
+      ],
+      "enCorto": [
+        "SGA (español) = WMS (inglés). Son lo mismo.",
+        "Es el programa que organiza y controla todo el almacén."
+      ]
+    },
+    {
+      "id": "sga-equilibrio",
+      "tipo": "texto",
+      "titulo": "El equilibrio del stock",
+      "emoji": "⚖️",
+      "estado": "completo",
+      "textoOficial": [
+        "Hay que encontrar el equilibrio adecuado entre dos tendencias opuestas: la de reducir el stock, con la evidente reducción de costes, y la de aumentarlo para asegurar el servicio al cliente."
+      ],
+      "enCorto": [
+        "Poco stock = ahorras en almacén, pero puedes quedarte sin producto.",
+        "Mucho stock = sirves siempre, pero pagas más almacén.",
+        "El truco: que la mercancía rote rápido para que el almacén sea lo más pequeño posible."
+      ]
+    },
+    {
+      "id": "sga-mecanismos",
+      "tipo": "tarjetas",
+      "titulo": "Los 2 mecanismos del SGA",
+      "emoji": "⚙️",
+      "estado": "completo",
+      "textoOficial": ["Un SGA posee dos mecanismos básicos de optimización, uno dedicado a optimizar el espacio de almacenaje (mediante una adecuada gestión de ubicaciones) y otro destinado a optimizar los movimientos o flujos de material, bien sean éstos realizados por máquinas o por personas."],
+      "enCorto": ["Optimiza el ESPACIO (dónde va cada cosa) y los MOVIMIENTOS (qué camino hacer)."],
+      "items": [
+        { "id": "sga-espacio", "emoji": "📐", "titulo": "Optimizar el espacio", "textoOficial": [], "enCorto": ["Decide la mejor ubicación según peso, volumen, rotación y caducidad.", "Permite ubicaciones fijas o caóticas (a hueco libre) según el producto."] },
+        { "id": "sga-movimientos", "emoji": "🛣️", "titulo": "Optimizar los movimientos", "textoOficial": [], "enCorto": ["Calcula el recorrido más corto para el operario.", "Gestiona el cross-docking: lo que entra se asigna directo a pedidos sin guardarse."] }
+      ]
+    },
+    {
+      "id": "sga-ventajas",
+      "tipo": "lista",
+      "titulo": "Qué gana un almacén con un SGA",
+      "emoji": "🏆",
+      "estado": "completo",
+      "textoOficial": ["El objetivo de un SGA es optimizar recursos, tiempos, espacio y procesos, y por tanto reducir costes. El SGA reduce errores, pérdidas y roturas de stock."],
+      "enCorto": [
+        "👷 Un operario nuevo aprende y es fiable mucho antes.",
+        "📡 Entrada con un simple «bip»: se escanea el código de barras o la etiqueta RFID.",
+        "🔍 Localiza cualquier referencia al instante, aunque esté en un palé con varias referencias.",
+        "🔁 Repone la zona de picking a la vez que se prepara, para que nunca se quede vacía.",
+        "❌ Evita compras innecesarias por errores de inventario: los fallos se detectan en el momento.",
+        "🗄️ Combina distintos tipos de estantería según cada producto."
+      ]
+    }
+  ]
+}

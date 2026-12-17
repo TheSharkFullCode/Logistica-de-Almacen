@@ -1,0 +1,159 @@
+{
+  "id": "eval-inicial",
+  "tipo": "inicial",
+  "titulo": "Evaluación inicial",
+  "moduloId": null,
+  "preguntas": [
+    {
+      "id": "ei-1",
+      "tipo": "test",
+      "enunciado": "¿Qué tipo de estanterías son ideales para cámaras frigoríficas, tanto de refrigeración como de congelación?",
+      "opciones": [
+        { "id": "a", "texto": "Estanterías compactas" },
+        { "id": "b", "texto": "Estanterías convencionales" },
+        { "id": "c", "texto": "Estanterías dinámicas" },
+        { "id": "d", "texto": "Estanterías de doble profundidad" }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. Las estanterías compactas son un sistema idóneo para cámaras frigoríficas, tanto de refrigeración como de congelación, por su optimización del espacio.",
+      "origen": "curso"
+    },
+    {
+      "id": "ei-2",
+      "tipo": "test",
+      "enunciado": "¿Qué elemento de los equipos de manutención se utiliza para la manipulación interna de mercancías en un almacén?",
+      "opciones": [
+        { "id": "a", "texto": "Carretillas elevadoras eléctricas y diésel" },
+        { "id": "b", "texto": "Estanterías metálicas" },
+        { "id": "c", "texto": "Sistemas de información WMS" },
+        { "id": "d", "texto": "Rampas niveladoras" }
+      ],
+      "correcta": "a",
+      "explicacion": "Manutención = mover la mercancía. Las carretillas mueven; las estanterías guardan, el WMS controla y las rampas niveladoras son equipos de acceso.",
+      "origen": "nexus"
+    },
+    {
+      "id": "ei-3",
+      "tipo": "test",
+      "enunciado": "¿Qué sistema de almacenaje por producto y operario permite almacenar de forma segura y organizada el máximo número de unidades de carga aprovechando el espacio disponible?",
+      "opciones": [
+        { "id": "a", "texto": "Estanterías convencionales" },
+        { "id": "b", "texto": "Estanterías compactas" },
+        { "id": "c", "texto": "Estanterías dinámicas" },
+        { "id": "d", "texto": "Sistemas AS/RS" }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. Las estanterías convencionales permiten almacenar de forma segura y organizada el máximo número de unidades de carga aprovechando el espacio disponible, con acceso directo a cada pallet.",
+      "origen": "curso"
+    },
+    {
+      "id": "ei-4",
+      "tipo": "test",
+      "enunciado": "¿Qué zona del almacén está específicamente diseñada para facilitar la llegada y salida de vehículos de transporte?",
+      "opciones": [
+        { "id": "a", "texto": "Zona de carga y descarga" },
+        { "id": "b", "texto": "Zona de almacenaje" },
+        { "id": "c", "texto": "Zona de preparación de pedidos" },
+        { "id": "d", "texto": "Zona de recepción y control" }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. La zona de carga y descarga está diseñada para facilitar la llegada y salida de vehículos de transporte, con muelles y rampas para una transferencia eficiente.",
+      "origen": "curso"
+    },
+    {
+      "id": "ei-5",
+      "tipo": "test",
+      "enunciado": "¿Qué sistema de almacenaje AS/RS permite aumentar la densidad de almacenaje hasta en un 60% mediante almacenaje y recuperación automática de pallets, cajas o cubetas?",
+      "opciones": [
+        { "id": "a", "texto": "Sistema AS/RS" },
+        { "id": "b", "texto": "VML o lanzadera" },
+        { "id": "c", "texto": "Miniload" },
+        { "id": "d", "texto": "Carrusel horizontal" }
+      ],
+      "correcta": "a",
+      "explicacion": "La pista es «pallets»: el VML solo trabaja con bandejas. El sistema que maneja pallets, cajas y cubetas es el AS/RS.",
+      "origen": "nexus"
+    },
+    {
+      "id": "ei-6",
+      "tipo": "test",
+      "enunciado": "¿Qué sistema de almacenaje push-back permite que cada nivel almacene una referencia distinta pero solo permite el sistema de inventarios LIFO?",
+      "opciones": [
+        { "id": "a", "texto": "Estanterías push-back" },
+        { "id": "b", "texto": "Estanterías dinámicas" },
+        { "id": "c", "texto": "Estanterías drive-in" },
+        { "id": "d", "texto": "Estanterías convencionales" }
+      ],
+      "correcta": "a",
+      "explicacion": "La respuesta está en la propia pregunta. Push-back = LIFO (lo último que entra es lo primero que sale). Las dinámicas son FIFO (lo primero que entra es lo primero que sale).",
+      "origen": "nexus"
+    },
+    {
+      "id": "ei-7",
+      "tipo": "test",
+      "enunciado": "¿Qué tipo de existencias son aquellos aprovisionamientos necesarios para la elaboración y comercialización del producto pero que no son parte del producto terminado?",
+      "opciones": [
+        { "id": "a", "texto": "Otros aprovisionamientos" },
+        { "id": "b", "texto": "Subproductos" },
+        { "id": "c", "texto": "Mercaderías" },
+        { "id": "d", "texto": "Producto en curso" }
+      ],
+      "correcta": "a",
+      "explicacion": "Otros aprovisionamientos: combustibles, consumibles, repuestos, material de oficina, embalajes y envases. Las mercaderías se compran ya terminadas para revenderlas tal cual.",
+      "origen": "nexus"
+    },
+    {
+      "id": "ei-8",
+      "tipo": "test",
+      "enunciado": "¿Qué sistema de almacenaje automático vertical permite optimizar el trabajo mediante una lanzadera que extrae bandejas y las lleva al puesto de picking?",
+      "opciones": [
+        { "id": "a", "texto": "VML o lanzadera" },
+        { "id": "b", "texto": "Carrusel horizontal" },
+        { "id": "c", "texto": "AS/RS" },
+        { "id": "d", "texto": "Miniload" }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. El VML o lanzadera es un sistema de almacenaje automático vertical donde el operario selecciona el producto y la lanzadera se desplaza verticalmente para extraer la bandeja correspondiente.",
+      "origen": "curso"
+    },
+    {
+      "id": "ei-9",
+      "tipo": "test",
+      "enunciado": "¿Qué elemento de los sistemas de información permite monitorizar la ubicación exacta de cada producto y gestionar los niveles de existencias?",
+      "opciones": [
+        { "id": "a", "texto": "Software de gestión de almacén (WMS)" },
+        { "id": "b", "texto": "Códigos de barras" },
+        { "id": "c", "texto": "Etiquetas RFID" },
+        { "id": "d", "texto": "Terminales móviles" }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. El software de gestión de almacén (WMS) permite monitorizar la ubicación exacta de cada producto, gestionar niveles de existencias, optimizar procesos de picking y asegurar la trazabilidad completa.",
+      "origen": "curso"
+    },
+    {
+      "id": "ei-10",
+      "tipo": "test",
+      "enunciado": "¿Qué tipo de almacén según la función empresarial sirve de puntos intermedios donde puede tener lugar reagrupación de cargas para entregar a minoristas?",
+      "opciones": [
+        { "id": "a", "texto": "Almacén regulador y distribución" },
+        { "id": "b", "texto": "Almacén de servicio" },
+        { "id": "c", "texto": "Almacén general de depósito" },
+        { "id": "d", "texto": "Almacén logístico" }
+      ],
+      "correcta": "a",
+      "explicacion": "Puntos intermedios + reagrupar cargas + entregar a minoristas = almacén regulador y distribución. El logístico es el de cross-docking y consolidación.",
+      "origen": "nexus"
+    }
+  ],
+  "intentos": [
+    {
+      "fecha": "2026-12-17T19:34",
+      "nota": 5,
+      "sobre": 10,
+      "respuestasDadas": {
+        "ei-1": "a", "ei-2": "c", "ei-3": "a", "ei-4": "a", "ei-5": "b",
+        "ei-6": "b", "ei-7": "c", "ei-8": "a", "ei-9": "a", "ei-10": "d"
+      }
+    }
+  ]
+}

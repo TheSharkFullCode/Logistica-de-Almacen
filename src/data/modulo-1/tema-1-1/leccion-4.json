@@ -1,0 +1,21 @@
+{
+  "id": "t1-1-l4",
+  "numero": 4,
+  "titulo": "Fin de la unidad",
+  "emoji": "🎉",
+  "bloques": [
+    {
+      "id": "t1-1-l4-fin",
+      "tipo": "destacado",
+      "titulo": "¡Enhorabuena!",
+      "emoji": "🏆",
+      "estado": "completo",
+      "textoOficial": ["¡ENHORABUENA! Has terminado la unidad."],
+      "enCorto": [
+        "Ya sabes qué es un almacén, sus 6 zonas, sus 4 elementos, los 6 tipos de existencias y las 6 formas de clasificar un almacén.",
+        "Antes de seguir: haz el repaso de cada lección."
+      ]
+    }
+  ],
+  "repaso": []
+}

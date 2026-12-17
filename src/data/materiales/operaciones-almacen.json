@@ -1,0 +1,57 @@
+{
+  "id": "mat-operaciones",
+  "titulo": "Operaciones a realizar en un almacén",
+  "emoji": "🔄",
+  "origen": "Foro del tutor · OPERACIONES ALMACEN.pdf",
+  "temaRelacionado": "t1-1",
+  "estado": "completo",
+  "bloques": [
+    {
+      "id": "op-intro",
+      "tipo": "texto",
+      "titulo": "Procedimientos en el almacén",
+      "emoji": "📋",
+      "estado": "completo",
+      "textoOficial": [
+        "En las operaciones de logística, el almacén junto con las funciones que se llevan a cabo dentro de éste, juegan un papel fundamental a la hora de mantener un proceso logístico óptimo.",
+        "Dentro del almacén, existen diferentes procedimientos básicos a desarrollar, cumpliendo cada uno de ellos una misión fundamental dentro de la cadena de valor de una empresa.",
+        "A grandes rasgos, las operaciones se aglutinan en los siguientes grupos: 1.- Recepción 2.- Almacenaje 3.- Preparación de pedidos 4.- Expedición"
+      ],
+      "enCorto": ["4 grupos: 📥 Recepción → 🏬 Almacenaje → 🧺 Preparación de pedidos → 📤 Expedición."]
+    },
+    {
+      "id": "op-13-pasos",
+      "tipo": "pasos",
+      "titulo": "Las 13 funciones, en orden",
+      "emoji": "🔢",
+      "estado": "completo",
+      "textoOficial": ["Las funciones principales que se desarrollan en un almacén, desde que los productos llegan a este son las siguientes:"],
+      "enCorto": ["El viaje completo de la mercancía, de la descarga a la salida."],
+      "ilustracion": "ilu-13-operaciones",
+      "items": [
+        { "id": "op-1", "emoji": "🚚", "titulo": "Descarga", "textoOficial": ["Los productos que proceden del exterior (transporte) o del interior (manutención y/o transporte), entran al almacén."], "enCorto": ["Entra la mercancía."] },
+        { "id": "op-2", "emoji": "🪵", "titulo": "Paletización", "textoOficial": ["Cuando los productos vienen a granel, estos se deben de disponer en unidades de carga para un adecuado movimiento y almacenaje."], "enCorto": ["Si llega suelta (a granel), se monta en palés."] },
+        { "id": "op-3", "emoji": "➡️", "titulo": "Desplazamiento a la zona de almacenaje", "textoOficial": ["En esta fase, el producto se traslada cuidadosamente desde la zona de descarga a la de almacenaje."], "enCorto": ["Se lleva con cuidado a su zona."] },
+        { "id": "op-4", "emoji": "📍", "titulo": "Colocación de la mercancía en la zona de almacenaje", "textoOficial": ["Esta superficie estará diseñada de tal manera que el espacio sea ocupado de manera óptima y que la manipulación de los productos se realice mínimamente."], "enCorto": ["Se ubica aprovechando el espacio y tocándola lo mínimo."] },
+        { "id": "op-5", "emoji": "⬅️", "titulo": "Desubicación de la mercancía de la zona de almacenaje", "textoOficial": ["En el momento en el que se requiera, las existencias serán extraídas de esta zona utilizando los medios necesarios para ello tales como carretillas o equipos de manutención."], "enCorto": ["Se saca cuando hace falta, con carretilla."] },
+        { "id": "op-6", "emoji": "🔁", "titulo": "Desplazamiento a la zona de picking", "textoOficial": ["Durante esta operación, también llamada reaprovisionamiento de picking, los productos se desplazarán desde la zona de almacenaje hasta la zona de picking. Es aquí donde se desarrolla la preparación de los pedidos de acuerdos a los requerimientos del cliente."], "enCorto": ["También se llama reaprovisionamiento de picking: rellenar la zona de picking."] },
+        { "id": "op-7", "emoji": "🧺", "titulo": "Picking", "textoOficial": ["Como se ha indicado anteriormente, esta etapa hace referencia a la preparación de los pedidos que demandan los clientes. Una vez que la petición está lista, se procederá a la extracción y traslado de la misma a la siguiente referencia solicitada."], "enCorto": ["Se prepara el pedido del cliente."] },
+        { "id": "op-8", "emoji": "📦", "titulo": "Embalaje, etiquetaje, pesaje y control", "textoOficial": ["El pedido será revisado, acondicionado e identificado con los datos de envío al destinatario."], "enCorto": ["Se revisa, se pesa y se etiqueta con los datos del destinatario."] },
+        { "id": "op-9", "emoji": "🧩", "titulo": "Agrupación de pedidos", "textoOficial": ["Todas las cargas destinadas a un mismo receptor, serán concentradas con el fin de un control óptimo de las mercancías."], "enCorto": ["Se junta todo lo que va al mismo cliente."] },
+        { "id": "op-10", "emoji": "➡️", "titulo": "Traslado a la zona de expedición", "textoOficial": ["Los pedidos preparados se llevarán hacia la zona de salida del almacén."], "enCorto": ["Se lleva a la zona de salida."] },
+        { "id": "op-11", "emoji": "🗺️", "titulo": "Enrutado", "textoOficial": ["Se trata de ordenar los pedidos en función de los destinos solicitados."], "enCorto": ["Se ordenan los pedidos según su destino."] },
+        { "id": "op-12", "emoji": "🚛", "titulo": "Carga", "textoOficial": ["Se trata de una función primordial ya que es el momento de montar los paquetes en el medio de transporte utilizado, ya sea terrestre, marítimo o aéreo."], "enCorto": ["Se sube al camión, barco o avión."] },
+        { "id": "op-13", "emoji": "👋", "titulo": "Expedición", "textoOficial": ["La operación en el almacén se da por finalizada en esta fase, donde la carga abandona dicha zona."], "enCorto": ["La mercancía sale. Fin."] }
+      ]
+    },
+    {
+      "id": "op-cierre",
+      "tipo": "destacado",
+      "titulo": "Por qué importa",
+      "emoji": "🎯",
+      "estado": "completo",
+      "textoOficial": ["Dentro de las tareas anteriores, se requieren de una serie de tareas imprescindibles para evitar desajustes de plazos de entrega, así como evitar el deterioro de las mercancías."],
+      "enCorto": ["Objetivo: cumplir plazos y que la mercancía no se estropee."]
+    }
+  ]
+}

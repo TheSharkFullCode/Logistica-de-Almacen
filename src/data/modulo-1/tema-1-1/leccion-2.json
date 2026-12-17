@@ -1,0 +1,307 @@
+{
+  "id": "t1-1-l2",
+  "numero": 2,
+  "titulo": "Diferencias según tipos de existencias a almacenar y formas de clasificación",
+  "emoji": "🏷️",
+  "bloques": [
+    {
+      "id": "t1-1-l2-importancia",
+      "tipo": "texto",
+      "titulo": "La importancia de la clasificación de existencias en la gestión de almacenes",
+      "emoji": "📌",
+      "estado": "completo",
+      "textoOficial": [
+        "La gestión de almacenes es fundamental en la logística moderna y crucial para el éxito de cualquier cadena de suministro.",
+        "En este sentido, una de las competencias más valiosas es la habilidad para clasificar eficientemente las existencias. La clasificación adecuada de los inventarios no solo mejora la precisión y la eficiencia operativa, sino que también conduce a una optimización del almacenamiento, una mejor gestión de recursos y, en última instancia, a una mayor satisfacción del cliente.",
+        "Clasificar las existencias permite a los gestores de almacén implementar estrategias de almacenamiento y recuperación más efectivas, adaptadas a las necesidades específicas de cada tipo de inventario.",
+        "Esto no solo facilita una operación más ágil y flexible, sino que también contribuye a una mejor planificación y pronóstico de la demanda."
+      ],
+      "enCorto": [
+        "Existencias = todo lo que la empresa tiene guardado (stock).",
+        "Clasificarlas bien = trabajar más rápido, aprovechar el sitio y prever lo que se va a vender."
+      ]
+    },
+    {
+      "id": "t1-1-l2-audio",
+      "tipo": "audio",
+      "titulo": "Audio: entender cada artículo",
+      "emoji": "🔊",
+      "estado": "completo",
+      "textoOficial": [],
+      "transcripcion": "Al entender la naturaleza y el propósito de cada artículo almacenado, las empresas pueden anticipar mejor los ciclos de demanda, ajustar sus niveles de stock de manera proactiva y reducir los costos asociados con el exceso de inventario o la escasez de productos.",
+      "enCorto": ["Si sabes qué es cada producto y para qué sirve, ni te sobra ni te falta stock."]
+    },
+    {
+      "id": "t1-1-l2-consecuencias",
+      "tipo": "pasos",
+      "titulo": "Consecuencias de una mala clasificación de existencias",
+      "emoji": "⚠️",
+      "estado": "completo",
+      "textoOficial": [],
+      "enCorto": ["Clasificar mal sale caro: 💸 más costes · 🐢 retrasos · 🗑️ producto caducado · 📉 stock descompensado · 🏃 clientes que se van."],
+      "items": [
+        {
+          "id": "costes",
+          "emoji": "💸",
+          "titulo": "Incremento en los costos de almacenamiento",
+          "textoOficial": ["Una mala clasificación puede llevar a un uso ineficiente del espacio de almacenamiento, obligando a la empresa a incurrir en costes adicionales. Esto incluye no solo el alquiler de espacio adicional sino también los costes operativos relacionados con la gestión de un inventario más grande y más difícil de manejar."],
+          "enCorto": ["Se desaprovecha el sitio y hay que alquilar más y gastar más en mover."]
+        },
+        {
+          "id": "retrasos",
+          "emoji": "🐢",
+          "titulo": "Retrasos en la entrega de productos",
+          "textoOficial": ["Sin una clasificación adecuada, la localización y recuperación de productos se vuelve más complicada y lenta, afectando negativamente los tiempos de respuesta y provocando retrasos en las entregas. Esto puede dañar la reputación de la empresa y disminuir la satisfacción del cliente."],
+          "enCorto": ["Cuesta encontrar las cosas → los pedidos salen tarde → el cliente se enfada."]
+        },
+        {
+          "id": "obsolescencia",
+          "emoji": "🗑️",
+          "titulo": "Aumento del riesgo de obsolescencia",
+          "textoOficial": ["La falta de una clasificación precisa dificulta la identificación de productos que se mueven lentamente o que están cerca de su fecha de expiración. Esto puede resultar en un aumento del inventario obsoleto, lo cual representa un coste directo para la empresa debido a la pérdida de productos que ya no pueden ser vendidos."],
+          "enCorto": ["Obsoleto = ya no se puede vender (caducado o pasado de moda). Es dinero tirado."]
+        },
+        {
+          "id": "rotacion",
+          "emoji": "🔄",
+          "titulo": "Dificultades en la gestión de la rotación de stock",
+          "textoOficial": ["Una mala clasificación impide una visión clara de qué productos tienen una mayor rotación y cuáles están estancados. Esto complica la implementación de estrategias efectivas para la rotación de inventarios, llevando potencialmente a desequilibrios en el stock que pueden afectar las ventas y la disponibilidad de productos."],
+          "enCorto": ["No sabes qué se vende mucho y qué está parado → te sobra de lo que no sale y te falta de lo que sí."]
+        },
+        {
+          "id": "ventas",
+          "emoji": "🏃",
+          "titulo": "Desaprovechamiento de oportunidades de venta y pérdida de competitividad",
+          "textoOficial": ["La incapacidad para acceder rápidamente a información precisa sobre las existencias disponibles puede llevar a perder oportunidades de venta debido a la percepción de falta de stock. A largo plazo, esto puede afectar la competitividad de la empresa en el mercado, ya que los clientes buscan proveedores más confiables y eficientes."],
+          "enCorto": ["Crees que no tienes algo (y sí lo tienes) → pierdes la venta → el cliente se va a la competencia."]
+        }
+      ]
+    },
+    {
+      "id": "t1-1-l2-hacia",
+      "tipo": "destacado",
+      "titulo": "Hacia una clasificación efectiva",
+      "emoji": "🧭",
+      "estado": "completo",
+      "textoOficial": [
+        "Una clasificación efectiva de las existencias es, por lo tanto, fundamental para el manejo exitoso de un almacén.",
+        "No solo se trata de saber qué se tiene y dónde se tiene, sino de comprender cómo cada tipo de existencia contribuye a los objetivos generales del negocio y cómo puede gestionarse de manera óptima para maximizar la eficiencia y la rentabilidad."
+      ],
+      "enCorto": ["No basta con saber qué hay y dónde: hay que saber para qué sirve cada cosa."]
+    },
+    {
+      "id": "t1-1-l2-materias-primas",
+      "tipo": "texto",
+      "titulo": "Materias primas",
+      "emoji": "🌾",
+      "estado": "completo",
+      "textoOficial": [
+        "Este es un tipo de inventario que solo existe en las empresas que tienen como actividad la manufactura y la transformación.",
+        "Entendemos como materias primas todos aquellos productos que serán entradas en el proceso productivo."
+      ],
+      "enCorto": ["Lo que ENTRA a fabricarse. Solo existe en empresas que fabrican o transforman."],
+      "ejemplo": "La madera para una fábrica de muebles o la harina para una panadería."
+    },
+    {
+      "id": "t1-1-l2-factores",
+      "tipo": "tarjetas",
+      "titulo": "El nivel deseado de materia prima depende de muchos factores",
+      "emoji": "🎚️",
+      "estado": "completo",
+      "textoOficial": ["El nivel deseado de materia prima en un momento dado depende de muchos factores, entre otros:"],
+      "enCorto": ["6 factores deciden cuánta materia prima guardar."],
+      "items": [
+        {
+          "id": "politica-inventarios",
+          "emoji": "📋",
+          "titulo": "Política de inventarios",
+          "textoOficial": [
+            "Las empresas definen su política de inventarios en función de su estrategia general. Algunas compañías priorizan mantener niveles bajos de inventario para reducir costes de almacenamiento y mejorar el flujo de caja, mientras que otras, especialmente aquellas con tiempos de reposición largos o proveedores poco fiables, prefieren acumular mayores reservas para garantizar la continuidad de la producción.",
+            "Estas decisiones también pueden depender de factores como la previsibilidad de la demanda y la capacidad de respuesta ante cambios en el mercado."
+          ],
+          "enCorto": ["Unas empresas guardan poco (ahorran), otras mucho (si el proveedor tarda o falla)."]
+        },
+        {
+          "id": "sector",
+          "emoji": "🏭",
+          "titulo": "Sector industrial al que pertenece",
+          "textoOficial": ["En algunos sectores es costumbre acumular inventario para cubrir la producción, mientras que en otros, debido a la posibilidad de obsolescencia o la naturaleza perecedera de las entradas (sector agroalimentario, por ejemplo) es preciso un enfoque más Just in Time."],
+          "enCorto": ["Si se estropea (alimentación), se compra justo lo necesario (just in time)."]
+        },
+        {
+          "id": "politica-compras",
+          "emoji": "🛒",
+          "titulo": "Política de compras",
+          "textoOficial": ["En determinadas empresas la política de compras dicta la cantidad de inventarios a tener y la variedad de los mismos. En ocasiones los proveedores ofrecen descuentos comerciales por volumen y los departamentos de compras pueden ver esto como una opción atractiva."],
+          "enCorto": ["Si el proveedor hace descuento por cantidad, se compra más."]
+        },
+        {
+          "id": "estacionalidad",
+          "emoji": "🌦️",
+          "titulo": "Estacionalidad de la actividad",
+          "textoOficial": ["En determinadas actividades industriales, la demanda tiene etapas muy diferentes. En función de esto la cantidad de inventarios variará. No es conveniente que se acumule demasiado inventario, puesto que en periodos de baja actividad lo que habrá serán almacenes llenos de aire."],
+          "enCorto": ["Hay temporadas altas y bajas. En la baja, no conviene tener el almacén lleno."]
+        },
+        {
+          "id": "precios",
+          "emoji": "📈",
+          "titulo": "Comportamiento de los precios de mercado",
+          "textoOficial": [
+            "Existen empresas cuyas entradas son sobre todo commodities (materias primas que se compran a granel en mercados específicos, con poca diferenciación). En los mercados puede haber escasez o abundancia, lo cual tiene un impacto directo sobre los precios.",
+            "Pueden darse situaciones en las que la empresa debe realizar grandes compras para acumular inventario: si los precios son inusualmente bajos y se cree que esta situación cambiará o si existe una escasez que indique que los precios van a subir excesivamente."
+          ],
+          "enCorto": ["Commodities = materias primas a granel (trigo, café, petróleo…). Si están baratas o van a subir, se compra mucho."]
+        },
+        {
+          "id": "programa-produccion",
+          "emoji": "📆",
+          "titulo": "Cumplimiento del programa de producción",
+          "textoOficial": [
+            "Ante grandes contratos de producción acordados, puede darse el caso que sea necesario cubrirse las espaldas para asegurarse que no faltan entradas para cumplir con los contratos.",
+            "Generalmente el tiempo de reposición (tiempo que se tarda en recibir un stock desde que se identifica la necesidad, desde que se hace un pedido hasta que se recibe) de las materias primas es bastante alto, con lo cual las empresas deben gestionarlo estratégicamente."
+          ],
+          "enCorto": [
+            "Con un contrato grande, se guarda de más para no quedarse sin material.",
+            "Tiempo de reposición = desde que pides hasta que te llega."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t1-1-l2-tipos",
+      "tipo": "tarjetas",
+      "titulo": "Formas de clasificación según existencias",
+      "emoji": "🗂️",
+      "estado": "completo",
+      "textoOficial": [],
+      "enCorto": ["Además de las materias primas, hay 5 tipos más de existencias."],
+      "ilustracion": "ilu-tipos-existencias",
+      "items": [
+        {
+          "id": "productos-en-curso",
+          "emoji": "⚙️",
+          "titulo": "Productos en curso",
+          "textoOficial": [
+            "En este caso hablamos de productos que ya han experimentado un proceso de transformación y que se hallan almacenados en forma transitoria.",
+            "La cantidad de este tipo de existencias depende de la longitud y complejidad del proceso productivo. Se trata de un inventario con más valor añadido lógicamente que la materia prima pero también se trataría de un inventario poco líquido, es decir, poco convertible en dinero por lo complejo que sería venderlo.",
+            "La característica principal del inventario de productos en curso es que su valor se va incrementando a medida que cumple etapas de producción, ya que en este proceso aumenta la inversión en el mismo.",
+            "Cuanto mayor es el tiempo que pasa entre este valor que se le va añadiendo al producto, mayor también es la inversión que está financiando la empresa (existen muchos gastos asociados al hecho de que este producto se encuentre en curso), con lo que es imprescindible que las empresas traten de rebajar cuanto antes la duración del proceso productivo, para poder convertirlos en producto terminado y por lo tanto venderlos."
+          ],
+          "enCorto": [
+            "A medio fabricar. Vale más que la materia prima, pero no se puede vender así («poco líquido»).",
+            "Cuanto más tiempo está a medias, más dinero tiene parado la empresa."
+          ]
+        },
+        {
+          "id": "producto-terminado",
+          "emoji": "✅",
+          "titulo": "Producto terminado",
+          "textoOficial": [
+            "Este tipo de inventario comprende los productos que vende la empresa al consumidor final, terminado el proceso productivo.",
+            "El nivel almacenado de este inventario suele depender básicamente de las proyecciones de ventas y la programación de la producción, además de las políticas que tenga la empresa con respecto a los niveles de servicio al cliente. Igual que decimos para otros tipos de inventario, es recomendable mantenerlo en el nivel más bajo posible.",
+            "Si también colaboramos con los siguientes eslabones de la cadena (los clientes y los clientes de nuestros clientes) podemos dejar que estos sean los que nos digan la cantidad de producto terminado que debemos tener, ya que con una buena colaboración, como decimos, podremos permitirnos el lujo de tener poco producto terminado esperando a que se pida más para incluirlo."
+          ],
+          "enCorto": [
+            "Ya acabado y listo para vender.",
+            "Lo ideal: tener poco, y que los clientes te digan cuánto van a necesitar."
+          ]
+        },
+        {
+          "id": "mercaderias",
+          "emoji": "🛒",
+          "titulo": "Mercaderías o existencias comerciales",
+          "textoOficial": ["Se trata de productos ya terminados por otra empresa que se compran con el mero propósito de revenderlos. Los agentes que típicamente tienen este tipo de suministros son mayoristas y minoristas."],
+          "enCorto": ["Se compran hechos y se revenden TAL CUAL.", "Ejemplo: una tienda que compra móviles y los vende."]
+        },
+        {
+          "id": "otros-aprovisionamientos",
+          "emoji": "🔧",
+          "titulo": "Otros aprovisionamientos",
+          "textoOficial": ["Hablamos de aprovisionamientos que, si bien no son parte del producto terminado, son necesarios para la elaboración y comercialización del mismo. Los más típicos son combustibles, consumibles, repuestos de maquinaria, material de oficina, recambios, embalajes y envases."],
+          "enCorto": [
+            "Hacen falta para fabricar o vender, pero NO forman parte del producto.",
+            "Ejemplos: combustible, repuestos, material de oficina, embalajes.",
+            "⚠️ Pregunta del test inicial (la 7)."
+          ]
+        },
+        {
+          "id": "subproductos",
+          "emoji": "♻️",
+          "titulo": "Subproductos",
+          "textoOficial": ["En ocasiones, el proceso productivo genera, además del producto terminado, residuos (que pueden ser utilizados, vendidos o deben ser desechados) y materiales recuperables que se reutilizan después de la producción (por ejemplo el bagazo que sobra de pisar la uva, que se puede utilizar para destilar licor)."],
+          "enCorto": ["Lo que SOBRA al fabricar y se aprovecha, se vende o se tira.", "Ejemplo: el serrín de una carpintería."]
+        }
+      ]
+    }
+  ],
+  "repaso": [
+    {
+      "id": "r-l2-1",
+      "tipo": "test",
+      "enunciado": "Una tienda compra zapatillas hechas y las vende sin cambiarlas. ¿Qué tipo de existencias son?",
+      "opciones": [
+        { "id": "a", "texto": "Materias primas" },
+        { "id": "b", "texto": "Mercaderías" },
+        { "id": "c", "texto": "Productos en curso" },
+        { "id": "d", "texto": "Subproductos" }
+      ],
+      "correcta": "b",
+      "explicacion": "Mercaderías: productos terminados por otra empresa que se compran solo para revenderlos.",
+      "origen": "nexus"
+    },
+    {
+      "id": "r-l2-2",
+      "tipo": "test",
+      "enunciado": "La carrocería de un coche esperando a ser pintada es…",
+      "opciones": [
+        { "id": "a", "texto": "Producto terminado" },
+        { "id": "b", "texto": "Otros aprovisionamientos" },
+        { "id": "c", "texto": "Producto en curso" },
+        { "id": "d", "texto": "Mercadería" }
+      ],
+      "correcta": "c",
+      "explicacion": "Ya ha pasado por una transformación pero no está acabada: producto en curso.",
+      "origen": "nexus"
+    },
+    {
+      "id": "r-l2-3",
+      "tipo": "verdaderoFalso",
+      "enunciado": "Las materias primas existen en todas las empresas, también en las tiendas.",
+      "opciones": [
+        { "id": "v", "texto": "Verdadero" },
+        { "id": "f", "texto": "Falso" }
+      ],
+      "correcta": "f",
+      "explicacion": "Solo existen en empresas que fabrican o transforman.",
+      "origen": "nexus"
+    },
+    {
+      "id": "r-l2-4",
+      "tipo": "test",
+      "enunciado": "¿Qué consecuencia de clasificar mal hace que el producto caduque o pase de moda?",
+      "opciones": [
+        { "id": "a", "texto": "Aumento del riesgo de obsolescencia" },
+        { "id": "b", "texto": "Retrasos en la entrega" },
+        { "id": "c", "texto": "Incremento de costes" },
+        { "id": "d", "texto": "Pérdida de competitividad" }
+      ],
+      "correcta": "a",
+      "explicacion": "Obsoleto = ya no se puede vender. Si no detectas lo que se mueve poco o está a punto de caducar, acaba en la basura.",
+      "origen": "nexus"
+    },
+    {
+      "id": "r-l2-5",
+      "tipo": "test",
+      "enunciado": "¿Qué es el tiempo de reposición?",
+      "opciones": [
+        { "id": "a", "texto": "El tiempo que un producto está en la estantería" },
+        { "id": "b", "texto": "El tiempo desde que haces un pedido hasta que lo recibes" },
+        { "id": "c", "texto": "El tiempo que tarda en fabricarse un producto" },
+        { "id": "d", "texto": "El tiempo que dura la temporada alta" }
+      ],
+      "correcta": "b",
+      "explicacion": "Es el tiempo que se tarda en recibir un stock desde que se identifica la necesidad y se pide.",
+      "origen": "nexus"
+    }
+  ]
+}

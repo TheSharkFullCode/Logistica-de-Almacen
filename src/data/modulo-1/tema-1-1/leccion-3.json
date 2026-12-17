@@ -1,0 +1,355 @@
+{
+  "id": "t1-1-l3",
+  "numero": 3,
+  "titulo": "Comparación de diferentes tipos de almacenes",
+  "emoji": "🏗️",
+  "bloques": [
+    {
+      "id": "t1-1-l3-intro",
+      "tipo": "lista",
+      "titulo": "Cómo se clasifican los almacenes",
+      "emoji": "🧩",
+      "estado": "completo",
+      "textoOficial": [
+        "En el ámbito de la empresa, tienen cabida distintos tipos de almacenes, según lo exija la actividad económica de la misma.",
+        "Todos los almacenes deben estar diseñados en función de las necesidades específicas de las operaciones que allí se realicen y en función de las diferentes restricciones o posibilidades de cada situación o entorno.",
+        "Vamos por lo tanto a dividir los tipos de almacenes en función de las características que permiten su agrupamiento. Dichas características son: El grado de protección que ofrece contra los agentes atmosféricos. La naturaleza o la especie de las mercancías almacenadas. La función que ejerce dentro de la organización empresarial. La localización. El grado de mecanización. La titularidad o propiedad."
+      ],
+      "enCorto": [
+        "6 formas de clasificar un almacén: ☂️ estructura · 📦 mercancía · 🧭 localización · 🏢 función · 🤖 automatización · 🔑 propiedad."
+      ],
+      "ilustracion": "ilu-6-clasificaciones"
+    },
+    {
+      "id": "t1-1-l3-estructura",
+      "tipo": "tarjetas",
+      "titulo": "Tipos de almacenes según la estructura",
+      "emoji": "☂️",
+      "estado": "completo",
+      "textoOficial": [
+        "Vamos en este caso a abordar el primer grupo de características: la protección contra los elementos externos.",
+        "La protección contra estos la deben proveer la estructura y las instalaciones del local. Hablaremos de esta manera de almacenes al aire libre y almacenes cubiertos."
+      ],
+      "enCorto": ["¿Tiene techo o no?"],
+      "items": [
+        {
+          "id": "aire-libre",
+          "emoji": "🌤️",
+          "titulo": "Almacenes al aire libre",
+          "textoOficial": ["Son aquellos almacenes que carecen de cualquier edificación o cubierta. Lo único que delimita estos almacenes son los laterales, es decir, las vallas, líneas pintadas en el suelo, postes, etc. que se hayan colocado."],
+          "enCorto": ["Sin techo. Se delimitan con vallas, líneas en el suelo o postes.", "Ejemplo: un patio de contenedores o de ladrillos."]
+        },
+        {
+          "id": "cubiertos",
+          "emoji": "🏠",
+          "titulo": "Almacenes cubiertos",
+          "textoOficial": ["Son aquellos almacenes que están diseñados para proteger la mercancía de las inclemencias del tiempo o de otros riesgos."],
+          "enCorto": ["Con techo: protegen del sol, la lluvia y otros riesgos."]
+        }
+      ]
+    },
+    {
+      "id": "t1-1-l3-mercancia",
+      "tipo": "tarjetas",
+      "titulo": "Tipos de almacenes según la naturaleza de la mercancía almacenada",
+      "emoji": "📦",
+      "estado": "completo",
+      "textoOficial": [],
+      "enCorto": ["Según QUÉ guardan: 6 tipos."],
+      "items": [
+        {
+          "id": "alm-materias-primas",
+          "emoji": "🌾",
+          "titulo": "Almacenes de materias primas",
+          "textoOficial": [
+            "Normalmente estos almacenes están situados dentro del recinto de la zona de producción, ya que contienen los inputs que van a incorporarse al proceso productivo como elemento principal.",
+            "Podemos estar hablando de tablones para la producción de muebles, caucho para la producción de neumáticos, etc.",
+            "Podremos encontrar almacenes tanto cubiertos como al aire libre para materias primas."
+          ],
+          "enCorto": ["Dentro de la fábrica. Guardan lo que entra a producción.", "Ejemplo: tablones para muebles, caucho para neumáticos."]
+        },
+        {
+          "id": "alm-materias-auxiliares",
+          "emoji": "🏷️",
+          "titulo": "Almacenes de materias auxiliares",
+          "textoOficial": [
+            "Estamos hablando de almacenes que contienen piezas y complementos comprados a otros fabricantes y que se van a incorporar al producto final: envases, etiquetas, accesorios, etc.",
+            "Normalmente, estos almacenes están situados en la zona de fabricación ya que conviene tenerlos a mano para incorporarlos al proceso productivo. Se puede decir que la rotación de estos productos es alta."
+          ],
+          "enCorto": ["Piezas compradas que se añaden al producto: envases, etiquetas, accesorios. Rotación alta."]
+        },
+        {
+          "id": "alm-producto-en-curso",
+          "emoji": "⚙️",
+          "titulo": "Almacenes de producto en curso",
+          "textoOficial": ["El proceso de fabricación no es siempre seguido, obviamente. La carrocería de un coche esperando a ser pintada puede ser un ejemplo de producto en curso."],
+          "enCorto": ["Lo que está a medias esperando el siguiente paso.", "Ejemplo: carrocería esperando pintura."]
+        },
+        {
+          "id": "alm-productos-intermedios",
+          "emoji": "🔩",
+          "titulo": "Almacenes de productos intermedios",
+          "textoOficial": ["Estos almacenes tienen como función albergar productos provenientes de otra industria. Un ejemplo puede ser la fabricación de un vehículo, donde se ensamblan productos provenientes de la industria del metal, de la industria química, electrónica, etc."],
+          "enCorto": ["Productos que vienen de OTRAS industrias para montarlos.", "Ejemplo: cristales, cables y ruedas para un coche."]
+        },
+        {
+          "id": "alm-producto-terminado",
+          "emoji": "✅",
+          "titulo": "Almacén de producto terminado",
+          "textoOficial": ["Se destina al almacenaje de producto acabado, esperando a ser vendido, preparado y expedido. Estos almacenes son los más comunes y son también los que suponen un mayor gasto económico. Se debe tratar que los productos aquí alojados tengan una rotación lo más alta posible."],
+          "enCorto": ["El más común y el más caro. Objetivo: que el producto salga cuanto antes."]
+        },
+        {
+          "id": "alm-materiales-diversos",
+          "emoji": "🧰",
+          "titulo": "Almacenes de materiales diversos",
+          "textoOficial": ["Su función es almacenar recambios, herramientas y materiales auxiliares a la producción (combustible para maquinaria, líquido hidráulico, tornillos, manguitos, etc.) La ubicación ideal de estos almacenes es en una zona intermedia entre la planta de producción y el área destinada a otras actividades."],
+          "enCorto": ["Recambios, herramientas, combustible, tornillos… Entre la fábrica y las demás zonas."]
+        }
+      ]
+    },
+    {
+      "id": "t1-1-l3-localizacion",
+      "tipo": "tarjetas",
+      "titulo": "Tipos de almacenes según la localización",
+      "emoji": "🧭",
+      "estado": "completo",
+      "textoOficial": ["Los almacenes pueden ocupar localizaciones o puntos estratégicos de ubicación, entre el centro en el que tiene lugar la producción y los diferentes puntos de venta."],
+      "enCorto": ["Según DÓNDE están, entre la fábrica y las tiendas: 🏭 central → 📍 regional → 🔀 tránsito."],
+      "ilustracion": "ilu-red-almacenes",
+      "items": [
+        {
+          "id": "central",
+          "emoji": "🏭",
+          "titulo": "Almacenes centrales o de planta",
+          "textoOficial": [
+            "Hablamos de almacenes que se encuentran tan cerca como sea posible del centro de fabricación.",
+            "De esta manera se reducen los costes de manipulación y transporte desde la fábrica al punto de almacenamiento. Debido a su naturaleza, se debe dotar a estos almacenes de preparación y acondicionamiento para la manipulación de unidades de carga de grandes dimensiones (ej. Pallets completos) y para la carga y descarga de camiones de gran tonelaje.",
+            "Normalmente se trata también de un almacén de gran capacidad, puesto que debe servir a los demás almacenes de la región."
+          ],
+          "enCorto": ["Pegado a la fábrica. Grande, mueve palés completos y camiones grandes. Abastece a los demás almacenes."]
+        },
+        {
+          "id": "regional",
+          "emoji": "📍",
+          "titulo": "Almacenes regionales",
+          "textoOficial": [
+            "Son almacenes cuya función es suministrar a los clientes mayoristas y minoristas de una determinada región o comarca.",
+            "Se usan para abastecer a un mercado concreto, y deben estar cerca de los puntos de venta de manera que las rutas de distribución se minimicen, dando un servicio mejor y más económico."
+          ],
+          "enCorto": ["Cerca de las tiendas de una zona. Rutas cortas = servicio mejor y más barato."]
+        },
+        {
+          "id": "transito",
+          "emoji": "🔀",
+          "titulo": "Almacenes de tránsito o plataformas",
+          "textoOficial": [
+            "Si la zona a cubrir por un almacén regional tiene una extensión lo suficientemente grande como para requerir rutas mayores a una jornada, los gastos pueden ser excesivos. Fruto de esto nacen los almacenes de tránsito, que se ubican en puntos estratégicos.",
+            "Eso sí, al ser almacenes de tránsito las mercancías deben permanecer poco tiempo, con lo que deberían estar fuertemente automatizados. Los almacenes de tránsito reciben pallets completos y expiden también pallets completos, con lo que no suelen existir actividades de almacenamiento ni preparación de pedidos.",
+            "No obstante, en algunas ocasiones sí tiene lugar la consolidación de envíos, con el fin de reducir costes de transporte. Los almacenes de tránsito también juegan un rol importante en el transporte multimodal, pues también sirven para cambiar de un medio de transporte a otro."
+          ],
+          "enCorto": [
+            "Para rutas de más de un día. La mercancía está POCO tiempo.",
+            "Entra palé completo y sale palé completo: casi sin almacenaje ni picking.",
+            "Multimodal = cambiar de transporte (barco → camión)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t1-1-l3-funcion",
+      "tipo": "tarjetas",
+      "titulo": "Tipos de almacenes según la función empresarial",
+      "emoji": "🏢",
+      "estado": "completo",
+      "textoOficial": ["A lo largo de toda la cadena de suministro (desde las adquisiciones de materias primas hasta la venta al cliente final), una empresa debe disponer de una serie de almacenes dependiendo de la fase de agregación de valor que esté teniendo lugar."],
+      "enCorto": ["Según PARA QUÉ sirven dentro de la empresa: 4 tipos."],
+      "items": [
+        {
+          "id": "servicio",
+          "emoji": "🛠️",
+          "titulo": "Almacenes de servicio",
+          "textoOficial": ["Se trata de almacenes que dan servicio al proceso productivo, almacenando las diferentes entradas que en él se van a incorporar: materias primas, materias auxiliares, producto intermedio, producto en curso, etc."],
+          "enCorto": ["Abastecen a la producción."]
+        },
+        {
+          "id": "regulador-distribucion",
+          "emoji": "🚦",
+          "titulo": "Almacenes reguladores y distribución",
+          "textoOficial": ["Son almacenes que sirven de puntos intermedios, si bien pueden tener lugar en ellos reagrupación de cargas para entregar a minoristas o para servir a la red comercial de la empresa."],
+          "enCorto": ["Punto intermedio que reagrupa cargas para los minoristas.", "⚠️ Pregunta del test inicial (la 10)."]
+        },
+        {
+          "id": "general-deposito",
+          "emoji": "🏦",
+          "titulo": "Almacenes generales de depósito",
+          "textoOficial": [
+            "Este almacén es típico de empresas que se dedican al almacenamiento per se, es decir, no tienen almacenes como parte de su proceso productivo, sino que se dedican a recepcionar y custodiar productos ajenos por un precio establecido sobre la base del valor de la mercancía almacenada o del espacio ocupado (en m³).",
+            "En ocasiones, actúan como instituciones financieras, ya que además del almacenamiento prestan servicios de gestión de aduanas, financiación de transportes y embalajes, gestión de seguros, etc.",
+            "Las empresas recurren a estos servicios debido a necesidades de financiación, necesidad temporal de espacio debido a un exceso de producción o a la necesidad de obtención de créditos."
+          ],
+          "enCorto": ["Guardan mercancía DE OTROS y cobran por valor o por m³. También gestionan aduanas, seguros y financiación."]
+        },
+        {
+          "id": "logisticos",
+          "emoji": "🔁",
+          "titulo": "Almacenes logísticos",
+          "textoOficial": [
+            "Son almacenes que, si bien por sí mismo no generan beneficios ni aportan valor al proceso productivo, sí son necesarios en ocasiones para el correcto desarrollo del negocio.",
+            "Los almacenes de cross-docking (se reenvía igual que se recibe o con pocas modificaciones) y de consolidación (se reciben unidades pequeñas de diferentes fuentes y se envían en una sola carga consolidada) son ejemplos de este tipo de almacenes."
+          ],
+          "enCorto": [
+            "Cross-docking: sale igual que entra, casi sin guardarse.",
+            "Consolidación: muchos envíos pequeños → una sola carga."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t1-1-l3-automatizacion",
+      "tipo": "tabla",
+      "titulo": "Tipos de almacenes según el grado de automatización",
+      "emoji": "🤖",
+      "estado": "completo",
+      "textoOficial": [
+        "El mayor o menor grado en el que un almacén está automatizado (es decir, que consiga hacer actividades propias del almacén con escasa o nula participación humana) afecta directamente a la utilidad del mismo. Por lo tanto, este factor determina qué mercancías pueden o no almacenarse en él.",
+        "Tendremos, dependiendo del grado de automatización, tres tipos de almacenes.",
+        "Convencionales: Hablamos de almacenes con una altura máxima de 10 metros, equipados con estanterías y medios sencillos de transporte interno. La manipulación y el movimiento de las mercancías se hace de forma manual o con carretillas elevadoras convencionales. La característica principal es que los pasillos del almacén deben ser más anchos, con el fin de permitir la maniobrabilidad de las carretillas en el manejo de las cargas. Ya que la colocación de las mercancías depende de los medios utilizados para la elevación, se suele hacer un apilamiento en bloque que no supera las tres alturas. Esto supone obviamente que la capacidad de almacenamiento es menor, así como también supone que la intervención humana es sumamente importante. Todo esto condiciona el diseño de las instalaciones.",
+        "Automatizados: La mayoría de las actividades se realizan con medios mecánicos. La mayor parte de los movimientos de mercancías tiene lugar de forma automática, sin intervención del personal. La altura de las construcciones de estos almacenes están entre los 15 y los más de 40 metros de altura. En este caso la necesidad de pasillos anchos para moverse entre estanterías es bastante menor, con lo que se reducen a favor del espacio de almacenamiento.",
+        "Automáticos: También llamados almacenes de alta densidad, se habla de almacenes automáticos cuando la relación capacidad/volumen supera el 50%, siempre que el índice de accesibilidad sea del 100%. Cuanto más rutinario sea el movimiento de las mercancías, mayor podrá ser el grado de automatización. El máximo grado de automatización se da cuando todos los movimientos los realizan máquinas a la orden del ordenador central. Para esto, las cargas deben ser totalmente homogéneas o con variaciones muy pequeñas y teniendo instalados aparatos totalmente automáticos y programables para la carga y descarga de las estanterías y otros sistemas en los que se alojen las mercancías (carruseles, miniloads, etc.)."
+      ],
+      "enCorto": ["Cuanto más automático, más alto, pasillos más estrechos y menos personas."],
+      "tabla": {
+        "columnas": ["Tipo", "Altura", "Cómo funciona", "Pasillos"],
+        "filas": [
+          ["🧑‍🔧 Convencional", "Hasta 10 m", "A mano o con carretilla. Apilado de máximo 3 alturas", "Anchos"],
+          ["⚙️ Automatizado", "De 15 a más de 40 m", "Casi todo con máquinas", "Estrechos"],
+          ["🤖 Automático (alta densidad)", "—", "Todo con máquinas a la orden del ordenador. Capacidad/volumen > 50 % y accesibilidad 100 %", "Mínimos"]
+        ]
+      }
+    },
+    {
+      "id": "t1-1-l3-titularidad",
+      "tipo": "tarjetas",
+      "titulo": "Tipos de almacenes según la titularidad",
+      "emoji": "🔑",
+      "estado": "completo",
+      "textoOficial": ["Por último, vamos a ver los almacenes desde el enfoque de la inversión, podremos clasificar los almacenes en función de quién sea el propietario del mismo."],
+      "enCorto": ["¿De quién es el almacén? Propio, alquilado o leasing."],
+      "items": [
+        {
+          "id": "propiedad",
+          "emoji": "🏠",
+          "titulo": "Almacenes en propiedad",
+          "textoOficial": [
+            "Son almacenes privados, cuyo edificio e instalaciones pertenecen al mismo propietario o a la empresa titular de la mercancía almacenada. Todos los gastos asociados al mantenimiento del almacén corren a cargo de la propiedad. La mayoría de fabricantes tienen almacenes en propiedad, lo que varía es el tamaño y la forma.",
+            "Al adquirir la propiedad de los almacenes, las empresas esperan obtener ciertas ventajas y rentabilizar la inversión realizada en el edificio y en los equipos. Cuando se va a usar continuamente, o las mercancías requieren un almacenamiento especializado (farmacéuticas, bodegas de vino, productos cárnicos, etc.) es rentable realizar esta inversión, por norma general."
+          ],
+          "enCorto": ["Es tuyo y pagas todos los gastos.", "Compensa si lo usas siempre o necesitas algo especial (farmacia, vino, carne)."]
+        },
+        {
+          "id": "alquiler",
+          "emoji": "🔑",
+          "titulo": "Almacenes en alquiler",
+          "textoOficial": [
+            "En este caso, el espacio es propiedad de empresas que se dedican a ofrecer servicios de almacenaje a otras empresas. Generalmente, el contrato de alquiler es por temporadas o a corto plazo y además se puede pactar el alcance del servicio: desde solamente el uso del local hasta los servicios logísticos (todas las actividades relacionadas con el almacenaje y el transporte nacional e internacional).",
+            "Las ventajas principales vinculadas al almacén de alquiler se asocia a los siguientes factores: no se necesita realizar inversión alguna, atenúa ciertos factores de riesgo (reparaciones estructurales, cambios de mercado, obsolescencia de equipamiento, etc.), los costes son variables en función del volumen almacenado o del tiempo, etc., se cuenta con la experiencia en el caso de ser una empresa de nueva creación, etc."
+          ],
+          "enCorto": ["No inviertes nada, pagas según uses y te olvidas de averías.", "Puedes alquilar solo el local o también el servicio logístico completo."]
+        },
+        {
+          "id": "leasing",
+          "emoji": "📝",
+          "titulo": "Almacenes en régimen de leasing",
+          "textoOficial": [
+            "El leasing es un sistema de alquiler a largo plazo, en el que existe un derecho a compra si el dueño tiene intención de vender. Es una elección intermedia entre el alquiler y la compra.",
+            "Esta opción permite tarifas de alquiler más bajas y control sobre el espacio de almacenaje y las operaciones como ventajas sobre el alquiler. Como desventaja, se puede decir que se pierde flexibilidad a la hora de cambiar de instalaciones puesto que el contrato a largo plazo va a obligar a la empresa a pagar una fuerte penalización en caso de abandonarlo antes de tiempo."
+          ],
+          "enCorto": ["Alquiler largo con derecho a compra si el dueño quiere vender.", "✅ Más barato que alquilar y más control · ❌ si te vas antes, pagas penalización."]
+        }
+      ]
+    },
+    {
+      "id": "t1-1-l3-escalonamiento",
+      "tipo": "lista",
+      "titulo": "Escalonamiento",
+      "emoji": "🪜",
+      "estado": "completo",
+      "nota": "En el PDF aparece al final un apartado «Escalonamiento» que repite centrales, tránsito, generales de depósito y logísticos, y añade «Buffer o pulmones» con el mismo texto que los regionales.",
+      "textoOficial": [
+        "Buffer o pulmones: Son almacenes cuya función es suministrar a los clientes mayoristas y minoristas de una determinada región o comarca. Se usan para abastecer a un mercado concreto, y deben estar cerca de los puntos de venta de manera que las rutas de distribución se minimicen, dando un servicio mejor y más económico."
+      ],
+      "enCorto": ["Buffer o pulmón: el temario lo describe con el mismo texto que los almacenes regionales (cerca de las tiendas, abastecen una zona)."]
+    }
+  ],
+  "repaso": [
+    {
+      "id": "r-l3-1",
+      "tipo": "test",
+      "enunciado": "Un almacén con pasillos anchos, de máximo 10 m de alto y que trabaja con carretillas es…",
+      "opciones": [
+        { "id": "a", "texto": "Automático" },
+        { "id": "b", "texto": "Convencional" },
+        { "id": "c", "texto": "Automatizado" },
+        { "id": "d", "texto": "De tránsito" }
+      ],
+      "correcta": "b",
+      "explicacion": "Convencional: hasta 10 m, pasillos anchos para que maniobren las carretillas y mucha intervención humana.",
+      "origen": "nexus"
+    },
+    {
+      "id": "r-l3-2",
+      "tipo": "test",
+      "enunciado": "¿Qué almacén guarda productos de otras empresas y cobra por valor o por m³?",
+      "opciones": [
+        { "id": "a", "texto": "Almacén de servicio" },
+        { "id": "b", "texto": "Almacén general de depósito" },
+        { "id": "c", "texto": "Almacén regional" },
+        { "id": "d", "texto": "Almacén en propiedad" }
+      ],
+      "correcta": "b",
+      "explicacion": "El general de depósito se dedica a custodiar productos ajenos a cambio de un precio.",
+      "origen": "nexus"
+    },
+    {
+      "id": "r-l3-3",
+      "tipo": "verdaderoFalso",
+      "enunciado": "En un almacén de tránsito la mercancía se queda mucho tiempo y se preparan muchos pedidos.",
+      "opciones": [
+        { "id": "v", "texto": "Verdadero" },
+        { "id": "f", "texto": "Falso" }
+      ],
+      "correcta": "f",
+      "explicacion": "Está poco tiempo: entra palé completo y sale palé completo, casi sin almacenaje ni picking.",
+      "origen": "nexus"
+    },
+    {
+      "id": "r-l3-4",
+      "tipo": "test",
+      "enunciado": "¿Qué opción es un alquiler a largo plazo con derecho a compra?",
+      "opciones": [
+        { "id": "a", "texto": "Alquiler" },
+        { "id": "b", "texto": "Propiedad" },
+        { "id": "c", "texto": "Leasing" },
+        { "id": "d", "texto": "Depósito" }
+      ],
+      "correcta": "c",
+      "explicacion": "El leasing es intermedio entre alquilar y comprar; si lo dejas antes de tiempo hay penalización.",
+      "origen": "nexus"
+    },
+    {
+      "id": "r-l3-5",
+      "tipo": "test",
+      "enunciado": "Un almacén de cross-docking es un almacén…",
+      "opciones": [
+        { "id": "a", "texto": "Logístico" },
+        { "id": "b", "texto": "De servicio" },
+        { "id": "c", "texto": "De producto terminado" },
+        { "id": "d", "texto": "Al aire libre" }
+      ],
+      "correcta": "a",
+      "explicacion": "Cross-docking y consolidación son ejemplos de almacenes logísticos.",
+      "origen": "nexus"
+    }
+  ]
+}

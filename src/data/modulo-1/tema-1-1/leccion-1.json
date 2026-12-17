@@ -1,0 +1,496 @@
+{
+  "id": "t1-1-l1",
+  "numero": 1,
+  "titulo": "Definición de un almacén: sus componentes y objetivos",
+  "emoji": "🏭",
+  "bloques": [
+    {
+      "id": "t1-1-l1-definicion",
+      "tipo": "texto",
+      "titulo": "Definición de almacén",
+      "emoji": "📦",
+      "estado": "completo",
+      "textoOficial": [
+        "Un almacén es mucho más que un simple espacio físico donde se guardan mercancías. Se trata de un elemento estratégico dentro de la cadena de suministro que cumple funciones vitales para el éxito operativo de cualquier organización.",
+        "Cuando hablamos de un almacén en términos profesionales, nos referimos a una instalación especialmente diseñada y equipada para la recepción, custodia, manipulación y expedición de mercancías y productos.",
+        "Sin embargo, esta definición técnica apenas rasca la superficie de lo que realmente representa un almacén en el contexto logístico moderno."
+      ],
+      "enCorto": [
+        "Almacén = instalación preparada para 4 cosas: 📥 recibir, 🔒 guardar (custodia), 🤲 manipular y 📤 enviar (expedir).",
+        "No es solo un sitio con estanterías: es una pieza clave de la cadena de suministro."
+      ],
+      "ilustracion": "ilu-almacen-4-funciones"
+    },
+    {
+      "id": "t1-1-l1-funciones",
+      "tipo": "tarjetas",
+      "titulo": "Las funciones del almacén",
+      "emoji": "⚙️",
+      "estado": "completo",
+      "textoOficial": [],
+      "enCorto": ["Un almacén regula, consolida, añade valor y es un activo estratégico."],
+      "items": [
+        {
+          "id": "regulador",
+          "emoji": "⚖️",
+          "titulo": "Regulador entre producción y demanda",
+          "textoOficial": [
+            "La función principal del almacén trasciende la simple guarda de productos.",
+            "Actúa como un regulador entre la producción y la demanda, permitiendo que las empresas mantengan disponibilidad de productos incluso cuando los ritmos de fabricación y de consumo no coinciden perfectamente."
+          ],
+          "enCorto": [
+            "Se fabrica a un ritmo y se vende a otro: el almacén hace de «colchón».",
+            "Ejemplo: los turrones se fabrican todo el otoño y se venden casi todos en diciembre."
+          ]
+        },
+        {
+          "id": "consolidacion",
+          "emoji": "🔄",
+          "titulo": "Consolidación y desconsolidación de cargas",
+          "textoOficial": [
+            "Además, el almacén moderno cumple una función de consolidación y desconsolidación de cargas. Esto significa que puede recibir múltiples envíos pequeños de diferentes proveedores, consolidarlos en un mismo espacio, y posteriormente crear envíos optimizados hacia los clientes finales o puntos de venta.",
+            "Esta capacidad de reagrupación genera importantes ahorros en transporte y mejora significativamente la eficiencia logística global."
+          ],
+          "enCorto": [
+            "Consolidar = juntar muchos envíos pequeños en uno grande.",
+            "Desconsolidar = separar un envío grande en varios pequeños.",
+            "Resultado: menos viajes de camión y menos gasto en transporte."
+          ]
+        },
+        {
+          "id": "valor-anadido",
+          "emoji": "✨",
+          "titulo": "Punto de valor añadido",
+          "textoOficial": [
+            "También debemos reconocer que el almacén funciona como un punto de valor añadido. En muchas operaciones modernas, dentro del almacén no solo se guardan productos, sino que se realizan actividades complementarias como el etiquetado, el embalaje personalizado, el ensamblaje de kits, el control de calidad o incluso pequeñas transformaciones del producto.",
+            "Estas actividades convierten al almacén en un centro de personalización que acerca el producto final a las necesidades específicas de cada cliente."
+          ],
+          "enCorto": [
+            "Dentro del almacén también se trabaja el producto: etiquetar, embalar, montar packs, controlar la calidad.",
+            "Ejemplo: montar cestas de Navidad con productos que llegan por separado."
+          ]
+        },
+        {
+          "id": "estrategico",
+          "emoji": "🎯",
+          "titulo": "Activo estratégico",
+          "textoOficial": [
+            "Desde una perspectiva estratégica, el almacén representa un activo que permite a las empresas responder con agilidad a las fluctuaciones del mercado.",
+            "Tener un almacén bien gestionado significa poder aprovechar oportunidades de compra favorable de materias primas, protegerse ante posibles interrupciones en la cadena de suministro, y ofrecer niveles de servicio superiores a los clientes mediante entregas rápidas y fiables."
+          ],
+          "enCorto": [
+            "Un buen almacén permite: comprar barato cuando hay oferta, aguantar si un proveedor falla y entregar rápido."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t1-1-l1-tipos-intro",
+      "tipo": "destacado",
+      "titulo": "No todos los almacenes son iguales",
+      "emoji": "🧭",
+      "estado": "completo",
+      "textoOficial": [
+        "Es fundamental comprender que no todos los almacenes son iguales.",
+        "Existen almacenes de materias primas que alimentan procesos productivos, almacenes de productos en proceso que dan soporte a la fabricación, almacenes de producto terminado que abastecen al mercado, almacenes de distribución que actúan como nodos intermedios en la red.",
+        "Cada tipo responde a necesidades operativas diferentes y requiere enfoques organizativos específicos."
+      ],
+      "enCorto": ["Cada almacén se organiza según lo que guarda y para qué sirve (lo verás a fondo en la Lección 3)."]
+    },
+    {
+      "id": "t1-1-l1-zonas",
+      "tipo": "tarjetas",
+      "titulo": "Componentes del almacén: zonas físicas principales",
+      "emoji": "🗺️",
+      "estado": "completo",
+      "textoOficial": [
+        "Un almacén se compone de varias zonas físicas bien diferenciadas y de elementos materiales (estanterías, equipos de manutención, sistemas de información) que permiten recibir, almacenar, preparar y expedir mercancías de forma eficiente."
+      ],
+      "enCorto": [
+        "6 zonas, en el orden en que viaja la mercancía: 🚚 llega → 🔍 se revisa → 🏬 se guarda → 🧺 se prepara → 📤 sale. Más 🏢 oficinas, que dan soporte a todo."
+      ],
+      "ilustracion": "ilu-recorrido-6-zonas",
+      "items": [
+        {
+          "id": "carga-descarga",
+          "emoji": "🚚",
+          "titulo": "Zona de carga y descarga",
+          "textoOficial": [
+            "Esta área está específicamente diseñada para facilitar la llegada y salida de vehículos de transporte, ya sean camiones, furgonetas o vehículos especializados. Dispone de muelles y rampas que permiten una transferencia eficiente y segura de mercancías entre el medio de transporte y el almacén, minimizando tiempos de espera y riesgos asociados a la manipulación.",
+            "En los almacenes modernos, esta zona suele contar con sistemas automatizados de control de accesos, señalización específica y equipamiento para la gestión de mercancías peligrosas o sensibles."
+          ],
+          "enCorto": [
+            "Para qué: que lleguen y salgan camiones y furgonetas.",
+            "Tiene: muelles y rampas.",
+            "Consigue: pasar la mercancía rápido y seguro, sin esperas.",
+            "Moderna: control de accesos automático, señales y equipo para mercancía peligrosa."
+          ]
+        },
+        {
+          "id": "recepcion-control",
+          "emoji": "🔍",
+          "titulo": "Zona de recepción y control",
+          "textoOficial": [
+            "Se trata de un espacio estratégico en el flujo logístico donde se registran todas las entradas de mercancías. Aquí se verifica la documentación asociada, se realiza la inspección física y cualitativa de los productos, y se lleva a cabo la clasificación inicial según criterios predefinidos.",
+            "También se implementan controles de calidad, comprobación de cantidades, revisión de embalajes y detección de posibles incidencias, asegurando la trazabilidad desde el primer momento."
+          ],
+          "enCorto": [
+            "Para qué: apuntar TODO lo que entra.",
+            "Se revisa: papeles (albarán), estado del producto, cantidad y embalaje.",
+            "Se detectan fallos y se hace una primera clasificación.",
+            "Consigue: trazabilidad = saber de dónde viene y dónde está cada cosa."
+          ]
+        },
+        {
+          "id": "almacenaje",
+          "emoji": "🏬",
+          "titulo": "Zona de almacenaje",
+          "textoOficial": [
+            "Constituye el núcleo del almacén, donde las mercancías se disponen de manera organizada en estanterías, sistemas de paletización o zonas de apilado según sus características y necesidades de conservación. La optimización del espacio, la seguridad y la accesibilidad son prioritarias en esta área, que debe estar diseñada para facilitar tanto el almacenamiento estable como la rotación eficiente del inventario.",
+            "La correcta señalización y la utilización de tecnologías de identificación (RFID, códigos de barras) permiten un control exhaustivo de las existencias y una gestión ágil de los movimientos internos."
+          ],
+          "enCorto": [
+            "El corazón del almacén: aquí se guarda.",
+            "Dónde: estanterías, palés o apilado.",
+            "Prioridades: 📐 espacio, 🦺 seguridad, 🤲 acceso fácil y 🔄 buena rotación.",
+            "Control: señales + RFID y códigos de barras."
+          ]
+        },
+        {
+          "id": "preparacion-pedidos",
+          "emoji": "🧺",
+          "titulo": "Zona de preparación de pedidos (picking)",
+          "textoOficial": [
+            "También conocida como área de picking, es el espacio donde se seleccionan, agrupan y preparan los productos solicitados por los clientes o las distintas áreas de la empresa. Aquí se realizan operaciones de reenvasado, empaquetado, consolidación y etiquetado de pedidos, buscando la máxima precisión y eficiencia para reducir errores y tiempos de entrega.",
+            "En los almacenes más avanzados, esta zona incorpora sistemas automatizados y herramientas de gestión digital que optimizan la secuencia de preparación y la asignación de tareas."
+          ],
+          "enCorto": [
+            "Picking = coger del almacén lo que ha pedido el cliente.",
+            "Se hace: seleccionar, agrupar, reenvasar, empaquetar y etiquetar.",
+            "Objetivo: cero errores y entrega rápida.",
+            "Ejemplo: piden 2 cajas de tornillos y 1 taladro → los coges, los juntas, los empaquetas y etiquetas."
+          ]
+        },
+        {
+          "id": "expedicion",
+          "emoji": "📤",
+          "titulo": "Zona de expedición",
+          "textoOficial": [
+            "En esta área se concentran los pedidos ya preparados para su salida. Se lleva a cabo la verificación final de los productos, el paletizado, la consolidación de cargas y la preparación de la documentación de transporte. La zona de expedición está equipada para asegurar que las mercancías salgan en perfecto estado, con los registros actualizados y cumpliendo los plazos acordados con los clientes.",
+            "Además, suele contar con sistemas de control de acceso y seguimiento de envíos, mejorando la seguridad y la trazabilidad."
+          ],
+          "enCorto": [
+            "Aquí esperan los pedidos YA preparados.",
+            "Se hace: revisión final, paletizar, juntar cargas y papeles del transporte.",
+            "No confundir: picking = preparar; expedición = revisar y enviar."
+          ]
+        },
+        {
+          "id": "servicios-oficinas",
+          "emoji": "🏢",
+          "titulo": "Zonas de servicios y oficinas",
+          "textoOficial": [
+            "Complementando las áreas operativas, el almacén dispone de espacios destinados a la gestión administrativa, coordinación logística y bienestar del personal. Incluye oficinas administrativas para la gestión documental y el control de operaciones, vestuarios y servicios para los empleados, zonas técnicas para el mantenimiento de equipos y sistemas, así como áreas destinadas a la formación y reuniones.",
+            "Estas zonas son fundamentales para garantizar un entorno seguro, eficiente y profesional, favoreciendo la comunicación interna y el correcto funcionamiento del almacén."
+          ],
+          "enCorto": [
+            "No mueven mercancía, pero sin ellas el almacén no funciona.",
+            "Hay: 🗂️ oficinas, 🚿 vestuarios, 🔧 zona técnica de mantenimiento y 🎓 sala de formación y reuniones."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t1-1-l1-elementos",
+      "tipo": "tarjetas",
+      "titulo": "Elementos materiales del almacén",
+      "emoji": "🧰",
+      "estado": "completo",
+      "textoOficial": [
+        "Los elementos materiales de un almacén son fundamentales para garantizar la eficiencia, seguridad y trazabilidad en todas las operaciones logísticas. A continuación, se detallan los principales componentes que conforman la infraestructura física y tecnológica de un almacén profesional."
+      ],
+      "enCorto": [
+        "4 elementos: 🗄️ donde se GUARDA · 🚜 lo que MUEVE · 🚪 por donde ENTRA y SALE · 💻 lo que CONTROLA."
+      ],
+      "items": [
+        {
+          "id": "sistemas-almacenaje",
+          "emoji": "🗄️",
+          "titulo": "Sistemas de almacenaje",
+          "textoOficial": [
+            "Incluyen estanterías metálicas modulares, sistemas de paletización selectiva, estanterías móviles y estructuras especializadas como estanterías de doble fondo, drive-in y push-back.",
+            "Estas soluciones están diseñadas para maximizar el aprovechamiento vertical y horizontal del espacio, permitir la correcta segregación de productos según sus características (peso, volumen, frecuencia de rotación) y facilitar tanto la accesibilidad como la seguridad en la manipulación."
+          ],
+          "enCorto": [
+            "Donde se GUARDA: estanterías modulares, móviles, drive-in, push-back…",
+            "Aprovechan el espacio a lo alto y a lo ancho y separan productos por peso, volumen y rotación."
+          ]
+        },
+        {
+          "id": "equipos-manutencion",
+          "emoji": "🚜",
+          "titulo": "Equipos de manutención",
+          "textoOficial": [
+            "Comprenden una amplia gama de dispositivos y vehículos destinados a la manipulación interna de mercancías, tales como carretillas elevadoras eléctricas y diésel, transpaletas manuales y eléctricas, apiladores, recogepedidos, cintas transportadoras y sistemas automáticos de transporte (AGV).",
+            "Estos equipos permiten optimizar los flujos de entrada, salida y movimiento de productos dentro del almacén, reduciendo tiempos operativos y minimizando riesgos laborales."
+          ],
+          "enCorto": [
+            "Lo que MUEVE: carretillas, transpaletas, apiladores, recogepedidos, cintas y AGV (vehículos que se mueven solos).",
+            "⚠️ Pregunta de examen: las carretillas son manutención; el WMS NO."
+          ]
+        },
+        {
+          "id": "equipos-acceso",
+          "emoji": "🚪",
+          "titulo": "Equipos de acceso",
+          "textoOficial": [
+            "Se refiere a infraestructuras como muelles de carga y descarga dotados de rampas niveladoras, puertas rápidas enrollables, seccionales y cortafuegos, además de sistemas de control de acceso automatizados.",
+            "Estos elementos garantizan una gestión eficiente y segura de los flujos de mercancías, permitiendo adaptarse a diferentes tipos de vehículos y productos, y asegurando el cumplimiento de las normativas de seguridad y prevención de riesgos."
+          ],
+          "enCorto": [
+            "Por donde ENTRA y SALE: muelles con rampas niveladoras, puertas rápidas, seccionales y cortafuegos.",
+            "La rampa niveladora iguala la altura del camión con la del suelo del almacén."
+          ]
+        },
+        {
+          "id": "sistemas-informacion",
+          "emoji": "💻",
+          "titulo": "Sistemas de información",
+          "textoOficial": [
+            "Incluyen soluciones tecnológicas avanzadas como software de gestión de almacén (WMS), sistemas de control de inventario y herramientas de localización en tiempo real (RTLS). Estos sistemas permiten monitorizar la ubicación exacta de cada producto, gestionar los niveles de existencias, optimizar los procesos de picking y expedición, y asegurar la trazabilidad completa desde la recepción hasta la salida de la mercancía.",
+            "La integración de tecnologías como RFID, códigos de barras y terminales móviles facilita la digitalización de las operaciones y la toma de decisiones basada en datos fiables y actualizados."
+          ],
+          "enCorto": [
+            "Lo que CONTROLA: WMS, control de inventario y RTLS (localización en tiempo real).",
+            "RFID, códigos de barras y terminales RECOGEN los datos; el WMS los GESTIONA."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t1-1-l1-elementos-clave",
+      "tipo": "destacado",
+      "titulo": "La clave de los elementos materiales",
+      "emoji": "ℹ️",
+      "estado": "completo",
+      "textoOficial": [
+        "La adecuada selección, implementación y mantenimiento de estos elementos materiales son claves para el éxito de cualquier almacén moderno, contribuyendo directamente a la mejora de la productividad, la reducción de costes y el aumento de la satisfacción del cliente final."
+      ],
+      "enCorto": ["Elegir bien + instalar bien + mantener bien = más productividad, menos costes y clientes contentos."]
+    },
+    {
+      "id": "t1-1-l1-organizativos",
+      "tipo": "pestanas",
+      "titulo": "Componentes organizativos",
+      "emoji": "🧠",
+      "estado": "completo",
+      "textoOficial": [],
+      "enCorto": ["3 pestañas: cómo se ordena, cómo se trabaja y cómo se identifica todo."],
+      "items": [
+        {
+          "id": "metodos-organizacion",
+          "emoji": "🅰️",
+          "titulo": "Métodos de organización",
+          "textoOficial": [
+            "La organización eficiente de un almacén se fundamenta en la aplicación de criterios rigurosos para la ubicación de productos, siendo los más destacados el método ABC y el análisis de rotación. El método ABC clasifica las existencias según su valor y nivel de demanda, facilitando la asignación de espacios preferentes a los artículos de mayor importancia estratégica. Por otro lado, la rotación se refiere a la frecuencia con la que los productos ingresan y salen del almacén, permitiendo diseñar ubicaciones y accesos que optimicen los movimientos internos y reduzcan los tiempos de manipulación.",
+            "Además, la definición de recorridos operativos es esencial para garantizar la fluidez y la seguridad en el tránsito de mercancías y personas, minimizando interferencias y puntos de congestión. La delimitación de zonas restringidas, como áreas de almacenamiento de productos peligrosos o de alto valor, contribuye a la protección de activos y al cumplimiento de las normativas de seguridad laboral y medioambiental."
+          ],
+          "enCorto": [
+            "Método ABC: ordena por valor y demanda; los «A» van en el mejor sitio.",
+            "Rotación: cada cuánto entra y sale un producto; el que más se mueve, más a mano.",
+            "Recorridos: caminos marcados para que personas y mercancía no choquen.",
+            "Zonas restringidas: lo peligroso o caro, aparte.",
+            "Ejemplo: en un súper la leche está a mano; el cava de Navidad, al fondo."
+          ]
+        },
+        {
+          "id": "procesos-operativos",
+          "emoji": "🔁",
+          "titulo": "Procesos operativos",
+          "textoOficial": [
+            "Los procesos operativos del almacén se estructuran mediante procedimientos normalizados y documentados que abarcan todas las fases logísticas: recepción, almacenamiento, preparación de pedidos, expedición y gestión de devoluciones. La recepción implica la verificación de cantidades, calidad y conformidad de los productos, así como su registro en los sistemas informáticos.",
+            "El almacenamiento se realiza siguiendo criterios de segregación y compatibilidad, asegurando la conservación y accesibilidad de los productos. La preparación de pedidos (picking) se lleva a cabo mediante secuencias optimizadas que minimizan los desplazamientos y errores. La expedición incluye la consolidación, embalaje y documentación, garantizando que la mercancía salga en perfectas condiciones y cumpla con los requisitos del cliente.",
+            "Finalmente, la gestión de devoluciones se basa en protocolos específicos que aseguran la trazabilidad, revisión y reintegración o disposición adecuada de los productos retornados, manteniendo la transparencia y la eficiencia en todo el proceso."
+          ],
+          "enCorto": [
+            "5 fases con procedimientos escritos: 📥 recepción → 🏬 almacenamiento → 🧺 picking → 📤 expedición → ↩️ devoluciones.",
+            "Segregación = separar lo que no puede ir junto (por ejemplo, lejía lejos de alimentos).",
+            "Devolución: se revisa y se decide si vuelve a la estantería o se retira."
+          ]
+        },
+        {
+          "id": "identificacion-trazabilidad",
+          "emoji": "🏷️",
+          "titulo": "Medios de identificación y trazabilidad",
+          "textoOficial": [
+            "Para asegurar la correcta identificación y seguimiento de las mercancías, el almacén utiliza sistemas avanzados como códigos de barras, etiquetas RFID y señalización visual de ubicaciones. Estos elementos permiten la captura automática de datos, agilizando los procesos de registro y consulta.",
+            "La señalización de ubicaciones, tanto física como digital, facilita la localización rápida de productos y reduce el riesgo de errores humanos. Los sistemas de trazabilidad internos, integrados con el software de gestión de almacén (WMS), habilitan el seguimiento en tiempo real de cada unidad desde su recepción hasta su expedición, proporcionando información precisa y actualizada que respalda la toma de decisiones y la mejora continua de las operaciones."
+          ],
+          "enCorto": [
+            "Códigos de barras y RFID: se leen solos, sin escribir a mano.",
+            "Cada ubicación tiene su «dirección» (pasillo, módulo, nivel), como el portal y piso de una casa.",
+            "Con el WMS se sigue cada unidad desde que entra hasta que sale."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t1-1-l1-objetivos",
+      "tipo": "pasos",
+      "titulo": "Objetivos del almacén",
+      "emoji": "🎯",
+      "estado": "parcial",
+      "nota": "Falta la transcripción del audio de este bloque.",
+      "textoOficial": ["Por lo tanto, podemos entender el almacén desde varios puntos de vista diferentes."],
+      "enCorto": [
+        "3 formas de ver el almacén, de menos a más: 1️⃣ un sitio donde espera la mercancía → 2️⃣ un sitio donde se trabaja con ella → 3️⃣ un sitio donde se le añade valor."
+      ],
+      "items": [
+        {
+          "id": "mantenimiento-inventarios",
+          "emoji": "1️⃣",
+          "titulo": "Lugar para mantenimiento de inventarios",
+          "textoOficial": ["Es decir, un lugar donde los artículos están a la espera de ser despachados."],
+          "enCorto": ["La visión más simple: la mercancía está ahí esperando a salir."]
+        },
+        {
+          "id": "actividades-tradicionales",
+          "emoji": "2️⃣",
+          "titulo": "Conjunto de actividades tradicionales de almacenamiento",
+          "textoOficial": [
+            "Se entiende así como un lugar donde se realizan las actividades de recepción, movimiento, custodia, conservación, preparación y expedición de mercancías. Sin duda, esto ya contempla los almacenes desde una perspectiva más amplia.",
+            "Consideramos así varias actividades dentro del almacenamiento: Recepción de mercancías. Preparación y expedición de pedidos. Ubicación y actualización de cantidades. Tareas administrativas y contables. Operaciones complementarias. Movimiento, almacenamiento, manutención y custodia."
+          ],
+          "enCorto": [
+            "6 actividades: 📥 recepción · 📤 preparación y expedición · 📍 ubicación y actualización de cantidades · 🗂️ tareas administrativas y contables · ➕ operaciones complementarias · 🚜 movimiento, almacenamiento, manutención y custodia."
+          ]
+        },
+        {
+          "id": "actividades-base-logistica",
+          "emoji": "3️⃣",
+          "titulo": "Conjunto de actividades base del proceso logístico",
+          "textoOficial": [
+            "No cabe duda de que estamos hablando de un lugar donde se añade valor y se completan las actividades clásicas de almacenamiento.",
+            "Bajo este paraguas, encuadramos: Consolidación y desconsolidación de cargas. Etiquetado. Envasado. Montaje y ensamblaje. Recepción de flujos de materiales lejanos y entregas «just in time»."
+          ],
+          "enCorto": [
+            "Aquí el almacén AÑADE VALOR: consolidar y desconsolidar, etiquetar, envasar, montar y ensamblar, y recibir material de lejos o entregas «just in time».",
+            "Just in time = llega justo cuando se necesita, sin acumular stock."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t1-1-l1-almacenamiento-moderno",
+      "tipo": "video",
+      "titulo": "El almacenamiento moderno",
+      "emoji": "🎬",
+      "estado": "pendiente",
+      "nota": "Vídeo de 2:41 en la cápsula. Falta su transcripción o subtítulos.",
+      "textoOficial": [],
+      "enCorto": []
+    },
+    {
+      "id": "t1-1-l1-por-que",
+      "tipo": "texto",
+      "titulo": "¿Por qué almacenamos?",
+      "emoji": "❓",
+      "estado": "completo",
+      "textoOficial": [
+        "El motivo principal por el que surge la necesidad de crear un almacén es debido a la imposibilidad de reducir a cero el margen de tiempo entre la preparación para consumo de un elemento material y el acto en sí del consumo, ya sea por la dificultad de ajustar oferta con demanda o por las propias características del producto.",
+        "Esto no delimita las circunstancias del producto almacenado, por este motivo se puede aplicar tanto a necesidades externas como a necesidades internas entre diversas áreas o procesos. También es necesario recalcar que existen otras razones de naturaleza financiera únicamente, que dan sentido al uso de almacenes por parte de una empresa."
+      ],
+      "enCorto": [
+        "Almacenamos porque nunca se consume en el mismo instante en que se fabrica.",
+        "Sirve para clientes de fuera y también entre departamentos de la propia empresa.",
+        "A veces la razón es solo de dinero (comprar más para que salga más barato)."
+      ],
+      "ilustracion": "ilu-fabricar-esperar-consumir"
+    },
+    {
+      "id": "t1-1-l1-ejemplo",
+      "tipo": "desplegable",
+      "titulo": "¡Veamos un ejemplo relacionado con esta necesidad!",
+      "emoji": "💡",
+      "estado": "completo",
+      "textoOficial": [
+        "Por esto, en muchas ocasiones es más rentable realizar un pedido mayor consiguiendo así mayor aprovisionamiento para reducir precios, aunque por ello se necesite más espacio para su almacenamiento o mayores y más complejos movimientos de materiales.",
+        "Las técnicas de Gestión de Almacenes se aplican a todos los elementos integrados en la empresa y no solo a los directamente relacionados con el negocio sino a cualquier documentación posible que se pueda generar.",
+        "Tradicionalmente el inventario no era más que una cifra en la columna del activo de la empresa. Todavía en muchas empresas se presenta igual, pero la realidad es que esta forma de ver los inventarios no está completa porque no deja ver la situación real con respecto a la operativa de la empresa."
+      ],
+      "enCorto": [
+        "Comprar mucho de golpe = más barato, pero necesitas más sitio y más movimientos.",
+        "El inventario no es solo un número en la contabilidad: es mercancía real que ocupa sitio y cuesta mover."
+      ],
+      "ejemplo": "Un bar compra 100 cajas de refrescos en vez de 10 porque así le hacen descuento. Ahorra dinero, pero necesita un almacén más grande para guardarlas."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "r-l1-1",
+      "tipo": "test",
+      "enunciado": "¿Qué 4 cosas hace un almacén según su definición profesional?",
+      "opciones": [
+        { "id": "a", "texto": "Recepción, custodia, manipulación y expedición" },
+        { "id": "b", "texto": "Fabricación, venta, transporte y cobro" },
+        { "id": "c", "texto": "Compra, diseño, publicidad y envío" },
+        { "id": "d", "texto": "Recepción, fabricación, venta y reciclaje" }
+      ],
+      "correcta": "a",
+      "explicacion": "Un almacén es una instalación diseñada para la recepción, custodia, manipulación y expedición de mercancías.",
+      "origen": "nexus"
+    },
+    {
+      "id": "r-l1-2",
+      "tipo": "test",
+      "enunciado": "¿En qué zona se verifica la documentación y se comprueba la cantidad de lo que entra?",
+      "opciones": [
+        { "id": "a", "texto": "Zona de expedición" },
+        { "id": "b", "texto": "Zona de recepción y control" },
+        { "id": "c", "texto": "Zona de almacenaje" },
+        { "id": "d", "texto": "Zona de carga y descarga" }
+      ],
+      "correcta": "b",
+      "explicacion": "En recepción y control se registran todas las entradas: papeles, estado, cantidad y embalaje.",
+      "origen": "nexus"
+    },
+    {
+      "id": "r-l1-3",
+      "tipo": "verdaderoFalso",
+      "enunciado": "Las rampas niveladoras son un equipo de manutención.",
+      "opciones": [
+        { "id": "v", "texto": "Verdadero" },
+        { "id": "f", "texto": "Falso" }
+      ],
+      "correcta": "f",
+      "explicacion": "Son equipos de acceso. Los de manutención son los que mueven la mercancía: carretillas, transpaletas, cintas, AGV…",
+      "origen": "nexus"
+    },
+    {
+      "id": "r-l1-4",
+      "tipo": "test",
+      "enunciado": "El método ABC clasifica las existencias según…",
+      "opciones": [
+        { "id": "a", "texto": "Su peso y su volumen" },
+        { "id": "b", "texto": "Su valor y su nivel de demanda" },
+        { "id": "c", "texto": "Su color y su tamaño" },
+        { "id": "d", "texto": "Su proveedor y su fecha de llegada" }
+      ],
+      "correcta": "b",
+      "explicacion": "El método ABC ordena por valor y demanda para dar los mejores sitios a los artículos más importantes.",
+      "origen": "nexus"
+    },
+    {
+      "id": "r-l1-5",
+      "tipo": "verdaderoFalso",
+      "enunciado": "El principal motivo para almacenar es que no se puede reducir a cero el tiempo entre que algo está listo y se consume.",
+      "opciones": [
+        { "id": "v", "texto": "Verdadero" },
+        { "id": "f", "texto": "Falso" }
+      ],
+      "correcta": "v",
+      "explicacion": "Es justo lo que dice el temario: por eso existe el almacén.",
+      "origen": "nexus"
+    }
+  ]
+}

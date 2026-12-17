@@ -1,0 +1,13 @@
+[
+  {
+    "numero": 1,
+    "moduloId": "m1",
+    "tareas": [
+      { "id": "s1-foro", "emoji": "👋", "texto": "Presentarse en el foro", "cuentaPara": "participacion" },
+      { "id": "s1-plataforma", "emoji": "📖", "texto": "Leer los contenidos del funcionamiento general del curso y de la plataforma", "cuentaPara": "participacion" },
+      { "id": "s1-modulo1", "emoji": "📦", "texto": "Leer el contenido del Módulo 1", "cuentaPara": "parcial" },
+      { "id": "s1-chat", "emoji": "💬", "texto": "Participar en el primer chat", "fecha": "2026-12-21", "cuentaPara": "participacion" },
+      { "id": "s1-test", "emoji": "📝", "texto": "Realizar la evaluación del Módulo 1", "cuentaPara": "parcial" }
+    ]
+  }
+]
