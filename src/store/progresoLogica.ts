@@ -1,0 +1,64 @@
+// Lógica pura del progreso del alumno: forma del estado guardado y cómo cambia (sin React ni localStorage).
+
+export const VERSION_PROGRESO = 1;
+
+export type Tema = 'oscuro' | 'claro';
+
+export interface EstadoProgreso {
+  version: typeof VERSION_PROGRESO;
+  vistos: string[];
+  tareas: string[];
+  notas: Record<string, number>;
+  tema: Tema;
+}
+
+export function estadoInicial(): EstadoProgreso {
+  return { version: VERSION_PROGRESO, vistos: [], tareas: [], notas: {}, tema: 'oscuro' };
+}
+
+function esListaDeTextos(valor: unknown): valor is string[] {
+  return Array.isArray(valor) && valor.every((v) => typeof v === 'string');
+}
+
+function esMapaDeNotas(valor: unknown): valor is Record<string, number> {
+  if (typeof valor !== 'object' || valor === null || Array.isArray(valor)) return false;
+  return Object.values(valor).every((v) => typeof v === 'number');
+}
+
+/** Convierte lo leído del almacenamiento en un estado válido. Lo que no cuadra se descarta sin romper. */
+export function normalizar(datos: unknown): EstadoProgreso {
+  const base = estadoInicial();
+  if (typeof datos !== 'object' || datos === null) return base;
+  const d = datos as Record<string, unknown>;
+  if (d.version !== VERSION_PROGRESO) return base;
+  return {
+    version: VERSION_PROGRESO,
+    vistos: esListaDeTextos(d.vistos) ? d.vistos : base.vistos,
+    tareas: esListaDeTextos(d.tareas) ? d.tareas : base.tareas,
+    notas: esMapaDeNotas(d.notas) ? d.notas : base.notas,
+    tema: d.tema === 'claro' ? 'claro' : 'oscuro',
+  };
+}
+
+export function conVisto(estado: EstadoProgreso, bloqueId: string): EstadoProgreso {
+  if (estado.vistos.includes(bloqueId)) return estado;
+  return { ...estado, vistos: [...estado.vistos, bloqueId] };
+}
+
+export function conTareaAlternada(estado: EstadoProgreso, tareaId: string): EstadoProgreso {
+  const tareas = estado.tareas.includes(tareaId)
+    ? estado.tareas.filter((t) => t !== tareaId)
+    : [...estado.tareas, tareaId];
+  return { ...estado, tareas };
+}
+
+/** Guarda la nota solo si mejora la anterior (cuenta el mejor intento). */
+export function conNota(estado: EstadoProgreso, cuestionarioId: string, nota: number): EstadoProgreso {
+  const anterior = estado.notas[cuestionarioId];
+  if (anterior !== undefined && anterior >= nota) return estado;
+  return { ...estado, notas: { ...estado.notas, [cuestionarioId]: nota } };
+}
+
+export function conTemaAlternado(estado: EstadoProgreso): EstadoProgreso {
+  return { ...estado, tema: estado.tema === 'oscuro' ? 'claro' : 'oscuro' };
+}
