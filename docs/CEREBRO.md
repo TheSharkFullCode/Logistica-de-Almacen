@@ -83,7 +83,14 @@ Ninguna por ahora.
 
 ## 🧩 Contenido pendiente de recibir
 Solo el temario que llegue conforme avance el curso: temas 1.2 y 1.3 (título completo del 1.3), módulos 2 y 3, tests parciales y examen final.
-Lo que no se ha pasado del tema 1.1 (audio, vídeo, desplegable «Imagina...») y los bloques 2-4 del PDF de manutención no se incluyen: Oscar los descarta.
+Lo que no se ha pasado del tema 1.1 y de manutención no se incluye por ahora.
+
+## 🔔 Recordar a Oscar cuando haga el repaso (opcional)
+Cuando Oscar repase el tema 1.1 o el Módulo 1, recordarle que puede pasar esto si quiere añadirlo:
+- 🎬 Vídeo «El almacenamiento moderno» (2:41): transcripción o subtítulos.
+- 🔊 Audio de «Objetivos del almacén»: transcripción (icono 📄 del reproductor).
+- 💡 Desplegable «Imagina...» de la consolidación de cargas.
+- 🚜 Equipos de manutención: bloques 2-4 (estanterías, maquinaria, otros elementos), si el tutor los sube.
 
 ## 🖼️ Ilustraciones propias pendientes
 ilu-almacen-4-funciones · ilu-recorrido-6-zonas · ilu-fabricar-esperar-consumir · ilu-tipos-existencias · ilu-6-clasificaciones · ilu-red-almacenes · ilu-13-operaciones · ilu-paleta-entradas

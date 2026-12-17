@@ -5,3 +5,4 @@
 | 2026-12-17 | T-02 | Tipos (`src/types/`) y todo el contenido recibido en JSON (`src/data/`): ficha, plan semana 1, evaluación inicial, tema 1.1 completo, 3 materiales del tutor y glosario. |
 | 2026-12-17 | T-03 | Base de lógica: `lib/progreso`, `lib/corregir`, `lib/validarCurso`, índice de datos, vitest y `npm run check` (37 tests, tras la revisión independiente). |
 | 2026-12-17 | T-04 | Fuera el contenido no recibido (vídeo, audio de objetivos, «Imagina...», manutención 2-4); tema 1.1 marcado completo. |
+| 2026-12-17 | T-05 | Sección «🔔 Recordar a Oscar cuando haga el repaso» en el CEREBRO con el contenido opcional. |
