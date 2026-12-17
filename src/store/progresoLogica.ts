@@ -13,7 +13,7 @@ export interface EstadoProgreso {
 }
 
 export function estadoInicial(): EstadoProgreso {
-  return { version: VERSION_PROGRESO, vistos: [], tareas: [], notas: {}, tema: 'oscuro' };
+  return { version: VERSION_PROGRESO, vistos: [], tareas: [], notas: {}, tema: 'claro' };
 }
 
 function esListaDeTextos(valor: unknown): valor is string[] {
@@ -36,7 +36,7 @@ export function normalizar(datos: unknown): EstadoProgreso {
     vistos: esListaDeTextos(d.vistos) ? d.vistos : base.vistos,
     tareas: esListaDeTextos(d.tareas) ? d.tareas : base.tareas,
     notas: esMapaDeNotas(d.notas) ? d.notas : base.notas,
-    tema: d.tema === 'claro' ? 'claro' : 'oscuro',
+    tema: d.tema === 'oscuro' ? 'oscuro' : 'claro',
   };
 }
 

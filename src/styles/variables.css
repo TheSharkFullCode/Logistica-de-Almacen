@@ -1,38 +1,38 @@
-/* Variables de diseño: paleta suave (grafito y crema), degradados apagados, tipografía, espacios y modo claro. */
+/* Variables de diseño: modo claro (fondo blanco, el de por defecto) con colores vivos, modo oscuro, tipografía y espacios. */
 
 :root {
-  /* 🎨 Colores base (modo oscuro: grafito suave, sin negro puro ni azules chillones) */
-  --color-fondo: #1b1e24;
-  --color-superficie: #23272f;
-  --color-superficie-alta: #2c313a;
-  --color-borde: #353b45;
-  --color-borde-fuerte: #4a5260;
-  --color-texto: #e6e8eb;
-  --color-texto-suave: #b9bec7;
-  --color-texto-tenue: #959ca8;
+  /* 🎨 Colores base (modo claro: fondo blanco) */
+  --color-fondo: #ffffff;
+  --color-superficie: #ffffff;
+  --color-superficie-alta: #f3f4f6;
+  --color-borde: #e5e7eb;
+  --color-borde-fuerte: #cbd5e1;
+  --color-texto: #111827;
+  --color-texto-suave: #374151;
+  --color-texto-tenue: #4b5563;
   --color-sobre-degradado: #ffffff;
-  --color-sobre-blanco: #2b2d31;
+  --color-sobre-blanco: #111827;
 
   /* 🚦 Colores con significado */
-  --color-acento: #7fb3d5;
-  --color-exito: #7ccf9c;
-  --color-exito-fondo: rgba(124, 207, 156, 0.12);
-  --color-error: #ef8f8f;
-  --color-error-fondo: rgba(239, 143, 143, 0.12);
-  --color-aviso: #e6c27a;
-  --color-aviso-fondo: rgba(230, 194, 122, 0.12);
+  --color-acento: #2563eb;
+  --color-exito: #15803d;
+  --color-exito-fondo: rgba(21, 128, 61, 0.1);
+  --color-error: #b91c1c;
+  --color-error-fondo: rgba(185, 28, 28, 0.08);
+  --color-aviso: #8a5a06;
+  --color-aviso-fondo: rgba(217, 119, 6, 0.12);
 
-  /* 🌈 Degradados apagados (el texto blanco se lee con contraste ≥ 5) */
-  --degradado-principal: linear-gradient(135deg, #33658a, #4b5aa0);
-  --degradado-boton: linear-gradient(135deg, #3d6ea8, #5a5aa8);
-  --degradado-m1: linear-gradient(135deg, #2f6f8f, #3d5a9e);
-  --degradado-m2: linear-gradient(135deg, #a15c38, #9a4a6a);
-  --degradado-m3: linear-gradient(135deg, #4f7a3a, #2f7366);
+  /* 🌈 Degradados vivos (texto blanco encima con contraste ≥ 5) */
+  --degradado-principal: linear-gradient(135deg, #2563eb, #4f46e5);
+  --degradado-boton: linear-gradient(135deg, #2563eb, #7c3aed);
+  --degradado-m1: linear-gradient(135deg, #0369a1, #2563eb);
+  --degradado-m2: linear-gradient(135deg, #c2410c, #be185d);
+  --degradado-m3: linear-gradient(135deg, #15803d, #0f766e);
 
   /* ✨ Tono de cada módulo (bordes, iconos, barras) */
-  --brillo-m1: #7fb3d5;
-  --brillo-m2: #e0a47e;
-  --brillo-m3: #9cc78a;
+  --brillo-m1: #2563eb;
+  --brillo-m2: #c2410c;
+  --brillo-m3: #15803d;
 
   /* 🔤 Tipografía */
   --fuente-base: 'Poppins', system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -70,33 +70,33 @@
   --grosor-acento: 3px;
   --elevar: translateY(-2px);
   --opacidad-por-ver: 0.75;
-  --sombra: 0 10px 26px rgba(0, 0, 0, 0.28);
-  --sombra-brillo: 0 0 0 3px rgba(127, 179, 213, 0.4);
+  --sombra: 0 8px 24px rgba(17, 24, 39, 0.1);
+  --sombra-brillo: 0 0 0 3px rgba(37, 99, 235, 0.35);
   --transicion: 180ms ease;
   --transicion-lenta: 500ms ease;
 }
 
 /* ☀️ Modo claro */
-:root[data-tema='claro'] {
-  /* Crema suave en vez de blanco puro para no deslumbrar */
-  --color-fondo: #f6f5f2;
-  --color-superficie: #fdfcf9;
-  --color-superficie-alta: #efede8;
-  --color-borde: #e2ded6;
-  --color-borde-fuerte: #c9c3b8;
-  --color-texto: #2b2d31;
-  --color-texto-suave: #4a4f57;
-  --color-texto-tenue: #646a74;
-  --color-acento: #2f6690;
-  --color-exito: #2a7046;
-  --color-exito-fondo: rgba(42, 112, 70, 0.1);
-  --color-error: #b03a3a;
-  --color-error-fondo: rgba(176, 58, 58, 0.1);
-  --color-aviso: #85610f;
-  --color-aviso-fondo: rgba(133, 97, 15, 0.1);
-  --brillo-m1: #2f6f8f;
-  --brillo-m2: #a15c38;
-  --brillo-m3: #4f7a3a;
-  --sombra: 0 8px 24px rgba(43, 45, 49, 0.08);
-  --sombra-brillo: 0 0 0 3px rgba(47, 102, 144, 0.3);
+:root[data-tema='oscuro'] {
+  /* Gris oscuro neutro (sin azul marino) y colores más claros para que se lean */
+  --color-fondo: #111827;
+  --color-superficie: #1f2937;
+  --color-superficie-alta: #273244;
+  --color-borde: #374151;
+  --color-borde-fuerte: #4b5563;
+  --color-texto: #f3f4f6;
+  --color-texto-suave: #d1d5db;
+  --color-texto-tenue: #9ca3af;
+  --color-acento: #60a5fa;
+  --color-exito: #4ade80;
+  --color-exito-fondo: rgba(74, 222, 128, 0.12);
+  --color-error: #f87171;
+  --color-error-fondo: rgba(248, 113, 113, 0.12);
+  --color-aviso: #fbbf24;
+  --color-aviso-fondo: rgba(251, 191, 36, 0.12);
+  --brillo-m1: #60a5fa;
+  --brillo-m2: #fb923c;
+  --brillo-m3: #4ade80;
+  --sombra: 0 10px 26px rgba(0, 0, 0, 0.35);
+  --sombra-brillo: 0 0 0 3px rgba(96, 165, 250, 0.45);
 }

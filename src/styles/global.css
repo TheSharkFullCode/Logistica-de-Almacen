@@ -8,11 +8,11 @@
 }
 
 html {
-  color-scheme: dark;
+  color-scheme: light;
 }
 
-:root[data-tema='claro'] {
-  color-scheme: light;
+:root[data-tema='oscuro'] {
+  color-scheme: dark;
 }
 
 body {

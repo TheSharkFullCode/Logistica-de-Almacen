@@ -9,8 +9,8 @@ describe('normalizar', () => {
   });
   it('otra versión se descarta', () => expect(normalizar({ version: 99, vistos: ['a'] })).toEqual(estadoInicial()));
   it('campos con forma incorrecta se sustituyen', () => {
-    const r = normalizar({ version: 1, vistos: 'x', tareas: ['t'], notas: { a: 'diez' }, tema: 'claro' });
-    expect(r).toEqual({ version: 1, vistos: [], tareas: ['t'], notas: {}, tema: 'claro' });
+    const r = normalizar({ version: 1, vistos: 'x', tareas: ['t'], notas: { a: 'diez' }, tema: 'oscuro' });
+    expect(r).toEqual({ version: 1, vistos: [], tareas: ['t'], notas: {}, tema: 'oscuro' });
   });
 });
 
@@ -29,5 +29,8 @@ describe('cambios', () => {
     expect(e.notas.q).toBe(7);
     expect(conNota(e, 'q', 9).notas.q).toBe(9);
   });
-  it('alternar tema', () => expect(conTemaAlternado(estadoInicial()).tema).toBe('claro'));
+  it('el tema por defecto es el claro y se alterna', () => {
+    expect(estadoInicial().tema).toBe('claro');
+    expect(conTemaAlternado(estadoInicial()).tema).toBe('oscuro');
+  });
 });

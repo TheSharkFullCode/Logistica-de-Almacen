@@ -48,7 +48,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 - El progreso solo sube con bloques recorridos. Oscar puede saltar a cualquier tema, pero saltar no suma.
 - Progreso del curso = media de TODOS los temas de `curso.json`; un tema sin contenido cuenta 0 %. Se redondea hacia abajo (100 % solo con todo visto).
 - En los tests y repasos, las opciones se **barajan** al pintarlas (en los JSON la correcta suele ser la «a»).
-- Colores suaves para la vista (grafito / crema), con un degradado apagado por módulo.
+- Modo claro (fondo blanco) por defecto; azul para lo importante y un degradado vivo por módulo. Modo oscuro opcional con el botón 🌙.
 - Firma de la web: **Oscar Rodríguez**.
 
 ## 📜 Decisiones
@@ -58,7 +58,8 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | 2026-12-17 | Proyecto en la carpeta `Logistica-de-Almacen` (su repo); la carpeta `almacen-and-logistica` queda obsoleta | Pedido por Oscar |
 | 2026-12-17 | Estilo A · Neón logístico: oscuro por defecto + modo claro, Poppins (Google Fonts) | Elegido por Oscar entre 3 propuestas |
 | 2026-12-17 | Degradados con tonos oscurecidos (contraste ≥ 4,99 con texto blanco); los tonos vivos quedan como `--brillo-m*` | Legibilidad (AA) |
-| 2026-12-17 | Paleta suave: grafito en oscuro y crema en claro, degradados apagados (sustituye a los colores neón del estilo A) | Oscar: los colores neón cansaban la vista |
+| 2026-12-17 | ~~Paleta suave: grafito y crema, degradados apagados~~ | Sustituida el mismo día |
+| 2026-12-17 | Paleta final: **modo claro con fondo blanco por defecto**, degradados vivos (azul para lo importante, terracota-rosa M2, verde M3); modo oscuro en gris neutro | Oscar: fondo blanco y colores vivos bien elegidos |
 | 2026-12-17 | react-router para las rutas | Estándar, ya usado por Oscar en otros proyectos |
 | 2026-12-17 | Progreso en localStorage con `version: 1` (store propio con useSyncExternalStore). Supabase pendiente de decidir | Funciona sin cuentas ni servidor; si Oscar quiere guardarlo en la nube, se migra |
 | 2026-12-17 | Un bloque cuenta como visto tras 1 s dentro del 70 % superior de la pantalla | Saltar o hacer scroll rápido no debe subir el progreso |
