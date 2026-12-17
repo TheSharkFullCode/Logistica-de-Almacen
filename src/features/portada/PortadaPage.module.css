@@ -22,8 +22,11 @@
   display: grid;
   gap: var(--espacio-2);
   align-content: start;
-  color: var(--color-sobre-degradado);
+  color: var(--color-texto);
   text-decoration: none;
+  background: var(--color-superficie);
+  border: var(--grosor-borde) solid var(--color-borde);
+  border-top: var(--grosor-franja) solid;
   border-radius: var(--radio-lg);
   padding: var(--espacio-5);
   box-shadow: var(--sombra);
@@ -41,6 +44,7 @@
 
 .moduloSemanas {
   font-size: var(--texto-xs);
+  color: var(--color-texto-tenue);
 }
 
 .resumenTitulo {

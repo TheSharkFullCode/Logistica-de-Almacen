@@ -13,3 +13,4 @@
 | 2026-12-17 | T-10 | Fases 4-7: portada, Mi curso, temario, tema con bloques y repasos, evaluación, glosario y materiales; 8 arreglos tras la revisión independiente. |
 | 2026-12-17 | T-11 | Paleta nueva más amigable con la vista en modo oscuro y claro (solo `styles/variables.css`). |
 | 2026-12-17 | T-12 | Paleta final: fondo blanco por defecto con degradados vivos y modo oscuro en gris neutro; tema claro por defecto en el store. |
+| 2026-12-17 | T-13 | Módulos en tarjeta blanca con franja de color (opción A elegida por Oscar), en portada y temario; cabecera del tema siempre en azul. |

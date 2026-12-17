@@ -17,8 +17,10 @@ export default function TemarioPage() {
       <Hero titulo="📚 Temario" subtitulo="Entra en cualquier tema. El progreso solo sube con lo que recorres de verdad." />
       {fichaCurso.modulos.map((modulo) => (
         <section key={modulo.id} id={modulo.id} className={comun.seccion}>
-          <div className={estilos.cabeceraModulo} style={{ background: `var(--degradado-m${modulo.numero})` }}>
-            <span>{modulo.emoji} Módulo {modulo.numero} · semanas {modulo.semanas.join(' y ')}</span>
+          <div className={estilos.cabeceraModulo} style={{ borderTopColor: `var(--color-m${modulo.numero})` }}>
+            <span className={estilos.etiquetaModulo} style={{ color: `var(--texto-m${modulo.numero})` }}>
+              {modulo.emoji} Módulo {modulo.numero} · semanas {modulo.semanas.join(' y ')}
+            </span>
             <h2 className={estilos.tituloModulo}>{modulo.titulo}</h2>
           </div>
           {modulo.temas.length === 0 ? <p className={comun.tenue}>🔒 Los temas de este módulo llegarán cuando avances en el curso.</p> : null}

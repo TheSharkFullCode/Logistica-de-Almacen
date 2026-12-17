@@ -6,7 +6,7 @@ interface Props {
   titulo: string;
   etiqueta?: string;
   subtitulo?: string;
-  /** Nombre de la variable de degradado: principal, m1, m2, m3. */
+  /** Nombre de la variable de degradado: principal o boton. */
   degradado?: string;
   children?: ReactNode;
 }

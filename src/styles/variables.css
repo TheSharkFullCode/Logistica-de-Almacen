@@ -25,14 +25,15 @@
   /* 🌈 Degradados vivos (texto blanco encima con contraste ≥ 5) */
   --degradado-principal: linear-gradient(135deg, #2563eb, #4f46e5);
   --degradado-boton: linear-gradient(135deg, #2563eb, #7c3aed);
-  --degradado-m1: linear-gradient(135deg, #0369a1, #2563eb);
-  --degradado-m2: linear-gradient(135deg, #c2410c, #be185d);
-  --degradado-m3: linear-gradient(135deg, #15803d, #0f766e);
 
-  /* ✨ Tono de cada módulo (bordes, iconos, barras) */
-  --brillo-m1: #2563eb;
-  --brillo-m2: #c2410c;
-  --brillo-m3: #15803d;
+  /* 🗂️ Color de cada módulo: franja y barra (--color-m*) y texto de su etiqueta (--texto-m*) */
+  --color-m1: #2563eb;
+  --color-m2: #f97316;
+  --color-m3: #16a34a;
+  --texto-m1: #1d4ed8;
+  --texto-m2: #c2410c;
+  --texto-m3: #15803d;
+  --grosor-franja: 0.5rem;
 
   /* 🔤 Tipografía */
   --fuente-base: 'Poppins', system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -94,9 +95,9 @@
   --color-error-fondo: rgba(248, 113, 113, 0.12);
   --color-aviso: #fbbf24;
   --color-aviso-fondo: rgba(251, 191, 36, 0.12);
-  --brillo-m1: #60a5fa;
-  --brillo-m2: #fb923c;
-  --brillo-m3: #4ade80;
+  --texto-m1: #93c5fd;
+  --texto-m2: #fdba74;
+  --texto-m3: #86efac;
   --sombra: 0 10px 26px rgba(0, 0, 0, 0.35);
   --sombra-brillo: 0 0 0 3px rgba(96, 165, 250, 0.45);
 }

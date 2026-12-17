@@ -26,7 +26,6 @@ export default function TemaPage() {
       <Hero
         etiqueta={`Módulo ${modulo?.numero ?? ''} · Tema ${tema.codigo}`}
         titulo={`${tema.emoji} ${tema.titulo}`}
-        degradado={modulo ? `m${modulo.numero}` : 'principal'}
       >
         <BarraProgreso valor={progresoTema(tema, vistosSet)} etiqueta="Visto de este tema" sobreDegradado />
       </Hero>

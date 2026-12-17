@@ -1,10 +1,17 @@
 /* Estilos del temario. */
 .cabeceraModulo {
-  color: var(--color-sobre-degradado);
+  background: var(--color-superficie);
+  border: var(--grosor-borde) solid var(--color-borde);
+  border-top: var(--grosor-franja) solid;
   border-radius: var(--radio-lg);
   padding: var(--espacio-5);
   margin-bottom: var(--espacio-4);
+  box-shadow: var(--sombra);
+}
+
+.etiquetaModulo {
   font-size: var(--texto-sm);
+  font-weight: var(--peso-medio);
 }
 
 .tituloModulo {
