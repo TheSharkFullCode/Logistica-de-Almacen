@@ -4,8 +4,8 @@
   "emoji": "🚜",
   "origen": "Foro del tutor · EQUIPOS MANUTENCION_1_1_1.pdf",
   "temaRelacionado": "t1-3",
-  "estado": "parcial",
-  "nota": "El PDF anuncia 4 bloques (soportes de cargas, estanterías, maquinaria y otros elementos) pero solo trae el primero. Las imágenes del PDF no se usan: se harán ilustraciones propias.",
+  "estado": "completo",
+  "nota": "Las imágenes del PDF no se usan: se harán ilustraciones propias.",
   "bloques": [
     {
       "id": "man-intro",
@@ -17,7 +17,9 @@
         "La necesidad que hoy en día tienen todos los almacenes de conseguir objetivos relacionados con el coste y con el servicio a clientes, ha generado que el sector relacionado con los elementos de manutención haya tenido en los últimos años una evolución constante persiguiendo optimizar la utilización del espacio, y disminuir los tiempos de manipulación en el almacén.",
         "Análisis en cuatro grandes bloques: Soportes de cargas. Estanterías para almacenamiento de mercancía. Maquinaria para el manejo de cargas. Otros elementos de manutención."
       ],
-      "enCorto": ["4 bloques: 🪵 soportes de cargas · 🗄️ estanterías · 🚜 maquinaria · ➕ otros elementos."]
+      "enCorto": [
+        "El documento anuncia 4 bloques (soportes de cargas, estanterías, maquinaria y otros elementos) y desarrolla el primero: los soportes de cargas."
+      ]
     },
     {
       "id": "man-factores",
@@ -53,15 +55,47 @@
       ],
       "ilustracion": "ilu-paleta-entradas",
       "tabla": {
-        "columnas": ["A (ancho, mm)", "L (largo, mm)", "H (alto, mm)"],
+        "columnas": [
+          "A (ancho, mm)",
+          "L (largo, mm)",
+          "H (alto, mm)"
+        ],
         "filas": [
-          ["370", "500", "144"],
-          ["600", "800", "144"],
-          ["800", "800", "144"],
-          ["800", "1000", "144"],
-          ["800", "1200", "144"],
-          ["1000", "1000", "144"],
-          ["1000", "1200", "144"]
+          [
+            "370",
+            "500",
+            "144"
+          ],
+          [
+            "600",
+            "800",
+            "144"
+          ],
+          [
+            "800",
+            "800",
+            "144"
+          ],
+          [
+            "800",
+            "1000",
+            "144"
+          ],
+          [
+            "800",
+            "1200",
+            "144"
+          ],
+          [
+            "1000",
+            "1000",
+            "144"
+          ],
+          [
+            "1000",
+            "1200",
+            "144"
+          ]
         ]
       },
       "nota": "En la tabla del PDF las filas 800×1000 y 1000×1200 tienen la celda A vacía; se entiende que repiten el ancho de la fila anterior."
@@ -90,15 +124,83 @@
       "emoji": "🧺",
       "estado": "completo",
       "textoOficial": [],
-      "enCorto": ["Cada contenedor para un tipo de carga."],
+      "enCorto": [
+        "Cada contenedor para un tipo de carga."
+      ],
       "items": [
-        { "id": "c-malla", "emoji": "🕸️", "titulo": "Contenedor de malla", "textoOficial": ["Fondo de chapa perfilada, laterales de malla. Manejables por los cuatro lados con carretilla elevadora y transpaleta. Dimensiones especiales bajo consulta."], "enCorto": ["Se coge por los 4 lados."] },
-        { "id": "c-metalico", "emoji": "🧱", "titulo": "Contenedor metálico", "textoOficial": ["El contenedor robusto con partes especialmente diseñadas para soportar una estiba de 5 m de altura, y con fondo y laterales reforzados con pliegues para asomar una gran cantidad de carga. Para transporte, estiba y almacenaje de piezas."], "enCorto": ["Muy resistente: se apila hasta 5 m."] },
-        { "id": "c-irregular", "emoji": "🔺", "titulo": "Paleta irregular", "textoOficial": ["Concebida para estiba de materiales de formas irregulares. Dimensiones: 1.000 x 800, 1.200 x 800, 1.200 x 1.000."], "enCorto": ["Para piezas con formas raras."] },
-        { "id": "c-volquete", "emoji": "🗑️", "titulo": "Contenedor volquete", "textoOficial": ["Metálico, apilable, resistente y basculante. Resuelve la manutención de chatarras, virutas, escombros, arenas, basuras y materiales similares. Con un acoplado a su carretilla elevadora o a su grúa, junto con el dispositivo que engancha a nuestro contenedor, convierte su almacenaje, su carga pesada y su transporte, en algo tan racional como cómodo."], "enCorto": ["Se vuelca. Para chatarra, escombros, arena o basura."] },
-        { "id": "c-granel", "emoji": "🌾", "titulo": "Contenedor granel", "textoOficial": ["El contenedor especial para polvos y gránulos fluidos que reemplaza bidones o sacos. Es de considerable facilidad de maniobra. Está provisto de doble entrada de horquillas para carretillas elevadoras, y puede manejar mediante transpaleta plataforma elevadora o grúa."], "enCorto": ["Para polvos y gránulos; sustituye sacos y bidones."] },
-        { "id": "c-bidones", "emoji": "🛢️", "titulo": "Soporte para bidones", "textoOficial": [], "enCorto": ["Sujeta bidones para moverlos con seguridad."] },
-        { "id": "c-paneles", "emoji": "🔲", "titulo": "Paneles: con varillas, con malla y tubular", "textoOficial": [], "enCorto": ["Laterales que se ponen al palé para cerrar la carga."] }
+        {
+          "id": "c-malla",
+          "emoji": "🕸️",
+          "titulo": "Contenedor de malla",
+          "textoOficial": [
+            "Fondo de chapa perfilada, laterales de malla. Manejables por los cuatro lados con carretilla elevadora y transpaleta. Dimensiones especiales bajo consulta."
+          ],
+          "enCorto": [
+            "Se coge por los 4 lados."
+          ]
+        },
+        {
+          "id": "c-metalico",
+          "emoji": "🧱",
+          "titulo": "Contenedor metálico",
+          "textoOficial": [
+            "El contenedor robusto con partes especialmente diseñadas para soportar una estiba de 5 m de altura, y con fondo y laterales reforzados con pliegues para asomar una gran cantidad de carga. Para transporte, estiba y almacenaje de piezas."
+          ],
+          "enCorto": [
+            "Muy resistente: se apila hasta 5 m."
+          ]
+        },
+        {
+          "id": "c-irregular",
+          "emoji": "🔺",
+          "titulo": "Paleta irregular",
+          "textoOficial": [
+            "Concebida para estiba de materiales de formas irregulares. Dimensiones: 1.000 x 800, 1.200 x 800, 1.200 x 1.000."
+          ],
+          "enCorto": [
+            "Para piezas con formas raras."
+          ]
+        },
+        {
+          "id": "c-volquete",
+          "emoji": "🗑️",
+          "titulo": "Contenedor volquete",
+          "textoOficial": [
+            "Metálico, apilable, resistente y basculante. Resuelve la manutención de chatarras, virutas, escombros, arenas, basuras y materiales similares. Con un acoplado a su carretilla elevadora o a su grúa, junto con el dispositivo que engancha a nuestro contenedor, convierte su almacenaje, su carga pesada y su transporte, en algo tan racional como cómodo."
+          ],
+          "enCorto": [
+            "Se vuelca. Para chatarra, escombros, arena o basura."
+          ]
+        },
+        {
+          "id": "c-granel",
+          "emoji": "🌾",
+          "titulo": "Contenedor granel",
+          "textoOficial": [
+            "El contenedor especial para polvos y gránulos fluidos que reemplaza bidones o sacos. Es de considerable facilidad de maniobra. Está provisto de doble entrada de horquillas para carretillas elevadoras, y puede manejar mediante transpaleta plataforma elevadora o grúa."
+          ],
+          "enCorto": [
+            "Para polvos y gránulos; sustituye sacos y bidones."
+          ]
+        },
+        {
+          "id": "c-bidones",
+          "emoji": "🛢️",
+          "titulo": "Soporte para bidones",
+          "textoOficial": [],
+          "enCorto": [
+            "Sujeta bidones para moverlos con seguridad."
+          ]
+        },
+        {
+          "id": "c-paneles",
+          "emoji": "🔲",
+          "titulo": "Paneles: con varillas, con malla y tubular",
+          "textoOficial": [],
+          "enCorto": [
+            "Laterales que se ponen al palé para cerrar la carga."
+          ]
+        }
       ]
     }
   ]

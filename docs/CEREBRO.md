@@ -2,7 +2,7 @@
 <p align="center">🚀   🎓   🐸👑   🪝   🏆   ✨</p>
 
 ## 📍 Estado
-Fase 0 terminada: contenido del tema 1.1 en JSON, tipos, lógica de progreso y corrección, y 37 tests en verde. **Aún no se pinta nada**: la pantalla sigue siendo la plantilla de Vite. Siguiente: Fase 1 (estilos).
+Fase 0 terminada: tema 1.1 completo en JSON, tipos, lógica de progreso y corrección, y 37 tests en verde. **Aún no se pinta nada**: la pantalla sigue siendo la plantilla de Vite. Siguiente: Fase 1 (estilos).
 
 ## ✨ Qué es
 Web-curso de «Organización del almacén» (COML0045): portada + interior estilo Moodle, temario explicado fácil, repasos y evaluaciones, y progreso real.
@@ -42,6 +42,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | 2026-12-17 | Vitest para los tests | Mismo motor que Vite, sin configuración extra |
 | 2026-12-17 | `resolveJsonModule` en tsconfig.app.json | Para importar los JSON con tipos |
 | 2026-12-17 | `semanasTest` por módulo según el plan de evaluación: M1 [1,2], M2 [3,4], M3 [5] | Es lo que dice COML0045_PLAN_EValuacion |
+| 2026-12-17 | Fuera el vídeo, el audio de objetivos, «Imagina...» y los bloques 2-4 de manutención | Oscar: lo que no ha pasado no es relevante |
 | 2026-12-17 | Tabla de palés: las celdas vacías del PDF se rellenan con el ancho de la fila anterior | Es la lectura lógica de la tabla original |
 
 ## 🎫 Tickets abiertos
@@ -81,10 +82,8 @@ _(ninguno)_ · Siguiente: **Fase 1 · Estilos** (ver 🛣️ Hoja de ruta).
 Ninguna por ahora.
 
 ## 🧩 Contenido pendiente de recibir
-- Tema 1.1: transcripción del audio de «Objetivos del almacén», del vídeo «El almacenamiento moderno» (2:41) y el desplegable «Imagina...» de la consolidación de cargas.
-- Tema 1.2 y 1.3 (título completo del 1.3), Módulos 2 y 3.
-- Equipos de manutención: bloques 2-4 (estanterías, maquinaria, otros).
-- Tests parciales y examen final.
+Solo el temario que llegue conforme avance el curso: temas 1.2 y 1.3 (título completo del 1.3), módulos 2 y 3, tests parciales y examen final.
+Lo que no se ha pasado del tema 1.1 (audio, vídeo, desplegable «Imagina...») y los bloques 2-4 del PDF de manutención no se incluyen: Oscar los descarta.
 
 ## 🖼️ Ilustraciones propias pendientes
 ilu-almacen-4-funciones · ilu-recorrido-6-zonas · ilu-fabricar-esperar-consumir · ilu-tipos-existencias · ilu-6-clasificaciones · ilu-red-almacenes · ilu-13-operaciones · ilu-paleta-entradas

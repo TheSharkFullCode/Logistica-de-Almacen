@@ -28,7 +28,9 @@
       "emoji": "⚙️",
       "estado": "completo",
       "textoOficial": [],
-      "enCorto": ["Un almacén regula, consolida, añade valor y es un activo estratégico."],
+      "enCorto": [
+        "Un almacén regula, consolida, añade valor y es un activo estratégico."
+      ],
       "items": [
         {
           "id": "regulador",
@@ -95,7 +97,9 @@
         "Existen almacenes de materias primas que alimentan procesos productivos, almacenes de productos en proceso que dan soporte a la fabricación, almacenes de producto terminado que abastecen al mercado, almacenes de distribución que actúan como nodos intermedios en la red.",
         "Cada tipo responde a necesidades operativas diferentes y requiere enfoques organizativos específicos."
       ],
-      "enCorto": ["Cada almacén se organiza según lo que guarda y para qué sirve (lo verás a fondo en la Lección 3)."]
+      "enCorto": [
+        "Cada almacén se organiza según lo que guarda y para qué sirve (lo verás a fondo en la Lección 3)."
+      ]
     },
     {
       "id": "t1-1-l1-zonas",
@@ -276,7 +280,9 @@
       "textoOficial": [
         "La adecuada selección, implementación y mantenimiento de estos elementos materiales son claves para el éxito de cualquier almacén moderno, contribuyendo directamente a la mejora de la productividad, la reducción de costes y el aumento de la satisfacción del cliente final."
       ],
-      "enCorto": ["Elegir bien + instalar bien + mantener bien = más productividad, menos costes y clientes contentos."]
+      "enCorto": [
+        "Elegir bien + instalar bien + mantener bien = más productividad, menos costes y clientes contentos."
+      ]
     },
     {
       "id": "t1-1-l1-organizativos",
@@ -285,7 +291,9 @@
       "emoji": "🧠",
       "estado": "completo",
       "textoOficial": [],
-      "enCorto": ["3 pestañas: cómo se ordena, cómo se trabaja y cómo se identifica todo."],
+      "enCorto": [
+        "3 pestañas: cómo se ordena, cómo se trabaja y cómo se identifica todo."
+      ],
       "items": [
         {
           "id": "metodos-organizacion",
@@ -339,9 +347,10 @@
       "tipo": "pasos",
       "titulo": "Objetivos del almacén",
       "emoji": "🎯",
-      "estado": "parcial",
-      "nota": "Falta la transcripción del audio de este bloque.",
-      "textoOficial": ["Por lo tanto, podemos entender el almacén desde varios puntos de vista diferentes."],
+      "estado": "completo",
+      "textoOficial": [
+        "Por lo tanto, podemos entender el almacén desde varios puntos de vista diferentes."
+      ],
       "enCorto": [
         "3 formas de ver el almacén, de menos a más: 1️⃣ un sitio donde espera la mercancía → 2️⃣ un sitio donde se trabaja con ella → 3️⃣ un sitio donde se le añade valor."
       ],
@@ -350,8 +359,12 @@
           "id": "mantenimiento-inventarios",
           "emoji": "1️⃣",
           "titulo": "Lugar para mantenimiento de inventarios",
-          "textoOficial": ["Es decir, un lugar donde los artículos están a la espera de ser despachados."],
-          "enCorto": ["La visión más simple: la mercancía está ahí esperando a salir."]
+          "textoOficial": [
+            "Es decir, un lugar donde los artículos están a la espera de ser despachados."
+          ],
+          "enCorto": [
+            "La visión más simple: la mercancía está ahí esperando a salir."
+          ]
         },
         {
           "id": "actividades-tradicionales",
@@ -379,16 +392,6 @@
           ]
         }
       ]
-    },
-    {
-      "id": "t1-1-l1-almacenamiento-moderno",
-      "tipo": "video",
-      "titulo": "El almacenamiento moderno",
-      "emoji": "🎬",
-      "estado": "pendiente",
-      "nota": "Vídeo de 2:41 en la cápsula. Falta su transcripción o subtítulos.",
-      "textoOficial": [],
-      "enCorto": []
     },
     {
       "id": "t1-1-l1-por-que",
@@ -431,10 +434,22 @@
       "tipo": "test",
       "enunciado": "¿Qué 4 cosas hace un almacén según su definición profesional?",
       "opciones": [
-        { "id": "a", "texto": "Recepción, custodia, manipulación y expedición" },
-        { "id": "b", "texto": "Fabricación, venta, transporte y cobro" },
-        { "id": "c", "texto": "Compra, diseño, publicidad y envío" },
-        { "id": "d", "texto": "Recepción, fabricación, venta y reciclaje" }
+        {
+          "id": "a",
+          "texto": "Recepción, custodia, manipulación y expedición"
+        },
+        {
+          "id": "b",
+          "texto": "Fabricación, venta, transporte y cobro"
+        },
+        {
+          "id": "c",
+          "texto": "Compra, diseño, publicidad y envío"
+        },
+        {
+          "id": "d",
+          "texto": "Recepción, fabricación, venta y reciclaje"
+        }
       ],
       "correcta": "a",
       "explicacion": "Un almacén es una instalación diseñada para la recepción, custodia, manipulación y expedición de mercancías.",
@@ -445,10 +460,22 @@
       "tipo": "test",
       "enunciado": "¿En qué zona se verifica la documentación y se comprueba la cantidad de lo que entra?",
       "opciones": [
-        { "id": "a", "texto": "Zona de expedición" },
-        { "id": "b", "texto": "Zona de recepción y control" },
-        { "id": "c", "texto": "Zona de almacenaje" },
-        { "id": "d", "texto": "Zona de carga y descarga" }
+        {
+          "id": "a",
+          "texto": "Zona de expedición"
+        },
+        {
+          "id": "b",
+          "texto": "Zona de recepción y control"
+        },
+        {
+          "id": "c",
+          "texto": "Zona de almacenaje"
+        },
+        {
+          "id": "d",
+          "texto": "Zona de carga y descarga"
+        }
       ],
       "correcta": "b",
       "explicacion": "En recepción y control se registran todas las entradas: papeles, estado, cantidad y embalaje.",
@@ -459,8 +486,14 @@
       "tipo": "verdaderoFalso",
       "enunciado": "Las rampas niveladoras son un equipo de manutención.",
       "opciones": [
-        { "id": "v", "texto": "Verdadero" },
-        { "id": "f", "texto": "Falso" }
+        {
+          "id": "v",
+          "texto": "Verdadero"
+        },
+        {
+          "id": "f",
+          "texto": "Falso"
+        }
       ],
       "correcta": "f",
       "explicacion": "Son equipos de acceso. Los de manutención son los que mueven la mercancía: carretillas, transpaletas, cintas, AGV…",
@@ -471,10 +504,22 @@
       "tipo": "test",
       "enunciado": "El método ABC clasifica las existencias según…",
       "opciones": [
-        { "id": "a", "texto": "Su peso y su volumen" },
-        { "id": "b", "texto": "Su valor y su nivel de demanda" },
-        { "id": "c", "texto": "Su color y su tamaño" },
-        { "id": "d", "texto": "Su proveedor y su fecha de llegada" }
+        {
+          "id": "a",
+          "texto": "Su peso y su volumen"
+        },
+        {
+          "id": "b",
+          "texto": "Su valor y su nivel de demanda"
+        },
+        {
+          "id": "c",
+          "texto": "Su color y su tamaño"
+        },
+        {
+          "id": "d",
+          "texto": "Su proveedor y su fecha de llegada"
+        }
       ],
       "correcta": "b",
       "explicacion": "El método ABC ordena por valor y demanda para dar los mejores sitios a los artículos más importantes.",
@@ -485,8 +530,14 @@
       "tipo": "verdaderoFalso",
       "enunciado": "El principal motivo para almacenar es que no se puede reducir a cero el tiempo entre que algo está listo y se consume.",
       "opciones": [
-        { "id": "v", "texto": "Verdadero" },
-        { "id": "f", "texto": "Falso" }
+        {
+          "id": "v",
+          "texto": "Verdadero"
+        },
+        {
+          "id": "f",
+          "texto": "Falso"
+        }
       ],
       "correcta": "v",
       "explicacion": "Es justo lo que dice el temario: por eso existe el almacén.",
