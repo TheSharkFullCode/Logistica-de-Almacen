@@ -412,7 +412,27 @@
         "Sirve para clientes de fuera y también entre departamentos de la propia empresa.",
         "A veces la razón es solo de dinero (comprar más para que salga más barato)."
       ],
-      "ilustracion": "ilu-fabricar-esperar-consumir"
+      "ilustracion": "ilu-fabricar-esperar-consumir",
+      "fotos": [
+        {
+          "src": "/fotos/pasillo-estanterias.jpg",
+          "alt": "Pasillo largo de un almacén con estanterías altas llenas de cajas a ambos lados",
+          "ancho": 409,
+          "alto": 271
+        },
+        {
+          "src": "/fotos/operario-escalera.jpg",
+          "alt": "Operario subido a una escalera colocando mercancía en una estantería",
+          "ancho": 344,
+          "alto": 605
+        },
+        {
+          "src": "/fotos/estanterias-palets.jpg",
+          "alt": "Estanterías con palés de cajas envueltas en film, vistas desde abajo",
+          "ancho": 516,
+          "alto": 315
+        }
+      ]
     },
     {
       "id": "t1-1-l1-ejemplo",

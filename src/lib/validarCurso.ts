@@ -1,6 +1,6 @@
 // Validación de los datos del curso: devuelve la lista de errores encontrados (vacía = datos correctos).
 import { ESTADOS_CONTENIDO, TIPOS_BLOQUE } from '../types/curso';
-import type { Bloque, Pregunta, Tema, TipoBloque } from '../types/curso';
+import type { Bloque, Foto, Pregunta, Tema, TipoBloque } from '../types/curso';
 import type { Evaluacion, FichaCurso, MaterialExtra, Termino } from '../types/plataforma';
 import { corregir, NOTA_MAXIMA } from './corregir';
 import { COLORES_ILUSTRACION, DIBUJOS, TIPOS_ILUSTRACION, type Ilustracion } from '../types/ilustracion';
@@ -9,6 +9,13 @@ const TIPOS_CON_ITEMS: readonly TipoBloque[] = ['tarjetas', 'pestanas', 'pasos']
 const SUMA_PESOS = 100;
 const OPCIONES_MINIMAS = 2;
 const OPCIONES_VERDADERO_FALSO = 2;
+
+function validarFotos(donde: string, fotos: Foto[]): string[] {
+  return fotos.flatMap((foto) => [
+    ...(foto.src.startsWith('/fotos/') ? [] : [`${donde}: la foto ${foto.src} debe estar en public/fotos`]),
+    ...(foto.alt.trim() ? [] : [`${donde}: la foto ${foto.src} no tiene texto alternativo`]),
+  ]);
+}
 
 export function validarBloque(bloque: Bloque): string[] {
   const donde = `bloque ${bloque.id}`;
@@ -34,6 +41,7 @@ export function validarBloque(bloque: Bloque): string[] {
   if (bloque.tipo === 'audio' && bloque.estado === 'completo' && !bloque.transcripcion) {
     errores.push(`${donde}: audio sin transcripción`);
   }
+  errores.push(...validarFotos(donde, bloque.fotos ?? []));
   bloque.items?.forEach((item) => {
     const vacio = (item.textoOficial?.length ?? 0) + (item.enCorto?.length ?? 0) === 0;
     if (!item.titulo || vacio) {

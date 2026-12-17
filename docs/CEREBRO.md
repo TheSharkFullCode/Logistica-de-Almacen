@@ -37,6 +37,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | cuándo cuenta un bloque como visto | src/features/temario/hooks/useMarcarAlVer.ts | progreso de toda la web |
 | tests y repasos (barajar, corregir, explicación) | src/features/evaluacion/components/Cuestionario.tsx, PreguntaCard.tsx | Tema (repasos), Evaluación |
 | ilustraciones de los bloques (textos, colores, tipo) | src/data/ilustraciones.json · se pintan con src/features/temario/components/ilustraciones/ | Tema, Materiales |
+| fotos de un bloque | campo `fotos` del bloque en el JSON · archivos en public/fotos/ · se pintan con src/features/temario/components/Galeria.tsx | Tema |
 | glosario con buscador | src/features/glosario/GlosarioPage.tsx | Glosario |
 | materiales del tutor | src/features/materiales/ | Materiales |
 | comprobar que los datos están bien | src/lib/validarCurso.ts + src/data/indice.test.ts | npm run check |
@@ -45,7 +46,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 - Cada bloque lleva **`textoOficial`** (texto del curso, entero y sin tocar) y **`enCorto`** (explicación fácil con emojis). Nunca se mezclan.
 - `origen` de una pregunta: `curso` = explicación oficial de la plataforma · `nexus` = explicación añadida.
 - Un bloque que no está `completo` lleva `nota` diciendo qué falta (lo exige el test).
-- **No se usan imágenes de los PDFs del curso.** Las ilustraciones son propias (ids `ilu-*` en el campo `ilustracion`).
+- **No se usan imágenes de los PDFs del curso.** Las ilustraciones son propias (ids `ilu-*` en el campo `ilustracion`). Las fotos de almacén de la cápsula sí se usan, recortadas de las capturas (campo `fotos`).
 - El progreso solo sube con bloques recorridos. Oscar puede saltar a cualquier tema, pero saltar no suma.
 - Progreso del curso = media de TODOS los temas de `curso.json`; un tema sin contenido cuenta 0 %. Se redondea hacia abajo (100 % solo con todo visto).
 - En los tests y repasos, las opciones se **barajan** al pintarlas (en los JSON la correcta suele ser la «a»).
@@ -62,6 +63,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | 2026-12-17 | ~~Paleta suave: grafito y crema, degradados apagados~~ | Sustituida el mismo día |
 | 2026-12-17 | Paleta final: **modo claro con fondo blanco por defecto**, degradado azul para lo importante; módulos en **tarjeta blanca con franja de color** (azul M1, naranja M2, verde M3); modo oscuro en gris neutro | Oscar: fondo blanco y colores vivos bien elegidos |
 | 2026-12-17 | Ilustraciones como diagramas en HTML/CSS + SVG propio, descritas en JSON | Se adaptan al móvil, respetan claro/oscuro y se crean sin tocar código |
+| 2026-12-17 | Fotos de almacén sacadas de las capturas de la cápsula (4, en `public/fotos/`) | Pedido por Oscar. Son material del curso: antes de publicar la web en abierto, revisar si se pueden usar |
 | 2026-12-17 | react-router para las rutas | Estándar, ya usado por Oscar en otros proyectos |
 | 2026-12-17 | Progreso en localStorage con `version: 1` (store propio con useSyncExternalStore). Supabase pendiente de decidir | Funciona sin cuentas ni servidor; si Oscar quiere guardarlo en la nube, se migra |
 | 2026-12-17 | Un bloque cuenta como visto tras 1 s dentro del 70 % superior de la pantalla | Saltar o hacer scroll rápido no debe subir el progreso |

@@ -19,6 +19,14 @@
       "enCorto": [
         "Existencias = todo lo que la empresa tiene guardado (stock).",
         "Clasificarlas bien = trabajar más rápido, aprovechar el sitio y prever lo que se va a vender."
+      ],
+      "fotos": [
+        {
+          "src": "/fotos/operario-casco.jpg",
+          "alt": "Operario con casco revisando palés en estanterías amarillas con etiquetas de código de barras",
+          "ancho": 853,
+          "alto": 639
+        }
       ]
     },
     {

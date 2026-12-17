@@ -17,6 +17,9 @@ describe('validarBloque', () => {
     expect(validarBloque({ ...base, tipo: 'tabla', tabla: { columnas: ['a', 'b'], filas: [['1']] } })).toHaveLength(1);
   });
   it('audio completo sin transcripción', () => expect(validarBloque({ ...base, tipo: 'audio' })).toHaveLength(1));
+  it('foto fuera de public/fotos y sin texto alternativo', () => {
+    expect(validarBloque({ ...base, fotos: [{ src: 'x.jpg', alt: ' ', ancho: 1, alto: 1 }] })).toHaveLength(2);
+  });
 });
 
 describe('validarPregunta', () => {

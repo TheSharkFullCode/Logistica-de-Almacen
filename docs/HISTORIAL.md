@@ -15,3 +15,4 @@
 | 2026-12-17 | T-12 | Paleta final: fondo blanco por defecto con degradados vivos y modo oscuro en gris neutro; tema claro por defecto en el store. |
 | 2026-12-17 | T-13 | Módulos en tarjeta blanca con franja de color (opción A elegida por Oscar), en portada y temario; cabecera del tema siempre en azul. |
 | 2026-12-17 | T-14 | Fase 8: 18 ilustraciones propias (diagramas y dibujos SVG) en el tema 1.1 y materiales, con validación en tests. |
+| 2026-12-17 | T-15 | Galería de fotos en los bloques: 4 fotos de almacén de la cápsula en «¿Por qué almacenamos?» y «Importancia de clasificar». |

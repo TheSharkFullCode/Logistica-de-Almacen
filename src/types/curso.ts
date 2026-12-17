@@ -21,6 +21,14 @@ export interface Item {
   enCorto: string[];
 }
 
+export interface Foto {
+  /** Ruta dentro de public/, p. ej. /fotos/pasillo.jpg */
+  src: string;
+  alt: string;
+  ancho: number;
+  alto: number;
+}
+
 export interface Tabla {
   columnas: string[];
   filas: string[][];
@@ -35,6 +43,7 @@ export interface Bloque {
   enCorto: string[];
   ejemplo?: string;
   ilustracion?: string;
+  fotos?: Foto[];
   items?: Item[];
   tabla?: Tabla;
   transcripcion?: string;
