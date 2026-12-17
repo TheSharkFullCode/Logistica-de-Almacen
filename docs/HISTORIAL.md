@@ -11,3 +11,4 @@
 | 2026-12-17 | T-08 | Fase 2: react-router, Layout con menú, modo claro/oscuro y 404. |
 | 2026-12-17 | T-09 | Fase 3: store de progreso (vistos, tareas, notas, tema) con persistencia versionada y tests. |
 | 2026-12-17 | T-10 | Fases 4-7: portada, Mi curso, temario, tema con bloques y repasos, evaluación, glosario y materiales; 8 arreglos tras la revisión independiente. |
+| 2026-12-17 | T-11 | Paleta nueva más amigable con la vista en modo oscuro y claro (solo `styles/variables.css`). |

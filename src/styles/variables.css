@@ -1,38 +1,38 @@
-/* Variables de diseño (estilo A · Neón logístico): colores, degradados, tipografía, espacios y modo claro. */
+/* Variables de diseño: paleta suave (grafito y crema), degradados apagados, tipografía, espacios y modo claro. */
 
 :root {
-  /* 🎨 Colores base (modo oscuro, el de por defecto) */
-  --color-fondo: #0f1226;
-  --color-superficie: #1a1e3a;
-  --color-superficie-alta: #232852;
-  --color-borde: #2c3160;
-  --color-borde-fuerte: #454b8a;
-  --color-texto: #eef0ff;
-  --color-texto-suave: #c9cbe8;
-  --color-texto-tenue: #8f93c4;
+  /* 🎨 Colores base (modo oscuro: grafito suave, sin negro puro ni azules chillones) */
+  --color-fondo: #1b1e24;
+  --color-superficie: #23272f;
+  --color-superficie-alta: #2c313a;
+  --color-borde: #353b45;
+  --color-borde-fuerte: #4a5260;
+  --color-texto: #e6e8eb;
+  --color-texto-suave: #b9bec7;
+  --color-texto-tenue: #959ca8;
   --color-sobre-degradado: #ffffff;
-  --color-sobre-blanco: #14173a;
+  --color-sobre-blanco: #2b2d31;
 
   /* 🚦 Colores con significado */
-  --color-acento: #a78bfa;
-  --color-exito: #4ade80;
-  --color-exito-fondo: rgba(74, 222, 128, 0.14);
-  --color-error: #fb7185;
-  --color-error-fondo: rgba(251, 113, 133, 0.14);
-  --color-aviso: #fbbf24;
-  --color-aviso-fondo: rgba(251, 191, 36, 0.14);
+  --color-acento: #7fb3d5;
+  --color-exito: #7ccf9c;
+  --color-exito-fondo: rgba(124, 207, 156, 0.12);
+  --color-error: #ef8f8f;
+  --color-error-fondo: rgba(239, 143, 143, 0.12);
+  --color-aviso: #e6c27a;
+  --color-aviso-fondo: rgba(230, 194, 122, 0.12);
 
-  /* 🌈 Degradados (tonos oscuros para que el texto blanco se lea bien) */
-  --degradado-principal: linear-gradient(135deg, #0e7490, #7c3aed);
-  --degradado-boton: linear-gradient(135deg, #7c3aed, #be185d);
-  --degradado-m1: linear-gradient(135deg, #0e7490, #7c3aed);
-  --degradado-m2: linear-gradient(135deg, #c2410c, #be185d);
-  --degradado-m3: linear-gradient(135deg, #4d7c0f, #0f766e);
+  /* 🌈 Degradados apagados (el texto blanco se lee con contraste ≥ 5) */
+  --degradado-principal: linear-gradient(135deg, #33658a, #4b5aa0);
+  --degradado-boton: linear-gradient(135deg, #3d6ea8, #5a5aa8);
+  --degradado-m1: linear-gradient(135deg, #2f6f8f, #3d5a9e);
+  --degradado-m2: linear-gradient(135deg, #a15c38, #9a4a6a);
+  --degradado-m3: linear-gradient(135deg, #4f7a3a, #2f7366);
 
-  /* ✨ Brillos por módulo (bordes, iconos, barras) */
-  --brillo-m1: #22d3ee;
-  --brillo-m2: #fb923c;
-  --brillo-m3: #a3e635;
+  /* ✨ Tono de cada módulo (bordes, iconos, barras) */
+  --brillo-m1: #7fb3d5;
+  --brillo-m2: #e0a47e;
+  --brillo-m3: #9cc78a;
 
   /* 🔤 Tipografía */
   --fuente-base: 'Poppins', system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -70,29 +70,33 @@
   --grosor-acento: 3px;
   --elevar: translateY(-2px);
   --opacidad-por-ver: 0.75;
-  --sombra: 0 12px 30px rgba(0, 0, 0, 0.35);
-  --sombra-brillo: 0 0 0 3px rgba(167, 139, 250, 0.45);
+  --sombra: 0 10px 26px rgba(0, 0, 0, 0.28);
+  --sombra-brillo: 0 0 0 3px rgba(127, 179, 213, 0.4);
   --transicion: 180ms ease;
   --transicion-lenta: 500ms ease;
 }
 
 /* ☀️ Modo claro */
 :root[data-tema='claro'] {
-  --color-fondo: #f5f6ff;
-  --color-superficie: #ffffff;
-  --color-superficie-alta: #eef0ff;
-  --color-borde: #dde0f7;
-  --color-borde-fuerte: #b8bde8;
-  --color-texto: #14173a;
-  --color-texto-suave: #3d4270;
-  --color-texto-tenue: #5d6290;
-  --color-acento: #6d28d9;
-  --color-exito: #15803d;
-  --color-error: #be123c;
-  --color-aviso: #a16207;
-  --brillo-m1: #0e7490;
-  --brillo-m2: #c2410c;
-  --brillo-m3: #4d7c0f;
-  --sombra: 0 12px 30px rgba(20, 23, 58, 0.12);
-  --sombra-brillo: 0 0 0 3px rgba(109, 40, 217, 0.35);
+  /* Crema suave en vez de blanco puro para no deslumbrar */
+  --color-fondo: #f6f5f2;
+  --color-superficie: #fdfcf9;
+  --color-superficie-alta: #efede8;
+  --color-borde: #e2ded6;
+  --color-borde-fuerte: #c9c3b8;
+  --color-texto: #2b2d31;
+  --color-texto-suave: #4a4f57;
+  --color-texto-tenue: #646a74;
+  --color-acento: #2f6690;
+  --color-exito: #2a7046;
+  --color-exito-fondo: rgba(42, 112, 70, 0.1);
+  --color-error: #b03a3a;
+  --color-error-fondo: rgba(176, 58, 58, 0.1);
+  --color-aviso: #85610f;
+  --color-aviso-fondo: rgba(133, 97, 15, 0.1);
+  --brillo-m1: #2f6f8f;
+  --brillo-m2: #a15c38;
+  --brillo-m3: #4f7a3a;
+  --sombra: 0 8px 24px rgba(43, 45, 49, 0.08);
+  --sombra-brillo: 0 0 0 3px rgba(47, 102, 144, 0.3);
 }
