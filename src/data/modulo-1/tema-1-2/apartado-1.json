@@ -582,7 +582,8 @@
         "Hablaremos de dos tipos de zonas de preparación de pedidos:"
       ],
       "enCorto": [
-        "Ejemplo de «sale distinta»: se guardan palés enteros y se envían cajas sueltas."
+        "Ejemplo de «sale distinta»: se guardan palés enteros y se envían cajas sueltas.",
+        "👀 En el esquema: a la izquierda, el picking integrado; a la derecha, el independiente. Abajo, para qué tipo de almacén conviene cada uno."
       ],
       "items": [
         {
@@ -594,8 +595,17 @@
           ],
           "enCorto": [
             "Se prepara el pedido en las mismas estanterías donde se guarda.",
-            "Puede ser mecánico o manual."
-          ]
+            "Puede ser mecánico o manual.",
+            "👀 En la imagen: una sola estantería. Arriba, la reserva (palés completos); abajo, el picking (cajas abiertas y unidades). Donde dice «Reparación» quiere decir «preparación».",
+            "🎯 Ideal para pocos pedidos, productos voluminosos o almacenes medianos: aprovecha la altura y hay menos traslados."
+          ],
+          "foto": {
+            "src": "/fotos/t1-2/picking-integrado.jpg",
+            "alt": "Picking integrado: arriba de la estantería la reserva en palés completos y abajo la zona de picking con cajas abiertas",
+            "ancho": 528,
+            "alto": 512,
+            "esquema": true
+          }
         },
         {
           "id": "independiente",
@@ -608,12 +618,30 @@
           "enCorto": [
             "Almacenaje y picking en zonas separadas.",
             "En el suelo: se baja el palé y se preparan unidades más pequeñas.",
-            "O en estanterías diseñadas para picking."
-          ]
+            "O en estanterías diseñadas para picking.",
+            "👀 En la imagen: a la izquierda la reserva en gran altura; la flecha es la reposición (palés enteros) hacia la zona de picking exclusiva, con estanterías bajas y una cinta.",
+            "🎯 Ideal para muchos pedidos pequeños (comercio electrónico): más rápido y sin carretillas cerca de las personas."
+          ],
+          "foto": {
+            "src": "/fotos/t1-2/picking-independiente.jpg",
+            "alt": "Picking independiente: zona de reserva en gran altura que repone palés a una zona de picking exclusiva con estanterías bajas y cinta",
+            "ancho": 529,
+            "alto": 512,
+            "esquema": true
+          }
         }
       ],
       "ejemplo": "Una distribuidora guarda palés de champú en altura (almacenaje) y tiene abajo una estantería con unas pocas cajas de cada uno para preparar los pedidos de las tiendas (picking independiente).",
-      "ojo": "La zona de picking no es obligatoria: si la mercancía sale igual que entró (palé completo), no hace falta."
+      "ojo": "La zona de picking no es obligatoria: si la mercancía sale igual que entró (palé completo), no hace falta.",
+      "fotos": [
+        {
+          "src": "/fotos/t1-2/picking-comparativa.jpg",
+          "alt": "Comparativa de picking integrado (en las mismas estanterías) y picking independiente (zona aparte)",
+          "ancho": 1137,
+          "alto": 632,
+          "esquema": true
+        }
+      ]
     }
   ],
   "resumen": [
