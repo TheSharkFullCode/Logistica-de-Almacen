@@ -596,6 +596,9 @@
           "enCorto": [
             "Se prepara el pedido en las mismas estanterías donde se guarda.",
             "Puede ser mecánico o manual.",
+            "⚙️ Cómo funciona: la misma estantería de paletización sirve para todo. En los niveles de arriba se guarda la reserva (palés completos) y en los de abajo, a ras de suelo, se abren las cajas para coger unidades sueltas.",
+            "🏭 Ejemplo: un almacén de electrodomésticos o materiales de construcción. Arriba hay palés de lavadoras o sacos de cemento; abajo, el operario pasa con su transpaleta y coge 1 lavadora y 3 sacos para el pedido de una tienda.",
+            "⚖️ Ventaja: ahorra espacio porque no hay dos zonas. Desventaja: operarios a pie y carretillas elevadoras comparten el mismo pasillo.",
             "👀 En la imagen: una sola estantería. Arriba, la reserva (palés completos); abajo, el picking (cajas abiertas y unidades). Donde dice «Reparación» quiere decir «preparación».",
             "🎯 Ideal para pocos pedidos, productos voluminosos o almacenes medianos: aprovecha la altura y hay menos traslados."
           ],
@@ -619,6 +622,9 @@
             "Almacenaje y picking en zonas separadas.",
             "En el suelo: se baja el palé y se preparan unidades más pequeñas.",
             "O en estanterías diseñadas para picking.",
+            "⚙️ Cómo funciona: el almacén se divide en dos áreas. Por un lado, la reserva (estanterías altas con palés completos); por otro, una zona exclusiva de picking con estanterías bajas y ergonómicas que se reponen desde la reserva.",
+            "🏭 Ejemplo: un almacén de comercio electrónico (ropa, cosmética, ferretería pequeña). Llega un pedido de 1 camiseta, 1 crema y 2 pintalabios: el operario entra en la zona de estanterías bajas y pasillos estrechos, sin carretillas pesadas, y lo recoge en segundos.",
+            "⚖️ Ventaja: mucho más rápido y seguro para muchos pedidos pequeños. Desventaja: necesita más espacio y un trabajo previo de reposición desde la reserva.",
             "👀 En la imagen: a la izquierda la reserva en gran altura; la flecha es la reposición (palés enteros) hacia la zona de picking exclusiva, con estanterías bajas y una cinta.",
             "🎯 Ideal para muchos pedidos pequeños (comercio electrónico): más rápido y sin carretillas cerca de las personas."
           ],
@@ -641,7 +647,46 @@
           "alto": 632,
           "esquema": true
         }
-      ]
+      ],
+      "tabla": {
+        "columnas": [
+          "Característica",
+          "🔗 Picking integrado",
+          "↔️ Picking independiente"
+        ],
+        "filas": [
+          [
+            "📍 Ubicación",
+            "En las mismas estanterías que el almacenaje general.",
+            "En una zona exclusiva, separada de la reserva."
+          ],
+          [
+            "🧱 Distribución",
+            "Arriba: reserva (palés). Abajo: picking (cajas sueltas).",
+            "Zona A: reserva en altura. Zona B: estanterías bajas para picking."
+          ],
+          [
+            "🦺 Seguridad",
+            "Menor: operarios a pie y carretillas comparten pasillo.",
+            "Mayor: sin maquinaria pesada en la zona de preparación."
+          ],
+          [
+            "⚡ Velocidad",
+            "Media: pasillos más largos y altos.",
+            "Muy alta: pasillos cortos y mercancía a mano."
+          ],
+          [
+            "📐 Espacio",
+            "Ahorra superficie: una estantería, dos funciones.",
+            "Necesita más espacio: dos zonas y reposición entre ellas."
+          ],
+          [
+            "🎯 Ideal para…",
+            "Pocos pedidos diarios, mercancía grande o almacenes medianos.",
+            "Muchos pedidos pequeños y rápidos (comercio electrónico)."
+          ]
+        ]
+      }
     }
   ],
   "resumen": [
