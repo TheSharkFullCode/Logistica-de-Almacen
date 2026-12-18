@@ -49,7 +49,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | cuándo cuenta un bloque como visto | src/features/temario/hooks/useMarcarAlVer.ts | progreso de toda la web |
 | tests y repasos (barajar, corregir, explicación) | src/features/evaluacion/components/Cuestionario.tsx, PreguntaCard.tsx | Tema (repasos), Evaluación |
 | ilustraciones de los bloques (textos, colores, tipo) | src/data/ilustraciones.json · se pintan con src/features/temario/components/ilustraciones/ | Tema, Materiales |
-| fotos de un bloque | campo `fotos` del bloque en el JSON · archivos en public/fotos/ · se pintan con src/features/temario/components/Galeria.tsx | Tema |
+| fotos y esquemas de un bloque | campo `fotos` del bloque en el JSON (`esquema: true` para imágenes con texto, `credito` si no es propia) · archivos en public/fotos/ · se pintan con src/features/temario/components/Galeria.tsx | Tema, Materiales |
 | glosario con buscador | src/features/glosario/GlosarioPage.tsx | Glosario |
 | materiales del tutor | src/features/materiales/ | Materiales |
 | comprobar que los datos están bien | src/lib/validarCurso.ts · src/lib/validarTema.ts (temas y secciones) + src/data/indice.test.ts | npm run check |
@@ -92,6 +92,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | 2026-12-18 | Minutos de estudio calculados a 120 palabras/min sobre el texto «En corto», idea clave, concepto, ejemplo, ojo y resumen | Una sola función; no hay que escribir minutos a mano |
 | 2026-12-18 | Las tarjetas de repaso salen del glosario (`apareceEn` = tema) y el test del tema junta los repasos de sus apartados | Un dato, un sitio: nada duplicado |
 | 2026-12-18 | Sin línea «Fuente» en los conceptos | Oscar: todo sale del curso, no hace falta decirlo |
+| 2026-12-18 | 8 imágenes de Oscar en las secciones (`public/fotos/`). Las que tienen texto van como `esquema` (enteras, a todo el ancho, clic para ampliar); las de otras webs llevan `credito` | Una imagen asienta el concepto; los esquemas recortados no se leen |
 | 2026-12-17 | Tabla de palés: las celdas vacías del PDF se rellenan con el ancho de la fila anterior | Es la lectura lógica de la tabla original |
 
 ## 🎫 Tickets abiertos
@@ -141,6 +142,9 @@ Cuando Oscar repase el tema 1.1 o el Módulo 1, recordarle que puede pasar esto 
 - 🔊 Audio de «Objetivos del almacén»: transcripción (icono 📄 del reproductor).
 - 💡 Desplegable «Imagina...» de la consolidación de cargas.
 - 🚜 Equipos de manutención: bloques 2-4 (estanterías, maquinaria, otros elementos), si el tutor los sube.
+
+## 🖼️ Imágenes guardadas para más adelante
+- «Proceso tradicional vs. electrónico con EDI» (Libertis) → `Gestión de almacen/Captura de pantalla 2026-12-18 190932.png`. Ponerla cuando el temario hable de EDI, ERP o intercambio de documentos.
 
 ## 🖼️ Ilustraciones
 Todas en `src/data/ilustraciones.json`. Para añadir una: crearla ahí (tipo flujo/rueda/comparar/dibujo, nodos con emoji, texto, detalle y color) y poner su id en el campo `ilustracion` del bloque. El test avisa si falta o está mal.

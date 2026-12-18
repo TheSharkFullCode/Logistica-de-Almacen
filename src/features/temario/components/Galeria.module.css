@@ -19,3 +19,33 @@
   border-radius: var(--radio-md);
   box-shadow: var(--sombra);
 }
+
+.figura,
+.figuraEsquema {
+  margin: 0;
+}
+
+.figuraEsquema {
+  grid-column: 1 / -1;
+  justify-self: center;
+  max-width: var(--ancho-lectura);
+  width: 100%;
+}
+
+.esquema {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 85vh;
+  object-fit: contain;
+  border-radius: var(--radio-md);
+  border: var(--grosor-borde) solid var(--color-borde);
+  background: var(--color-sobre-degradado);
+}
+
+.pie {
+  margin-top: var(--espacio-1);
+  font-size: var(--texto-xs);
+  color: var(--color-texto-tenue);
+  text-align: center;
+}

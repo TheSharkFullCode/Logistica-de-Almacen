@@ -20,6 +20,16 @@
       "enCorto": [
         "SGA (español) = WMS (inglés). Son lo mismo.",
         "Es el programa que organiza y controla todo el almacén."
+      ],
+      "fotos": [
+        {
+          "src": "/fotos/funcionalidades-sga.jpg",
+          "alt": "Funciones de un SGA: recepción, ubicaciones, movimientos, control de stock, picking, empaquetado, etiquetado, expedición y más",
+          "ancho": 1127,
+          "alto": 632,
+          "credito": "Imagen: Libertis Solutions",
+          "esquema": true
+        }
       ]
     },
     {
@@ -35,6 +45,16 @@
         "Poco stock = ahorras en almacén, pero puedes quedarte sin producto.",
         "Mucho stock = sirves siempre, pero pagas más almacén.",
         "El truco: que la mercancía rote rápido para que el almacén sea lo más pequeño posible."
+      ],
+      "fotos": [
+        {
+          "src": "/fotos/tipos-de-stock.jpg",
+          "alt": "Tipos de stock en una estantería: stock óptimo, de ciclo, en reserva, en picking y de alerta",
+          "ancho": 1156,
+          "alto": 591,
+          "credito": "Imagen: Libertis Solutions",
+          "esquema": true
+        }
       ]
     },
     {
@@ -43,11 +63,33 @@
       "titulo": "Los 2 mecanismos del SGA",
       "emoji": "⚙️",
       "estado": "completo",
-      "textoOficial": ["Un SGA posee dos mecanismos básicos de optimización, uno dedicado a optimizar el espacio de almacenaje (mediante una adecuada gestión de ubicaciones) y otro destinado a optimizar los movimientos o flujos de material, bien sean éstos realizados por máquinas o por personas."],
-      "enCorto": ["Optimiza el ESPACIO (dónde va cada cosa) y los MOVIMIENTOS (qué camino hacer)."],
+      "textoOficial": [
+        "Un SGA posee dos mecanismos básicos de optimización, uno dedicado a optimizar el espacio de almacenaje (mediante una adecuada gestión de ubicaciones) y otro destinado a optimizar los movimientos o flujos de material, bien sean éstos realizados por máquinas o por personas."
+      ],
+      "enCorto": [
+        "Optimiza el ESPACIO (dónde va cada cosa) y los MOVIMIENTOS (qué camino hacer)."
+      ],
       "items": [
-        { "id": "sga-espacio", "emoji": "📐", "titulo": "Optimizar el espacio", "textoOficial": [], "enCorto": ["Decide la mejor ubicación según peso, volumen, rotación y caducidad.", "Permite ubicaciones fijas o caóticas (a hueco libre) según el producto."] },
-        { "id": "sga-movimientos", "emoji": "🛣️", "titulo": "Optimizar los movimientos", "textoOficial": [], "enCorto": ["Calcula el recorrido más corto para el operario.", "Gestiona el cross-docking: lo que entra se asigna directo a pedidos sin guardarse."] }
+        {
+          "id": "sga-espacio",
+          "emoji": "📐",
+          "titulo": "Optimizar el espacio",
+          "textoOficial": [],
+          "enCorto": [
+            "Decide la mejor ubicación según peso, volumen, rotación y caducidad.",
+            "Permite ubicaciones fijas o caóticas (a hueco libre) según el producto."
+          ]
+        },
+        {
+          "id": "sga-movimientos",
+          "emoji": "🛣️",
+          "titulo": "Optimizar los movimientos",
+          "textoOficial": [],
+          "enCorto": [
+            "Calcula el recorrido más corto para el operario.",
+            "Gestiona el cross-docking: lo que entra se asigna directo a pedidos sin guardarse."
+          ]
+        }
       ]
     },
     {
@@ -56,7 +98,9 @@
       "titulo": "Qué gana un almacén con un SGA",
       "emoji": "🏆",
       "estado": "completo",
-      "textoOficial": ["El objetivo de un SGA es optimizar recursos, tiempos, espacio y procesos, y por tanto reducir costes. El SGA reduce errores, pérdidas y roturas de stock."],
+      "textoOficial": [
+        "El objetivo de un SGA es optimizar recursos, tiempos, espacio y procesos, y por tanto reducir costes. El SGA reduce errores, pérdidas y roturas de stock."
+      ],
       "enCorto": [
         "👷 Un operario nuevo aprende y es fiable mucho antes.",
         "📡 Entrada con un simple «bip»: se escanea el código de barras o la etiqueta RFID.",

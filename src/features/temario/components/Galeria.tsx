@@ -1,12 +1,26 @@
-// Galería de fotos de un bloque (fotos reales de almacenes que ilustran el tema).
+// Galería de imágenes de un bloque: fotos de almacén y esquemas (enteros, con clic para verlos en grande), con su autor si no son propias.
 import type { Foto } from '../../../types/curso';
 import estilos from './Galeria.module.css';
+
+function Imagen({ foto }: { foto: Foto }) {
+  const img = <img src={foto.src} alt={foto.alt} width={foto.ancho} height={foto.alto} loading="lazy" className={foto.esquema ? estilos.esquema : estilos.foto} />;
+  return foto.esquema ? (
+    <a href={foto.src} target="_blank" rel="noreferrer" title="Abrir en grande">{img}</a>
+  ) : img;
+}
 
 export default function Galeria({ fotos }: { fotos: Foto[] }) {
   return (
     <div className={fotos.length === 1 ? `${estilos.galeria} ${estilos.una}` : estilos.galeria}>
       {fotos.map((foto) => (
-        <img key={foto.src} src={foto.src} alt={foto.alt} width={foto.ancho} height={foto.alto} loading="lazy" className={estilos.foto} />
+        <figure key={foto.src} className={foto.esquema ? estilos.figuraEsquema : estilos.figura}>
+          <Imagen foto={foto} />
+          {foto.credito || foto.esquema ? (
+            <figcaption className={estilos.pie}>
+              {foto.esquema ? '🔍 Pulsa para verla en grande' : ''}{foto.esquema && foto.credito ? ' · ' : ''}{foto.credito ?? ''}
+            </figcaption>
+          ) : null}
+        </figure>
       ))}
     </div>
   );

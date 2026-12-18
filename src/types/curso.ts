@@ -27,6 +27,10 @@ export interface Foto {
   alt: string;
   ancho: number;
   alto: number;
+  /** De quién es la imagen, si no es propia. */
+  credito?: string;
+  /** true = esquema con texto: se ve entero, a todo el ancho y se puede abrir en grande. */
+  esquema?: boolean;
 }
 
 /** Definición tal cual aparece en el temario oficial (el test comprueba que el texto está en el bloque). */

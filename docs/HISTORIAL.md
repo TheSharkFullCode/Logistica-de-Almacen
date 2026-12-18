@@ -18,3 +18,4 @@
 | 2026-12-17 | T-15 | Galería de fotos en los bloques: 4 fotos de almacén de la cápsula en «¿Por qué almacenamos?» y «Importancia de clasificar». |
 | 2026-12-18 | T-16 | Academia: Tema → Apartado → Sección; idea clave, concepto oficial, ejemplo, ojo y resumen en las 25 secciones; portada del tema, página por apartado con índice y ← →, cierre con mapa, tarjetas y test del tema |
 | 2026-12-18 | T-17 | Quitada la línea «Fuente» de los conceptos (el contenido es del propio curso). |
+| 2026-12-18 | T-18 | 8 imágenes de Oscar en zonas, elementos, componentes organizativos, 13 funciones y SGA; modo esquema en la galería. EDI guardada para más adelante. |

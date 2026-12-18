@@ -225,7 +225,24 @@
         }
       ],
       "ejemplo": "Llega un camión de agua (carga y descarga), se cuentan los palés y se revisa el albarán (recepción), se suben a la estantería (almacenaje), se cogen 3 packs para un súper (picking) y se cargan en su furgoneta (expedición).",
-      "ojo": "Picking no es expedición: en picking se PREPARA el pedido; en expedición se REVISA y se ENVÍA."
+      "ojo": "Picking no es expedición: en picking se PREPARA el pedido; en expedición se REVISA y se ENVÍA.",
+      "fotos": [
+        {
+          "src": "/fotos/viaje-mercancia-zonas.jpg",
+          "alt": "El viaje de la mercancía por las 6 zonas del almacén: carga y descarga, recepción y control, almacenaje, picking, expedición, y oficinas",
+          "ancho": 1075,
+          "alto": 590,
+          "esquema": true
+        },
+        {
+          "src": "/fotos/zonas-segun-procedimiento.jpg",
+          "alt": "Zonas del almacén según el procedimiento: recepción, reserva, reposición, picking, packing y expedición",
+          "ancho": 1116,
+          "alto": 652,
+          "credito": "Imagen: Effylog",
+          "esquema": true
+        }
+      ]
     },
     {
       "id": "t1-1-l1-elementos",
@@ -296,7 +313,23 @@
       ],
       "ilustracion": "ilu-4-elementos",
       "ejemplo": "Estantería = almacenaje · transpaleta = manutención · rampa niveladora = acceso · lector de códigos + WMS = información.",
-      "ojo": "Las carretillas son equipos de manutención; el WMS es un sistema de información. Cae en los tests."
+      "ojo": "Las carretillas son equipos de manutención; el WMS es un sistema de información. Cae en los tests.",
+      "fotos": [
+        {
+          "src": "/fotos/muelles-de-carga.jpg",
+          "alt": "Fachada de un almacén con muelles de carga numerados, abrigos y rampas niveladoras",
+          "ancho": 1115,
+          "alto": 715
+        },
+        {
+          "src": "/fotos/recoleccion-datos.jpg",
+          "alt": "Tecnologías de recolección de datos: etiquetas con código de barras, QR o RFID, lectores que las leen y el sistema de gestión que recibe los datos",
+          "ancho": 1149,
+          "alto": 622,
+          "credito": "Imagen: Libertis Solutions",
+          "esquema": true
+        }
+      ]
     },
     {
       "id": "t1-1-l1-elementos-clave",
@@ -377,7 +410,16 @@
       ],
       "ilustracion": "ilu-metodo-abc",
       "ejemplo": "En el almacén de un súper, el agua y la leche (mucha rotación) están cerca de la zona de preparación; el turrón en agosto, al fondo.",
-      "ojo": "ABC = valor y demanda. Rotación = cada cuánto entra y sale. Son dos criterios distintos."
+      "ojo": "ABC = valor y demanda. Rotación = cada cuánto entra y sale. Son dos criterios distintos.",
+      "fotos": [
+        {
+          "src": "/fotos/cadena-suministro-paso-a-paso.jpg",
+          "alt": "Recorrido de un producto dentro del almacén paso a paso: carga y descarga, recepción y control, almacenaje, picking, expedición y soporte de oficinas",
+          "ancho": 756,
+          "alto": 1344,
+          "esquema": true
+        }
+      ]
     },
     {
       "id": "t1-1-l1-objetivos",
