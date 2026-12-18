@@ -296,16 +296,15 @@
         "Los muelles son plataformas de hormigón adosadas al almacén cuyo propósito es que el suelo de este quede a la misma altura de la caja del camión. Antes de decidir dónde situarlos es necesario contemplar los siguientes factores:"
       ],
       "enCorto": [
-        "👀 En el esquema: los 16 componentes de un muelle de carga, por fuera (abrigo, semáforo, topes, guías del camión) y por dentro (puerta, rampa nivelable, bloqueo, mandos)."
+        "👀 En el esquema, los 13 componentes de un muelle. 🚛 Por fuera (zona de maniobra y aculado): abrigo de muelle, semáforo, señal acústica, topes de goma, guías de camión y sistema de bloqueo. 🏭 Por dentro (zona de almacén y carga): puerta seccional con mirilla, rampa nivelable, postes de protección, iluminación, cuadros de mando, borde de seguridad y motor y guías de la puerta."
       ],
       "fotos": [
         {
-          "src": "/fotos/t1-2/componentes-muelle.jpg",
-          "alt": "Componentes principales de un muelle de carga: puerta, mirilla, abrigo, tope, señal acústica, semáforo, rampa nivelable, poste de protección, sistema de bloqueo, guía de camión, borde de seguridad, iluminación, cuadros de mando y sistema de seguridad",
-          "ancho": 1030,
-          "alto": 595,
-          "esquema": true,
-          "credito": "Imagen: Aramatica"
+          "src": "/fotos/t1-2/componentes-muelle-ext-int.jpg",
+          "alt": "Componentes de un muelle de carga. Exterior: abrigo de muelle, semáforo, señal acústica, topes de goma, guías de camión y sistema de bloqueo. Interior: puerta seccional con mirilla, rampa nivelable, postes de protección, iluminación, cuadros de mando, borde de seguridad y motor y guías de puerta",
+          "ancho": 1376,
+          "alto": 666,
+          "esquema": true
         }
       ],
       "items": [

@@ -45,3 +45,4 @@
 | 2026-12-18 | T-42 | Tema 1.2: esquemas propios (SVG) para las 5 tarjetas de factores de los muelles; fuera la foto de carretilla que no correspondía. |
 | 2026-12-18 | T-43 | Tema 1.2: imágenes de Oscar sobre muelles recortadas (capacidad en «Posición de camiones»; nueva sección «¿Cuántos muelles hacen falta?» con factores, mañana y tarde). |
 | 2026-12-18 | T-44 | Tema 1.2: imágenes de Oscar en camiones grandes y rampas (sustituyen a los esquemas dibujados) y sección «Rampas en el muelle» (equipos, regla de diseño, seguridad). |
+| 2026-12-18 | T-45 | Tema 1.2: nueva imagen de componentes del muelle (exterior e interior) en lugar de la anterior. |
