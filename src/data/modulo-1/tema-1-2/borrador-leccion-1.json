@@ -164,11 +164,33 @@
     {
       "id": "t1-2-l1-zona-almacenamiento",
       "titulo": "Zonas de almacenamiento",
-      "estado": "parcial",
-      "nota": "Texto cortado: sigue en «En primer lugar, debemos tener en cuenta la zona en la que la mercancía…».",
+      "estado": "completo",
       "textoOficial": [
         "Veremos ahora lo que es la zona de almacenamiento propiamente dicha, el lugar donde la mercancía quedará depositada y custodiada hasta que tenga lugar el pedido de un cliente y tenga que ser preparado.",
-        "En primer lugar, debemos tener en cuenta la zona en la que la mercancía [continúa]"
+        "En primer lugar, debemos tener en cuenta la zona en la que la mercancía quedará depositada:"
+      ],
+      "items": [
+        {
+          "titulo": "Almacenamiento en el suelo",
+          "textoOficial": [
+            "Se almacena sin ningún tipo de soporte, directamente en el suelo y se utiliza para mercancías de gran resistencia: áridos, bloques de hormigón, etc. Otras mercancías como sacos de fertilizantes o semillas, bloques de granito, etc. pueden ser almacenadas en el suelo pero con una paleta u otro tipo de soporte que las separe del suelo."
+          ]
+        },
+        {
+          "titulo": "Almacenamiento en estanterías",
+          "textoOficial": [
+            "Se realiza cuando se tiene que almacenar en altura y las mercancías no pueden apilarse unas sobre otras."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t1-2-l1-zonificacion",
+      "titulo": "Zonificación del almacenamiento",
+      "estado": "parcial",
+      "nota": "Falta la lista de zonas que viene después.",
+      "textoOficial": [
+        "Podemos contar con las siguientes zonas, con el objetivo de optimizar recorridos y preparación de pedidos:"
       ]
     }
   ],
