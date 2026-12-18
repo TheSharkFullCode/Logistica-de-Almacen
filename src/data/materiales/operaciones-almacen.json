@@ -51,8 +51,7 @@
             "alt": "Recepción de mercancías: palés descargados en el suelo y un operario revisándolos",
             "ancho": 460,
             "alto": 267,
-            "esquema": true,
-            "credito": "Imagen: Effylog"
+            "esquema": true
           }
         },
         {
@@ -94,8 +93,7 @@
             "alt": "Zona de reserva: estanterías con palés completos y una carretilla elevadora colocándolos",
             "ancho": 340,
             "alto": 222,
-            "esquema": true,
-            "credito": "Imagen: Effylog"
+            "esquema": true
           }
         },
         {
@@ -126,8 +124,7 @@
             "alt": "Reposición: una carretilla lleva palés de la reserva a las estanterías de picking",
             "ancho": 337,
             "alto": 217,
-            "esquema": true,
-            "credito": "Imagen: Effylog"
+            "esquema": true
           }
         },
         {
@@ -146,8 +143,7 @@
             "alt": "Zona de picking: estanterías bajas a mano del operario de donde se cogen los productos de cada pedido",
             "ancho": 262,
             "alto": 353,
-            "esquema": true,
-            "credito": "Imagen: Effylog"
+            "esquema": true
           }
         },
         {
@@ -167,8 +163,7 @@
             "alt": "Zona de packing: un operario en una mesa empaquetando el pedido",
             "ancho": 240,
             "alto": 202,
-            "esquema": true,
-            "credito": "Imagen: Effylog"
+            "esquema": true
           }
         },
         {
@@ -231,8 +226,7 @@
             "alt": "Expedición: una carretilla mete el palé en el camión desde el muelle",
             "ancho": 341,
             "alto": 337,
-            "esquema": true,
-            "credito": "Imagen: Effylog"
+            "esquema": true
           }
         }
       ],
@@ -242,7 +236,6 @@
           "alt": "Fases de la preparación de pedidos: planificación, recolección (picking), verificación y empaquetado, y consolidación",
           "ancho": 1123,
           "alto": 626,
-          "credito": "Imagen: Libertis Solutions",
           "esquema": true
         }
       ]

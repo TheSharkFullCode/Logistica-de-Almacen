@@ -59,8 +59,7 @@
             "src": "/fotos/mat/codigo-ean.jpg",
             "alt": "Caja de cartón con una etiqueta de código de barras EAN",
             "ancho": 336,
-            "alto": 273,
-            "credito": "Imagen: CETLOG"
+            "alto": 273
           }
         },
         {
@@ -91,8 +90,7 @@
             "src": "/fotos/mat/codigo-lpn.jpg",
             "alt": "Palé con dos cajas y una etiqueta LPN",
             "ancho": 391,
-            "alto": 327,
-            "credito": "Imagen: CETLOG"
+            "alto": 327
           }
         },
         {
@@ -140,8 +138,7 @@
           "src": "/fotos/mat/codigos-trazabilidad.jpg",
           "alt": "Ciclo de la trazabilidad: fábrica, camión y carrito de compra unidos por una flecha",
           "ancho": 310,
-          "alto": 320,
-          "credito": "Imagen: CETLOG"
+          "alto": 320
         }
       ],
       "ejemplo": "Un supermercado retira un lote de leche en mal estado: con el código de trazabilidad sabe en qué tiendas y estanterías está cada brik de ese lote."

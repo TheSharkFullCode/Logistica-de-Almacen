@@ -482,8 +482,7 @@
             "alt": "El sistema de gestión: programa en un ordenador que recibe la información y trabaja con los datos de forma organizada",
             "ancho": 397,
             "alto": 400,
-            "esquema": true,
-            "credito": "Imagen: Libertis Solutions"
+            "esquema": true
           }
         }
       ],
@@ -603,8 +602,7 @@
             "alt": "Datos del producto: código de barras, código QR y etiqueta RFID",
             "ancho": 405,
             "alto": 408,
-            "esquema": true,
-            "credito": "Imagen: Libertis Solutions"
+            "esquema": true
           },
           "enCorto": [
             "👀 En la imagen: un código de barras, un código QR y una etiqueta RFID, tres formas de «escribir» los datos de un producto.",
@@ -623,8 +621,7 @@
             "alt": "Recolección: un lector RFID sobre una caja, una pistola que escanea un QR y un router wifi que envía los datos",
             "ancho": 360,
             "alto": 448,
-            "esquema": true,
-            "credito": "Imagen: Libertis Solutions"
+            "esquema": true
           },
           "enCorto": [
             "👀 En la imagen: un lector RFID sobre una caja, una pistola escaneando un QR y un router wifi que envía lo leído.",
@@ -643,8 +640,7 @@
             "alt": "Sistema de gestión: programa que recibe la información y trabaja con los datos de forma organizada",
             "ancho": 397,
             "alto": 400,
-            "esquema": true,
-            "credito": "Imagen: Libertis Solutions"
+            "esquema": true
           },
           "enCorto": [
             "👀 En la imagen: el ordenador con el programa de gestión recibiendo la información.",

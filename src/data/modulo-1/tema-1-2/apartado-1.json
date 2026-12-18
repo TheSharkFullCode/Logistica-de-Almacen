@@ -97,8 +97,7 @@
             "alt": "Nave industrial con acceso directo desde la autovía",
             "ancho": 311,
             "alto": 232,
-            "pequena": true,
-            "credito": "Imagen: Magnific"
+            "pequena": true
           }
         },
         {
@@ -128,8 +127,7 @@
             "alt": "Patio de un almacén con camiones aparcados en fila",
             "ancho": 311,
             "alto": 232,
-            "pequena": true,
-            "credito": "Imagen: Unsplash"
+            "pequena": true
           }
         },
         {
@@ -170,8 +168,7 @@
             "alt": "Barrera de control de acceso con un camión entrando a un centro logístico",
             "ancho": 311,
             "alto": 232,
-            "pequena": true,
-            "credito": "Imagen: Controla Plus"
+            "pequena": true
           }
         }
       ],
