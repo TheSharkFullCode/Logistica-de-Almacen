@@ -582,8 +582,7 @@
         "Hablaremos de dos tipos de zonas de preparación de pedidos:"
       ],
       "enCorto": [
-        "Ejemplo de «sale distinta»: se guardan palés enteros y se envían cajas sueltas.",
-        "👀 En el esquema: a la izquierda, el picking integrado; a la derecha, el independiente. Abajo, para qué tipo de almacén conviene cada uno."
+        "Ejemplo de «sale distinta»: se guardan palés enteros y se envían cajas sueltas."
       ],
       "items": [
         {
@@ -639,15 +638,6 @@
       ],
       "ejemplo": "Una distribuidora guarda palés de champú en altura (almacenaje) y tiene abajo una estantería con unas pocas cajas de cada uno para preparar los pedidos de las tiendas (picking independiente).",
       "ojo": "La zona de picking no es obligatoria: si la mercancía sale igual que entró (palé completo), no hace falta.",
-      "fotos": [
-        {
-          "src": "/fotos/t1-2/picking-comparativa.jpg",
-          "alt": "Comparativa de picking integrado (en las mismas estanterías) y picking independiente (zona aparte)",
-          "ancho": 1137,
-          "alto": 632,
-          "esquema": true
-        }
-      ],
       "tabla": {
         "columnas": [
           "Característica",

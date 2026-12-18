@@ -41,3 +41,4 @@
 | 2026-12-18 | T-38 | Tema 1.2: esquema de accesos explicado parte por parte (5 detalles ampliados y enfocados, con lo que se ve y la teoría). |
 | 2026-12-18 | T-39 | Tema 1.2: infografía del picking integrado frente a independiente, entera en la sección y dividida en sus dos tarjetas. |
 | 2026-12-18 | T-40 | Tema 1.2: picking ampliado (cómo funciona, ejemplo, ventaja/desventaja en cada tipo) y tabla comparativa. |
+| 2026-12-18 | T-41 | Tema 1.2: quitada la infografía de picking entera (repetida); queda cada mitad en su tarjeta. |
