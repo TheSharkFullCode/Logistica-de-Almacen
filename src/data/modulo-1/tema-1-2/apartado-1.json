@@ -337,13 +337,16 @@
           ],
           "enCorto": [
             "Delante del muelle, suelo de hormigón: cuando el semirremolque se suelta de la cabeza tractora se apoya en sus patas y en asfalto se hundiría.",
-            "Y espacio para maniobrar y arrimar el camión al muelle."
+            "Y espacio para maniobrar y arrimar el camión al muelle.",
+            "👀 En la imagen: (1) las patas de apoyo del semirremolque descansan sobre la losa de hormigón reforzado; el asfalto de al lado no aguantaría ese peso concentrado y se hundiría.",
+            "👀 (2) Aculatar: el camión se arrima marcha atrás al muelle, guiado y alineado con los topes. (3) La rampa niveladora salva el desnivel entre el remolque y el almacén.",
+            "📐 La zona de aproximación y maniobra suele necesitar entre 28 y 35 m para que el camión maniobre y aculate."
           ],
           "foto": {
-            "src": "/fotos/t1-2/muelle-hormigon.svg",
-            "alt": "Esquema: semirremolque suelto apoyado en sus patas sobre suelo de hormigón mientras la cabeza tractora se va",
-            "ancho": 400,
-            "alto": 260,
+            "src": "/fotos/t1-2/camiones-maniobra.jpg",
+            "alt": "Cabeza tractora retirándose, semirremolque apoyado en sus patas sobre losa de hormigón reforzado, zona de aproximación y maniobra, y rampa niveladora en el muelle",
+            "ancho": 1650,
+            "alto": 772,
             "esquema": true
           }
         },
@@ -356,13 +359,15 @@
           ],
           "enCorto": [
             "Hacen falta para que la carretilla entre al camión, pero cuantas menos en los muelles, mejor.",
-            "Para camiones grandes: muelles hidráulicos o tijeras elevadoras en el suelo."
+            "Para camiones grandes: muelles hidráulicos o tijeras elevadoras en el suelo.",
+            "👀 En la imagen (vista de lado): el desnivel entre la caja del camión y el suelo del almacén lo salva la rampa niveladora hidráulica.",
+            "👀 Su labio de apoyo articulado se apoya en el camión; los topes de goma amortiguan el golpe del camión al aculatar; dentro, la zona de maniobra está nivelada para la carretilla."
           ],
           "foto": {
-            "src": "/fotos/t1-2/muelle-rampa.svg",
-            "alt": "Esquema: rampa niveladora entre la caja del camión y el almacén, carretilla entrando y tijera elevadora",
-            "ancho": 400,
-            "alto": 260,
+            "src": "/fotos/t1-2/rampa-corte-lateral.jpg",
+            "alt": "Corte lateral de un muelle: caja del camión, rampa niveladora hidráulica con labio de apoyo articulado, topes de goma, carretilla con carga y zona de maniobra nivelada",
+            "ancho": 1456,
+            "alto": 768,
             "esquema": true
           }
         },
@@ -480,6 +485,74 @@
         }
       ],
       "ojo": "Los muelles se calculan para la hora punta (cuando más camiones coinciden), no para la media del día, y siempre dejando hueco para crecer."
+    },
+    {
+      "id": "t1-2-l1-rampas-detalle",
+      "tipo": "pasos",
+      "titulo": "Rampas en el muelle: equipos, diseño y seguridad",
+      "emoji": "🛗",
+      "estado": "completo",
+      "ideaClave": "Para camiones grandes se usa mesa de tijera o muelle hidráulico; las rampas, cuanto más planas mejor (menos del 5 %).",
+      "textoOficial": [],
+      "enCorto": [
+        "Desarrollo de la tarjeta «Rampas y pendientes de acceso».",
+        "👀 = lo que ves · 📚 = la teoría."
+      ],
+      "items": [
+        {
+          "id": "equipos",
+          "emoji": "🔧",
+          "titulo": "1 · Camiones grandes: mesa de tijera o muelle hidráulico",
+          "textoOficial": [],
+          "foto": {
+            "src": "/fotos/t1-2/rampa-tijera-hidraulico.jpg",
+            "alt": "Mesa de tijera elevadora con un palé y muelle hidráulico ajustable unido a un camión",
+            "ancho": 632,
+            "alto": 604,
+            "esquema": true
+          },
+          "enCorto": [
+            "👀 En la imagen: a la izquierda, una mesa de tijera que sube el palé hasta la altura del camión; a la derecha, un muelle hidráulico que se inclina y se ajusta a la caja.",
+            "📚 Salvan grandes diferencias de altura, sirven para furgonetas y remolques de alturas distintas y la elevación hidráulica es segura y robusta."
+          ]
+        },
+        {
+          "id": "regla",
+          "emoji": "📏",
+          "titulo": "2 · Regla de diseño: las mínimas rampas posibles",
+          "textoOficial": [],
+          "foto": {
+            "src": "/fotos/t1-2/rampa-regla-diseno.jpg",
+            "alt": "Mal: carretilla volcando en una pendiente fuerte de más del 10 %. Bien: transpaleta eléctrica en un suelo plano y nivelado con menos del 5 %",
+            "ancho": 634,
+            "alto": 604,
+            "esquema": true
+          },
+          "enCorto": [
+            "👀 En la imagen: ❌ carretilla en una cuesta de más del 10 % a punto de volcar; ✅ transpaleta eléctrica pasando por un suelo plano (pendiente menor del 5 %).",
+            "📚 Una pendiente suave evita vuelcos y caídas de carga, deja pasar seguras las transpaletas eléctricas y gasta menos mecánica y frenos."
+          ]
+        },
+        {
+          "id": "claves",
+          "emoji": "🦺",
+          "titulo": "3 · Claves de seguridad en muelles",
+          "textoOficial": [],
+          "foto": {
+            "src": "/fotos/t1-2/rampa-claves-seguridad.jpg",
+            "alt": "Claves de seguridad: capacidad de carga de hasta 6.000 kg o más, bloqueo de camión con calzos y retenedores de rueda, y pendiente mínima con superficies antideslizantes",
+            "ancho": 1320,
+            "alto": 180,
+            "esquema": true
+          },
+          "enCorto": [
+            "📚 Capacidad de carga: la rampa debe aguantar 6.000 kg o más (carretilla + carga).",
+            "📚 Bloqueo del camión: calzos y retenedores de rueda para que no se mueva mientras se carga.",
+            "📚 Pendiente mínima y suelo antideslizante."
+          ]
+        }
+      ],
+      "ojo": "Si el camión no está calzado o bloqueado, puede moverse con la carretilla encima de la rampa: es uno de los accidentes más graves en muelles."
     },
     {
       "id": "t1-2-l1-zona-proteccion",
