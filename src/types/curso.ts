@@ -33,6 +33,8 @@ export interface Foto {
   credito?: string;
   /** true = esquema con texto: se ve entero, a todo el ancho y se puede abrir en grande. */
   esquema?: boolean;
+  /** true = foto de acompañamiento: se ve pequeña, solo para que no sea todo texto. */
+  pequena?: boolean;
 }
 
 /** Definición tal cual aparece en el temario oficial (el test comprueba que el texto está en el bloque). */

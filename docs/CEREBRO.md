@@ -2,7 +2,7 @@
 <p align="center">🚀   🎓   🐸👑   🪝   🏆   ✨</p>
 
 ## 📍 Estado
-Web funcionando como academia: cada tema tiene portada (objetivos, minutos, apartados con estado), una página por apartado con índice lateral, secciones con idea clave / concepto / explicación / ejemplo / ojo, resumen y repaso, y un cierre con resumen, mapa, tarjetas y test del tema. Progreso guardado en el navegador. 75 tests en verde. Siguiente: más temario cuando Oscar lo pase; luego Fase 9 (Vercel).
+Web funcionando como academia: cada tema tiene portada (objetivos, minutos, apartados con estado), una página por apartado con índice lateral, secciones con idea clave / concepto / explicación / ejemplo / ojo, resumen y repaso, y un cierre con resumen, mapa, tarjetas y test del tema. Progreso guardado en el navegador. 75 tests en verde. Tema 1.2 en curso: lección 1 publicada (estado `parcial`); mañana se siguen las lecciones 2-4 con el mismo flujo. Luego Fase 9 (Vercel).
 
 ## ✨ Qué es
 Web-curso de «Organización del almacén» (COML0045): portada + interior estilo Moodle, temario explicado fácil, repasos y evaluaciones, y progreso real.
@@ -49,7 +49,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | cuándo cuenta un bloque como visto | src/features/temario/hooks/useMarcarAlVer.ts | progreso de toda la web |
 | tests y repasos (barajar, corregir, explicación) | src/features/evaluacion/components/Cuestionario.tsx, PreguntaCard.tsx | Tema (repasos), Evaluación |
 | ilustraciones de los bloques (textos, colores, tipo) | src/data/ilustraciones.json · se pintan con src/features/temario/components/ilustraciones/ | Tema, Materiales |
-| fotos y esquemas de un bloque | campo `fotos` del bloque en el JSON (`esquema: true` para imágenes con texto, `credito` si no es propia); cada imagen va en el item o la sección cuya teoría explica, nunca suelta; un item también puede llevar su `foto` (un paso de un esquema, explicado en su enCorto con 👀 lo que se ve y 📚 la teoría) · archivos en public/fotos/ · se pintan con src/features/temario/components/Galeria.tsx | Tema, Materiales |
+| fotos y esquemas de un bloque | campo `fotos` del bloque en el JSON (`esquema: true` para imágenes con texto, `pequena: true` para fotos de acompañamiento, `credito` si no es propia); cada imagen va en el item o la sección cuya teoría explica, nunca suelta; un item también puede llevar su `foto` (un paso de un esquema, explicado en su enCorto con 👀 lo que se ve y 📚 la teoría) · archivos en public/fotos/ · se pintan con src/features/temario/components/Galeria.tsx | Tema, Materiales |
 | glosario con buscador y sección 🔤 Siglas | src/features/glosario/GlosarioPage.tsx | Glosario |
 | siglas (WMS, RFID, AGV…): significado y traducción | src/data/siglas.json · se marcan en el texto con src/features/temario/components/ConSiglas.tsx + SiglaPulsable.tsx (burbuja al pulsar) · búsqueda en src/lib/siglas.ts | todo el texto del temario, materiales, tests y glosario |
 | materiales del tutor | src/features/materiales/ | Materiales |
@@ -135,7 +135,7 @@ _(ninguno)_
 Ninguna por ahora.
 
 ## 🧩 Contenido pendiente de recibir
-Solo el temario que llegue conforme avance el curso: temas 1.2 y 1.3 (título completo del 1.3), módulos 2 y 3, tests parciales y examen final.
+Tema 1.2: lecciones 2, 3 y 4 (la 1 ya está en la web). Después: tema 1.3, módulos 2 y 3, tests parciales y examen final. Del menú del curso también faltan el «Glosario» oficial y «Módulo 1. Texto para el módulo».
 Lo que no se ha pasado del tema 1.1 y de manutención no se incluye por ahora.
 
 ## 🔔 Recordar a Oscar cuando haga el repaso (opcional)

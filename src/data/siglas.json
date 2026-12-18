@@ -100,5 +100,11 @@
     "original": "Documento Nacional de Identidad",
     "traduccion": "(ya está en español)",
     "queEs": "El documento que identifica a una persona. En logística se usa como comparación: el código es el «DNI» de un producto."
+  },
+  {
+    "sigla": "JIT",
+    "original": "Just in Time",
+    "traduccion": "justo a tiempo",
+    "queEs": "Recibir la mercancía justo cuando se necesita, sin guardar casi stock."
   }
 ]

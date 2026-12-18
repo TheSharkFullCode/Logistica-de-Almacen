@@ -21,8 +21,15 @@
 }
 
 .figura,
-.figuraEsquema {
+.figuraEsquema,
+.figuraPequena {
   margin: 0;
+}
+
+.figuraPequena {
+  justify-self: center;
+  max-width: var(--ancho-foto-pequena);
+  width: 100%;
 }
 
 .figuraEsquema {

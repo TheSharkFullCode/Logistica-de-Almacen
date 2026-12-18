@@ -1,0 +1,18 @@
+{
+  "id": "t1-2",
+  "codigo": "1.2",
+  "titulo": "Caracterización de las zonas comunes de un almacén y el diseño de la distribución de la planta",
+  "emoji": "🗺️",
+  "estado": "parcial",
+  "objetivos": [
+    "Saber qué infraestructura exterior necesita un almacén y por qué.",
+    "Conocer las claves de los accesos y de los muelles.",
+    "Distinguir las zonas de recepción, almacenamiento y picking."
+  ],
+  "cierre": {
+    "textoOficial": [],
+    "enCorto": [
+      "🚧 Tema en construcción: de momento está la lección 1 (zonas comunes). Las lecciones 2 a 4 llegarán conforme avances en el curso."
+    ]
+  }
+}

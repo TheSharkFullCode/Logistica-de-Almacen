@@ -13,7 +13,7 @@ export default function Galeria({ fotos }: { fotos: Foto[] }) {
   return (
     <div className={fotos.length === 1 ? `${estilos.galeria} ${estilos.una}` : estilos.galeria}>
       {fotos.map((foto) => (
-        <figure key={foto.src} className={foto.esquema ? estilos.figuraEsquema : estilos.figura}>
+        <figure key={foto.src} className={foto.esquema ? estilos.figuraEsquema : foto.pequena ? estilos.figuraPequena : estilos.figura}>
           <Imagen foto={foto} />
           {foto.credito || foto.esquema ? (
             <figcaption className={estilos.pie}>
