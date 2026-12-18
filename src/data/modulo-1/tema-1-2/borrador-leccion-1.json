@@ -17,16 +17,48 @@
     {
       "id": "t1-2-l1-zonas-acceso",
       "titulo": "Zonas de acceso",
-      "estado": "parcial",
-      "nota": "Faltan los textos de las consideraciones #1 a #6 (pestañas desplegables). Solo llegó una: «Los accesos en forma de Y» (sin saber qué número es).",
+      "estado": "completo",
+      "nota": "Las 6 consideraciones (#1-#6). El orden exacto de la plataforma no se ve en las capturas; se ha puesto el lógico (la carretera primero).",
       "textoOficial": [
         "Debemos enfocar la planificación de accesos y cerramientos de manera que se reduzca la posibilidad de accidentes así como las interferencias entre los camiones, los medios de carga y descarga y el personal.",
         "De esta manera, debemos tener en cuenta las siguientes consideraciones:"
       ],
       "items": [
         {
+          "titulo": "La carretera de acceso directo",
+          "textoOficial": [
+            "Al almacén deberá ser - preferentemente - de doble calzada, y su longitud no será inferior al doble del camión más largo."
+          ]
+        },
+        {
           "titulo": "Los accesos en forma de «Y»",
-          "textoOficial": ["Son los que ofrecen mayores ventajas; los vehículos que entran en el almacén pueden abandonar rápidamente la carretera sin bloquear el tráfico; y los que salen pueden incorporarse al tráfico más fácilmente."]
+          "textoOficial": [
+            "Son los que ofrecen mayores ventajas; los vehículos que entran en el almacén pueden abandonar rápidamente la carretera sin bloquear el tráfico; y los que salen pueden incorporarse al tráfico más fácilmente."
+          ]
+        },
+        {
+          "titulo": "Las vías de servicio",
+          "textoOficial": [
+            "Pueden ser dobles (de anchura superior a 8 metros) o simples (de anchura superior a 4 metros), siendo estas últimas las que permiten la circulación más segura."
+          ]
+        },
+        {
+          "titulo": "Las superficies de rodadura",
+          "textoOficial": [
+            "Deben soportar el peso de los camiones (entre 25 y 70 toneladas) y grandes escarchas (bloques de hielo que la superficie debe soportar eventualmente) si las condiciones medioambientales dan lugar a ello."
+          ]
+        },
+        {
+          "titulo": "El tráfico",
+          "textoOficial": [
+            "Debe ordenarse en el sentido contrario a las agujas del reloj, de esta manera la visibilidad del conductor (sentado al lado izquierdo) es mejor cuando maniobra y retrocede hacia los muelles."
+          ]
+        },
+        {
+          "titulo": "Las puertas de acceso",
+          "textoOficial": [
+            "Tienen que ser independientes para peatones y para vehículos."
+          ]
         }
       ]
     },
@@ -35,7 +67,22 @@
       "titulo": "Muelles",
       "estado": "parcial",
       "nota": "Texto cortado en la captura: falta el resto de la definición.",
-      "textoOficial": ["Los muelles son plataformas de hormigón adosadas al almacén cuyo [continúa]"]
+      "textoOficial": [
+        "Los muelles son plataformas de hormigón adosadas al almacén cuyo [continúa]"
+      ]
+    }
+  ],
+  "imagenes": [
+    {
+      "src": "/fotos/t1-2/infraestructura-exterior.jpg",
+      "de": "Oscar (generada con IA)",
+      "irA": "Introducción (productividad y seguridad) + Zonas de acceso",
+      "aviso": "Tiene una etiqueta con texto mal escrito («Radio de manervera y en puronudidad») y el botón de descarga encima de «Peatones y trabajadores»: dividir y no usar esa etiqueta."
+    },
+    {
+      "src": "/fotos/t1-2/componentes-muelle.jpg",
+      "de": "Aramatica",
+      "irA": "Muelles: los 16 componentes del muelle de carga"
     }
   ]
 }
