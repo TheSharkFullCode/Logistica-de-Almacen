@@ -1,6 +1,30 @@
-/* Sigla marcada: subrayado de puntos y cursor de ayuda. */
+/* Sigla pulsable y la burbuja con su significado. */
 .sigla {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  padding: 0;
   text-decoration: underline dotted;
   text-underline-offset: var(--espacio-1);
-  cursor: help;
+  cursor: pointer;
+}
+
+.sigla:hover,
+.sigla[aria-expanded='true'] {
+  color: var(--color-acento);
+}
+
+.burbuja {
+  display: block;
+  margin: var(--espacio-1) 0 var(--espacio-2);
+  max-width: var(--ancho-lectura);
+  padding: var(--espacio-2) var(--espacio-3);
+  border-radius: var(--radio-md);
+  border-left: var(--grosor-acento) solid var(--color-acento);
+  background: var(--color-superficie-alta);
+  color: var(--color-texto);
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-normal);
+  line-height: var(--interlineado);
 }
