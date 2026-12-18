@@ -65,8 +65,8 @@
     {
       "id": "t1-2-l1-muelles",
       "titulo": "Muelles",
-      "estado": "parcial",
-      "nota": "Texto cortado en la captura: falta el resto de la definición.",
+      "estado": "completo",
+      "nota": "Oscar: en Muelles basta con la imagen de los componentes del muelle de carga; el texto no hace falta completo.",
       "textoOficial": [
         "Los muelles son plataformas de hormigón adosadas al almacén cuyo [continúa]"
       ]
@@ -83,6 +83,21 @@
       "src": "/fotos/t1-2/componentes-muelle.jpg",
       "de": "Aramatica",
       "irA": "Muelles: los 16 componentes del muelle de carga"
+    },
+    {
+      "src": "/fotos/t1-2/acceso-directo-nave.jpg",
+      "de": "Magnific",
+      "irA": "Zonas de acceso → La carretera de acceso directo"
+    },
+    {
+      "src": "/fotos/t1-2/patio-camiones.jpg",
+      "de": "Unsplash",
+      "irA": "Zonas de acceso → Las vías de servicio / zonas de espera"
+    },
+    {
+      "src": "/fotos/t1-2/control-acceso-camion.jpg",
+      "de": "Controla Plus",
+      "irA": "Zonas de acceso → Las puertas de acceso"
     }
   ]
 }
