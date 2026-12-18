@@ -317,13 +317,15 @@
           ],
           "enCorto": [
             "Se estudian los tipos de carga, cada cuánto llegan camiones y cuánto sitio necesitan.",
-            "Se pueden reservar muelles solo para entregas JIT."
+            "Se pueden reservar muelles solo para entregas JIT.",
+            "👀 En la imagen: cada muelle se dedica a un tipo de carga (1 palés, 2 cajas en cinta de rodillos, 3 bultos y carga general) y el 4 queda reservado para JIT: sin esperas, para producción o urgencias.",
+            "👀 Abajo, lo que se estudia: tipos de carga, frecuencia y horarios (para evitar colas) y espacio que necesita cada camión para maniobrar."
           ],
           "foto": {
-            "src": "/fotos/t1-2/muelle-utilizacion.svg",
-            "alt": "Esquema: cuatro muelles, el cuarto reservado para entregas JIT, y lo que se estudia: tipos de carga, frecuencia y espacio",
-            "ancho": 400,
-            "alto": 260,
+            "src": "/fotos/t1-2/muelles-utilizacion.jpg",
+            "alt": "Cuatro muelles asignados según la carga: palés, cajas, bultos y carga general, y uno reservado para entregas JIT; abajo, tipos de carga, frecuencia y horarios, y espacio por camión",
+            "ancho": 1640,
+            "alto": 1040,
             "esquema": true
           }
         },

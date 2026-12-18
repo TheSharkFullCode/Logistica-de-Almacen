@@ -49,3 +49,4 @@
 | 2026-12-18 | T-46 | Tarjetas con esquema ocupan toda la fila (imagen grande y texto a lo ancho), en toda la web. |
 | 2026-12-18 | T-47 | Tema 1.2: «Ubicación de los muelles» con la imagen de ejemplos reales (U, T, línea recta) en lugar del esquema dibujado. |
 | 2026-12-18 | T-48 | Tablas con iconos opcionales (filas y cabeceras); comparativa de picking con los iconos de la infografía en vez de emojis. |
+| 2026-12-18 | T-49 | Tema 1.2: «Utilización del almacén» con la imagen de Oscar en lugar del esquema dibujado. |
