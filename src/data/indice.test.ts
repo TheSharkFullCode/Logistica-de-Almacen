@@ -1,8 +1,15 @@
 // Comprueba que TODOS los datos reales del curso son correctos y coherentes.
 import { describe, expect, it } from 'vitest';
-import { evaluaciones, fichaCurso, glosario, ilustraciones, materiales, planSemanal, temas } from './indice';
+import { evaluaciones, fichaCurso, glosario, ilustraciones, materiales, planSemanal, siglas, temas } from './indice';
+import { candidatasASigla } from '../lib/siglas';
 import { validarEvaluacion, validarFicha, validarGlosario, validarIdsUnicos, validarIlustraciones, validarMaterial } from '../lib/validarCurso';
 import { validarTema } from '../lib/validarTema';
+
+/** Palabras normales escritas en mayúsculas para remarcar (no son siglas). Añadir aquí las nuevas. */
+const PALABRAS_EN_MAYUSCULAS = new Set([
+  'ABC', 'ENTRA', 'GUARDA', 'MUEVE', 'SALE', 'OTRAS', 'OTROS', 'NO', 'REVISA', 'TAL', 'CUAL', 'SOBRA', 'TODO', 'YA', 'ANTES',
+  'DENTRO', 'VALOR', 'POCO', 'PARA', 'DE', 'PREPARA', 'GESTIONA', 'RECOGEN', 'CONTROLA',
+]);
 
 describe('datos del curso', () => {
   it('ficha del curso coherente', () => expect(validarFicha(fichaCurso, temas)).toEqual([]));
@@ -39,5 +46,13 @@ describe('datos del curso', () => {
   it('plan semanal apunta a módulos que existen', () => {
     const modulos = fichaCurso.modulos.map((m) => m.id);
     expect(planSemanal.every((s) => modulos.includes(s.moduloId))).toBe(true);
+  });
+
+  it('toda sigla que aparece en el contenido está explicada en siglas.json', () => {
+    const texto = JSON.stringify([temas, materiales, glosario, evaluaciones, ilustraciones]);
+    const explicadas = new Set(siglas.map((s) => s.sigla));
+    const sinExplicar = candidatasASigla(texto).filter((c) => !explicadas.has(c) && !PALABRAS_EN_MAYUSCULAS.has(c));
+    expect(sinExplicar).toEqual([]);
+    expect(siglas.every((s) => s.original && s.traduccion && s.queEs)).toBe(true);
   });
 });

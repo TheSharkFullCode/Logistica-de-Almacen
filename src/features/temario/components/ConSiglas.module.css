@@ -1,0 +1,6 @@
+/* Sigla marcada: subrayado de puntos y cursor de ayuda. */
+.sigla {
+  text-decoration: underline dotted;
+  text-underline-offset: var(--espacio-1);
+  cursor: help;
+}

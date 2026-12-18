@@ -1,6 +1,7 @@
 // Una pregunta con sus opciones; tras corregir marca la correcta, la elegida y muestra la explicación.
 import type { Pregunta } from '../../../types/curso';
 import estilos from './Cuestionario.module.css';
+import ConSiglas from '../../temario/components/ConSiglas';
 
 interface Props {
   numero: number;
@@ -22,7 +23,7 @@ export default function PreguntaCard({ numero, pregunta, orden, elegida, corregi
   const acertada = elegida === pregunta.correcta;
   return (
     <div className={estilos.pregunta} role="group" aria-labelledby={`enunciado-${pregunta.id}`}>
-      <p id={`enunciado-${pregunta.id}`} className={estilos.enunciado}>{numero}. {pregunta.enunciado}</p>
+      <p id={`enunciado-${pregunta.id}`} className={estilos.enunciado}>{numero}. <ConSiglas texto={pregunta.enunciado} /></p>
       <div className={estilos.opciones}>
         {orden.map((opcionId) => {
           const opcion = pregunta.opciones.find((o) => o.id === opcionId);
@@ -35,14 +36,14 @@ export default function PreguntaCard({ numero, pregunta, orden, elegida, corregi
               className={claseOpcion(opcion.id, { pregunta, elegida, corregida })}
               onClick={() => onElegir(opcion.id)}
             >
-              {opcion.texto}
+              <ConSiglas texto={opcion.texto} />
             </button>
           ) : null;
         })}
       </div>
       {corregida ? (
         <p className={acertada ? estilos.explicacionBien : estilos.explicacionMal}>
-          {acertada ? '✅ ¡Bien!' : '❌ No es esa.'} {pregunta.explicacion}
+          {acertada ? '✅ ¡Bien!' : '❌ No es esa.'} <ConSiglas texto={pregunta.explicacion} />
         </p>
       ) : null}
     </div>

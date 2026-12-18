@@ -7,9 +7,9 @@
   { "id": "expedicion", "termino": "Expedición", "definicion": "Salida de los pedidos ya preparados: verificación final, paletizado, documentación y carga.", "apareceEn": "t1-1" },
   { "id": "trazabilidad", "termino": "Trazabilidad", "definicion": "Poder seguir cada unidad desde que entra en el almacén hasta que sale.", "apareceEn": "t1-1" },
   { "id": "manutencion", "termino": "Manutención", "definicion": "Manipulación y movimiento interno de mercancías (carretillas, transpaletas, cintas, AGV…).", "apareceEn": "t1-1" },
-  { "id": "agv", "termino": "AGV", "definicion": "Sistema automático de transporte: vehículo que mueve la mercancía sin conductor.", "apareceEn": "t1-1" },
-  { "id": "wms", "termino": "WMS / SGA", "definicion": "Software de gestión de almacén. Controla la ubicación de cada producto, el stock, el picking y la trazabilidad.", "apareceEn": "t1-1" },
-  { "id": "rtls", "termino": "RTLS", "definicion": "Herramienta de localización en tiempo real de productos dentro del almacén.", "apareceEn": "t1-1" },
+  { "id": "agv", "termino": "AGV", "definicion": "Automated Guided Vehicle (vehículo de guiado automático): carro o carretilla que mueve la mercancía solo, sin conductor.", "apareceEn": "t1-1" },
+  { "id": "wms", "termino": "WMS / SGA", "definicion": "Warehouse Management System = Sistema de Gestión de Almacenes (SGA en español). El programa que controla la ubicación de cada producto, el stock, el picking y la trazabilidad.", "apareceEn": "t1-1" },
+  { "id": "rtls", "termino": "RTLS", "definicion": "Real-Time Location System (sistema de localización en tiempo real): dice en cada momento dónde está un producto, una carretilla o una persona dentro del almacén.", "apareceEn": "t1-1" },
   { "id": "rfid", "termino": "RFID", "definicion": "Identificación por radiofrecuencia (Radio Frequency Identification): etiqueta con un chip y una antena que un lector lee por ondas de radio, sin tocarla ni verla; se pueden leer muchas a la vez y a distancia.", "apareceEn": "t1-1" },
   { "id": "rampa-niveladora", "termino": "Rampa niveladora", "definicion": "Equipo de acceso del muelle que iguala la altura del camión con la del suelo del almacén.", "apareceEn": "t1-1" },
   { "id": "metodo-abc", "termino": "Método ABC", "definicion": "Clasifica las existencias según su valor y nivel de demanda para dar los mejores sitios a las más importantes.", "apareceEn": "t1-1" },
@@ -26,6 +26,6 @@
   { "id": "leasing", "termino": "Leasing", "definicion": "Alquiler a largo plazo con derecho a compra.", "apareceEn": "t1-1" },
   { "id": "carga-unitaria", "termino": "Carga unitaria", "definicion": "Mercancía agrupada en una sola unidad (normalmente un palé) para moverla de una vez.", "apareceEn": "t1-3" },
   { "id": "europale", "termino": "Europalé", "definicion": "Palé de medida europea: 800 × 1200 × 144 mm.", "apareceEn": "t1-3" },
-  { "id": "fifo", "termino": "FIFO", "definicion": "First In, First Out: lo primero que entra es lo primero que sale (estanterías dinámicas).", "apareceEn": "eval-inicial" },
-  { "id": "lifo", "termino": "LIFO", "definicion": "Last In, First Out: lo último que entra es lo primero que sale (estanterías push-back).", "apareceEn": "eval-inicial" }
+  { "id": "fifo", "termino": "FIFO", "definicion": "First In, First Out (primero en entrar, primero en salir): lo primero que entra es lo primero que sale (estanterías dinámicas).", "apareceEn": "eval-inicial" },
+  { "id": "lifo", "termino": "LIFO", "definicion": "Last In, First Out (último en entrar, primero en salir): lo último que entra es lo primero que sale (estanterías push-back).", "apareceEn": "eval-inicial" }
 ]

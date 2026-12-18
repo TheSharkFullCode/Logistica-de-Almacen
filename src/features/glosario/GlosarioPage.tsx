@@ -1,8 +1,8 @@
-// Glosario: todos los términos del curso con buscador.
+// Glosario: todos los términos del curso con buscador, y la lista de siglas con su significado.
 import { useState } from 'react';
 import Hero from '../../components/Hero';
 import comun from '../../components/comun.module.css';
-import { glosario } from '../../data/indice';
+import { glosario, siglas } from '../../data/indice';
 import estilos from './GlosarioPage.module.css';
 
 function normalizarTexto(texto: string): string {
@@ -32,6 +32,20 @@ export default function GlosarioPage() {
           </div>
         ))}
       </dl>
+
+      <section id="siglas" className={comun.seccion}>
+        <h2>🔤 Siglas</h2>
+        <p className={comun.tenue}>Qué significa cada sigla, su traducción y qué es.</p>
+        <dl className={comun.rejilla}>
+          {siglas.map((s) => (
+            <div key={s.sigla} className={comun.tarjeta}>
+              <dt className={estilos.termino}>{s.sigla}</dt>
+              <dd className={estilos.definicion}><em>{s.original}</em> · {s.traduccion}</dd>
+              <dd className={estilos.definicion}>{s.queEs}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
     </>
   );
 }

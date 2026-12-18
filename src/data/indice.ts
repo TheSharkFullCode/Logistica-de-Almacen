@@ -3,6 +3,7 @@
 import type { Apartado, Tema } from '../types/curso';
 import type { Evaluacion, FichaCurso, MaterialExtra, Semana, Termino } from '../types/plataforma';
 import type { Ilustracion } from '../types/ilustracion';
+import type { Sigla } from '../types/sigla';
 
 import cursoJson from './curso.json';
 import planJson from './plan-semanal.json';
@@ -16,6 +17,7 @@ import operacionesJson from './materiales/operaciones-almacen.json';
 import sgaJson from './materiales/sga-datatec.json';
 import manutencionJson from './materiales/equipos-manutencion.json';
 import ilustracionesJson from './ilustraciones.json';
+import siglasJson from './siglas.json';
 
 export const fichaCurso = cursoJson as FichaCurso;
 export const planSemanal = planJson as Semana[];
@@ -30,3 +32,5 @@ export const temas: Tema[] = [
 export const materiales = [operacionesJson, sgaJson, manutencionJson] as MaterialExtra[];
 
 export const ilustraciones = ilustracionesJson as Ilustracion[];
+
+export const siglas = siglasJson as Sigla[];

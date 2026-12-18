@@ -410,6 +410,7 @@
           ],
           "enCorto": [
             "Lo que MUEVE: carretillas, transpaletas, apiladores, recogepedidos, cintas y AGV (vehículos que se mueven solos).",
+            "🤖 AGV = Automated Guided Vehicle (vehículo de guiado automático): carro o carretilla que se mueve solo por el almacén siguiendo un recorrido, sin conductor.",
             "⚠️ Pregunta de examen: las carretillas son manutención; el WMS NO."
           ]
         },
@@ -437,9 +438,12 @@
           "enCorto": [
             "Lo que CONTROLA: WMS, control de inventario y RTLS (localización en tiempo real).",
             "RFID, códigos de barras y terminales RECOGEN los datos; el WMS los GESTIONA.",
+            "💻 WMS = Warehouse Management System (sistema de gestión de almacenes). En español se llama SGA. Es el programa que sabe qué hay, dónde está, dónde guardar lo que llega y qué coger para cada pedido.",
+            "📍 RTLS = Real-Time Location System (sistema de localización en tiempo real): dice en cada momento dónde está un palé, una carretilla o una persona.",
             "📡 RFID = identificación por radiofrecuencia (en inglés, Radio Frequency Identification): una etiqueta con un chip y una pequeña antena que un lector lee por ondas de radio, sin tocarla ni tenerla a la vista.",
             "🆚 Código de barras: hay que acercar el lector y apuntar a cada etiqueta, de una en una. RFID: el lector capta muchas etiquetas a la vez y a distancia, incluso dentro de una caja.",
-            "🏭 Ejemplo: un palé con 40 cajas pasa por la puerta del muelle y el arco lector RFID las registra todas de golpe, sin abrir nada."
+            "🏭 Ejemplo: un palé con 40 cajas pasa por la puerta del muelle y el arco lector RFID las registra todas de golpe, sin abrir nada.",
+            "🔳 QR = Quick Response (respuesta rápida): código cuadrado que guarda más datos que un código de barras y se lee con un lector o con el móvil."
           ]
         }
       ],

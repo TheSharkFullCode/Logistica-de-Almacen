@@ -21,3 +21,4 @@
 | 2026-12-18 | T-18 | 8 imágenes de Oscar en zonas, elementos, componentes organizativos, 13 funciones y SGA; modo esquema en la galería. EDI guardada para más adelante. |
 | 2026-12-18 | T-19 | Imagen «Cadena de suministro interna» dividida en 6 pasos: sección nueva en el apartado 1, cada paso con su imagen, lo que se ve y la teoría. |
 | 2026-12-18 | T-20 | RFID explicado: qué es, diferencia con el código de barras y ejemplo (elementos materiales, zonas, cadena interna y glosario). |
+| 2026-12-18 | T-21 | Siglas explicadas en toda la web (siglas.json, marcadas al pasar el ratón, sección en el glosario, líneas en el temario) y test que avisa de siglas sin explicar. |
