@@ -43,8 +43,17 @@
             "Los productos que proceden del exterior (transporte) o del interior (manutención y/o transporte), entran al almacén."
           ],
           "enCorto": [
-            "Entra la mercancía."
-          ]
+            "Entra la mercancía.",
+            "👀 En la imagen: la zona de recepción de mercancías; los palés recién descargados esperan en el suelo mientras el operario los revisa."
+          ],
+          "foto": {
+            "src": "/fotos/proc-recepcion.jpg",
+            "alt": "Recepción de mercancías: palés descargados en el suelo y un operario revisándolos",
+            "ancho": 460,
+            "alto": 267,
+            "esquema": true,
+            "credito": "Imagen: Effylog"
+          }
         },
         {
           "id": "op-2",
@@ -76,8 +85,18 @@
             "Esta superficie estará diseñada de tal manera que el espacio sea ocupado de manera óptima y que la manipulación de los productos se realice mínimamente."
           ],
           "enCorto": [
-            "Se ubica aprovechando el espacio y tocándola lo mínimo."
-          ]
+            "Se ubica aprovechando el espacio y tocándola lo mínimo.",
+            "👀 En la imagen: la zona de RESERVA, estanterías con palés completos donde se guarda el stock que no se está preparando ahora.",
+            "📚 Reserva = el «almacén de fondo»: palés enteros esperando a que haga falta reponer el picking."
+          ],
+          "foto": {
+            "src": "/fotos/proc-reserva.jpg",
+            "alt": "Zona de reserva: estanterías con palés completos y una carretilla elevadora colocándolos",
+            "ancho": 340,
+            "alto": 222,
+            "esquema": true,
+            "credito": "Imagen: Effylog"
+          }
         },
         {
           "id": "op-5",
@@ -98,8 +117,18 @@
             "Durante esta operación, también llamada reaprovisionamiento de picking, los productos se desplazarán desde la zona de almacenaje hasta la zona de picking. Es aquí donde se desarrolla la preparación de los pedidos de acuerdos a los requerimientos del cliente."
           ],
           "enCorto": [
-            "También se llama reaprovisionamiento de picking: rellenar la zona de picking."
-          ]
+            "También se llama reaprovisionamiento de picking: rellenar la zona de picking.",
+            "👀 En la imagen: la REPOSICIÓN, una carretilla que baja palés de la reserva y los lleva a las estanterías de picking.",
+            "📚 Reponer = rellenar el picking desde la reserva antes de que se vacíe."
+          ],
+          "foto": {
+            "src": "/fotos/proc-reposicion.jpg",
+            "alt": "Reposición: una carretilla lleva palés de la reserva a las estanterías de picking",
+            "ancho": 337,
+            "alto": 217,
+            "esquema": true,
+            "credito": "Imagen: Effylog"
+          }
         },
         {
           "id": "op-7",
@@ -109,8 +138,17 @@
             "Como se ha indicado anteriormente, esta etapa hace referencia a la preparación de los pedidos que demandan los clientes. Una vez que la petición está lista, se procederá a la extracción y traslado de la misma a la siguiente referencia solicitada."
           ],
           "enCorto": [
-            "Se prepara el pedido del cliente."
-          ]
+            "Se prepara el pedido del cliente.",
+            "👀 En la imagen: la zona de PICKING, estanterías bajas y a mano de donde el operario coge lo que pide cada cliente."
+          ],
+          "foto": {
+            "src": "/fotos/proc-picking.jpg",
+            "alt": "Zona de picking: estanterías bajas a mano del operario de donde se cogen los productos de cada pedido",
+            "ancho": 262,
+            "alto": 353,
+            "esquema": true,
+            "credito": "Imagen: Effylog"
+          }
         },
         {
           "id": "op-8",
@@ -120,8 +158,18 @@
             "El pedido será revisado, acondicionado e identificado con los datos de envío al destinatario."
           ],
           "enCorto": [
-            "Se revisa, se pesa y se etiqueta con los datos del destinatario."
-          ]
+            "Se revisa, se pesa y se etiqueta con los datos del destinatario.",
+            "👀 En la imagen: la zona de PACKING, una mesa donde el operario empaqueta, etiqueta y comprueba el pedido.",
+            "📚 Packing = empaquetar. Va justo después del picking."
+          ],
+          "foto": {
+            "src": "/fotos/proc-packing.jpg",
+            "alt": "Zona de packing: un operario en una mesa empaquetando el pedido",
+            "ancho": 240,
+            "alto": 202,
+            "esquema": true,
+            "credito": "Imagen: Effylog"
+          }
         },
         {
           "id": "op-9",
@@ -175,8 +223,17 @@
             "La operación en el almacén se da por finalizada en esta fase, donde la carga abandona dicha zona."
           ],
           "enCorto": [
-            "La mercancía sale. Fin."
-          ]
+            "La mercancía sale. Fin.",
+            "👀 En la imagen: la EXPEDICIÓN, la carretilla mete el palé en el camión desde el muelle y la mercancía sale del almacén."
+          ],
+          "foto": {
+            "src": "/fotos/proc-expedicion.jpg",
+            "alt": "Expedición: una carretilla mete el palé en el camión desde el muelle",
+            "ancho": 341,
+            "alto": 337,
+            "esquema": true,
+            "credito": "Imagen: Effylog"
+          }
         }
       ],
       "fotos": [

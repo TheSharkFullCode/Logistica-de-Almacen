@@ -148,8 +148,16 @@
             "Para qué: que lleguen y salgan camiones y furgonetas.",
             "Tiene: muelles y rampas.",
             "Consigue: pasar la mercancía rápido y seguro, sin esperas.",
-            "Moderna: control de accesos automático, señales y equipo para mercancía peligrosa."
-          ]
+            "Moderna: control de accesos automático, señales y equipo para mercancía peligrosa.",
+            "👀 En la imagen: el camión pegado al muelle numerado, la rampa bajada y un operario sacando la mercancía con la transpaleta."
+          ],
+          "foto": {
+            "src": "/fotos/viaje-1-carga.jpg",
+            "alt": "Zona 1, carga y descarga: un camión en el muelle y un operario sacando cajas con la transpaleta",
+            "ancho": 335,
+            "alto": 248,
+            "esquema": true
+          }
         },
         {
           "id": "recepcion-control",
@@ -163,8 +171,16 @@
             "Para qué: apuntar TODO lo que entra.",
             "Se revisa: papeles (albarán), estado del producto, cantidad y embalaje.",
             "Se detectan fallos y se hace una primera clasificación.",
-            "Consigue: trazabilidad = saber de dónde viene y dónde está cada cosa."
-          ]
+            "Consigue: trazabilidad = saber de dónde viene y dónde está cada cosa.",
+            "👀 En la imagen: mesas donde se revisan las cajas, un operario con el lector de códigos y una cinta que pasa por un escáner de control."
+          ],
+          "foto": {
+            "src": "/fotos/viaje-2-recepcion.jpg",
+            "alt": "Zona 2, recepción y control: mesas de revisión, un operario escaneando y una cinta con escáner",
+            "ancho": 402,
+            "alto": 280,
+            "esquema": true
+          }
         },
         {
           "id": "almacenaje",
@@ -178,8 +194,16 @@
             "El corazón del almacén: aquí se guarda.",
             "Dónde: estanterías, palés o apilado.",
             "Prioridades: 📐 espacio, 🦺 seguridad, 🤲 acceso fácil y 🔄 buena rotación.",
-            "Control: señales + RFID (etiquetas que se leen por radio) y códigos de barras."
-          ]
+            "Control: señales + RFID (etiquetas que se leen por radio) y códigos de barras.",
+            "👀 En la imagen: estanterías altas en filas, carretillas elevadoras moviendo palés y los iconos de código de barras y RFID que controlan cada ubicación."
+          ],
+          "foto": {
+            "src": "/fotos/viaje-3-almacenaje.jpg",
+            "alt": "Zona 3, almacenaje: estanterías altas llenas de cajas y carretillas elevadoras",
+            "ancho": 477,
+            "alto": 227,
+            "esquema": true
+          }
         },
         {
           "id": "preparacion-pedidos",
@@ -193,8 +217,16 @@
             "Picking = coger del almacén lo que ha pedido el cliente.",
             "Se hace: seleccionar, agrupar, reenvasar, empaquetar y etiquetar.",
             "Objetivo: cero errores y entrega rápida.",
-            "Ejemplo: piden 2 cajas de tornillos y 1 taladro → los coges, los juntas, los empaquetas y etiquetas."
-          ]
+            "Ejemplo: piden 2 cajas de tornillos y 1 taladro → los coges, los juntas, los empaquetas y etiquetas.",
+            "👀 En la imagen: operarios cogiendo productos de las estanterías pequeñas y juntándolos en mesas para empaquetarlos; las flechas marcan el camino hacia expedición."
+          ],
+          "foto": {
+            "src": "/fotos/viaje-4-picking.jpg",
+            "alt": "Zona 4, preparación de pedidos: operarios cogiendo productos de las estanterías y empaquetando en mesas",
+            "ancho": 357,
+            "alto": 252,
+            "esquema": true
+          }
         },
         {
           "id": "expedicion",
@@ -207,8 +239,16 @@
           "enCorto": [
             "Aquí esperan los pedidos YA preparados.",
             "Se hace: revisión final, paletizar, juntar cargas y papeles del transporte.",
-            "No confundir: picking = preparar; expedición = revisar y enviar."
-          ]
+            "No confundir: picking = preparar; expedición = revisar y enviar.",
+            "👀 En la imagen: palés ya preparados, la máquina que los envuelve en film y el camión cargando en su muelle."
+          ],
+          "foto": {
+            "src": "/fotos/viaje-5-expedicion.jpg",
+            "alt": "Zona 5, expedición: palés preparados, máquina de film y camión cargando en el muelle",
+            "ancho": 400,
+            "alto": 248,
+            "esquema": true
+          }
         },
         {
           "id": "servicios-oficinas",
@@ -220,29 +260,20 @@
           ],
           "enCorto": [
             "No mueven mercancía, pero sin ellas el almacén no funciona.",
-            "Hay: 🗂️ oficinas, 🚿 vestuarios, 🔧 zona técnica de mantenimiento y 🎓 sala de formación y reuniones."
-          ]
+            "Hay: 🗂️ oficinas, 🚿 vestuarios, 🔧 zona técnica de mantenimiento y 🎓 sala de formación y reuniones.",
+            "👀 En la imagen: despachos con ordenadores, una sala de reuniones y los servicios; desde aquí se controla todo sin tocar la mercancía."
+          ],
+          "foto": {
+            "src": "/fotos/viaje-6-oficinas.jpg",
+            "alt": "Zona 6, oficinas y servicios: despachos con ordenadores, sala de reuniones y aseos",
+            "ancho": 344,
+            "alto": 207,
+            "esquema": true
+          }
         }
       ],
       "ejemplo": "Llega un camión de agua (carga y descarga), se cuentan los palés y se revisa el albarán (recepción), se suben a la estantería (almacenaje), se cogen 3 packs para un súper (picking) y se cargan en su furgoneta (expedición).",
-      "ojo": "Picking no es expedición: en picking se PREPARA el pedido; en expedición se REVISA y se ENVÍA.",
-      "fotos": [
-        {
-          "src": "/fotos/viaje-mercancia-zonas.jpg",
-          "alt": "El viaje de la mercancía por las 6 zonas del almacén: carga y descarga, recepción y control, almacenaje, picking, expedición, y oficinas",
-          "ancho": 1075,
-          "alto": 590,
-          "esquema": true
-        },
-        {
-          "src": "/fotos/zonas-segun-procedimiento.jpg",
-          "alt": "Zonas del almacén según el procedimiento: recepción, reserva, reposición, picking, packing y expedición",
-          "ancho": 1116,
-          "alto": 652,
-          "credito": "Imagen: Effylog",
-          "esquema": true
-        }
-      ]
+      "ojo": "Picking no es expedición: en picking se PREPARA el pedido; en expedición se REVISA y se ENVÍA."
     },
     {
       "id": "t1-1-l1-cadena-interna",

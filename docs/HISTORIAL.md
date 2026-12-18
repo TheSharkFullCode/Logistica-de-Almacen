@@ -23,3 +23,4 @@
 | 2026-12-18 | T-20 | RFID explicado: qué es, diferencia con el código de barras y ejemplo (elementos materiales, zonas, cadena interna y glosario). |
 | 2026-12-18 | T-21 | Siglas explicadas en toda la web (siglas.json, marcadas al pasar el ratón, sección en el glosario, líneas en el temario) y test que avisa de siglas sin explicar. |
 | 2026-12-18 | T-22 | Foto de muelles en «Equipos de acceso»; «Tecnologías de recolección de datos» dividida en 3 pasos en «Identificación y trazabilidad»; tarjetas cortas y recuadro 🔤 de siglas por sección. |
+| 2026-12-18 | T-23 | «El viaje de la mercancía» dividida por zonas en las tarjetas de Zonas físicas; «Zonas según procedimiento» dividida en las 13 funciones (recepción, reserva, reposición, picking, packing, expedición). |
