@@ -51,13 +51,16 @@ function Pestanas({ items, modo }: Omit<Props, 'tipo'>) {
   );
 }
 
+// Un esquema no cabe en una tarjeta estrecha: esa tarjeta ocupa toda la fila para que se lea.
+const esAncho = (item: Item) => Boolean(item.foto?.esquema && !item.foto.pequena);
+
 export default function Items({ tipo, items, modo }: Props) {
   if (tipo === 'pestanas') return <Pestanas items={items} modo={modo} />;
   const clase = tipo === 'pasos' ? estilos.pasos : estilos.tarjetas;
   return (
     <div className={clase}>
       {items.map((item) => (
-        <article key={item.id} className={estilos.item}>
+        <article key={item.id} className={esAncho(item) ? `${estilos.item} ${estilos.itemAncho}` : estilos.item}>
           <h4 className={estilos.itemTitulo}>{item.emoji} {item.titulo}</h4>
           {item.foto ? <Galeria fotos={[item.foto]} /> : null}
           <Texto modo={modo} textoOficial={item.textoOficial} enCorto={item.enCorto} />

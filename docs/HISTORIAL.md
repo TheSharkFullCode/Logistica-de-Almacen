@@ -46,3 +46,4 @@
 | 2026-12-18 | T-43 | Tema 1.2: imágenes de Oscar sobre muelles recortadas (capacidad en «Posición de camiones»; nueva sección «¿Cuántos muelles hacen falta?» con factores, mañana y tarde). |
 | 2026-12-18 | T-44 | Tema 1.2: imágenes de Oscar en camiones grandes y rampas (sustituyen a los esquemas dibujados) y sección «Rampas en el muelle» (equipos, regla de diseño, seguridad). |
 | 2026-12-18 | T-45 | Tema 1.2: nueva imagen de componentes del muelle (exterior e interior) en lugar de la anterior. |
+| 2026-12-18 | T-46 | Tarjetas con esquema ocupan toda la fila (imagen grande y texto a lo ancho), en toda la web. |

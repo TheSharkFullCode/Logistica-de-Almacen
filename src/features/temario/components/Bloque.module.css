@@ -97,6 +97,10 @@
   padding: var(--espacio-4);
 }
 
+.itemAncho {
+  grid-column: 1 / -1;
+}
+
 .itemTitulo {
   margin: 0 0 var(--espacio-2);
   font-size: var(--texto-md);
