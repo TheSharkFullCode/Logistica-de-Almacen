@@ -1,4 +1,4 @@
-// Un bloque de contenido: título, cambio «En corto / Texto oficial», contenido según su tipo y ejemplo.
+// Una sección (bloque): idea clave, concepto, explicación «En corto / Texto oficial», contenido según su tipo, ejemplo y ojo.
 import { useState } from 'react';
 import type { Bloque as BloqueTipo } from '../../../types/curso';
 import { useMarcarAlVer } from '../hooks/useMarcarAlVer';
@@ -7,6 +7,11 @@ import Items from './Items';
 import Tabla from './Tabla';
 import Ilustracion from './ilustraciones/Ilustracion';
 import Galeria from './Galeria';
+import IdeaClave from './seccion/IdeaClave';
+import Concepto from './seccion/Concepto';
+import Explicacion from './seccion/Explicacion';
+import Ejemplo from './seccion/Ejemplo';
+import Ojo from './seccion/Ojo';
 import estilos from './Bloque.module.css';
 
 interface Props {
@@ -21,33 +26,38 @@ export default function Bloque({ bloque, visto }: Props) {
   const clase = [estilos.bloque, visto ? estilos.visto : estilos.porVer, bloque.tipo === 'destacado' ? estilos.destacado : ''].join(' ');
 
   return (
-    <section ref={ref} className={clase} aria-label={bloque.titulo}>
+    <section ref={ref} id={bloque.id} className={clase} aria-label={bloque.titulo}>
       <div className={estilos.cabecera}>
         <h3 className={estilos.titulo}>{bloque.emoji} {bloque.titulo}</h3>
         {visto ? <span className={estilos.marcaVisto}>✅ Visto</span> : null}
       </div>
-      {tieneOficial ? (
-        <div className={estilos.modos} role="group" aria-label="Cómo leer este bloque">
-          <button type="button" aria-pressed={modo === 'corto'} className={modo === 'corto' ? estilos.modoActivo : estilos.modo} onClick={() => setModo('corto')}>⚡ En corto</button>
-          <button type="button" aria-pressed={modo === 'oficial'} className={modo === 'oficial' ? estilos.modoActivo : estilos.modo} onClick={() => setModo('oficial')}>📜 Texto oficial</button>
-        </div>
-      ) : null}
+      {bloque.ideaClave ? <IdeaClave texto={bloque.ideaClave} /> : null}
+      {bloque.concepto ? <Concepto concepto={bloque.concepto} /> : null}
 
-      {bloque.tipo === 'desplegable' ? (
-        <details className={estilos.desplegable}>
-          <summary>Ver más</summary>
+      <Explicacion>
+        {tieneOficial ? (
+          <div className={estilos.modos} role="group" aria-label="Cómo leer esta sección">
+            <button type="button" aria-pressed={modo === 'corto'} className={modo === 'corto' ? estilos.modoActivo : estilos.modo} onClick={() => setModo('corto')}>⚡ En corto</button>
+            <button type="button" aria-pressed={modo === 'oficial'} className={modo === 'oficial' ? estilos.modoActivo : estilos.modo} onClick={() => setModo('oficial')}>📜 Texto oficial</button>
+          </div>
+        ) : null}
+        {bloque.tipo === 'desplegable' ? (
+          <details className={estilos.desplegable}>
+            <summary>Ver más</summary>
+            <Texto modo={modo} textoOficial={bloque.textoOficial} enCorto={bloque.enCorto} />
+          </details>
+        ) : (
           <Texto modo={modo} textoOficial={bloque.textoOficial} enCorto={bloque.enCorto} />
-        </details>
-      ) : (
-        <Texto modo={modo} textoOficial={bloque.textoOficial} enCorto={bloque.enCorto} />
-      )}
+        )}
+      </Explicacion>
 
       {bloque.transcripcion ? <blockquote className={estilos.transcripcion}>🔊 {bloque.transcripcion}</blockquote> : null}
       {bloque.items ? <Items tipo={bloque.tipo} items={bloque.items} modo={modo} /> : null}
       {bloque.fotos ? <Galeria fotos={bloque.fotos} /> : null}
       {bloque.ilustracion ? <Ilustracion id={bloque.ilustracion} /> : null}
       {bloque.tabla ? <Tabla tabla={bloque.tabla} /> : null}
-      {bloque.ejemplo ? <p className={estilos.ejemplo}>💡 <strong>Ejemplo:</strong> {bloque.ejemplo}</p> : null}
+      {bloque.ejemplo ? <Ejemplo texto={bloque.ejemplo} /> : null}
+      {bloque.ojo ? <Ojo texto={bloque.ojo} /> : null}
       {bloque.nota ? <p className={estilos.nota}>ℹ️ {bloque.nota}</p> : null}
     </section>
   );

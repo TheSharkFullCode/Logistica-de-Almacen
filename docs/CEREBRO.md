@@ -37,6 +37,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | lista de módulos y temas | src/features/temario/TemarioPage.tsx | Temario |
 | página de un tema, lecciones, repaso | src/features/temario/TemaPage.tsx | Tema |
 | cómo se pinta un bloque (en corto / texto oficial, tarjetas, pestañas, pasos, tabla) | src/features/temario/components/Bloque.tsx, Items.tsx, Texto.tsx, Tabla.tsx | Tema, Materiales |
+| piezas de una sección: 💡 idea clave, 📖 concepto, 🗣️ explicación, 🏭 ejemplo, ⚠️ ojo, 📝 resumen | src/features/temario/components/seccion/ (base común `Pieza.tsx` + `Seccion.module.css`) | Bloque → Tema, Materiales |
 | cuándo cuenta un bloque como visto | src/features/temario/hooks/useMarcarAlVer.ts | progreso de toda la web |
 | tests y repasos (barajar, corregir, explicación) | src/features/evaluacion/components/Cuestionario.tsx, PreguntaCard.tsx | Tema (repasos), Evaluación |
 | ilustraciones de los bloques (textos, colores, tipo) | src/data/ilustraciones.json · se pintan con src/features/temario/components/ilustraciones/ | Tema, Materiales |

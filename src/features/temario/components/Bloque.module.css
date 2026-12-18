@@ -145,13 +145,6 @@
   color: var(--color-texto-suave);
 }
 
-.ejemplo {
-  margin: var(--espacio-4) 0 0;
-  padding: var(--espacio-3) var(--espacio-4);
-  border-radius: var(--radio-md);
-  background: var(--color-aviso-fondo);
-}
-
 .nota {
   margin: var(--espacio-3) 0 0;
   font-size: var(--texto-xs);

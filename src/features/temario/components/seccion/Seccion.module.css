@@ -1,0 +1,101 @@
+/* Piezas de una sección: idea clave, concepto, explicación, ejemplo, ojo y resumen. */
+.pieza {
+  margin: var(--espacio-4) 0 0;
+  padding: var(--espacio-3) var(--espacio-4);
+  border-left: var(--grosor-acento) solid var(--color-borde-fuerte);
+  border-radius: 0 var(--radio-md) var(--radio-md) 0;
+}
+
+.pieza p:last-child,
+.pieza ul:last-child {
+  margin-bottom: 0;
+}
+
+.etiqueta {
+  margin: 0 0 var(--espacio-2);
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-fuerte);
+  text-transform: uppercase;
+  letter-spacing: var(--espaciado-etiqueta);
+  color: var(--color-texto-tenue);
+}
+
+.idea {
+  border-left-color: var(--ilu-azul);
+  background: var(--ilu-azul-fondo);
+}
+
+.idea .etiqueta {
+  color: var(--ilu-azul);
+}
+
+.ideaTexto {
+  font-size: var(--texto-lg);
+  font-weight: var(--peso-medio);
+  line-height: var(--interlineado-titulo);
+  color: var(--color-texto);
+}
+
+.concepto {
+  border-left-color: var(--ilu-morado);
+  background: var(--color-superficie-alta);
+}
+
+.concepto .etiqueta {
+  color: var(--ilu-morado);
+}
+
+.termino {
+  margin: 0 0 var(--espacio-1);
+  font-weight: var(--peso-fuerte);
+}
+
+.definicion {
+  margin: 0 0 var(--espacio-2);
+  font-style: italic;
+  color: var(--color-texto-suave);
+}
+
+.fuente {
+  font-size: var(--texto-xs);
+  color: var(--color-texto-tenue);
+}
+
+.explicacion {
+  border-left-color: transparent;
+  padding-left: 0;
+}
+
+.ejemplo {
+  border-left-color: var(--ilu-verde);
+  background: var(--ilu-verde-fondo);
+}
+
+.ejemplo .etiqueta {
+  color: var(--ilu-verde);
+}
+
+.ojo {
+  border-left-color: var(--ilu-ambar);
+  background: var(--ilu-ambar-fondo);
+}
+
+.ojo .etiqueta {
+  color: var(--ilu-ambar);
+}
+
+.resumen {
+  border-left-color: var(--color-acento);
+  background: var(--color-superficie-alta);
+}
+
+.resumen .etiqueta {
+  color: var(--color-acento);
+}
+
+.puntos {
+  margin: 0;
+  padding-left: var(--espacio-5);
+  display: grid;
+  gap: var(--espacio-1);
+}
