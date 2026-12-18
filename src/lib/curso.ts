@@ -1,6 +1,6 @@
-// Consultas sobre los datos del curso: buscar temas, su módulo y por dónde seguir.
-import type { Modulo, Tema } from '../types/curso';
-import type { FichaCurso } from '../types/plataforma';
+// Consultas sobre los datos del curso: buscar temas y apartados, su módulo, sus vecinos y por dónde seguir.
+import type { Apartado, Modulo, Pregunta, Tema } from '../types/curso';
+import type { FichaCurso, Termino } from '../types/plataforma';
 import { idsBloquesTema } from './progreso';
 
 export function idsTemasCurso(ficha: FichaCurso): string[] {
@@ -18,4 +18,37 @@ export function buscarTema(temas: Tema[], temaId: string | undefined): Tema | un
 /** Primer tema con contenido que aún tiene bloques sin ver; si está todo visto, el primero. */
 export function temaParaContinuar(temas: Tema[], vistos: ReadonlySet<string>): Tema | undefined {
   return temas.find((t) => idsBloquesTema(t).some((id) => !vistos.has(id))) ?? temas[0];
+}
+
+export function buscarApartado(tema: Tema, apartadoId: string | undefined): Apartado | undefined {
+  return tema.apartados.find((a) => a.id === apartadoId);
+}
+
+export interface Vecinos {
+  /** Posición del apartado empezando en 1. */
+  posicion: number;
+  total: number;
+  anterior?: Apartado;
+  siguiente?: Apartado;
+}
+
+/** Dónde está un apartado dentro de su tema y cuáles tiene antes y después. */
+export function vecinosApartado(tema: Tema, apartadoId: string): Vecinos {
+  const indice = tema.apartados.findIndex((a) => a.id === apartadoId);
+  return {
+    posicion: indice + 1,
+    total: tema.apartados.length,
+    anterior: indice > 0 ? tema.apartados[indice - 1] : undefined,
+    siguiente: tema.apartados[indice + 1],
+  };
+}
+
+/** Todas las preguntas de repaso del tema: forman el test del tema. */
+export function preguntasTema(tema: Tema): Pregunta[] {
+  return tema.apartados.flatMap((a) => a.repaso);
+}
+
+/** Términos del glosario que pertenecen a un tema: son sus tarjetas de repaso. */
+export function terminosTema(glosario: Termino[], temaId: string): Termino[] {
+  return glosario.filter((t) => t.apareceEn === temaId);
 }

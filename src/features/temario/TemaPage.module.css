@@ -6,12 +6,12 @@
   margin: var(--espacio-5) 0;
 }
 
-.leccion {
+.apartado {
   margin-top: var(--espacio-7);
   scroll-margin-top: var(--espacio-8);
 }
 
-.tituloLeccion {
+.tituloApartado {
   display: flex;
   flex-wrap: wrap;
   align-items: center;

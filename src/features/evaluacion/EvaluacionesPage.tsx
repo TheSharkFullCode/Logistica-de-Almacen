@@ -1,4 +1,4 @@
-// Evaluación: tests del curso y repasos de cada lección, con tu mejor nota.
+// Evaluación: tests del curso y repasos de cada apartado, con tu mejor nota.
 import { Link } from 'react-router';
 import Hero from '../../components/Hero';
 import comun from '../../components/comun.module.css';
@@ -25,14 +25,14 @@ export default function EvaluacionesPage() {
         </div>
       </section>
       <section className={comun.seccion}>
-        <h2>🧩 Repasos por lección</h2>
+        <h2>🧩 Repasos por apartado</h2>
         <div className={comun.rejilla}>
           {temas.flatMap((tema) =>
-            tema.lecciones.filter((l) => l.repaso.length > 0).map((leccion) => (
-              <Link key={leccion.id} to={`/tema/${tema.id}#${leccion.id}`} className={comun.tarjeta}>
-                <span className={comun.insignia}>Tema {tema.codigo} · Lección {leccion.numero}</span>
-                <h3>{leccion.emoji} {leccion.titulo}</h3>
-                <p className={comun.tenue}>{nota(`repaso-${leccion.id}`)}</p>
+            tema.apartados.filter((a) => a.repaso.length > 0).map((apartado) => (
+              <Link key={apartado.id} to={`/tema/${tema.id}#${apartado.id}`} className={comun.tarjeta}>
+                <span className={comun.insignia}>Tema {tema.codigo} · Apartado {apartado.numero}</span>
+                <h3>{apartado.emoji} {apartado.titulo}</h3>
+                <p className={comun.tenue}>{nota(`repaso-${apartado.id}`)}</p>
               </Link>
             )),
           )}

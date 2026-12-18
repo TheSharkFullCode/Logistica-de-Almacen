@@ -10,6 +10,11 @@
       "titulo": "Definición de almacén",
       "emoji": "📦",
       "estado": "completo",
+      "ideaClave": "Un almacén recibe, guarda, manipula y envía mercancía: no es un trastero, es una pieza clave de la cadena de suministro.",
+      "concepto": {
+        "termino": "Almacén",
+        "definicion": "una instalación especialmente diseñada y equipada para la recepción, custodia, manipulación y expedición de mercancías y productos"
+      },
       "textoOficial": [
         "Un almacén es mucho más que un simple espacio físico donde se guardan mercancías. Se trata de un elemento estratégico dentro de la cadena de suministro que cumple funciones vitales para el éxito operativo de cualquier organización.",
         "Cuando hablamos de un almacén en términos profesionales, nos referimos a una instalación especialmente diseñada y equipada para la recepción, custodia, manipulación y expedición de mercancías y productos.",
@@ -19,7 +24,9 @@
         "Almacén = instalación preparada para 4 cosas: 📥 recibir, 🔒 guardar (custodia), 🤲 manipular y 📤 enviar (expedir).",
         "No es solo un sitio con estanterías: es una pieza clave de la cadena de suministro."
       ],
-      "ilustracion": "ilu-almacen-4-funciones"
+      "ilustracion": "ilu-almacen-4-funciones",
+      "ejemplo": "Cuando compras por internet, el almacén ha recibido el producto del fabricante, lo ha guardado en una estantería, lo ha empaquetado y te lo ha enviado: las 4 cosas en un solo pedido.",
+      "ojo": "Custodia no es solo «guardar»: es guardar sin que la mercancía se estropee, se pierda o desaparezca."
     },
     {
       "id": "t1-1-l1-funciones",
@@ -27,6 +34,11 @@
       "titulo": "Las funciones del almacén",
       "emoji": "⚙️",
       "estado": "completo",
+      "ideaClave": "El almacén hace de colchón entre fabricar y vender, junta cargas para ahorrar transporte, trabaja el producto y da ventaja a la empresa.",
+      "concepto": {
+        "termino": "Consolidación de cargas",
+        "definicion": "puede recibir múltiples envíos pequeños de diferentes proveedores, consolidarlos en un mismo espacio, y posteriormente crear envíos optimizados hacia los clientes finales o puntos de venta"
+      },
       "textoOficial": [],
       "enCorto": [
         "Un almacén regula, consolida, añade valor y es un activo estratégico."
@@ -85,7 +97,8 @@
           ]
         }
       ],
-      "ilustracion": "ilu-funciones-almacen"
+      "ilustracion": "ilu-funciones-almacen",
+      "ojo": "Consolidar = juntar. Desconsolidar = separar. Es fácil confundirlas en el test."
     },
     {
       "id": "t1-1-l1-tipos-intro",
@@ -93,14 +106,16 @@
       "titulo": "No todos los almacenes son iguales",
       "emoji": "🧭",
       "estado": "completo",
+      "ideaClave": "Cada almacén se organiza según lo que guarda y para qué sirve.",
       "textoOficial": [
         "Es fundamental comprender que no todos los almacenes son iguales.",
         "Existen almacenes de materias primas que alimentan procesos productivos, almacenes de productos en proceso que dan soporte a la fabricación, almacenes de producto terminado que abastecen al mercado, almacenes de distribución que actúan como nodos intermedios en la red.",
         "Cada tipo responde a necesidades operativas diferentes y requiere enfoques organizativos específicos."
       ],
       "enCorto": [
-        "Cada almacén se organiza según lo que guarda y para qué sirve (lo verás a fondo en la Lección 3)."
-      ]
+        "Cada almacén se organiza según lo que guarda y para qué sirve (lo verás a fondo en el Apartado 3)."
+      ],
+      "ejemplo": "No se organiza igual el almacén de harina de una panadería industrial que el de una tienda online de ropa."
     },
     {
       "id": "t1-1-l1-zonas",
@@ -108,6 +123,11 @@
       "titulo": "Componentes del almacén: zonas físicas principales",
       "emoji": "🗺️",
       "estado": "completo",
+      "ideaClave": "La mercancía recorre 6 zonas: carga y descarga → recepción → almacenaje → picking → expedición, con las oficinas dando soporte a todo.",
+      "concepto": {
+        "termino": "Picking",
+        "definicion": "es el espacio donde se seleccionan, agrupan y preparan los productos solicitados por los clientes o las distintas áreas de la empresa"
+      },
       "textoOficial": [
         "Un almacén se compone de varias zonas físicas bien diferenciadas y de elementos materiales (estanterías, equipos de manutención, sistemas de información) que permiten recibir, almacenar, preparar y expedir mercancías de forma eficiente."
       ],
@@ -203,7 +223,9 @@
             "Hay: 🗂️ oficinas, 🚿 vestuarios, 🔧 zona técnica de mantenimiento y 🎓 sala de formación y reuniones."
           ]
         }
-      ]
+      ],
+      "ejemplo": "Llega un camión de agua (carga y descarga), se cuentan los palés y se revisa el albarán (recepción), se suben a la estantería (almacenaje), se cogen 3 packs para un súper (picking) y se cargan en su furgoneta (expedición).",
+      "ojo": "Picking no es expedición: en picking se PREPARA el pedido; en expedición se REVISA y se ENVÍA."
     },
     {
       "id": "t1-1-l1-elementos",
@@ -211,6 +233,7 @@
       "titulo": "Elementos materiales del almacén",
       "emoji": "🧰",
       "estado": "completo",
+      "ideaClave": "4 elementos materiales: lo que guarda (estanterías), lo que mueve (carretillas), por donde entra y sale (muelles) y lo que controla (WMS).",
       "textoOficial": [
         "Los elementos materiales de un almacén son fundamentales para garantizar la eficiencia, seguridad y trazabilidad en todas las operaciones logísticas. A continuación, se detallan los principales componentes que conforman la infraestructura física y tecnológica de un almacén profesional."
       ],
@@ -271,7 +294,9 @@
           ]
         }
       ],
-      "ilustracion": "ilu-4-elementos"
+      "ilustracion": "ilu-4-elementos",
+      "ejemplo": "Estantería = almacenaje · transpaleta = manutención · rampa niveladora = acceso · lector de códigos + WMS = información.",
+      "ojo": "Las carretillas son equipos de manutención; el WMS es un sistema de información. Cae en los tests."
     },
     {
       "id": "t1-1-l1-elementos-clave",
@@ -279,12 +304,14 @@
       "titulo": "La clave de los elementos materiales",
       "emoji": "ℹ️",
       "estado": "completo",
+      "ideaClave": "Elegir, instalar y mantener bien los elementos = más productividad, menos costes y clientes contentos.",
       "textoOficial": [
         "La adecuada selección, implementación y mantenimiento de estos elementos materiales son claves para el éxito de cualquier almacén moderno, contribuyendo directamente a la mejora de la productividad, la reducción de costes y el aumento de la satisfacción del cliente final."
       ],
       "enCorto": [
         "Elegir bien + instalar bien + mantener bien = más productividad, menos costes y clientes contentos."
-      ]
+      ],
+      "ejemplo": "Una carretilla sin revisar se avería en plena campaña de Navidad: los pedidos se retrasan y hay que pagar horas extra."
     },
     {
       "id": "t1-1-l1-organizativos",
@@ -292,6 +319,11 @@
       "titulo": "Componentes organizativos",
       "emoji": "🧠",
       "estado": "completo",
+      "ideaClave": "Organizar es decidir dónde va cada cosa (ABC y rotación), cómo se trabaja (procesos escritos) y cómo se identifica (códigos y RFID).",
+      "concepto": {
+        "termino": "Método ABC",
+        "definicion": "El método ABC clasifica las existencias según su valor y nivel de demanda"
+      },
       "textoOficial": [],
       "enCorto": [
         "3 pestañas: cómo se ordena, cómo se trabaja y cómo se identifica todo."
@@ -343,7 +375,9 @@
           ]
         }
       ],
-      "ilustracion": "ilu-metodo-abc"
+      "ilustracion": "ilu-metodo-abc",
+      "ejemplo": "En el almacén de un súper, el agua y la leche (mucha rotación) están cerca de la zona de preparación; el turrón en agosto, al fondo.",
+      "ojo": "ABC = valor y demanda. Rotación = cada cuánto entra y sale. Son dos criterios distintos."
     },
     {
       "id": "t1-1-l1-objetivos",
@@ -351,6 +385,7 @@
       "titulo": "Objetivos del almacén",
       "emoji": "🎯",
       "estado": "completo",
+      "ideaClave": "El almacén se puede ver de 3 formas, de menos a más: donde espera la mercancía, donde se trabaja con ella y donde se le añade valor.",
       "textoOficial": [
         "Por lo tanto, podemos entender el almacén desde varios puntos de vista diferentes."
       ],
@@ -395,7 +430,8 @@
           ]
         }
       ],
-      "ilustracion": "ilu-objetivos"
+      "ilustracion": "ilu-objetivos",
+      "ejemplo": "Un trastero solo guarda (visión 1). Un almacén que además recibe, ubica y prepara pedidos trabaja con la mercancía (visión 2). Si también etiqueta y monta packs, añade valor (visión 3)."
     },
     {
       "id": "t1-1-l1-por-que",
@@ -403,6 +439,11 @@
       "titulo": "¿Por qué almacenamos?",
       "emoji": "❓",
       "estado": "completo",
+      "ideaClave": "Almacenamos porque nunca se consume justo en el momento en que se fabrica.",
+      "concepto": {
+        "termino": "Necesidad de almacenar",
+        "definicion": "la imposibilidad de reducir a cero el margen de tiempo entre la preparación para consumo de un elemento material y el acto en sí del consumo"
+      },
       "textoOficial": [
         "El motivo principal por el que surge la necesidad de crear un almacén es debido a la imposibilidad de reducir a cero el margen de tiempo entre la preparación para consumo de un elemento material y el acto en sí del consumo, ya sea por la dificultad de ajustar oferta con demanda o por las propias características del producto.",
         "Esto no delimita las circunstancias del producto almacenado, por este motivo se puede aplicar tanto a necesidades externas como a necesidades internas entre diversas áreas o procesos. También es necesario recalcar que existen otras razones de naturaleza financiera únicamente, que dan sentido al uso de almacenes por parte de una empresa."
@@ -432,7 +473,8 @@
           "ancho": 516,
           "alto": 315
         }
-      ]
+      ],
+      "ejemplo": "Los helados se fabrican todo el año, pero se comen sobre todo en verano: hay que guardarlos hasta entonces."
     },
     {
       "id": "t1-1-l1-ejemplo",
@@ -440,6 +482,7 @@
       "titulo": "¡Veamos un ejemplo relacionado con esta necesidad!",
       "emoji": "💡",
       "estado": "completo",
+      "ideaClave": "Comprar mucho de golpe sale más barato, pero ocupa más sitio y exige más movimientos.",
       "textoOficial": [
         "Por esto, en muchas ocasiones es más rentable realizar un pedido mayor consiguiendo así mayor aprovisionamiento para reducir precios, aunque por ello se necesite más espacio para su almacenamiento o mayores y más complejos movimientos de materiales.",
         "Las técnicas de Gestión de Almacenes se aplican a todos los elementos integrados en la empresa y no solo a los directamente relacionados con el negocio sino a cualquier documentación posible que se pueda generar.",
@@ -449,8 +492,16 @@
         "Comprar mucho de golpe = más barato, pero necesitas más sitio y más movimientos.",
         "El inventario no es solo un número en la contabilidad: es mercancía real que ocupa sitio y cuesta mover."
       ],
-      "ejemplo": "Un bar compra 100 cajas de refrescos en vez de 10 porque así le hacen descuento. Ahorra dinero, pero necesita un almacén más grande para guardarlas."
+      "ejemplo": "Un bar compra 100 cajas de refrescos en vez de 10 porque así le hacen descuento. Ahorra dinero, pero necesita un almacén más grande para guardarlas.",
+      "ojo": "El inventario no es solo una cifra en la contabilidad: es mercancía que ocupa sitio y cuesta dinero guardar y mover."
     }
+  ],
+  "resumen": [
+    "Almacén: instalación para recibir, guardar, manipular y enviar mercancía.",
+    "4 funciones: regulador, consolidación y desconsolidación, valor añadido y activo estratégico.",
+    "6 zonas: carga y descarga, recepción, almacenaje, picking, expedición y oficinas.",
+    "4 elementos materiales: almacenaje, manutención, acceso e información.",
+    "Se almacena porque no se consume en el mismo momento en que se fabrica."
   ],
   "repaso": [
     {

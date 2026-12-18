@@ -8,7 +8,7 @@ Una web-curso para dominar la **Organización del almacén** (COML0045): temario
 ## 🗺️ Qué tendrá
 - 🏠 **Portada** y 📊 **Mi curso**: progreso, plan semanal y cómo se aprueba.
 - 📚 **Módulos → Temas → Lecciones**, estilo Moodle, con desbloqueo por scroll.
-- 🧩 **Repaso** al final de cada lección y 📝 **evaluaciones** con corrección.
+- 🧩 **Repaso** al final de cada apartado y 📝 **evaluaciones** con corrección.
 - 📖 **Glosario** y 📎 **materiales del tutor**.
 
 ## 🧰 Cómo está hecha

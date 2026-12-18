@@ -14,13 +14,16 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | datos del curso, horas, reparto de la nota, módulos | src/data/curso.json | indice.ts → toda la web |
 | plan semanal, tareas de la semana | src/data/plan-semanal.json | indice.ts → Mi curso |
 | test inicial, preguntas de evaluación | src/data/evaluaciones/*.json | indice.ts → Evaluación |
-| contenido de un tema / lección | src/data/modulo-N/tema-N-N/leccion-N.json + tema.json | indice.ts → visor de temas |
-| repaso de una lección | campo `repaso` del leccion-N.json | indice.ts → repaso |
+| contenido de un tema: objetivos, cierre, mapa | src/data/modulo-N/tema-N-N/tema.json | indice.ts → portada y cierre del tema |
+| contenido de un apartado y sus secciones (idea clave, concepto, ejemplo, ojo) | src/data/modulo-N/tema-N-N/apartado-N.json | indice.ts → página del apartado |
+| resumen y repaso de un apartado | campos `resumen` y `repaso` del apartado-N.json | página del apartado, test del tema |
 | material del tutor (operaciones, SGA, manutención) | src/data/materiales/*.json | indice.ts → materiales |
 | glosario, palabras | src/data/glosario.json | indice.ts → glosario |
 | añadir un JSON nuevo a la web | src/data/indice.ts | toda la web |
 | forma de los datos (tipos) | src/types/curso.ts · src/types/plataforma.ts | indice.ts, lib/, todo |
-| porcentaje de progreso, barra | src/lib/progreso.ts → progresoCurso(idsTemasCurso, temas, vistos) | (futuro) portada, Mi curso, temas |
+| porcentaje de progreso, barra, estado ✅🟡⚪ | src/lib/progreso.ts → progresoCurso · progresoTema · progresoApartado · estadoAvance | portada, Mi curso, temario, tema |
+| minutos de estudio de un apartado o tema | src/lib/tiempoLectura.ts → minutosApartado · minutosTema | portada del tema, apartado |
+| apartado anterior/siguiente, test del tema, tarjetas del tema | src/lib/curso.ts → vecinosApartado · preguntasTema · terminosTema | apartado, cierre del tema |
 | nota de un test, aprobado | src/lib/corregir.ts | lib/validarCurso.ts, (futuro) evaluación y repasos |
 | colores, degradados por módulo, fuentes, espacios, modo claro | src/styles/variables.css | TODA la web |
 | estilos base de la página | src/styles/global.css (importado en src/main.tsx) | TODA la web |
@@ -40,10 +43,13 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | fotos de un bloque | campo `fotos` del bloque en el JSON · archivos en public/fotos/ · se pintan con src/features/temario/components/Galeria.tsx | Tema |
 | glosario con buscador | src/features/glosario/GlosarioPage.tsx | Glosario |
 | materiales del tutor | src/features/materiales/ | Materiales |
-| comprobar que los datos están bien | src/lib/validarCurso.ts + src/data/indice.test.ts | npm run check |
+| comprobar que los datos están bien | src/lib/validarCurso.ts · src/lib/validarTema.ts (temas y secciones) + src/data/indice.test.ts | npm run check |
 
 ## 📏 Reglas propias
+- Estructura fija: **Módulo → Tema (unidad didáctica) → Apartado → Sección**. En los datos, una sección es un bloque.
 - Cada bloque lleva **`textoOficial`** (texto del curso, entero y sin tocar) y **`enCorto`** (explicación fácil con emojis). Nunca se mezclan.
+- Cada sección de un tema lleva **`ideaClave`** (obligatoria). Opcionales: `concepto`, `ejemplo`, `ojo`. La definición del `concepto` se copia **tal cual** del texto oficial (el test lo comprueba).
+- Cada apartado lleva `resumen`; cada tema, `objetivos` y `cierre`.
 - `origen` de una pregunta: `curso` = explicación oficial de la plataforma · `nexus` = explicación añadida.
 - Un bloque que no está `completo` lleva `nota` diciendo qué falta (lo exige el test).
 - **No se usan imágenes de los PDFs del curso.** Las ilustraciones son propias (ids `ilu-*` en el campo `ilustracion`). Las fotos de almacén de la cápsula sí se usan, recortadas de las capturas (campo `fotos`).
@@ -72,10 +78,14 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | 2026-12-17 | `resolveJsonModule` en tsconfig.app.json | Para importar los JSON con tipos |
 | 2026-12-17 | `semanasTest` por módulo según el plan de evaluación: M1 [1,2], M2 [3,4], M3 [5] | Es lo que dice COML0045_PLAN_EValuacion |
 | 2026-12-17 | Fuera el vídeo, el audio de objetivos, «Imagina...» y los bloques 2-4 de manutención | Oscar: lo que no ha pasado no es relevante |
+| 2026-12-18 | Estructura Módulo → Tema → Apartado → Sección; las antiguas «lecciones» pasan a ser apartados (`apartado-N.json`) y la lección «Fin de la unidad» pasa a ser la pantalla de cierre | Pedido por Oscar: saber dónde acaba cada unidad y estudiar por partes |
+| 2026-12-18 | Se mantienen los ids de bloques y repasos (`t1-1-l1-…`, `repaso-t1-1-l1`) | El progreso y las notas guardadas siguen valiendo sin migración |
+| 2026-12-18 | Minutos de estudio calculados a 120 palabras/min sobre el texto «En corto», idea clave, concepto, ejemplo, ojo y resumen | Una sola función; no hay que escribir minutos a mano |
+| 2026-12-18 | Las tarjetas de repaso salen del glosario (`apareceEn` = tema) y el test del tema junta los repasos de sus apartados | Un dato, un sitio: nada duplicado |
 | 2026-12-17 | Tabla de palés: las celdas vacías del PDF se rellenan con el ancho de la fila anterior | Es la lectura lógica de la tabla original |
 
 ## 🎫 Tickets abiertos
-_(ninguno)_ · Siguiente: **Fase 1 · Estilos** (ver 🛣️ Hoja de ruta).
+- **T-16 · 🧱 estructura** · «organizar por temas, apartados y secciones, que se sepa dónde acaba cada unidad, con ideas clave, conceptos, resúmenes y explicaciones; componentes reutilizables con el contenido en JSON» · Fases 10-12 · archivos: types/curso.ts, data/modulo-1/tema-1-1/*, lib/ (progreso, curso, tiempoLectura, validarTema), features/temario/ · impacto: temario, tema, evaluación, portada · carril 🛠️ · se comprueba: tests de lib y datos, e2e de las rutas nuevas, capturas claro/oscuro PC/móvil.
 
 ---- (a partir de aquí, solo si hace falta) ----
 
@@ -98,12 +108,12 @@ _(ninguno)_ · Siguiente: **Fase 1 · Estilos** (ver 🛣️ Hoja de ruta).
 10. **Restricciones:** nada de imágenes de los PDFs; textos cortos y claros; todo explicado.
 
 ## 🗺️ Rutas
-`/` portada · `/mi-curso` · `/temario` · `/tema/:temaId` (repasos en `#leccion`) · `/evaluacion` · `/evaluacion/:cuestionarioId` · `/glosario` · `/materiales` · `/materiales/:materialId`
+`/` portada · `/mi-curso` · `/temario` · `/tema/:temaId` (repasos en `#apartado`) · `/evaluacion` · `/evaluacion/:cuestionarioId` · `/glosario` · `/materiales` · `/materiales/:materialId`
 
 ## 💾 Datos (forma)
 - **FichaCurso** (`curso.json`): código, horas, semanas, tutor, notaMinima, resumen[], evaluacion[{porcentaje…}], criteriosParticipacion[], modulos[{id, temas[{id, codigo, titulo, estado}]}].
-- **Tema** = `tema.json` + `lecciones[]`. **Leccion**: id, numero, titulo, emoji, bloques[], repaso[].
-- **Bloque**: id, tipo (texto · tarjetas · pestanas · lista · tabla · desplegable · audio · video · destacado · pasos), titulo, emoji, estado, textoOficial[], enCorto[], ejemplo?, ilustracion?, items?[], tabla?, transcripcion?, nota?.
+- **Tema** = `tema.json` (id, codigo, titulo, emoji, estado, objetivos[], mapa?, cierre{textoOficial[], enCorto[]}) + `apartados[]`. **Apartado**: id, numero, titulo, emoji, bloques[], resumen[], repaso[].
+- **Bloque** (= sección): id, tipo (texto · tarjetas · pestanas · lista · tabla · desplegable · audio · video · destacado · pasos), titulo, emoji, estado, textoOficial[], enCorto[], ideaClave?, concepto?{termino, definicion}, ejemplo?, ojo?, ilustracion?, fotos?[], items?[], tabla?, transcripcion?, nota?.
 - **Pregunta**: id, tipo (test · verdaderoFalso), enunciado, opciones[], correcta, explicacion, origen.
 - **Evaluacion**: id, tipo, preguntas[], intentos[{fecha, nota, sobre, respuestasDadas}].
 
@@ -139,7 +149,7 @@ Todas en `src/data/ilustraciones.json`. Para añadir una: crearla ahí (tipo flu
 - 🔁 **Continuo:** cada sección nueva del curso → su JSON + repaso + test en verde.
 
 ## 🍳 Recetas
-**Añadir una lección nueva:** crear `src/data/modulo-N/tema-N-N/leccion-N.json` (copiar la forma de una existente) → importarla en `src/data/indice.ts` → `npm run check`. Si algo está mal, el test dice qué y dónde.
-**Añadir un tema nuevo:** `tema.json` + lecciones → añadirlo a `temas` en `indice.ts` → cambiar su `estado` en `curso.json`.
+**Añadir un apartado nuevo:** crear `src/data/modulo-N/tema-N-N/apartado-N.json` (copiar la forma de uno existente: cada sección con `ideaClave`, y el apartado con `resumen`) → importarlo en `src/data/indice.ts` → `npm run check`. Si algo está mal, el test dice qué y dónde.
+**Añadir un tema nuevo:** `tema.json` (con objetivos, cierre y mapa) + apartados → añadirlo a `temas` en `indice.ts` → cambiar su `estado` en `curso.json`.
 
 <p align="center">Hecho por <b>Oscar Rodríguez</b></p>

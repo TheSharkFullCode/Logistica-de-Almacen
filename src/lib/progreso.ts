@@ -1,5 +1,5 @@
 // Cálculo del progreso: solo cuentan los bloques recorridos de verdad (saltar a un tema no suma).
-import type { Leccion, Tema } from '../types/curso';
+import type { Apartado, Tema } from '../types/curso';
 
 const CIEN = 100;
 
@@ -10,28 +10,36 @@ export function porcentaje(vistos: number, total: number): number {
   return Math.max(0, valor);
 }
 
-/** Ids de todos los bloques de una lección. */
-export function idsBloquesLeccion(leccion: Leccion): string[] {
-  return leccion.bloques.map((bloque) => bloque.id);
+/** Ids de todos los bloques (secciones) de un apartado. */
+export function idsBloquesApartado(apartado: Apartado): string[] {
+  return apartado.bloques.map((bloque) => bloque.id);
 }
 
 /** Ids de todos los bloques de un tema. */
 export function idsBloquesTema(tema: Tema): string[] {
-  return tema.lecciones.flatMap(idsBloquesLeccion);
+  return tema.apartados.flatMap(idsBloquesApartado);
 }
 
 function contarVistos(ids: string[], vistos: ReadonlySet<string>): number {
   return ids.filter((id) => vistos.has(id)).length;
 }
 
-export function progresoLeccion(leccion: Leccion, vistos: ReadonlySet<string>): number {
-  const ids = idsBloquesLeccion(leccion);
+export function progresoApartado(apartado: Apartado, vistos: ReadonlySet<string>): number {
+  const ids = idsBloquesApartado(apartado);
   return porcentaje(contarVistos(ids, vistos), ids.length);
 }
 
 export function progresoTema(tema: Tema, vistos: ReadonlySet<string>): number {
   const ids = idsBloquesTema(tema);
   return porcentaje(contarVistos(ids, vistos), ids.length);
+}
+
+export type EstadoAvance = 'nuevo' | 'empezado' | 'hecho';
+
+/** Estado de un apartado o tema a partir de su porcentaje: sin empezar, a medias o terminado. */
+export function estadoAvance(valor: number): EstadoAvance {
+  if (valor >= CIEN) return 'hecho';
+  return valor > 0 ? 'empezado' : 'nuevo';
 }
 
 /**

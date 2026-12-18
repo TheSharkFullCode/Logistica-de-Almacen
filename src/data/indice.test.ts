@@ -1,7 +1,8 @@
 // Comprueba que TODOS los datos reales del curso son correctos y coherentes.
 import { describe, expect, it } from 'vitest';
 import { evaluaciones, fichaCurso, glosario, ilustraciones, materiales, planSemanal, temas } from './indice';
-import { validarEvaluacion, validarFicha, validarGlosario, validarIdsUnicos, validarIlustraciones, validarMaterial, validarTema } from '../lib/validarCurso';
+import { validarEvaluacion, validarFicha, validarGlosario, validarIdsUnicos, validarIlustraciones, validarMaterial } from '../lib/validarCurso';
+import { validarTema } from '../lib/validarTema';
 
 describe('datos del curso', () => {
   it('ficha del curso coherente', () => expect(validarFicha(fichaCurso, temas)).toEqual([]));
@@ -10,7 +11,7 @@ describe('datos del curso', () => {
   materiales.forEach((m) => it(`material ${m.id} válido`, () => expect(validarMaterial(m)).toEqual([])));
 
   it('ningún id de bloque se repite en todo el curso', () => {
-    const ids = [...temas.flatMap((t) => t.lecciones.flatMap((l) => l.bloques.map((b) => b.id))), ...materiales.flatMap((m) => m.bloques.map((b) => b.id))];
+    const ids = [...temas.flatMap((t) => t.apartados.flatMap((a) => a.bloques.map((b) => b.id))), ...materiales.flatMap((m) => m.bloques.map((b) => b.id))];
     expect(validarIdsUnicos(ids)).toEqual([]);
   });
 
@@ -28,8 +29,9 @@ describe('datos del curso', () => {
   });
 
   it('ilustraciones bien formadas y todas las que piden los bloques existen', () => {
-    const bloques = [...temas.flatMap((t) => t.lecciones.flatMap((l) => l.bloques)), ...materiales.flatMap((m) => m.bloques)];
-    const pedidas = bloques.flatMap((b) => (b.ilustracion ? [b.ilustracion] : []));
+    const bloques = [...temas.flatMap((t) => t.apartados.flatMap((a) => a.bloques)), ...materiales.flatMap((m) => m.bloques)];
+    const mapas = temas.flatMap((t) => (t.mapa ? [t.mapa] : []));
+    const pedidas = [...bloques.flatMap((b) => (b.ilustracion ? [b.ilustracion] : [])), ...mapas];
     expect(pedidas.length).toBeGreaterThan(0);
     expect(validarIlustraciones(ilustraciones, pedidas)).toEqual([]);
   });

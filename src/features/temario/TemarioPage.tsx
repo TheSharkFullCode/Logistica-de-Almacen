@@ -31,7 +31,7 @@ export default function TemarioPage() {
                 <Link key={resumen.id} to={`/tema/${tema.id}`} className={`${comun.tarjeta} ${estilos.tema}`}>
                   <span className={comun.insignia}>Tema {resumen.codigo}</span>
                   <h3>{tema.emoji} {resumen.titulo}</h3>
-                  <p className={comun.tenue}>{tema.lecciones.length} lecciones</p>
+                  <p className={comun.tenue}>{tema.apartados.length} apartados</p>
                   <BarraProgreso valor={progresoTema(tema, vistos)} etiqueta="Visto" />
                 </Link>
               ) : (

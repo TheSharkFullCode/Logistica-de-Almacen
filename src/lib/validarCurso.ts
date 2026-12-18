@@ -73,17 +73,6 @@ export function validarIdsUnicos(ids: string[]): string[] {
   return [...repetidos].map((id) => `id repetido: ${id}`);
 }
 
-export function validarTema(tema: Tema): string[] {
-  const bloques = tema.lecciones.flatMap((l) => l.bloques);
-  const preguntas = tema.lecciones.flatMap((l) => l.repaso);
-  return [
-    ...validarIdsUnicos([...tema.lecciones.map((l) => l.id), ...bloques.map((b) => b.id), ...preguntas.map((p) => p.id)]),
-    ...bloques.flatMap((b) => validarIdsUnicos((b.items ?? []).map((i) => `${b.id}/${i.id}`))),
-    ...bloques.flatMap(validarBloque),
-    ...preguntas.flatMap(validarPregunta),
-  ];
-}
-
 export function validarEvaluacion(evaluacion: Evaluacion): string[] {
   const errores = [
     ...validarIdsUnicos(evaluacion.preguntas.map((p) => p.id)),

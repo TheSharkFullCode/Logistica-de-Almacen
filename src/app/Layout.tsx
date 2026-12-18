@@ -9,7 +9,7 @@ export default function Layout() {
   const { tema } = useProgreso();
   const { pathname, hash } = useLocation();
 
-  // Al cambiar de página: arriba del todo, o a la sección del enlace (#leccion, #modulo).
+  // Al cambiar de página: arriba del todo, o a la sección del enlace (#apartado, #modulo).
   useEffect(() => {
     const destino = hash ? document.getElementById(decodeURIComponent(hash.slice(1))) : null;
     if (destino) destino.scrollIntoView({ behavior: 'instant' });

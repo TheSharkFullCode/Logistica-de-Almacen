@@ -1,4 +1,4 @@
-// Tipos del dominio: curso, módulos, temas, lecciones, bloques de contenido y preguntas.
+// Tipos del dominio: curso, módulos, temas, apartados, bloques (secciones) y preguntas.
 
 /** Quién aporta el contenido: el temario oficial del curso o una explicación añadida. */
 export type Origen = 'curso' | 'nexus';
@@ -29,6 +29,12 @@ export interface Foto {
   alto: number;
 }
 
+/** Definición tal cual aparece en el temario oficial (el test comprueba que el texto está en el bloque). */
+export interface Concepto {
+  termino: string;
+  definicion: string;
+}
+
 export interface Tabla {
   columnas: string[];
   filas: string[][];
@@ -48,6 +54,11 @@ export interface Bloque {
   tabla?: Tabla;
   transcripcion?: string;
   estado: EstadoContenido;
+  /** La frase esencial de la sección: si solo se lee esto, ya se queda lo importante. */
+  ideaClave?: string;
+  concepto?: Concepto;
+  /** Error típico o confusión frecuente. */
+  ojo?: string;
   nota?: string;
 }
 
@@ -68,13 +79,21 @@ export interface Pregunta {
   origen: Origen;
 }
 
-export interface Leccion {
+/** Un apartado del tema: sus bloques son las secciones. */
+export interface Apartado {
   id: string;
   numero: number;
   titulo: string;
   emoji: string;
   bloques: Bloque[];
+  resumen: string[];
   repaso: Pregunta[];
+}
+
+/** Texto de la pantalla de fin de tema. */
+export interface CierreTema {
+  textoOficial: string[];
+  enCorto: string[];
 }
 
 export interface Tema {
@@ -83,7 +102,11 @@ export interface Tema {
   titulo: string;
   emoji: string;
   estado: EstadoContenido;
-  lecciones: Leccion[];
+  objetivos: string[];
+  /** Id de la ilustración que hace de mapa conceptual del tema. */
+  mapa?: string;
+  cierre: CierreTema;
+  apartados: Apartado[];
 }
 
 export interface ResumenTema {

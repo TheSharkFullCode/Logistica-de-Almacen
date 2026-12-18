@@ -10,6 +10,7 @@
       "titulo": "Cómo se clasifican los almacenes",
       "emoji": "🧩",
       "estado": "completo",
+      "ideaClave": "Los almacenes se clasifican con 6 criterios: estructura, mercancía, localización, función, automatización y titularidad.",
       "textoOficial": [
         "En el ámbito de la empresa, tienen cabida distintos tipos de almacenes, según lo exija la actividad económica de la misma.",
         "Todos los almacenes deben estar diseñados en función de las necesidades específicas de las operaciones que allí se realicen y en función de las diferentes restricciones o posibilidades de cada situación o entorno.",
@@ -18,7 +19,8 @@
       "enCorto": [
         "6 formas de clasificar un almacén: ☂️ estructura · 📦 mercancía · 🧭 localización · 🏢 función · 🤖 automatización · 🔑 propiedad."
       ],
-      "ilustracion": "ilu-6-clasificaciones"
+      "ilustracion": "ilu-6-clasificaciones",
+      "ejemplo": "Un mismo almacén entra en varios grupos a la vez: puede ser cubierto, de producto terminado, regional, automatizado y alquilado."
     },
     {
       "id": "t1-1-l3-estructura",
@@ -26,6 +28,7 @@
       "titulo": "Tipos de almacenes según la estructura",
       "emoji": "☂️",
       "estado": "completo",
+      "ideaClave": "Según la estructura, un almacén es al aire libre (sin techo) o cubierto (con techo).",
       "textoOficial": [
         "Vamos en este caso a abordar el primer grupo de características: la protección contra los elementos externos.",
         "La protección contra estos la deben proveer la estructura y las instalaciones del local. Hablaremos de esta manera de almacenes al aire libre y almacenes cubiertos."
@@ -58,7 +61,8 @@
           ]
         }
       ],
-      "ilustracion": "ilu-estructura"
+      "ilustracion": "ilu-estructura",
+      "ejemplo": "Unos bloques de hormigón pueden estar al aire libre; unos ordenadores, nunca."
     },
     {
       "id": "t1-1-l3-mercancia",
@@ -66,6 +70,7 @@
       "titulo": "Tipos de almacenes según la naturaleza de la mercancía almacenada",
       "emoji": "📦",
       "estado": "completo",
+      "ideaClave": "Según lo que guardan hay 6 tipos, desde la materia prima hasta el producto terminado y los materiales diversos.",
       "textoOficial": [],
       "enCorto": [
         "Según QUÉ guardan: 6 tipos."
@@ -143,7 +148,8 @@
             "Recambios, herramientas, combustible, tornillos… Entre la fábrica y las demás zonas."
           ]
         }
-      ]
+      ],
+      "ojo": "Productos intermedios = vienen de OTRAS industrias (cristales, ruedas). Producto en curso = el tuyo, a medio fabricar."
     },
     {
       "id": "t1-1-l3-localizacion",
@@ -151,6 +157,11 @@
       "titulo": "Tipos de almacenes según la localización",
       "emoji": "🧭",
       "estado": "completo",
+      "ideaClave": "Según dónde están: central (junto a la fábrica), regional (cerca de las tiendas) y de tránsito (de paso, para rutas largas).",
+      "concepto": {
+        "termino": "Almacén de tránsito",
+        "definicion": "reciben pallets completos y expiden también pallets completos"
+      },
       "textoOficial": [
         "Los almacenes pueden ocupar localizaciones o puntos estratégicos de ubicación, entre el centro en el que tiene lugar la producción y los diferentes puntos de venta."
       ],
@@ -199,7 +210,8 @@
             "Multimodal = cambiar de transporte (barco → camión)."
           ]
         }
-      ]
+      ],
+      "ejemplo": "Una marca de bebidas tiene el almacén central en su fábrica, regionales cerca de las grandes ciudades y una plataforma de tránsito en el puerto para pasar la mercancía del barco al camión."
     },
     {
       "id": "t1-1-l3-funcion",
@@ -207,6 +219,11 @@
       "titulo": "Tipos de almacenes según la función empresarial",
       "emoji": "🏢",
       "estado": "completo",
+      "ideaClave": "Según para qué sirven: de servicio, reguladores y de distribución, generales de depósito y logísticos.",
+      "concepto": {
+        "termino": "Cross-docking",
+        "definicion": "se reenvía igual que se recibe o con pocas modificaciones"
+      },
       "textoOficial": [
         "A lo largo de toda la cadena de suministro (desde las adquisiciones de materias primas hasta la venta al cliente final), una empresa debe disponer de una serie de almacenes dependiendo de la fase de agregación de valor que esté teniendo lugar."
       ],
@@ -264,7 +281,9 @@
           ]
         }
       ],
-      "ilustracion": "ilu-funcion-empresarial"
+      "ilustracion": "ilu-funcion-empresarial",
+      "ejemplo": "Cross-docking: un camión descarga palés de varias marcas y en una hora salen repartidos en otros camiones hacia las tiendas.",
+      "ojo": "Los generales de depósito guardan mercancía de OTRAS empresas y cobran por ello."
     },
     {
       "id": "t1-1-l3-automatizacion",
@@ -272,6 +291,11 @@
       "titulo": "Tipos de almacenes según el grado de automatización",
       "emoji": "🤖",
       "estado": "completo",
+      "ideaClave": "Cuanto más automatizado, más alto, con pasillos más estrechos y menos personas.",
+      "concepto": {
+        "termino": "Automatización",
+        "definicion": "hacer actividades propias del almacén con escasa o nula participación humana"
+      },
       "textoOficial": [
         "El mayor o menor grado en el que un almacén está automatizado (es decir, que consiga hacer actividades propias del almacén con escasa o nula participación humana) afecta directamente a la utilidad del mismo. Por lo tanto, este factor determina qué mercancías pueden o no almacenarse en él.",
         "Tendremos, dependiendo del grado de automatización, tres tipos de almacenes.",
@@ -310,7 +334,8 @@
           ]
         ]
       },
-      "ilustracion": "ilu-alturas-almacen"
+      "ilustracion": "ilu-alturas-almacen",
+      "ojo": "Convencional = hasta 10 m de altura y pasillos anchos, porque por ellos circulan personas y carretillas."
     },
     {
       "id": "t1-1-l3-titularidad",
@@ -318,6 +343,7 @@
       "titulo": "Tipos de almacenes según la titularidad",
       "emoji": "🔑",
       "estado": "completo",
+      "ideaClave": "Según de quién es: en propiedad, en alquiler o en leasing.",
       "textoOficial": [
         "Por último, vamos a ver los almacenes desde el enfoque de la inversión, podremos clasificar los almacenes en función de quién sea el propietario del mismo."
       ],
@@ -365,7 +391,8 @@
           ]
         }
       ],
-      "ilustracion": "ilu-titularidad"
+      "ilustracion": "ilu-titularidad",
+      "ojo": "Leasing es un alquiler largo, no una compra."
     },
     {
       "id": "t1-1-l3-escalonamiento",
@@ -373,14 +400,29 @@
       "titulo": "Escalonamiento",
       "emoji": "🪜",
       "estado": "completo",
+      "ideaClave": "Los almacenes buffer o pulmón abastecen a mayoristas y minoristas de una zona, cerca de los puntos de venta.",
+      "concepto": {
+        "termino": "Buffer o pulmón",
+        "definicion": "almacenes cuya función es suministrar a los clientes mayoristas y minoristas de una determinada región o comarca"
+      },
       "nota": "En el PDF aparece al final un apartado «Escalonamiento» que repite centrales, tránsito, generales de depósito y logísticos, y añade «Buffer o pulmones» con el mismo texto que los regionales.",
       "textoOficial": [
         "Buffer o pulmones: Son almacenes cuya función es suministrar a los clientes mayoristas y minoristas de una determinada región o comarca. Se usan para abastecer a un mercado concreto, y deben estar cerca de los puntos de venta de manera que las rutas de distribución se minimicen, dando un servicio mejor y más económico."
       ],
       "enCorto": [
         "Buffer o pulmón: el temario lo describe con el mismo texto que los almacenes regionales (cerca de las tiendas, abastecen una zona)."
-      ]
+      ],
+      "ojo": "El temario usa casi el mismo texto para los almacenes regionales: los dos están cerca de los puntos de venta."
     }
+  ],
+  "resumen": [
+    "6 criterios para clasificar un almacén.",
+    "Estructura: al aire libre o cubierto.",
+    "Mercancía: materias primas, auxiliares, en curso, intermedios, terminado y diversos.",
+    "Localización: central, regional o de tránsito.",
+    "Función: servicio, regulador y distribución, general de depósito o logístico.",
+    "Automatización: convencional, automatizado o automático.",
+    "Titularidad: en propiedad, en alquiler o en leasing."
   ],
   "repaso": [
     {

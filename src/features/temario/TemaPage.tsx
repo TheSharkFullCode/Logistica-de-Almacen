@@ -1,4 +1,4 @@
-// Página de un tema: índice de lecciones, bloques que se desbloquean al hacer scroll y repaso al final de cada lección.
+// Página de un tema: índice de apartados, secciones que se desbloquean al hacer scroll y repaso al final de cada apartado.
 import { Link, useParams } from 'react-router';
 import Hero from '../../components/Hero';
 import BarraProgreso from '../../components/BarraProgreso';
@@ -30,29 +30,29 @@ export default function TemaPage() {
         <BarraProgreso valor={progresoTema(tema, vistosSet)} etiqueta="Visto de este tema" sobreDegradado />
       </Hero>
 
-      <nav className={estilos.indice} aria-label="Lecciones del tema">
-        {tema.lecciones.map((leccion) => (
-          <a key={leccion.id} href={`#${leccion.id}`} className={comun.botonSecundario}>
-            {leccion.emoji} {leccion.numero}. {leccion.titulo}
+      <nav className={estilos.indice} aria-label="Apartados del tema">
+        {tema.apartados.map((apartado) => (
+          <a key={apartado.id} href={`#${apartado.id}`} className={comun.botonSecundario}>
+            {apartado.emoji} {apartado.numero}. {apartado.titulo}
           </a>
         ))}
       </nav>
 
-      {tema.lecciones.map((leccion) => (
-        <section key={leccion.id} id={leccion.id} className={estilos.leccion}>
-          <h2 className={estilos.tituloLeccion}>
-            <span className={comun.insignia}>Lección {leccion.numero}</span> {leccion.emoji} {leccion.titulo}
+      {tema.apartados.map((apartado) => (
+        <section key={apartado.id} id={apartado.id} className={estilos.apartado}>
+          <h2 className={estilos.tituloApartado}>
+            <span className={comun.insignia}>Apartado {apartado.numero}</span> {apartado.emoji} {apartado.titulo}
           </h2>
-          {leccion.bloques.map((bloque) => (
+          {apartado.bloques.map((bloque) => (
             <Bloque key={bloque.id} bloque={bloque} visto={vistosSet.has(bloque.id)} />
           ))}
-          {leccion.repaso.length > 0 ? (
+          {apartado.repaso.length > 0 ? (
             <div className={estilos.repaso}>
-              <h3>🧩 Repaso de la lección {leccion.numero}</h3>
+              <h3>🧩 Repaso del apartado {apartado.numero}</h3>
               <p className={comun.tenue}>
-                {notas[`repaso-${leccion.id}`] === undefined ? 'Aún no lo has hecho.' : `Tu mejor nota: ${notas[`repaso-${leccion.id}`]} / 10`}
+                {notas[`repaso-${apartado.id}`] === undefined ? 'Aún no lo has hecho.' : `Tu mejor nota: ${notas[`repaso-${apartado.id}`]} / 10`}
               </p>
-              <Cuestionario key={leccion.id} id={`repaso-${leccion.id}`} preguntas={leccion.repaso} />
+              <Cuestionario key={apartado.id} id={`repaso-${apartado.id}`} preguntas={apartado.repaso} />
             </div>
           ) : null}
         </section>

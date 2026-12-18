@@ -3,5 +3,20 @@
   "codigo": "1.1",
   "titulo": "Descripción de las características básicas de un almacén",
   "emoji": "🏭",
-  "estado": "completo"
+  "estado": "completo",
+  "objetivos": [
+    "Explicar qué es un almacén y sus 4 funciones.",
+    "Reconocer las 6 zonas y los 4 elementos materiales de un almacén.",
+    "Distinguir los 6 tipos de existencias y por qué hay que clasificarlas.",
+    "Clasificar un almacén según los 6 criterios."
+  ],
+  "mapa": "ilu-mapa-t1-1",
+  "cierre": {
+    "textoOficial": [
+      "¡ENHORABUENA! Has terminado la unidad."
+    ],
+    "enCorto": [
+      "Ya sabes qué es un almacén, sus 6 zonas, sus 4 elementos, los 6 tipos de existencias y las 6 formas de clasificar un almacén."
+    ]
+  }
 }
