@@ -57,7 +57,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 ## 📏 Reglas propias
 - Estructura fija: **Módulo → Tema (unidad didáctica) → Apartado → Sección**. En los datos, una sección es un bloque.
 - Cada bloque lleva **`textoOficial`** (texto del curso, entero y sin tocar) y **`enCorto`** (explicación fácil con emojis). Nunca se mezclan.
-- Cada sección de un tema lleva **`ideaClave`** (obligatoria). Opcionales: `concepto`, `ejemplo`, `ojo`. La definición del `concepto` se copia **tal cual** del texto oficial (el test lo comprueba).
+- Cada sección de un tema lleva **`ideaClave`** (obligatoria). Opcionales: `concepto`, `ejemplo`, `ojo`. La definición del `concepto` se copia **tal cual** del texto oficial (el test lo comprueba). No se muestra la fuente: todo sale del propio curso.
 - Cada apartado lleva `resumen`; cada tema, `objetivos` y `cierre`.
 - `origen` de una pregunta: `curso` = explicación oficial de la plataforma · `nexus` = explicación añadida.
 - Un bloque que no está `completo` lleva `nota` diciendo qué falta (lo exige el test).
@@ -91,6 +91,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | 2026-12-18 | Se mantienen los ids de bloques y repasos (`t1-1-l1-…`, `repaso-t1-1-l1`) | El progreso y las notas guardadas siguen valiendo sin migración |
 | 2026-12-18 | Minutos de estudio calculados a 120 palabras/min sobre el texto «En corto», idea clave, concepto, ejemplo, ojo y resumen | Una sola función; no hay que escribir minutos a mano |
 | 2026-12-18 | Las tarjetas de repaso salen del glosario (`apareceEn` = tema) y el test del tema junta los repasos de sus apartados | Un dato, un sitio: nada duplicado |
+| 2026-12-18 | Sin línea «Fuente» en los conceptos | Oscar: todo sale del curso, no hace falta decirlo |
 | 2026-12-17 | Tabla de palés: las celdas vacías del PDF se rellenan con el ancho de la fila anterior | Es la lectura lógica de la tabla original |
 
 ## 🎫 Tickets abiertos
