@@ -10,7 +10,7 @@
   { "id": "agv", "termino": "AGV", "definicion": "Sistema automático de transporte: vehículo que mueve la mercancía sin conductor.", "apareceEn": "t1-1" },
   { "id": "wms", "termino": "WMS / SGA", "definicion": "Software de gestión de almacén. Controla la ubicación de cada producto, el stock, el picking y la trazabilidad.", "apareceEn": "t1-1" },
   { "id": "rtls", "termino": "RTLS", "definicion": "Herramienta de localización en tiempo real de productos dentro del almacén.", "apareceEn": "t1-1" },
-  { "id": "rfid", "termino": "RFID", "definicion": "Etiquetas que se leen por radiofrecuencia, sin tener que escanearlas una a una a la vista.", "apareceEn": "t1-1" },
+  { "id": "rfid", "termino": "RFID", "definicion": "Identificación por radiofrecuencia (Radio Frequency Identification): etiqueta con un chip y una antena que un lector lee por ondas de radio, sin tocarla ni verla; se pueden leer muchas a la vez y a distancia.", "apareceEn": "t1-1" },
   { "id": "rampa-niveladora", "termino": "Rampa niveladora", "definicion": "Equipo de acceso del muelle que iguala la altura del camión con la del suelo del almacén.", "apareceEn": "t1-1" },
   { "id": "metodo-abc", "termino": "Método ABC", "definicion": "Clasifica las existencias según su valor y nivel de demanda para dar los mejores sitios a las más importantes.", "apareceEn": "t1-1" },
   { "id": "rotacion", "termino": "Rotación", "definicion": "Frecuencia con la que un producto entra y sale del almacén.", "apareceEn": "t1-1" },
