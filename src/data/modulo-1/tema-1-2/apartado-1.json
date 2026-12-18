@@ -813,40 +813,53 @@
       "tabla": {
         "columnas": [
           "Característica",
-          "🔗 Picking integrado",
-          "↔️ Picking independiente"
+          "Picking integrado",
+          "Picking independiente"
         ],
         "filas": [
           [
-            "📍 Ubicación",
+            "Ubicación",
             "En las mismas estanterías que el almacenaje general.",
             "En una zona exclusiva, separada de la reserva."
           ],
           [
-            "🧱 Distribución",
+            "Distribución",
             "Arriba: reserva (palés). Abajo: picking (cajas sueltas).",
             "Zona A: reserva en altura. Zona B: estanterías bajas para picking."
           ],
           [
-            "🦺 Seguridad",
+            "Seguridad",
             "Menor: operarios a pie y carretillas comparten pasillo.",
             "Mayor: sin maquinaria pesada en la zona de preparación."
           ],
           [
-            "⚡ Velocidad",
+            "Velocidad",
             "Media: pasillos más largos y altos.",
             "Muy alta: pasillos cortos y mercancía a mano."
           ],
           [
-            "📐 Espacio",
+            "Espacio",
             "Ahorra superficie: una estantería, dos funciones.",
             "Necesita más espacio: dos zonas y reposición entre ellas."
           ],
           [
-            "🎯 Ideal para…",
+            "Ideal para…",
             "Pocos pedidos diarios, mercancía grande o almacenes medianos.",
             "Muchos pedidos pequeños y rápidos (comercio electrónico)."
           ]
+        ],
+        "iconosFilas": [
+          "/fotos/t1-2/iconos/ubicacion.png",
+          "/fotos/t1-2/iconos/distribucion.png",
+          "/fotos/t1-2/iconos/seguridad.png",
+          "/fotos/t1-2/iconos/velocidad.png",
+          "/fotos/t1-2/iconos/espacio.png",
+          "/fotos/t1-2/iconos/ideal.png"
+        ],
+        "iconosColumnas": [
+          "",
+          "/fotos/t1-2/iconos/integrado.png",
+          "/fotos/t1-2/iconos/independiente.png"
         ]
       }
     }

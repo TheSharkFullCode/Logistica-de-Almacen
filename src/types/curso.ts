@@ -46,6 +46,10 @@ export interface Concepto {
 export interface Tabla {
   columnas: string[];
   filas: string[][];
+  /** Icono pequeño (ruta en public/fotos) delante de cada fila; mismo orden que filas. */
+  iconosFilas?: string[];
+  /** Icono pequeño delante de cada cabecera; '' si esa columna no lleva. */
+  iconosColumnas?: string[];
 }
 
 export interface Bloque {
