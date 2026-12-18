@@ -27,3 +27,4 @@
 | 2026-12-18 | T-24 | Siglas pulsables: al tocar WMS, RFID… se abre una burbuja con su significado (funciona también en el móvil). |
 | 2026-12-18 | T-25 | Burbuja de siglas con marco morado, cabecera «🔤 Sigla» y nombre, traducción y explicación separados. |
 | 2026-12-18 | T-26 | Receta escrita en el CEREBRO: flujo para cada tema nuevo en formato academia. |
+| 2026-12-18 | T-27 | Añadidos del tema 1.1: recuadro «Al adentrarnos…», transcripción del audio de materias primas (ejemplo del chip) y foto de bobinas. |

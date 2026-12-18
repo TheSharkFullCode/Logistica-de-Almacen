@@ -128,10 +128,12 @@
       "ideaClave": "No basta con saber qué hay y dónde: hay que saber para qué sirve cada producto en el negocio.",
       "textoOficial": [
         "Una clasificación efectiva de las existencias es, por lo tanto, fundamental para el manejo exitoso de un almacén.",
-        "No solo se trata de saber qué se tiene y dónde se tiene, sino de comprender cómo cada tipo de existencia contribuye a los objetivos generales del negocio y cómo puede gestionarse de manera óptima para maximizar la eficiencia y la rentabilidad."
+        "No solo se trata de saber qué se tiene y dónde se tiene, sino de comprender cómo cada tipo de existencia contribuye a los objetivos generales del negocio y cómo puede gestionarse de manera óptima para maximizar la eficiencia y la rentabilidad.",
+        "Al adentrarnos en los tipos específicos de existencias, nos enfocaremos en las estrategias para clasificar y gestionar cada uno eficazmente, resaltando la importancia de este proceso en la creación de un almacén dinámico y responsive que pueda adaptarse a las cambiantes demandas del mercado."
       ],
       "enCorto": [
-        "No basta con saber qué hay y dónde: hay que saber para qué sirve cada cosa."
+        "No basta con saber qué hay y dónde: hay que saber para qué sirve cada cosa.",
+        "👉 Lo que viene ahora: cada tipo de existencia y cómo se clasifica y se gestiona, para tener un almacén que se adapte rápido a lo que pide el mercado."
       ]
     },
     {
@@ -150,10 +152,21 @@
         "Entendemos como materias primas todos aquellos productos que serán entradas en el proceso productivo."
       ],
       "enCorto": [
-        "Lo que ENTRA a fabricarse. Solo existe en empresas que fabrican o transforman."
+        "Lo que ENTRA a fabricarse. Solo existe en empresas que fabrican o transforman.",
+        "🌾 Puede venir de la naturaleza (piedra, arena, cereales) o estar ya fabricada por otra empresa.",
+        "🔄 Lo que para el proveedor es producto terminado, para quien lo compra y lo usa para fabricar es materia prima."
       ],
-      "ejemplo": "La madera para una fábrica de muebles o la harina para una panadería.",
-      "ojo": "Una tienda que solo compra y vende no tiene materias primas: tiene mercaderías."
+      "ejemplo": "Un chip: para la fábrica que lo hace es producto terminado; para la fábrica de ordenadores que lo monta, es materia prima. Lo mismo la madera para una fábrica de muebles o la harina para una panadería.",
+      "ojo": "Una tienda que solo compra y vende no tiene materias primas: tiene mercaderías.",
+      "transcripcion": "Podemos estar hablando de productos extraídos de la naturaleza (piedra, arena, cereales, etc.) o productos ya elaborados por otra empresa (que por lo tanto para la empresa suministradora serían producto acabado) que se introducirán en el proceso productivo. Un chip para una fábrica de ordenadores sería “materia prima”.",
+      "fotos": [
+        {
+          "src": "/fotos/bobinas-materia-prima.jpg",
+          "alt": "Almacén con bobinas de plástico apiladas en palés y estanterías, y dos operarios revisando el inventario",
+          "ancho": 794,
+          "alto": 538
+        }
+      ]
     },
     {
       "id": "t1-1-l2-factores",
