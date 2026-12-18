@@ -410,7 +410,6 @@
           ],
           "enCorto": [
             "Lo que MUEVE: carretillas, transpaletas, apiladores, recogepedidos, cintas y AGV (vehículos que se mueven solos).",
-            "🤖 AGV = Automated Guided Vehicle (vehículo de guiado automático): carro o carretilla que se mueve solo por el almacén siguiendo un recorrido, sin conductor.",
             "⚠️ Pregunta de examen: las carretillas son manutención; el WMS NO."
           ]
         },
@@ -424,8 +423,15 @@
           ],
           "enCorto": [
             "Por donde ENTRA y SALE: muelles con rampas niveladoras, puertas rápidas, seccionales y cortafuegos.",
-            "La rampa niveladora iguala la altura del camión con la del suelo del almacén."
-          ]
+            "La rampa niveladora iguala la altura del camión con la del suelo del almacén.",
+            "👀 En la foto: una fila de muelles numerados. El marco negro es el abrigo, que se ajusta al camión para que no entre frío ni lluvia, y abajo está la rampa niveladora."
+          ],
+          "foto": {
+            "src": "/fotos/muelles-de-carga.jpg",
+            "alt": "Fachada de un almacén con muelles de carga numerados, abrigos negros y rampas niveladoras",
+            "ancho": 1115,
+            "alto": 715
+          }
         },
         {
           "id": "sistemas-informacion",
@@ -436,35 +442,29 @@
             "La integración de tecnologías como RFID, códigos de barras y terminales móviles facilita la digitalización de las operaciones y la toma de decisiones basada en datos fiables y actualizados."
           ],
           "enCorto": [
-            "Lo que CONTROLA: WMS, control de inventario y RTLS (localización en tiempo real).",
+            "Lo que CONTROLA: WMS (el programa del almacén), control de inventario y RTLS (localización en tiempo real).",
             "RFID, códigos de barras y terminales RECOGEN los datos; el WMS los GESTIONA.",
-            "💻 WMS = Warehouse Management System (sistema de gestión de almacenes). En español se llama SGA. Es el programa que sabe qué hay, dónde está, dónde guardar lo que llega y qué coger para cada pedido.",
-            "📍 RTLS = Real-Time Location System (sistema de localización en tiempo real): dice en cada momento dónde está un palé, una carretilla o una persona.",
-            "📡 RFID = identificación por radiofrecuencia (en inglés, Radio Frequency Identification): una etiqueta con un chip y una pequeña antena que un lector lee por ondas de radio, sin tocarla ni tenerla a la vista.",
-            "🆚 Código de barras: hay que acercar el lector y apuntar a cada etiqueta, de una en una. RFID: el lector capta muchas etiquetas a la vez y a distancia, incluso dentro de una caja.",
-            "🏭 Ejemplo: un palé con 40 cajas pasa por la puerta del muelle y el arco lector RFID las registra todas de golpe, sin abrir nada.",
-            "🔳 QR = Quick Response (respuesta rápida): código cuadrado que guarda más datos que un código de barras y se lee con un lector o con el móvil."
-          ]
+            "👀 En la imagen: el sistema de gestión, el programa que recibe los datos y los ordena."
+          ],
+          "foto": {
+            "src": "/fotos/recoleccion-3-sistema.jpg",
+            "alt": "El sistema de gestión: programa en un ordenador que recibe la información y trabaja con los datos de forma organizada",
+            "ancho": 397,
+            "alto": 400,
+            "esquema": true,
+            "credito": "Imagen: Libertis Solutions"
+          }
         }
       ],
       "ilustracion": "ilu-4-elementos",
       "ejemplo": "Estantería = almacenaje · transpaleta = manutención · rampa niveladora = acceso · lector de códigos + WMS = información.",
       "ojo": "Las carretillas son equipos de manutención; el WMS es un sistema de información. Cae en los tests.",
-      "fotos": [
-        {
-          "src": "/fotos/muelles-de-carga.jpg",
-          "alt": "Fachada de un almacén con muelles de carga numerados, abrigos y rampas niveladoras",
-          "ancho": 1115,
-          "alto": 715
-        },
-        {
-          "src": "/fotos/recoleccion-datos.jpg",
-          "alt": "Tecnologías de recolección de datos: etiquetas con código de barras, QR o RFID, lectores que las leen y el sistema de gestión que recibe los datos",
-          "ancho": 1149,
-          "alto": 622,
-          "credito": "Imagen: Libertis Solutions",
-          "esquema": true
-        }
+      "siglas": [
+        "WMS",
+        "SGA",
+        "RTLS",
+        "RFID",
+        "AGV"
       ]
     },
     {
@@ -540,13 +540,96 @@
           "enCorto": [
             "Códigos de barras y RFID: se leen solos, sin escribir a mano.",
             "Cada ubicación tiene su «dirección» (pasillo, módulo, nivel), como el portal y piso de una casa.",
-            "Con el WMS se sigue cada unidad desde que entra hasta que sale."
+            "Con el WMS se sigue cada unidad desde que entra hasta que sale.",
+            "👇 Cómo viajan los datos, paso a paso: en la sección siguiente."
           ]
         }
       ],
       "ilustracion": "ilu-metodo-abc",
       "ejemplo": "En el almacén de un súper, el agua y la leche (mucha rotación) están cerca de la zona de preparación; el turrón en agosto, al fondo.",
       "ojo": "ABC = valor y demanda. Rotación = cada cuánto entra y sale. Son dos criterios distintos."
+    },
+    {
+      "id": "t1-1-l1-trazabilidad-pasos",
+      "tipo": "pasos",
+      "titulo": "Identificación y trazabilidad: cómo viajan los datos, paso a paso",
+      "emoji": "📡",
+      "estado": "completo",
+      "ideaClave": "Los datos de un producto viajan en 3 pasos: la etiqueta los lleva → el lector los capta → el WMS los gestiona.",
+      "textoOficial": [],
+      "enCorto": [
+        "Este es el procedimiento que se sigue con cada producto que entra, se mueve o sale del almacén.",
+        "👀 = lo que ves en el dibujo · 📚 = la teoría que hay detrás."
+      ],
+      "items": [
+        {
+          "id": "etiqueta",
+          "emoji": "🏷️",
+          "titulo": "Paso 1 · La etiqueta: el producto lleva sus datos",
+          "textoOficial": [],
+          "foto": {
+            "src": "/fotos/recoleccion-1-etiqueta.jpg",
+            "alt": "Datos del producto: código de barras, código QR y etiqueta RFID",
+            "ancho": 405,
+            "alto": 408,
+            "esquema": true,
+            "credito": "Imagen: Libertis Solutions"
+          },
+          "enCorto": [
+            "👀 En la imagen: un código de barras, un código QR y una etiqueta RFID, tres formas de «escribir» los datos de un producto.",
+            "📚 Cada producto, caja o palé lleva una etiqueta impresa, pegada o colgada con sus datos: qué es, lote, fecha…",
+            "📚 Los datos van codificados en un formato estándar homologado, para que cualquier lector los entienda.",
+            "🆚 Código de barras: líneas, pocos datos · QR: cuadrado, más datos · RFID: un chip que se lee por radio sin verlo."
+          ]
+        },
+        {
+          "id": "lectura",
+          "emoji": "🔫",
+          "titulo": "Paso 2 · La lectura: un dispositivo capta los datos",
+          "textoOficial": [],
+          "foto": {
+            "src": "/fotos/recoleccion-2-lectura.jpg",
+            "alt": "Recolección: un lector RFID sobre una caja, una pistola que escanea un QR y un router wifi que envía los datos",
+            "ancho": 360,
+            "alto": 448,
+            "esquema": true,
+            "credito": "Imagen: Libertis Solutions"
+          },
+          "enCorto": [
+            "👀 En la imagen: un lector RFID sobre una caja, una pistola escaneando un QR y un router wifi que envía lo leído.",
+            "📚 El lector capta la etiqueta y la descodifica (la «traduce» a datos).",
+            "📚 Envía los datos al programa por wifi o cable, al momento y sin escribir nada a mano.",
+            "🆚 Código de barras: de uno en uno, apuntando con el lector. RFID: muchas etiquetas a la vez y a distancia, incluso dentro de una caja."
+          ]
+        },
+        {
+          "id": "sistema",
+          "emoji": "💻",
+          "titulo": "Paso 3 · El sistema de gestión: el WMS ordena los datos",
+          "textoOficial": [],
+          "foto": {
+            "src": "/fotos/recoleccion-3-sistema.jpg",
+            "alt": "Sistema de gestión: programa que recibe la información y trabaja con los datos de forma organizada",
+            "ancho": 397,
+            "alto": 400,
+            "esquema": true,
+            "credito": "Imagen: Libertis Solutions"
+          },
+          "enCorto": [
+            "👀 En la imagen: el ordenador con el programa de gestión recibiendo la información.",
+            "📚 El WMS (SGA en español) recibe los datos y los organiza: qué ha entrado, dónde está y qué falta.",
+            "📚 Así se sigue cada unidad desde que entra hasta que sale: eso es la trazabilidad."
+          ]
+        }
+      ],
+      "ejemplo": "Llega un palé con 40 cajas de tornillos: cada caja trae su etiqueta RFID (1); al pasar por el arco lector del muelle se leen todas de golpe (2); el WMS las da de alta y les asigna ubicación (3). Cuando un cliente pide una caja, se vuelve a leer al salir y el WMS la da de baja.",
+      "ojo": "Las etiquetas y los lectores solo RECOGEN los datos; quien los GESTIONA es el WMS.",
+      "siglas": [
+        "RFID",
+        "QR",
+        "WMS",
+        "SGA"
+      ]
     },
     {
       "id": "t1-1-l1-objetivos",

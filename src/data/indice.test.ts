@@ -54,5 +54,7 @@ describe('datos del curso', () => {
     const sinExplicar = candidatasASigla(texto).filter((c) => !explicadas.has(c) && !PALABRAS_EN_MAYUSCULAS.has(c));
     expect(sinExplicar).toEqual([]);
     expect(siglas.every((s) => s.original && s.traduccion && s.queEs)).toBe(true);
+    const pedidas = [...temas.flatMap((t) => t.apartados.flatMap((a) => a.bloques)), ...materiales.flatMap((m) => m.bloques)].flatMap((b) => b.siglas ?? []);
+    expect(pedidas.filter((s) => !explicadas.has(s))).toEqual([]);
   });
 });

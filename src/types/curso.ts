@@ -65,6 +65,8 @@ export interface Bloque {
   concepto?: Concepto;
   /** Error típico o confusión frecuente. */
   ojo?: string;
+  /** Siglas que se usan en la sección: se explican en un recuadro corto al final (datos en siglas.json). */
+  siglas?: string[];
   nota?: string;
 }
 

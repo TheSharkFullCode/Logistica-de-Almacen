@@ -12,6 +12,7 @@ import Concepto from './seccion/Concepto';
 import Explicacion from './seccion/Explicacion';
 import Ejemplo from './seccion/Ejemplo';
 import Ojo from './seccion/Ojo';
+import SiglasSeccion from './seccion/SiglasSeccion';
 import estilos from './Bloque.module.css';
 
 interface Props {
@@ -61,6 +62,7 @@ export default function Bloque({ bloque, visto, nivel = 'h3' }: Props) {
       {bloque.tabla ? <Tabla tabla={bloque.tabla} /> : null}
       {bloque.ejemplo ? <Ejemplo texto={bloque.ejemplo} /> : null}
       {bloque.ojo ? <Ojo texto={bloque.ojo} /> : null}
+      {bloque.siglas ? <SiglasSeccion lista={bloque.siglas} /> : null}
       {bloque.nota ? <p className={estilos.nota}>ℹ️ {bloque.nota}</p> : null}
     </section>
   );

@@ -2,7 +2,7 @@
 import type { ReactNode } from 'react';
 import estilos from './Seccion.module.css';
 
-export type VariantePieza = 'idea' | 'concepto' | 'explicacion' | 'ejemplo' | 'ojo' | 'resumen';
+export type VariantePieza = 'idea' | 'concepto' | 'explicacion' | 'ejemplo' | 'ojo' | 'resumen' | 'siglas';
 
 interface Props {
   variante: VariantePieza;

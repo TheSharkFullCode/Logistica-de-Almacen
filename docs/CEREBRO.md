@@ -49,7 +49,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | cuándo cuenta un bloque como visto | src/features/temario/hooks/useMarcarAlVer.ts | progreso de toda la web |
 | tests y repasos (barajar, corregir, explicación) | src/features/evaluacion/components/Cuestionario.tsx, PreguntaCard.tsx | Tema (repasos), Evaluación |
 | ilustraciones de los bloques (textos, colores, tipo) | src/data/ilustraciones.json · se pintan con src/features/temario/components/ilustraciones/ | Tema, Materiales |
-| fotos y esquemas de un bloque | campo `fotos` del bloque en el JSON (`esquema: true` para imágenes con texto, `credito` si no es propia); un item también puede llevar su `foto` (un paso de un esquema, explicado en su enCorto con 👀 lo que se ve y 📚 la teoría) · archivos en public/fotos/ · se pintan con src/features/temario/components/Galeria.tsx | Tema, Materiales |
+| fotos y esquemas de un bloque | campo `fotos` del bloque en el JSON (`esquema: true` para imágenes con texto, `credito` si no es propia); cada imagen va en el item o la sección cuya teoría explica, nunca suelta; un item también puede llevar su `foto` (un paso de un esquema, explicado en su enCorto con 👀 lo que se ve y 📚 la teoría) · archivos en public/fotos/ · se pintan con src/features/temario/components/Galeria.tsx | Tema, Materiales |
 | glosario con buscador y sección 🔤 Siglas | src/features/glosario/GlosarioPage.tsx | Glosario |
 | siglas (WMS, RFID, AGV…): significado y traducción | src/data/siglas.json · se marcan en el texto con src/features/temario/components/ConSiglas.tsx · búsqueda en src/lib/siglas.ts | todo el texto del temario, materiales, tests y glosario |
 | materiales del tutor | src/features/materiales/ | Materiales |
@@ -60,7 +60,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 - Cada bloque lleva **`textoOficial`** (texto del curso, entero y sin tocar) y **`enCorto`** (explicación fácil con emojis). Nunca se mezclan.
 - Cada sección de un tema lleva **`ideaClave`** (obligatoria). Opcionales: `concepto`, `ejemplo`, `ojo`. La definición del `concepto` se copia **tal cual** del texto oficial (el test lo comprueba). No se muestra la fuente: todo sale del propio curso.
 - Cada apartado lleva `resumen`; cada tema, `objetivos` y `cierre`.
-- **Toda sigla se explica**: va en `src/data/siglas.json` (original, traducción y qué es) y, donde se usa por primera vez en el temario, una línea que la traduce. En la web sale subrayada con su significado al pasar el ratón y en Glosario → 🔤 Siglas. El test falla si aparece una sigla sin explicar (las palabras en mayúsculas para remarcar van en `PALABRAS_EN_MAYUSCULAS` de indice.test.ts).
+- **Toda sigla se explica**: va en `src/data/siglas.json` (original, traducción y qué es) y la sección que la usa la lista en su campo `siglas` (recuadro 🔤 corto al final). No se meten definiciones largas dentro de las tarjetas. En la web sale subrayada con su significado al pasar el ratón y en Glosario → 🔤 Siglas. El test falla si aparece una sigla sin explicar (las palabras en mayúsculas para remarcar van en `PALABRAS_EN_MAYUSCULAS` de indice.test.ts).
 - `origen` de una pregunta: `curso` = explicación oficial de la plataforma · `nexus` = explicación añadida.
 - Un bloque que no está `completo` lleva `nota` diciendo qué falta (lo exige el test).
 - **No se usan imágenes de los PDFs del curso.** Las ilustraciones son propias (ids `ilu-*` en el campo `ilustracion`). Las fotos de almacén de la cápsula sí se usan, recortadas de las capturas (campo `fotos`).

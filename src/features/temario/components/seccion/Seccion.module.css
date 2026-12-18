@@ -94,3 +94,26 @@
   display: grid;
   gap: var(--espacio-1);
 }
+
+.siglas {
+  margin: 0;
+  display: grid;
+  gap: var(--espacio-1);
+}
+
+.sigla {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espacio-2);
+  font-size: var(--texto-sm);
+}
+
+.sigla dt {
+  font-weight: var(--peso-fuerte);
+  min-width: var(--espacio-8);
+}
+
+.sigla dd {
+  margin: 0;
+  color: var(--color-texto-suave);
+}
