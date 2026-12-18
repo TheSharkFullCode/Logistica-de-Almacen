@@ -55,9 +55,11 @@ export default function Bloque({ bloque, visto, nivel = 'h3' }: Props) {
         )}
       </Explicacion>
 
+      {/* Las fotos de la sección van pegadas a su explicación, antes de las tarjetas, para que no queden sueltas. */}
+      {bloque.fotos ? <Galeria fotos={bloque.fotos} /> : null}
+
       {bloque.transcripcion ? <blockquote className={estilos.transcripcion}>🔊 {bloque.transcripcion}</blockquote> : null}
       {bloque.items ? <Items tipo={bloque.tipo} items={bloque.items} modo={modo} /> : null}
-      {bloque.fotos ? <Galeria fotos={bloque.fotos} /> : null}
       {bloque.ilustracion ? <Ilustracion id={bloque.ilustracion} /> : null}
       {bloque.tabla ? <Tabla tabla={bloque.tabla} /> : null}
       {bloque.ejemplo ? <Ejemplo texto={bloque.ejemplo} /> : null}
