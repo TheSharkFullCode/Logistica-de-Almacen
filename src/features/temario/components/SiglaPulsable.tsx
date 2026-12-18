@@ -19,7 +19,13 @@ export default function SiglaPulsable({ sigla }: { sigla: Sigla }) {
       </button>
       {abierta ? (
         <span role="tooltip" className={estilos.burbuja}>
-          <strong>{sigla.sigla}</strong> = <em>{sigla.original}</em> ({sigla.traduccion}). {sigla.queEs}
+          <span className={estilos.cabeceraBurbuja}>
+            <span>🔤 Sigla</span>
+            <span aria-hidden="true">✕ pulsa para cerrar</span>
+          </span>
+          <strong className={estilos.nombreSigla}>{sigla.sigla} · {sigla.original}</strong>
+          <span className={estilos.nombreSigla}>🇪🇸 {sigla.traduccion}</span>
+          {sigla.queEs}
         </span>
       ) : null}
     </>

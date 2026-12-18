@@ -17,14 +17,35 @@
 
 .burbuja {
   display: block;
-  margin: var(--espacio-1) 0 var(--espacio-2);
+  margin: var(--espacio-3) 0;
   max-width: var(--ancho-lectura);
-  padding: var(--espacio-2) var(--espacio-3);
+  padding: var(--espacio-3) var(--espacio-4);
   border-radius: var(--radio-md);
-  border-left: var(--grosor-acento) solid var(--color-acento);
-  background: var(--color-superficie-alta);
-  color: var(--color-texto);
+  border: var(--grosor-borde-fuerte) solid var(--ilu-morado);
+  background: var(--color-superficie);
+  box-shadow: var(--sombra);
+  color: var(--color-texto-suave);
   font-size: var(--texto-sm);
   font-weight: var(--peso-normal);
+  font-style: normal;
   line-height: var(--interlineado);
+}
+
+.cabeceraBurbuja {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--espacio-3);
+  margin-bottom: var(--espacio-1);
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-fuerte);
+  text-transform: uppercase;
+  letter-spacing: var(--espaciado-etiqueta);
+  color: var(--ilu-morado);
+}
+
+.nombreSigla {
+  display: block;
+  margin-bottom: var(--espacio-1);
+  font-size: var(--texto-md);
+  color: var(--color-texto);
 }
