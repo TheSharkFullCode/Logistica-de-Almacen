@@ -172,4 +172,12 @@ Todas en `src/data/ilustraciones.json`. Para añadir una: crearla ahí (tipo flu
 **Añadir un apartado nuevo:** crear `src/data/modulo-N/tema-N-N/apartado-N.json` (copiar la forma de uno existente: cada sección con `ideaClave`, y el apartado con `resumen`) → importarlo en `src/data/indice.ts` → `npm run check`. Si algo está mal, el test dice qué y dónde.
 **Añadir un tema nuevo:** `tema.json` (con objetivos, cierre y mapa) + apartados → añadirlo a `temas` en `indice.ts` → cambiar su `estado` en `curso.json`.
 
+**🎓 Flujo para cada tema nuevo (formato academia, el que quiere Oscar):**
+1. **Recibir:** Oscar pasa capturas o PDF sección a sección. Cada entrega se pasa enseguida a JSON en `src/data/modulo-N/tema-N-N/` con el texto oficial **tal cual** en `textoOficial` (estado `parcial`, con `nota` de lo que falta). Nada se pierde.
+2. **Clasificar** (cuando el tema está entero): repartir en apartados (las lecciones del curso) y secciones (un concepto por sección).
+3. **Enriquecer cada sección:** 💡 `ideaClave` · 📖 `concepto` (definición copiada tal cual del texto oficial) · 🗣️ `enCorto` (explicación fácil con emojis) · 🏭 `ejemplo` real · ⚠️ `ojo` (error típico) · 🔤 `siglas` (cada sigla nueva a `siglas.json`).
+4. **Imágenes:** cada una en la sección o tarjeta cuya teoría explica, nunca suelta. Si es un esquema con varios pasos, se divide en sus pasos (👀 lo que se ve + 📚 la teoría, en secuencia). Ilustraciones propias en `ilustraciones.json`.
+5. **Cerrar el tema:** `resumen` de cada apartado, `repaso` (preguntas), `objetivos`, `cierre`, `mapa` y términos nuevos al glosario (salen como tarjetas). Estado `completo` en `tema.json` y en `curso.json`.
+6. **Comprobar y entregar:** `npm run check` y un vistazo rápido; un commit por entrega; Oscar solo hace `git push`.
+
 <p align="center">Hecho por <b>Oscar Rodríguez</b></p>

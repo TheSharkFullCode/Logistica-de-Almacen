@@ -26,3 +26,4 @@
 | 2026-12-18 | T-23 | «El viaje de la mercancía» dividida por zonas en las tarjetas de Zonas físicas; «Zonas según procedimiento» dividida en las 13 funciones (recepción, reserva, reposición, picking, packing, expedición). |
 | 2026-12-18 | T-24 | Siglas pulsables: al tocar WMS, RFID… se abre una burbuja con su significado (funciona también en el móvil). |
 | 2026-12-18 | T-25 | Burbuja de siglas con marco morado, cabecera «🔤 Sigla» y nombre, traducción y explicación separados. |
+| 2026-12-18 | T-26 | Receta escrita en el CEREBRO: flujo para cada tema nuevo en formato academia. |
