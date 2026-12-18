@@ -319,7 +319,14 @@
           "enCorto": [
             "Se estudian los tipos de carga, cada cuánto llegan camiones y cuánto sitio necesitan.",
             "Se pueden reservar muelles solo para entregas JIT."
-          ]
+          ],
+          "foto": {
+            "src": "/fotos/t1-2/muelle-utilizacion.svg",
+            "alt": "Esquema: cuatro muelles, el cuarto reservado para entregas JIT, y lo que se estudia: tipos de carga, frecuencia y espacio",
+            "ancho": 400,
+            "alto": 260,
+            "esquema": true
+          }
         },
         {
           "id": "camiones-grandes",
@@ -331,7 +338,14 @@
           "enCorto": [
             "Delante del muelle, suelo de hormigón: cuando el semirremolque se suelta de la cabeza tractora se apoya en sus patas y en asfalto se hundiría.",
             "Y espacio para maniobrar y arrimar el camión al muelle."
-          ]
+          ],
+          "foto": {
+            "src": "/fotos/t1-2/muelle-hormigon.svg",
+            "alt": "Esquema: semirremolque suelto apoyado en sus patas sobre suelo de hormigón mientras la cabeza tractora se va",
+            "ancho": 400,
+            "alto": 260,
+            "esquema": true
+          }
         },
         {
           "id": "rampas",
@@ -345,11 +359,11 @@
             "Para camiones grandes: muelles hidráulicos o tijeras elevadoras en el suelo."
           ],
           "foto": {
-            "src": "/fotos/t1-2/carretilla-pasillo.jpg",
-            "alt": "Carretilla elevadora en un pasillo entre estanterías",
-            "ancho": 423,
-            "alto": 255,
-            "pequena": true
+            "src": "/fotos/t1-2/muelle-rampa.svg",
+            "alt": "Esquema: rampa niveladora entre la caja del camión y el almacén, carretilla entrando y tijera elevadora",
+            "ancho": 400,
+            "alto": 260,
+            "esquema": true
           }
         },
         {
@@ -362,7 +376,14 @@
           "enCorto": [
             "La mejor: en el lateral, con diseño en «U» (recepción y expedición juntas, se aprovecha mejor la gente y las máquinas).",
             "También en «T» o en línea recta: lo decide el flujo de mercancías."
-          ]
+          ],
+          "foto": {
+            "src": "/fotos/t1-2/muelle-ubicacion.svg",
+            "alt": "Esquema desde arriba de los diseños en U, en T y en línea recta, con recepción y expedición",
+            "ancho": 400,
+            "alto": 260,
+            "esquema": true
+          }
         },
         {
           "id": "posicion",
@@ -376,7 +397,14 @@
             "Tantos muelles como camiones cargando a la vez.",
             "Normalmente se entrega por la mañana y se recoge por la tarde.",
             "Hay que dejar sitio para poner más muelles en el futuro."
-          ]
+          ],
+          "foto": {
+            "src": "/fotos/t1-2/muelle-posicion.svg",
+            "alt": "Esquema: un muelle por camión, hueco para más muelles, entregas por la mañana y recogidas por la tarde",
+            "ancho": 400,
+            "alto": 260,
+            "esquema": true
+          }
         }
       ],
       "ejemplo": "Un almacén en «U»: los camiones descargan y cargan por el mismo lateral, y el mismo equipo de muelle atiende la recepción por la mañana y la expedición por la tarde.",
