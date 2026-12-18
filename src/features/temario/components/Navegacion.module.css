@@ -38,8 +38,8 @@
 }
 
 .enlaceActivo {
-  background: var(--ilu-azul-fondo);
-  color: var(--ilu-azul);
+  background: var(--color-indice-activo-fondo);
+  color: var(--color-indice-activo);
   font-weight: var(--peso-medio);
 }
 

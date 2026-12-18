@@ -38,6 +38,8 @@
   /* 🖼️ Colores de las ilustraciones: --ilu-X (borde y texto) y --ilu-X-fondo (relleno suave) */
   --ilu-azul: #1d4ed8;
   --ilu-azul-fondo: #dbeafe;
+  --color-indice-activo: var(--ilu-azul);
+  --color-indice-activo-fondo: var(--ilu-azul-fondo);
   --ilu-cian: #0e7490;
   --ilu-cian-fondo: #cffafe;
   --ilu-verde: #15803d;
@@ -142,4 +144,20 @@
   --ilu-morado-fondo: rgba(196, 181, 253, 0.14);
   --sombra: 0 10px 26px rgba(0, 0, 0, 0.35);
   --sombra-brillo: 0 0 0 3px rgba(96, 165, 250, 0.45);
+}
+
+/* 🎨 Colores de cada unidad (tema). Sin entrada, la unidad usa los colores generales (azul).
+   Se aplica con data-unidad en las páginas del tema: portada, apartados y cierre. */
+[data-unidad='t1-2'] {
+  --degradado-principal: linear-gradient(135deg, #0f766e, #0e7490);
+  --degradado-boton: linear-gradient(135deg, #0f766e, #0369a1);
+  --color-acento: #0f766e;
+  --color-indice-activo: #0f766e;
+  --color-indice-activo-fondo: #ccfbf1;
+}
+
+:root[data-tema='oscuro'] [data-unidad='t1-2'] {
+  --color-acento: #2dd4bf;
+  --color-indice-activo: #5eead4;
+  --color-indice-activo-fondo: rgba(45, 212, 191, 0.14);
 }

@@ -5,6 +5,7 @@ import { estadoAvance, progresoApartado } from '../../../lib/progreso';
 import { ESTADOS_AVANCE } from '../../../data/estados';
 import { rutaApartado, rutaCierre, rutaTema } from '../rutas';
 import { usePantallaAncha } from '../hooks/usePantallaAncha';
+import { acciones } from '../../../store/progresoStore';
 import estilos from './Navegacion.module.css';
 
 interface Props {
@@ -35,7 +36,8 @@ export default function IndiceLateral({ tema, vistos, apartadoId }: Props) {
                 <ul className={estilos.secciones}>
                   {apartado.bloques.map((bloque) => (
                     <li key={bloque.id}>
-                      <Link to={{ pathname: ruta, hash: bloque.id }} className={estilos.seccion}>
+                      {/* Pulsar una sección la da por vista, igual que leerla bajando. */}
+                      <Link to={{ pathname: ruta, hash: bloque.id }} className={estilos.seccion} onClick={() => acciones.marcarVisto(bloque.id)}>
                         <span aria-hidden="true">{vistos.has(bloque.id) ? '✓' : '·'}</span> {bloque.titulo}
                       </Link>
                     </li>

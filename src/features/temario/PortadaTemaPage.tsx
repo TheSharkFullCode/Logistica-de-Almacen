@@ -26,7 +26,7 @@ export default function PortadaTemaPage() {
   const textoBoton = progreso === 0 ? 'Empezar' : continuar ? 'Continuar' : 'Ir al cierre del tema';
 
   return (
-    <>
+    <div data-unidad={tema.id}>
       <Hero
         etiqueta={`Módulo ${moduloDeTema(fichaCurso, tema.id)?.numero ?? ''} · Tema ${tema.codigo}`}
         titulo={`${tema.emoji} ${tema.titulo}`}
@@ -82,6 +82,6 @@ export default function PortadaTemaPage() {
       ) : null}
 
       <p className={comun.seccion}><Link to="/temario" className={comun.botonSecundario}>← Volver al temario</Link></p>
-    </>
+    </div>
   );
 }

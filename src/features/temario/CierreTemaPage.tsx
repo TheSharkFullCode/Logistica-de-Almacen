@@ -27,7 +27,7 @@ export default function CierreTemaPage() {
   const siguienteConContenido = siguiente ? buscarTema(temas, siguiente.id) : undefined;
 
   return (
-    <>
+    <div data-unidad={tema.id}>
       <Hero etiqueta={`Tema ${tema.codigo} · Cierre`} titulo={`🏁 Fin del tema ${tema.codigo}`} subtitulo={tema.cierre.enCorto.join(' ') || tema.cierre.textoOficial.join(' ')} />
 
       <div className={estilos.conIndice}>
@@ -76,6 +76,6 @@ export default function CierreTemaPage() {
           </section>
         </div>
       </div>
-    </>
+    </div>
   );
 }

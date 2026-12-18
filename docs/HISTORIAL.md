@@ -51,3 +51,4 @@
 | 2026-12-18 | T-48 | Tablas con iconos opcionales (filas y cabeceras); comparativa de picking con los iconos de la infografía en vez de emojis. |
 | 2026-12-18 | T-49 | Tema 1.2: «Utilización del almacén» con la imagen de Oscar en lugar del esquema dibujado. |
 | 2026-12-18 | T-50 | Quitados los créditos «Imagen: …» de todas las fotos. |
+| 2026-12-18 | T-51 | Índice: pulsar una sección la marca como vista. Colores por unidad (data-unidad); tema 1.2 en verde azulado. |

@@ -29,7 +29,7 @@ export default function ApartadoPage() {
   const modulo = moduloDeTema(fichaCurso, tema.id);
 
   return (
-    <>
+    <div data-unidad={tema.id}>
       <Hero
         etiqueta={`Módulo ${modulo?.numero ?? ''} · Tema ${tema.codigo} · Apartado ${vecinos.posicion} de ${vecinos.total} · ⏱️ ${minutosApartado(apartado)} min`}
         titulo={`${apartado.emoji} ${apartado.titulo}`}
@@ -57,6 +57,6 @@ export default function ApartadoPage() {
           <NavApartados tema={tema} vecinos={vecinos} />
         </div>
       </div>
-    </>
+    </div>
   );
 }
