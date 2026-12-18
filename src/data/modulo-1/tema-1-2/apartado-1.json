@@ -399,10 +399,10 @@
             "Hay que dejar sitio para poner más muelles en el futuro."
           ],
           "foto": {
-            "src": "/fotos/t1-2/muelle-posicion.svg",
-            "alt": "Esquema: un muelle por camión, hueco para más muelles, entregas por la mañana y recogidas por la tarde",
-            "ancho": 400,
-            "alto": 260,
+            "src": "/fotos/t1-2/muelles-capacidad.jpg",
+            "alt": "Almacén con tres camiones en tres muelles y un espacio vallado reservado para futuros muelles",
+            "ancho": 1320,
+            "alto": 818,
             "esquema": true
           }
         }
@@ -411,6 +411,75 @@
       "siglas": [
         "JIT"
       ]
+    },
+    {
+      "id": "t1-2-l1-muelles-cuantos",
+      "tipo": "pasos",
+      "titulo": "¿Cuántos muelles hacen falta?",
+      "emoji": "🔢",
+      "estado": "completo",
+      "ideaClave": "El número de muelles depende de cuántos camiones llegan, cuánto tardan en descargar y con qué medios se trabaja; y se reparten en el día: mañana entra, tarde sale.",
+      "textoOficial": [],
+      "enCorto": [
+        "Desarrollo de la tarjeta «Posición de camiones».",
+        "👀 = lo que ves · 📚 = la teoría."
+      ],
+      "items": [
+        {
+          "id": "factores",
+          "emoji": "⚖️",
+          "titulo": "1 · Los 3 factores que deciden el número de muelles",
+          "textoOficial": [],
+          "foto": {
+            "src": "/fotos/t1-2/muelles-factores.jpg",
+            "alt": "Tres factores: volumen de entregas, tiempo de descarga y traslado, y medios de manipulación",
+            "ancho": 1370,
+            "alto": 332,
+            "esquema": true
+          },
+          "enCorto": [
+            "👀 En la imagen: cajas y camión, un cronómetro con una rampa, y una carretilla con una transpaleta.",
+            "📚 Volumen de entregas: cuántos camiones llegan al día y en qué horas hay picos.",
+            "📚 Tiempo de descarga y traslado: cuánto tarda cada camión; cuanto más rápido, menos muelles hacen falta.",
+            "📚 Medios de manipulación: con pocas carretillas, transpaletas u operarios, sobran muelles porque no se pueden atender a la vez."
+          ]
+        },
+        {
+          "id": "manana",
+          "emoji": "🌅",
+          "titulo": "2 · Mañana: llegan las entregas",
+          "textoOficial": [],
+          "foto": {
+            "src": "/fotos/t1-2/muelles-manana.jpg",
+            "alt": "Por la mañana, de 8 a 12, camiones descargando en los muelles de recepción",
+            "ancho": 636,
+            "alto": 440,
+            "esquema": true
+          },
+          "enCorto": [
+            "👀 En la imagen: de 8:00 a 12:00, camiones en los muelles de recepción, operarios descargando y carretillas metiendo la mercancía.",
+            "📚 Por la mañana los muelles trabajan para recepción: descarga, control de la mercancía y entrada al almacén."
+          ]
+        },
+        {
+          "id": "tarde",
+          "emoji": "🌇",
+          "titulo": "3 · Tarde: se recogen los pedidos",
+          "textoOficial": [],
+          "foto": {
+            "src": "/fotos/t1-2/muelles-tarde.jpg",
+            "alt": "Por la tarde, de 14 a 18, camiones cargando pedidos preparados en los muelles de expedición",
+            "ancho": 636,
+            "alto": 440,
+            "esquema": true
+          },
+          "enCorto": [
+            "👀 En la imagen: de 14:00 a 18:00, los mismos muelles se usan para expedición: se cargan los pedidos preparados.",
+            "📚 Como entradas y salidas van en horas distintas, los mismos muelles sirven para las dos cosas y no hace falta duplicarlos."
+          ]
+        }
+      ],
+      "ojo": "Los muelles se calculan para la hora punta (cuando más camiones coinciden), no para la media del día, y siempre dejando hueco para crecer."
     },
     {
       "id": "t1-2-l1-zona-proteccion",

@@ -43,3 +43,4 @@
 | 2026-12-18 | T-40 | Tema 1.2: picking ampliado (cómo funciona, ejemplo, ventaja/desventaja en cada tipo) y tabla comparativa. |
 | 2026-12-18 | T-41 | Tema 1.2: quitada la infografía de picking entera (repetida); queda cada mitad en su tarjeta. |
 | 2026-12-18 | T-42 | Tema 1.2: esquemas propios (SVG) para las 5 tarjetas de factores de los muelles; fuera la foto de carretilla que no correspondía. |
+| 2026-12-18 | T-43 | Tema 1.2: imágenes de Oscar sobre muelles recortadas (capacidad en «Posición de camiones»; nueva sección «¿Cuántos muelles hacen falta?» con factores, mañana y tarde). |
