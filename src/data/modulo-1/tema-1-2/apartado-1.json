@@ -379,13 +379,16 @@
           ],
           "enCorto": [
             "La mejor: en el lateral, con diseño en «U» (recepción y expedición juntas, se aprovecha mejor la gente y las máquinas).",
-            "También en «T» o en línea recta: lo decide el flujo de mercancías."
+            "También en «T» o en línea recta: lo decide el flujo de mercancías.",
+            "👀 «U» (supermercados como Mercadona o Carrefour): recepción por la mañana y expedición a tiendas por la tarde por el mismo lado. Es el más recomendado: se comparten personal, máquinas y espacio.",
+            "👀 «T» (distribución de bebidas o alimentación por rutas): una recepción central y salidas separadas por destino (ruta norte, ruta sur). Es zonificar los muelles según la zona geográfica.",
+            "👀 Línea recta (paquetería como SEUR o DHL): entra por un lado y sale por el contrario, sin cruces ni almacenamiento largo. Es el cross-docking: pasa de un camión a otro en horas."
           ],
           "foto": {
-            "src": "/fotos/t1-2/muelle-ubicacion.svg",
-            "alt": "Esquema desde arriba de los diseños en U, en T y en línea recta, con recepción y expedición",
-            "ancho": 400,
-            "alto": 260,
+            "src": "/fotos/t1-2/muelles-flujo-ejemplos.jpg",
+            "alt": "Ejemplos reales de diseño de flujo: en U en supermercados, en T en distribución por rutas y en línea recta en paquetería y cross-docking",
+            "ancho": 1648,
+            "alto": 1048,
             "esquema": true
           }
         },

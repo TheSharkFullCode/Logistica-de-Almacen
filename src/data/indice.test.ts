@@ -9,6 +9,8 @@ import { validarTema } from '../lib/validarTema';
 const PALABRAS_EN_MAYUSCULAS = new Set([
   'ABC', 'ENTRA', 'GUARDA', 'MUEVE', 'SALE', 'OTRAS', 'OTROS', 'NO', 'REVISA', 'TAL', 'CUAL', 'SOBRA', 'TODO', 'YA', 'ANTES',
   'DENTRO', 'VALOR', 'POCO', 'PARA', 'DE', 'PREPARA', 'GESTIONA', 'RECOGEN', 'CONTROLA',
+  // Nombres de empresas (marcas), no siglas que haya que estudiar.
+  'SEUR', 'DHL',
 ]);
 
 describe('datos del curso', () => {
