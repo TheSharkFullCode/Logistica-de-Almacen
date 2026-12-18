@@ -187,10 +187,48 @@
     {
       "id": "t1-2-l1-zonificacion",
       "titulo": "Zonificación del almacenamiento",
-      "estado": "parcial",
-      "nota": "Falta la lista de zonas que viene después.",
+      "estado": "completo",
+      "nota": "En la plataforma solo aparecen estas 2 zonas (alta y media rotación).",
       "textoOficial": [
         "Podemos contar con las siguientes zonas, con el objetivo de optimizar recorridos y preparación de pedidos:"
+      ],
+      "items": [
+        {
+          "titulo": "Zona de productos de alta rotación",
+          "textoOficial": [
+            "En este sentido, estamos hablando de mercancías que se solicitan muchas veces pero en cantidades pequeñas. Puesto que se va a acudir muchas veces en búsqueda de estos productos, la zona de productos de alta rotación debe ser también la más próxima a la zona de picking, así como debe contar con un mayor espacio de almacenamiento."
+          ]
+        },
+        {
+          "titulo": "Zona de productos de rotación media",
+          "textoOficial": [
+            "En este caso, se necesita también de un volumen considerable y de un acceso medianamente cercano a la zona de preparación de pedidos. Las cantidades por pedido suelen ser mayores que en el caso de los productos de alta rotación, normalmente palets completos pedidos por cada cliente con una frecuencia más o menos periódica. Por lo tanto, en esta zona se puede almacenar en bloque, destinando una ubicación para cada referencia del mismo producto."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t1-2-l1-expedicion-picking",
+      "titulo": "Zonas de expedición · Zona de picking",
+      "estado": "completo",
+      "textoOficial": [
+        "Esta zona no es obligatoria en todos los almacenes, pero sí es imprescindible en aquellos casos en los que las mercancías salen del almacén en una configuración o composición diferente a la que tenían en la zona de almacenaje.",
+        "Hablaremos de dos tipos de zonas de preparación de pedidos:"
+      ],
+      "items": [
+        {
+          "titulo": "Zona de picking integrada",
+          "textoOficial": [
+            "Esta zona es conveniente cuando hay que separar los productos almacenados de su unidad de carga original para hacer pedidos individuales y, por lo tanto, el picking se hace en las estanterías de almacenaje. Hablaremos a su vez de picking mecánico o manual."
+          ]
+        },
+        {
+          "titulo": "Zona de picking independiente",
+          "textoOficial": [
+            "Esto ocurre cuando existen dos zonas claramente separadas de almacenaje y picking. Esta preparación de pedidos puede tener lugar sobre el suelo o sobre estanterías. Cuando hablamos de preparación sobre el suelo, normalmente lo que ocurre es que las unidades de carga en las estanterías son pallets y que por lo tanto se deben extraer para poder preparar pedidos con unidades más pequeñas.",
+            "El picking se realizará directamente sobre las estanterías cuando éstas estén diseñadas específicamente para picking."
+          ]
+        }
       ]
     }
   ],
