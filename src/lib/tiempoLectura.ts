@@ -16,6 +16,7 @@ function textosBloque(bloque: Bloque): string[] {
     ...bloque.enCorto,
     bloque.ejemplo ?? '',
     bloque.ojo ?? '',
+    bloque.transcripcion ?? '',
     ...(bloque.items ?? []).flatMap((item) => item.enCorto),
   ];
 }

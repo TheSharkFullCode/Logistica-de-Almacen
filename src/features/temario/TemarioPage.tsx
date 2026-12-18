@@ -1,5 +1,7 @@
 // Temario: los módulos con sus temas, estado y progreso. Se puede entrar a cualquier tema con contenido.
 import { Link } from 'react-router';
+import { minutosTema } from '../../lib/tiempoLectura';
+import { rutaTema } from './rutas';
 import Hero from '../../components/Hero';
 import BarraProgreso from '../../components/BarraProgreso';
 import comun from '../../components/comun.module.css';
@@ -28,10 +30,10 @@ export default function TemarioPage() {
             {modulo.temas.map((resumen) => {
               const tema = buscarTema(temas, resumen.id);
               return tema ? (
-                <Link key={resumen.id} to={`/tema/${tema.id}`} className={`${comun.tarjeta} ${estilos.tema}`}>
+                <Link key={resumen.id} to={rutaTema(tema.id)} className={`${comun.tarjeta} ${estilos.tema}`}>
                   <span className={comun.insignia}>Tema {resumen.codigo}</span>
                   <h3>{tema.emoji} {resumen.titulo}</h3>
-                  <p className={comun.tenue}>{tema.apartados.length} apartados</p>
+                  <p className={comun.tenue}>{tema.apartados.length} apartados · ⏱️ {minutosTema(tema)} min</p>
                   <BarraProgreso valor={progresoTema(tema, vistos)} etiqueta="Visto" />
                 </Link>
               ) : (

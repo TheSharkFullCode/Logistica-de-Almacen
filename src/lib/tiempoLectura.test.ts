@@ -12,5 +12,9 @@ describe('tiempo de lectura', () => {
     const apartado = { ...apartadoPrueba('a', []), bloques: [bloquePrueba('b', [palabras(PALABRAS_POR_MINUTO + 1)])] };
     expect(minutosApartado(apartado)).toBe(2);
   });
+  it('cuenta también la transcripción de un audio', () => {
+    const bloque = { ...bloquePrueba('b'), transcripcion: palabras(PALABRAS_POR_MINUTO * 2) };
+    expect(minutosApartado({ ...apartadoPrueba('a', []), bloques: [bloque] })).toBe(2);
+  });
   it('el tema suma sus apartados', () => expect(minutosTema(temaPrueba)).toBe(2));
 });

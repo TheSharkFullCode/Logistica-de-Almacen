@@ -1,5 +1,6 @@
 /* Estilos de los bloques de contenido y sus piezas (texto, items, pestañas, tabla). */
 .bloque {
+  scroll-margin-top: var(--espacio-8);
   background: var(--color-superficie);
   border: var(--grosor-borde) solid var(--color-borde);
   border-radius: var(--radio-lg);

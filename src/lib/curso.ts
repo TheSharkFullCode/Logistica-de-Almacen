@@ -1,7 +1,7 @@
 // Consultas sobre los datos del curso: buscar temas y apartados, su módulo, sus vecinos y por dónde seguir.
-import type { Apartado, Modulo, Pregunta, Tema } from '../types/curso';
+import type { Apartado, Modulo, Pregunta, ResumenTema, Tema } from '../types/curso';
 import type { FichaCurso, Termino } from '../types/plataforma';
-import { idsBloquesTema } from './progreso';
+import { idsBloquesApartado, idsBloquesTema } from './progreso';
 
 export function idsTemasCurso(ficha: FichaCurso): string[] {
   return ficha.modulos.flatMap((m) => m.temas.map((t) => t.id));
@@ -51,4 +51,26 @@ export function preguntasTema(tema: Tema): Pregunta[] {
 /** Términos del glosario que pertenecen a un tema: son sus tarjetas de repaso. */
 export function terminosTema(glosario: Termino[], temaId: string): Termino[] {
   return glosario.filter((t) => t.apareceEn === temaId);
+}
+
+/** Primer apartado del tema con secciones sin ver; undefined si ya está todo visto. */
+export function apartadoParaContinuar(tema: Tema, vistos: ReadonlySet<string>): Apartado | undefined {
+  return tema.apartados.find((a) => idsBloquesApartado(a).some((id) => !vistos.has(id)));
+}
+
+/** El tema que va después en el orden del curso (aunque aún no tenga contenido). */
+export function siguienteTemaCurso(ficha: FichaCurso, temaId: string): ResumenTema | undefined {
+  const orden = ficha.modulos.flatMap((m) => m.temas);
+  const indice = orden.findIndex((t) => t.id === temaId);
+  return indice >= 0 ? orden[indice + 1] : undefined;
+}
+
+/** Número de secciones (bloques) de un apartado. */
+export function seccionesApartado(apartado: Apartado): number {
+  return idsBloquesApartado(apartado).length;
+}
+
+/** Número de secciones (bloques) de todo el tema. */
+export function seccionesTema(tema: Tema): number {
+  return idsBloquesTema(tema).length;
 }

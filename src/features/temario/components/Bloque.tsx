@@ -17,9 +17,12 @@ import estilos from './Bloque.module.css';
 interface Props {
   bloque: BloqueTipo;
   visto: boolean;
+  /** Nivel del título: h2 si la sección cuelga directamente del título de la página. */
+  nivel?: 'h2' | 'h3';
 }
 
-export default function Bloque({ bloque, visto }: Props) {
+export default function Bloque({ bloque, visto, nivel = 'h3' }: Props) {
+  const Titulo = nivel;
   const [modo, setModo] = useState<Modo>('corto');
   const ref = useMarcarAlVer<HTMLElement>(bloque.id, visto);
   const tieneOficial = bloque.textoOficial.length > 0 || Boolean(bloque.items?.some((i) => i.textoOficial.length));
@@ -28,7 +31,7 @@ export default function Bloque({ bloque, visto }: Props) {
   return (
     <section ref={ref} id={bloque.id} className={clase} aria-label={bloque.titulo}>
       <div className={estilos.cabecera}>
-        <h3 className={estilos.titulo}>{bloque.emoji} {bloque.titulo}</h3>
+        <Titulo className={estilos.titulo}>{bloque.emoji} {bloque.titulo}</Titulo>
         {visto ? <span className={estilos.marcaVisto}>✅ Visto</span> : null}
       </div>
       {bloque.ideaClave ? <IdeaClave texto={bloque.ideaClave} /> : null}

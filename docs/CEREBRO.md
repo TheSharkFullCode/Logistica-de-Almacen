@@ -2,7 +2,7 @@
 <p align="center">🚀   🎓   🐸👑   🪝   🏆   ✨</p>
 
 ## 📍 Estado
-Web funcionando: portada, Mi curso, temario, tema 1.1 con desbloqueo por scroll y repasos, evaluación inicial, glosario y materiales. Progreso guardado en el navegador. 50 tests en verde. Ilustraciones propias en los bloques. Siguiente: Fase 9 (Vercel).
+Web funcionando como academia: cada tema tiene portada (objetivos, minutos, apartados con estado), una página por apartado con índice lateral, secciones con idea clave / concepto / explicación / ejemplo / ojo, resumen y repaso, y un cierre con resumen, mapa, tarjetas y test del tema. Progreso guardado en el navegador. 75 tests en verde. Siguiente: más temario cuando Oscar lo pase; luego Fase 9 (Vercel).
 
 ## ✨ Qué es
 Web-curso de «Organización del almacén» (COML0045): portada + interior estilo Moodle, temario explicado fácil, repasos y evaluaciones, y progreso real.
@@ -35,7 +35,15 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | portada, textos de bienvenida | src/features/portada/ · src/data/portada.ts | Inicio |
 | cómo se aprueba, plan semanal, mis notas | src/features/mi-curso/MiCursoPage.tsx | Mi curso |
 | lista de módulos y temas | src/features/temario/TemarioPage.tsx | Temario |
-| página de un tema, lecciones, repaso | src/features/temario/TemaPage.tsx | Tema |
+| portada de un tema (objetivos, minutos, lista de apartados, mapa) | src/features/temario/PortadaTemaPage.tsx | Tema |
+| página de un apartado (secciones, resumen, repaso, ← →) | src/features/temario/ApartadoPage.tsx | Apartado |
+| cierre del tema (resumen, mapa, tarjetas, test, siguiente tema) | src/features/temario/CierreTemaPage.tsx | Cierre |
+| índice lateral, botones anterior/siguiente, marca de fin | src/features/temario/components/IndiceLateral.tsx · NavApartados.tsx · Navegacion.module.css | Apartado, Cierre |
+| tarjetas de repaso | src/features/temario/components/TarjetasRepaso.tsx (salen del glosario) | Cierre |
+| direcciones de las páginas de un tema | src/features/temario/rutas.ts | portada, temario, tema, evaluación |
+| maquetación de las páginas de un tema (columna del índice, lista de apartados, repaso) | src/features/temario/Tema.module.css | portada del tema, apartado, cierre |
+| textos de estado ✅ Hecho · 🟡 A medias · ⚪ Sin empezar | src/data/estados.ts | portada del tema, índice |
+| botón blanco sobre cabecera azul | src/components/comun.module.css → botonSobreDegradado | portada, portada del tema |
 | cómo se pinta un bloque (en corto / texto oficial, tarjetas, pestañas, pasos, tabla) | src/features/temario/components/Bloque.tsx, Items.tsx, Texto.tsx, Tabla.tsx | Tema, Materiales |
 | piezas de una sección: 💡 idea clave, 📖 concepto, 🗣️ explicación, 🏭 ejemplo, ⚠️ ojo, 📝 resumen | src/features/temario/components/seccion/ (base común `Pieza.tsx` + `Seccion.module.css`) | Bloque → Tema, Materiales |
 | cuándo cuenta un bloque como visto | src/features/temario/hooks/useMarcarAlVer.ts | progreso de toda la web |
@@ -86,13 +94,14 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | 2026-12-17 | Tabla de palés: las celdas vacías del PDF se rellenan con el ancho de la fila anterior | Es la lectura lógica de la tabla original |
 
 ## 🎫 Tickets abiertos
-- **T-16 · 🧱 estructura** · «organizar por temas, apartados y secciones, que se sepa dónde acaba cada unidad, con ideas clave, conceptos, resúmenes y explicaciones; componentes reutilizables con el contenido en JSON» · Fases 10-12 · archivos: types/curso.ts, data/modulo-1/tema-1-1/*, lib/ (progreso, curso, tiempoLectura, validarTema), features/temario/ · impacto: temario, tema, evaluación, portada · carril 🛠️ · se comprueba: tests de lib y datos, e2e de las rutas nuevas, capturas claro/oscuro PC/móvil.
+_(ninguno)_
 
 ---- (a partir de aquí, solo si hace falta) ----
 
 ## 🗣️ Cambios que pide Oscar
 - Curso completo, nada al azar; no solo transcribir: explicar fácil, con ejemplos, emojis e ilustraciones propias.
 - Divertida: degradados y colores distintos por sección; preguntas y respuestas para evaluarse en cada sección.
+- Una verdadera academia: por temas, apartados y secciones; saber dónde acaba cada unidad; ideas principales, conceptos, resúmenes y explicaciones propias, no solo el texto bonito.
 - Portada + interior estilo Moodle; desbloqueo por scroll; puede saltar a cualquier tema sin que suba la barra.
 - Se construye a la par que avanza el curso: él pasa el contenido sección por sección.
 
@@ -100,7 +109,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 1. **Qué es:** web-curso de Organización del almacén para estudiar y aprobar COML0045 y convertirse en experto.
 2. **Para quién:** Oscar (alumno).
 3. **Quién escribe el código:** NEXUS; Oscar revisa y hace `git push`.
-4. **Pantallas:** Portada · Mi curso (progreso, plan semanal, nota) · Módulo → Tema → Lección · Repaso · Evaluación · Glosario · Materiales del tutor.
+4. **Pantallas:** Portada · Mi curso (progreso, plan semanal, nota) · Temario → portada del tema → apartado → cierre del tema · Evaluación · Glosario · Materiales del tutor.
 5. **Datos:** contenido en JSON (`src/data/`); progreso del alumno en el store (fase 3).
 6. **Login/backend:** no en la v1; Supabase para guardar el progreso se decide en la fase 3.
 7. **Stack:** React + TypeScript + Vite.
@@ -109,7 +118,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 10. **Restricciones:** nada de imágenes de los PDFs; textos cortos y claros; todo explicado.
 
 ## 🗺️ Rutas
-`/` portada · `/mi-curso` · `/temario` · `/tema/:temaId` (repasos en `#apartado`) · `/evaluacion` · `/evaluacion/:cuestionarioId` · `/glosario` · `/materiales` · `/materiales/:materialId`
+`/` portada · `/mi-curso` · `/temario` · `/tema/:temaId` (portada del tema) · `/tema/:temaId/:apartadoId` (repaso en `#repaso`, secciones en `#<id-bloque>`) · `/tema/:temaId/fin` (cierre; test en `#test`) · `/evaluacion` · `/evaluacion/:cuestionarioId` · `/glosario` · `/materiales` · `/materiales/:materialId`
 
 ## 💾 Datos (forma)
 - **FichaCurso** (`curso.json`): código, horas, semanas, tutor, notaMinima, resumen[], evaluacion[{porcentaje…}], criteriosParticipacion[], modulos[{id, temas[{id, codigo, titulo, estado}]}].
@@ -146,6 +155,9 @@ Todas en `src/data/ilustraciones.json`. Para añadir una: crearla ahí (tipo flu
 - [x] **Fase 7 · Glosario y materiales del tutor.**
 - [ ] **Decidir:** guardar el progreso en Supabase (nube) o seguir en el navegador.
 - [x] **Fase 8 · Ilustraciones propias:** 18 diagramas (flujo, rueda, comparar) y 2 dibujos SVG (palé, alturas).
+- [x] **Fase 10 · Estructura Tema → Apartado → Sección** con idea clave, concepto oficial, ejemplo, ojo, resumen, objetivos y minutos.
+- [x] **Fase 11 · Componentes de sección** reutilizables.
+- [x] **Fase 12 · Navegación de academia:** portada del tema, una página por apartado con índice lateral y ← →, cierre con resumen, mapa, tarjetas y test del tema.
 - [ ] **Fase 9 · Publicar en Vercel.**
 - 🔁 **Continuo:** cada sección nueva del curso → su JSON + repaso + test en verde.
 

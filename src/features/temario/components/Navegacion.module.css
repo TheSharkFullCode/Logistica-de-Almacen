@@ -1,0 +1,80 @@
+/* Índice lateral del tema y botones de fin de apartado. */
+.indice {
+  background: var(--color-superficie);
+  border: var(--grosor-borde) solid var(--color-borde);
+  border-radius: var(--radio-lg);
+  padding: var(--espacio-4);
+  font-size: var(--texto-sm);
+}
+
+.indiceTitulo {
+  cursor: pointer;
+  font-weight: var(--peso-fuerte);
+}
+
+.indice[open] .indiceTitulo {
+  margin-bottom: var(--espacio-3);
+}
+
+.lista {
+  list-style: none;
+  margin: var(--espacio-2) 0 0;
+  padding: 0;
+  display: grid;
+  gap: var(--espacio-1);
+}
+
+.enlace,
+.enlaceActivo {
+  display: block;
+  padding: var(--espacio-2) var(--espacio-3);
+  border-radius: var(--radio-sm);
+  color: var(--color-texto);
+  text-decoration: none;
+}
+
+.enlace:hover {
+  background: var(--color-superficie-alta);
+}
+
+.enlaceActivo {
+  background: var(--ilu-azul-fondo);
+  color: var(--ilu-azul);
+  font-weight: var(--peso-medio);
+}
+
+.secciones {
+  list-style: none;
+  margin: var(--espacio-1) 0 var(--espacio-2);
+  padding-left: var(--espacio-4);
+  display: grid;
+  gap: var(--espacio-1);
+}
+
+.seccion {
+  color: var(--color-texto-suave);
+  text-decoration: none;
+  font-size: var(--texto-xs);
+}
+
+.seccion:hover {
+  color: var(--color-acento);
+}
+
+.final {
+  margin-top: var(--espacio-6);
+  padding-top: var(--espacio-5);
+  border-top: var(--grosor-borde-fuerte) dashed var(--color-borde-fuerte);
+}
+
+.marcaFin {
+  font-weight: var(--peso-fuerte);
+  text-align: center;
+}
+
+.botones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--espacio-3);
+}

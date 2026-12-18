@@ -7,14 +7,15 @@ import estilos from './Layout.module.css';
 
 export default function Layout() {
   const { tema } = useProgreso();
-  const { pathname, hash } = useLocation();
+  const { pathname, hash, key } = useLocation();
 
   // Al cambiar de página: arriba del todo, o a la sección del enlace (#apartado, #modulo).
   useEffect(() => {
     const destino = hash ? document.getElementById(decodeURIComponent(hash.slice(1))) : null;
     if (destino) destino.scrollIntoView({ behavior: 'instant' });
     else window.scrollTo({ top: 0, behavior: 'instant' });
-  }, [pathname, hash]);
+    // key cambia en cada clic, aunque la dirección sea la misma: así se vuelve a saltar a la sección.
+  }, [pathname, hash, key]);
 
   return (
     <div className={estilos.marco}>

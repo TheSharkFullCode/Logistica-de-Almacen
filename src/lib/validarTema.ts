@@ -7,6 +7,9 @@ function textoOficialCompleto(bloque: Bloque): string {
   return [...bloque.textoOficial, ...(bloque.items ?? []).flatMap((i) => i.textoOficial)].join(' ');
 }
 
+/** Id reservado para la página de cierre del tema (/tema/:temaId/fin). */
+export const ID_CIERRE = 'fin';
+
 /** Lo que exige una sección dentro de un tema, además de lo común a cualquier bloque. */
 export function validarSeccion(bloque: Bloque): string[] {
   const donde = `sección ${bloque.id}`;
@@ -31,6 +34,7 @@ export function validarTema(tema: Tema): string[] {
   if (!tema.cierre?.textoOficial.length && !tema.cierre?.enCorto.length) errores.push(`tema ${tema.id}: sin texto de cierre`);
   if (tema.estado !== 'pendiente' && tema.apartados.length === 0) errores.push(`tema ${tema.id}: sin apartados`);
   tema.apartados.forEach((a, i) => {
+    if (a.id === ID_CIERRE) errores.push(`apartado ${a.id}: «${ID_CIERRE}» está reservado para el cierre del tema`);
     if (a.numero !== i + 1) errores.push(`apartado ${a.id}: es el ${i + 1}º pero dice número ${a.numero}`);
     if (a.bloques.length === 0) errores.push(`apartado ${a.id}: sin secciones`);
     if (!a.resumen?.length) errores.push(`apartado ${a.id}: sin resumen`);

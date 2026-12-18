@@ -4,7 +4,9 @@ import Layout from './Layout';
 import PortadaPage from '../features/portada/PortadaPage';
 import MiCursoPage from '../features/mi-curso/MiCursoPage';
 import TemarioPage from '../features/temario/TemarioPage';
-import TemaPage from '../features/temario/TemaPage';
+import PortadaTemaPage from '../features/temario/PortadaTemaPage';
+import ApartadoPage from '../features/temario/ApartadoPage';
+import CierreTemaPage from '../features/temario/CierreTemaPage';
 import EvaluacionesPage from '../features/evaluacion/EvaluacionesPage';
 import CuestionarioPage from '../features/evaluacion/CuestionarioPage';
 import GlosarioPage from '../features/glosario/GlosarioPage';
@@ -20,7 +22,9 @@ export default function App() {
           <Route index element={<PortadaPage />} />
           <Route path="mi-curso" element={<MiCursoPage />} />
           <Route path="temario" element={<TemarioPage />} />
-          <Route path="tema/:temaId" element={<TemaPage />} />
+          <Route path="tema/:temaId" element={<PortadaTemaPage />} />
+          <Route path="tema/:temaId/fin" element={<CierreTemaPage />} />
+          <Route path="tema/:temaId/:apartadoId" element={<ApartadoPage />} />
           <Route path="evaluacion" element={<EvaluacionesPage />} />
           <Route path="evaluacion/:cuestionarioId" element={<CuestionarioPage />} />
           <Route path="glosario" element={<GlosarioPage />} />

@@ -1,0 +1,48 @@
+/* Tarjetas de repaso que se dan la vuelta al pulsarlas. */
+.rejilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(var(--ancho-tarjeta-repaso), 1fr));
+  gap: var(--espacio-3);
+}
+
+.tarjeta,
+.tarjetaVolteada {
+  display: grid;
+  gap: var(--espacio-2);
+  align-content: center;
+  min-height: var(--alto-tarjeta-repaso);
+  padding: var(--espacio-4);
+  border-radius: var(--radio-md);
+  border: var(--grosor-borde) solid var(--color-borde);
+  background: var(--color-superficie);
+  color: var(--color-texto);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: transform var(--transicion), border-color var(--transicion);
+}
+
+.tarjeta:hover,
+.tarjetaVolteada:hover {
+  transform: var(--elevar);
+  border-color: var(--color-acento);
+}
+
+.tarjetaVolteada {
+  background: var(--ilu-azul-fondo);
+  border-color: var(--ilu-azul);
+}
+
+.termino {
+  font-weight: var(--peso-fuerte);
+  font-size: var(--texto-md);
+}
+
+.pista {
+  font-size: var(--texto-xs);
+  color: var(--color-texto-tenue);
+}
+
+.definicion {
+  font-size: var(--texto-sm);
+}

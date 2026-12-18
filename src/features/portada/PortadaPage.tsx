@@ -5,7 +5,8 @@ import BarraProgreso from '../../components/BarraProgreso';
 import comun from '../../components/comun.module.css';
 import { fichaCurso, temas } from '../../data/indice';
 import { PORTADA } from '../../data/portada';
-import { idsTemasCurso, temaParaContinuar } from '../../lib/curso';
+import { apartadoParaContinuar, idsTemasCurso, temaParaContinuar } from '../../lib/curso';
+import { rutaApartado, rutaTema } from '../temario/rutas';
 import { progresoCurso } from '../../lib/progreso';
 import { useProgreso } from '../../store/progresoStore';
 import TarjetaModulo from './TarjetaModulo';
@@ -16,14 +17,15 @@ export default function PortadaPage() {
   const vistosSet = new Set(vistos);
   const progreso = progresoCurso(idsTemasCurso(fichaCurso), temas, vistosSet);
   const siguiente = temaParaContinuar(temas, vistosSet);
+  const apartado = siguiente ? apartadoParaContinuar(siguiente, vistosSet) : undefined;
 
   return (
     <>
       <Hero etiqueta={fichaCurso.codigo} titulo={fichaCurso.nombre} subtitulo={PORTADA.bienvenida}>
         <BarraProgreso valor={progreso} etiqueta="Tu progreso en el curso" sobreDegradado />
         {siguiente ? (
-          <Link to={`/tema/${siguiente.id}`} className={estilos.continuar}>
-            ▶️ {progreso === 0 ? 'Empezar' : 'Continuar'}: tema {siguiente.codigo}
+          <Link to={apartado ? rutaApartado(siguiente.id, apartado.id) : rutaTema(siguiente.id)} className={comun.botonSobreDegradado}>
+            ▶️ {progreso === 0 ? 'Empezar' : 'Continuar'}: tema {siguiente.codigo}{apartado ? ` · apartado ${apartado.numero}` : ''}
           </Link>
         ) : null}
       </Hero>

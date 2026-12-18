@@ -27,3 +27,10 @@ describe('validarTema', () => {
   });
   it('sin objetivos', () => expect(validarTema({ ...conResumen, objetivos: [] })).toContain('tema t: sin objetivos'));
 });
+
+describe('id reservado', () => {
+  it('un apartado no puede llamarse «fin»', () => {
+    const tema = { ...conResumen, apartados: [{ ...conResumen.apartados[0], id: 'fin' }, conResumen.apartados[1]] };
+    expect(validarTema(tema).some((e) => e.includes('reservado'))).toBe(true);
+  });
+});
