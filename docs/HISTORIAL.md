@@ -35,3 +35,4 @@
 | 2026-12-18 | T-32 | Tema 1.2 borrador: 3 funciones y 3 áreas de la zona de protección (control de calidad, clasificación, adaptación), inicio de zonas de almacenamiento y 3 fotos. |
 | 2026-12-18 | T-33 | Tema 1.2 borrador: almacenamiento en el suelo y en estanterías; inicio de zonificación. |
 | 2026-12-18 | T-34 | Tema 1.2 borrador: zonas de alta y media rotación; zona de picking integrada e independiente. |
+| 2026-12-18 | T-35 | Material nuevo «Códigos de trazabilidad» (EAN, UPC, LPN, SKU) del PDF del tutor, con dibujos recortados y siglas nuevas (EAN, UPC, LPN, SKU, DNI). |

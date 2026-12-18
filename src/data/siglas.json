@@ -1,14 +1,104 @@
 [
-  { "sigla": "WMS", "original": "Warehouse Management System", "traduccion": "sistema de gestión de almacenes", "queEs": "El programa que controla todo el almacén: qué hay, dónde está, dónde guardar lo que llega y qué coger para cada pedido. En español se llama SGA." },
-  { "sigla": "SGA", "original": "Sistema de Gestión de Almacenes", "traduccion": "es el nombre en español del WMS", "queEs": "El mismo programa que el WMS, con su nombre en español." },
-  { "sigla": "RFID", "original": "Radio Frequency Identification", "traduccion": "identificación por radiofrecuencia", "queEs": "Etiqueta con un chip y una antena que un lector lee por ondas de radio, sin tocarla ni verla; se leen muchas a la vez y a distancia." },
-  { "sigla": "AGV", "original": "Automated Guided Vehicle", "traduccion": "vehículo de guiado automático", "queEs": "Carro o carretilla que se mueve solo por el almacén siguiendo un recorrido, sin conductor." },
-  { "sigla": "RTLS", "original": "Real-Time Location System", "traduccion": "sistema de localización en tiempo real", "queEs": "Dice en cada momento dónde está un palé, una carretilla o una persona dentro del almacén." },
-  { "sigla": "FIFO", "original": "First In, First Out", "traduccion": "primero en entrar, primero en salir", "queEs": "Sale antes lo que llegó antes. Lo normal con productos que caducan (estanterías dinámicas)." },
-  { "sigla": "LIFO", "original": "Last In, First Out", "traduccion": "último en entrar, primero en salir", "queEs": "Sale antes lo último que llegó (por ejemplo, en las estanterías push-back)." },
-  { "sigla": "AS/RS", "original": "Automated Storage and Retrieval System", "traduccion": "sistema automático de almacenamiento y recuperación", "queEs": "Almacén automático en el que máquinas guardan y sacan palés, cajas o cubetas sin carretillero." },
-  { "sigla": "VML", "original": "Vertical Lift Module", "traduccion": "módulo de elevación vertical", "queEs": "Armario alto con bandejas: una lanzadera sube o baja y le trae la bandeja al operario." },
-  { "sigla": "QR", "original": "Quick Response", "traduccion": "respuesta rápida", "queEs": "Código cuadrado que guarda más datos que un código de barras y se lee con un lector o con el móvil." },
-  { "sigla": "DIN", "original": "Deutsches Institut für Normung", "traduccion": "Instituto Alemán de Normalización", "queEs": "Organismo que publica normas técnicas. «DIN 15141» es la norma que cita el curso para las paletas." },
-  { "sigla": "PDF", "original": "Portable Document Format", "traduccion": "formato de documento portátil", "queEs": "Tipo de archivo de documento, como los temas del curso." }
+  {
+    "sigla": "WMS",
+    "original": "Warehouse Management System",
+    "traduccion": "sistema de gestión de almacenes",
+    "queEs": "El programa que controla todo el almacén: qué hay, dónde está, dónde guardar lo que llega y qué coger para cada pedido. En español se llama SGA."
+  },
+  {
+    "sigla": "SGA",
+    "original": "Sistema de Gestión de Almacenes",
+    "traduccion": "es el nombre en español del WMS",
+    "queEs": "El mismo programa que el WMS, con su nombre en español."
+  },
+  {
+    "sigla": "RFID",
+    "original": "Radio Frequency Identification",
+    "traduccion": "identificación por radiofrecuencia",
+    "queEs": "Etiqueta con un chip y una antena que un lector lee por ondas de radio, sin tocarla ni verla; se leen muchas a la vez y a distancia."
+  },
+  {
+    "sigla": "AGV",
+    "original": "Automated Guided Vehicle",
+    "traduccion": "vehículo de guiado automático",
+    "queEs": "Carro o carretilla que se mueve solo por el almacén siguiendo un recorrido, sin conductor."
+  },
+  {
+    "sigla": "RTLS",
+    "original": "Real-Time Location System",
+    "traduccion": "sistema de localización en tiempo real",
+    "queEs": "Dice en cada momento dónde está un palé, una carretilla o una persona dentro del almacén."
+  },
+  {
+    "sigla": "FIFO",
+    "original": "First In, First Out",
+    "traduccion": "primero en entrar, primero en salir",
+    "queEs": "Sale antes lo que llegó antes. Lo normal con productos que caducan (estanterías dinámicas)."
+  },
+  {
+    "sigla": "LIFO",
+    "original": "Last In, First Out",
+    "traduccion": "último en entrar, primero en salir",
+    "queEs": "Sale antes lo último que llegó (por ejemplo, en las estanterías push-back)."
+  },
+  {
+    "sigla": "AS/RS",
+    "original": "Automated Storage and Retrieval System",
+    "traduccion": "sistema automático de almacenamiento y recuperación",
+    "queEs": "Almacén automático en el que máquinas guardan y sacan palés, cajas o cubetas sin carretillero."
+  },
+  {
+    "sigla": "VML",
+    "original": "Vertical Lift Module",
+    "traduccion": "módulo de elevación vertical",
+    "queEs": "Armario alto con bandejas: una lanzadera sube o baja y le trae la bandeja al operario."
+  },
+  {
+    "sigla": "QR",
+    "original": "Quick Response",
+    "traduccion": "respuesta rápida",
+    "queEs": "Código cuadrado que guarda más datos que un código de barras y se lee con un lector o con el móvil."
+  },
+  {
+    "sigla": "DIN",
+    "original": "Deutsches Institut für Normung",
+    "traduccion": "Instituto Alemán de Normalización",
+    "queEs": "Organismo que publica normas técnicas. «DIN 15141» es la norma que cita el curso para las paletas."
+  },
+  {
+    "sigla": "PDF",
+    "original": "Portable Document Format",
+    "traduccion": "formato de documento portátil",
+    "queEs": "Tipo de archivo de documento, como los temas del curso."
+  },
+  {
+    "sigla": "EAN",
+    "original": "European Article Number",
+    "traduccion": "número europeo de artículo",
+    "queEs": "El código de barras estándar que identifica un producto en cualquier tienda del mundo. Lo pone el fabricante y es el mismo para todos."
+  },
+  {
+    "sigla": "UPC",
+    "original": "Universal Product Code",
+    "traduccion": "código universal de producto",
+    "queEs": "Lo mismo que el EAN, pero el que más se usa en Norteamérica."
+  },
+  {
+    "sigla": "LPN",
+    "original": "License Plate Number",
+    "traduccion": "número de matrícula",
+    "queEs": "Código único que el almacén pega a una unidad logística (un palé o una caja) para seguirla dentro del almacén, como la matrícula de un coche."
+  },
+  {
+    "sigla": "SKU",
+    "original": "Stock Keeping Unit",
+    "traduccion": "unidad de mantenimiento de existencias",
+    "queEs": "Código interno que cada empresa pone a cada variante de un producto (talla, color…) para controlar su inventario."
+  },
+  {
+    "sigla": "DNI",
+    "original": "Documento Nacional de Identidad",
+    "traduccion": "(ya está en español)",
+    "queEs": "El documento que identifica a una persona. En logística se usa como comparación: el código es el «DNI» de un producto."
+  }
 ]

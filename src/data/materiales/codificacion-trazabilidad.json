@@ -1,0 +1,212 @@
+{
+  "id": "mat-codificacion",
+  "titulo": "Códigos de trazabilidad: EAN, UPC, LPN y SKU",
+  "emoji": "🏷️",
+  "origen": "Foro del tutor · CODIFICACION_TRAZABILIDAD.pdf",
+  "temaRelacionado": "t1-1",
+  "estado": "completo",
+  "nota": "Material de apoyo del tutor. Completa la parte de «Identificación y trazabilidad» del tema 1.1.",
+  "bloques": [
+    {
+      "id": "cod-intro",
+      "tipo": "texto",
+      "titulo": "Por qué los códigos son clave en la logística",
+      "emoji": "🔑",
+      "estado": "completo",
+      "ideaClave": "Cada producto lleva un código que lo identifica: así se sabe qué es, dónde está y por dónde ha pasado (trazabilidad).",
+      "textoOficial": [
+        "La codificación es una herramienta clave para una gestión eficiente de la cadena de suministro.",
+        "En logística, la codificación de productos mediante códigos de barras es esencial para la trazabilidad y gestión eficiente de la cadena de suministro.",
+        "Existen varios tipos de códigos, cada uno con una función específica."
+      ],
+      "enCorto": [
+        "🏷️ Un código = el «DNI» de un producto, una caja o un palé.",
+        "📡 Se lee con un escáner y el sistema sabe al momento qué es y dónde está.",
+        "👇 Hay 4 códigos que tienes que conocer: EAN, UPC, LPN y SKU."
+      ],
+      "siglas": [
+        "EAN",
+        "UPC",
+        "LPN",
+        "SKU"
+      ]
+    },
+    {
+      "id": "cod-tipos",
+      "tipo": "tarjetas",
+      "titulo": "Los 4 códigos y para qué sirve cada uno",
+      "emoji": "🔢",
+      "estado": "completo",
+      "ideaClave": "EAN y UPC identifican el PRODUCTO en todo el mundo; LPN identifica la UNIDAD LOGÍSTICA (palé o caja) dentro del almacén; SKU es el código INTERNO de cada empresa.",
+      "textoOficial": [],
+      "enCorto": [
+        "Cada código responde a una pregunta distinta."
+      ],
+      "items": [
+        {
+          "id": "ean",
+          "emoji": "🌍",
+          "titulo": "EAN · European Article Number",
+          "textoOficial": [
+            "EAN (European Article Number): Estándar en retail y comercio global. Se usa para identificar productos a nivel internacional."
+          ],
+          "enCorto": [
+            "❓ Responde a: ¿qué producto es?",
+            "📦 Es el código de barras que trae el producto de fábrica, el mismo en cualquier país y tienda.",
+            "👀 En la imagen: una caja con su código de barras EAN de 13 cifras."
+          ],
+          "foto": {
+            "src": "/fotos/mat/codigo-ean.jpg",
+            "alt": "Caja de cartón con una etiqueta de código de barras EAN",
+            "ancho": 336,
+            "alto": 273,
+            "credito": "Imagen: CETLOG"
+          }
+        },
+        {
+          "id": "upc",
+          "emoji": "🇺🇸",
+          "titulo": "UPC · Universal Product Code",
+          "textoOficial": [
+            "UPC (Universal Product Code): Similar al EAN, pero más común en Norteamérica."
+          ],
+          "enCorto": [
+            "❓ Responde a lo mismo que el EAN: ¿qué producto es?",
+            "🗺️ La diferencia es dónde se usa: el UPC en Estados Unidos y Canadá; el EAN en Europa y el resto del mundo."
+          ]
+        },
+        {
+          "id": "lpn",
+          "emoji": "🚗",
+          "titulo": "LPN · License Plate Number",
+          "textoOficial": [
+            "LPN (License Plate Number): Utilizado en almacenes para rastrear unidades logísticas como pallets o cajas."
+          ],
+          "enCorto": [
+            "❓ Responde a: ¿qué palé o caja es este, en concreto?",
+            "🔖 Lo pone el almacén al recibir la mercancía; es como la matrícula de un coche, única para esa unidad.",
+            "👀 En la imagen: un palé con dos cajas y su etiqueta LPN."
+          ],
+          "foto": {
+            "src": "/fotos/mat/codigo-lpn.jpg",
+            "alt": "Palé con dos cajas y una etiqueta LPN",
+            "ancho": 391,
+            "alto": 327,
+            "credito": "Imagen: CETLOG"
+          }
+        },
+        {
+          "id": "sku",
+          "emoji": "🗂️",
+          "titulo": "SKU · Stock Keeping Unit",
+          "textoOficial": [
+            "SKU (Stock Keeping Unit): Código interno de las empresas para gestionar su inventario."
+          ],
+          "enCorto": [
+            "❓ Responde a: ¿qué variante de producto es, según mi empresa?",
+            "🏢 Lo inventa cada empresa: el mismo producto puede tener SKU distintos en dos tiendas."
+          ]
+        }
+      ],
+      "ejemplo": "Unas zapatillas rojas talla 42: traen de fábrica su EAN (igual en todo el mundo); la tienda les pone su SKU interno «zap-roja-42»; y el palé en el que llegan 100 pares lleva un LPN para seguirlo dentro del almacén.",
+      "ojo": "No confundas EAN y SKU: el EAN es el mismo en todas partes; el SKU lo pone cada empresa y solo vale dentro de ella.",
+      "siglas": [
+        "EAN",
+        "UPC",
+        "LPN",
+        "SKU"
+      ]
+    },
+    {
+      "id": "cod-trazabilidad",
+      "tipo": "texto",
+      "titulo": "Códigos de trazabilidad",
+      "emoji": "🔄",
+      "estado": "completo",
+      "ideaClave": "La trazabilidad es poder seguir un producto desde que se fabrica hasta que llega al cliente.",
+      "concepto": {
+        "termino": "Códigos de trazabilidad",
+        "definicion": "Permiten rastrear un producto desde su origen hasta su destino final, garantizando calidad y cumplimiento normativo"
+      },
+      "textoOficial": [
+        "Códigos de Trazabilidad: Permiten rastrear un producto desde su origen hasta su destino final, garantizando calidad y cumplimiento normativo."
+      ],
+      "enCorto": [
+        "👀 En la imagen: el ciclo fábrica → camión → tienda; el código acompaña al producto en todo el viaje.",
+        "🛡️ Si sale un lote defectuoso, gracias a la trazabilidad se sabe exactamente dónde está cada unidad y se puede retirar."
+      ],
+      "fotos": [
+        {
+          "src": "/fotos/mat/codigos-trazabilidad.jpg",
+          "alt": "Ciclo de la trazabilidad: fábrica, camión y carrito de compra unidos por una flecha",
+          "ancho": 310,
+          "alto": 320,
+          "credito": "Imagen: CETLOG"
+        }
+      ],
+      "ejemplo": "Un supermercado retira un lote de leche en mal estado: con el código de trazabilidad sabe en qué tiendas y estanterías está cada brik de ese lote."
+    },
+    {
+      "id": "cod-beneficios",
+      "tipo": "lista",
+      "titulo": "Qué se gana con los códigos de barras",
+      "emoji": "✅",
+      "estado": "completo",
+      "ideaClave": "Menos errores, procesos más rápidos y el inventario siempre controlado.",
+      "textoOficial": [
+        "Beneficios de la codificación con códigos de barras:",
+        "Reducción de errores en el picking y almacenamiento.",
+        "Agilización de procesos logísticos y trazabilidad en tiempo real.",
+        "Optimización del control de inventarios.",
+        "Mayor eficiencia en la gestión de la cadena de suministro."
+      ],
+      "enCorto": [
+        "🎯 Menos errores al preparar pedidos y al guardar.",
+        "⚡ Todo más rápido, y se sabe en tiempo real por dónde va cada cosa.",
+        "📊 Inventario controlado al día.",
+        "🔗 Toda la cadena de suministro funciona mejor."
+      ]
+    },
+    {
+      "id": "cod-sku",
+      "tipo": "texto",
+      "titulo": "El SKU en la gestión del inventario",
+      "emoji": "🗂️",
+      "estado": "completo",
+      "ideaClave": "El SKU identifica cada variante de producto: cuando se vende y se escanea, el sistema lo descuenta del inventario y sabe cuándo reponer.",
+      "concepto": {
+        "termino": "SKU",
+        "definicion": "permite una identificación mucho más precisa y rápida de cada producto"
+      },
+      "textoOficial": [
+        "Ya hablamos de la importancia que los SKU tienen en la Gestion de Productos, ahora hablemos de la Importancia del SKU en la gestión de inventario.",
+        "Implementar SKU's en la estrategia de logística de una empresa es importante a la hora de gestionar existencias, ya que permite una identificación mucho más precisa y rápida de cada producto.",
+        "De este modo, se consigue un seguimiento de las existencias más certero, y es posible prevenir errores de surtido y optimizar el proceso de reabastecimiento.",
+        "Al asignar un código único a cada variante de producto, los negocios pueden mejorar de forma notable: su eficiencia, reducir los tiempos de búsqueda y asegurar una mejor experiencia de compra para el cliente.",
+        "Los SKU tienen su mayor dominio en almacenes, pero también se utilizan en tiendas online, comercio electrónico, catálogos, centros de despacho.",
+        "Cuando ocurre una venta y el código SKU pasa por el escáner, el sistema elimina este producto del inventario. De ahí que el SKU sea una unidad que brinda información sobre: los productos disponibles, la necesidad de reabastecerse, las devoluciones y los datos de las ventas.",
+        "Siempre va en relación con un lugar físico.",
+        "En la organización logística, los SKU se asocian con las existencias disponibles para responder a la demanda y el consumo. De modo que la importancia radica en el control específico de las existencias y dónde se almacenan. En este sentido, la unidad de mantenimiento da información valiosa para saber cuándo reponer el stock, identificar los ciclos de ventas, gestionar la rotación de stock y lograr la mejor optimización del almacén."
+      ],
+      "enCorto": [
+        "🎨 Un SKU por cada variante: misma camiseta en rojo M y azul L = 2 SKU distintos.",
+        "🛒 Se vende → se escanea → el sistema lo resta del inventario al momento.",
+        "📈 Con eso sabe: qué queda, cuándo reponer, qué se devuelve y qué se vende más.",
+        "📍 Siempre va ligado a un sitio físico: dónde está guardado ese producto."
+      ],
+      "fotos": [
+        {
+          "src": "/fotos/mat/sku-lupa.jpg",
+          "alt": "Pasillo de almacén con estanterías y una lupa con la palabra SKU",
+          "ancho": 383,
+          "alto": 286
+        }
+      ],
+      "ejemplo": "Una tienda online vende la última sudadera negra talla S: al escanear su SKU el stock queda a 0 y el sistema avisa de que hay que reponer esa variante, no las demás.",
+      "ojo": "El SKU no es el producto en general, sino cada variante (talla, color, tamaño).",
+      "siglas": [
+        "SKU"
+      ]
+    }
+  ]
+}
