@@ -32,3 +32,4 @@
 | 2026-12-18 | T-29 | Tema 1.2 borrador: las 6 consideraciones de las zonas de acceso y 2 imágenes guardadas (infraestructura exterior, componentes del muelle). |
 | 2026-12-18 | T-30 | Tema 1.2 borrador: Muelles solo con imagen; 3 fotos de accesos guardadas (acceso directo, patio de camiones, control de acceso). |
 | 2026-12-18 | T-31 | Tema 1.2 borrador: Muelles con sus 5 factores, Zonas de protección (faltan #1-#3) y 3 fotos de acompañamiento separadas del collage. |
+| 2026-12-18 | T-32 | Tema 1.2 borrador: 3 funciones y 3 áreas de la zona de protección (control de calidad, clasificación, adaptación), inicio de zonas de almacenamiento y 3 fotos. |

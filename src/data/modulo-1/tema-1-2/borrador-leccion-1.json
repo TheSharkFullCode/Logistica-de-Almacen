@@ -106,12 +106,69 @@
     {
       "id": "t1-2-l1-zona-proteccion",
       "titulo": "Zonas de protección",
-      "estado": "parcial",
-      "nota": "Faltan los textos de las 3 funciones (#1, #2, #3: tarjetas que se giran).",
+      "estado": "completo",
       "textoOficial": [
         "La protección de la mercancía tras su llegada al almacén tiene lugar en la zona de recepción, donde se deposita transitoriamente la mercancía procedente de la zona de descarga.",
         "Su ubicación debe ser lo más próxima posible a la zona de entrada, pero lo más independiente posible del resto del almacén.",
         "La razón por la que debe cumplir con estos requisitos es que en esta zona se realizan tres funciones fundamentales para el resto de las operaciones de almacenamiento:"
+      ],
+      "items": [
+        {
+          "titulo": "#1",
+          "textoOficial": [
+            "Control de calidad."
+          ]
+        },
+        {
+          "titulo": "#2",
+          "textoOficial": [
+            "Clasificación."
+          ]
+        },
+        {
+          "titulo": "#3",
+          "textoOficial": [
+            "Adaptación de unidades de carga."
+          ]
+        }
+      ],
+      "subdivision": {
+        "textoOficial": [
+          "Subdividimos la zona de recepción en tres áreas diferentes:"
+        ],
+        "areas": [
+          {
+            "titulo": "Área de control de calidad",
+            "textoOficial": [
+              "Destinada a la comprobación de las mercancías recibidas, asegurándonos que estas se correspondan con las solicitadas en el pedido. Además, se deben cotejar las cantidades del envío con las que figuran en el albarán así como con las pedidas.",
+              "Por último, se debe comprobar que las características y calidad de la mercancía se correspondan con lo acordado con el proveedor."
+            ]
+          },
+          {
+            "titulo": "Área de clasificación",
+            "textoOficial": [
+              "En la cual se clasifican y codifican las mercancías recibidas. Normalmente, cualquier producto a ser manejado en un almacén se identificará con un código de barras o un chip RFID que ayudará a ubicar el producto informáticamente.",
+              "El ordenador generará la etiqueta de ubicación, la cual será utilizada por el operario para proceder a la colocación en el lugar correspondiente."
+            ]
+          },
+          {
+            "titulo": "Área de adaptación",
+            "textoOficial": [
+              "Donde se preparan las mercancías para su posterior almacenamiento.",
+              "Cuando las unidades de carga recibidas son incompatibles con las utilizadas en la zona de almacenamiento, el área de adaptación adopta un papel fundamental ayudando a realizar un trasvase de la mercancía a unidades almacenables por el sistema."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "t1-2-l1-zona-almacenamiento",
+      "titulo": "Zonas de almacenamiento",
+      "estado": "parcial",
+      "nota": "Texto cortado: sigue en «En primer lugar, debemos tener en cuenta la zona en la que la mercancía…».",
+      "textoOficial": [
+        "Veremos ahora lo que es la zona de almacenamiento propiamente dicha, el lugar donde la mercancía quedará depositada y custodiada hasta que tenga lugar el pedido de un cliente y tenga que ser preparado.",
+        "En primer lugar, debemos tener en cuenta la zona en la que la mercancía [continúa]"
       ]
     }
   ],
@@ -155,13 +212,31 @@
       "src": "/fotos/t1-2/equipo-revisando-pale.jpg",
       "de": "curso",
       "tipo": "acompañamiento",
-      "irA": "Zonas de protección (revisar la mercancía al llegar)"
+      "irA": "Zonas de protección (introducción)"
     },
     {
       "src": "/fotos/t1-2/registro-entrada-portatil.jpg",
       "de": "curso",
       "tipo": "acompañamiento",
-      "irA": "Zonas de protección (registrar la entrada en el sistema)"
+      "irA": "Área de clasificación (codificar y generar la etiqueta en el ordenador)"
+    },
+    {
+      "src": "/fotos/t1-2/control-calidad-operario.jpg",
+      "de": "curso",
+      "tipo": "acompañamiento",
+      "irA": "Área de control de calidad"
+    },
+    {
+      "src": "/fotos/t1-2/clasificacion-pareja.jpg",
+      "de": "curso",
+      "tipo": "acompañamiento",
+      "irA": "Área de clasificación"
+    },
+    {
+      "src": "/fotos/t1-2/adaptacion-cenital.jpg",
+      "de": "curso",
+      "tipo": "acompañamiento",
+      "irA": "Área de adaptación"
     }
   ]
 }
