@@ -38,3 +38,4 @@
 | 2026-12-18 | T-35 | Material nuevo «Códigos de trazabilidad» (EAN, UPC, LPN, SKU) del PDF del tutor, con dibujos recortados y siglas nuevas (EAN, UPC, LPN, SKU, DNI). |
 | 2026-12-18 | T-36 | Tema 1.2 publicado en formato academia (lección 1: accesos, muelles, recepción, almacenamiento, zonificación, picking) con 11 imágenes, repaso, glosario y sigla JIT; fotos pequeñas de acompañamiento. |
 | 2026-12-18 | T-37 | Las fotos generales de una sección van pegadas a su explicación (antes de las tarjetas), no sueltas al final. |
+| 2026-12-18 | T-38 | Tema 1.2: esquema de accesos explicado parte por parte (5 detalles ampliados y enfocados, con lo que se ve y la teoría). |

@@ -178,6 +178,110 @@
       "ojo": "Tráfico al revés que las agujas del reloj, no a favor: es una pregunta fácil de confundir."
     },
     {
+      "id": "t1-2-l1-accesos-partes",
+      "tipo": "pasos",
+      "titulo": "El esquema de accesos, parte por parte",
+      "emoji": "🔍",
+      "estado": "completo",
+      "ideaClave": "Un buen exterior de almacén tiene 5 piezas: entrada en «Y», flujos separados por colores, muelles, entrada controlada y zona de espera.",
+      "textoOficial": [],
+      "enCorto": [
+        "Recorremos el esquema de arriba abajo, como lo haría un camión: entra, circula, descarga y espera.",
+        "👀 = lo que ves en el detalle · 📚 = la teoría que hay detrás."
+      ],
+      "items": [
+        {
+          "id": "parte-acceso-y",
+          "emoji": "🔀",
+          "titulo": "1 · El acceso en forma de «Y»",
+          "textoOficial": [],
+          "foto": {
+            "src": "/fotos/t1-2/acc-parte-1-acceso-y.jpg",
+            "alt": "Detalle del esquema: carretera con el acceso en forma de Y hacia el almacén",
+            "ancho": 610,
+            "alto": 380,
+            "esquema": true
+          },
+          "enCorto": [
+            "👀 En la imagen: la carretera principal y el desvío en «Y» que lleva al almacén, con un triángulo verde en medio que separa los carriles.",
+            "📚 El camión sale de la carretera sin frenar a los que van detrás y, al irse, se incorpora igual de fácil."
+          ]
+        },
+        {
+          "id": "parte-flujos",
+          "emoji": "🚦",
+          "titulo": "2 · La separación de flujos",
+          "textoOficial": [],
+          "foto": {
+            "src": "/fotos/t1-2/acc-parte-2-flujos.jpg",
+            "alt": "Detalle del esquema: separación de flujos con carriles azules para camiones, amarillos para carretillas y verdes para peatones",
+            "ancho": 744,
+            "alto": 704,
+            "esquema": true
+          },
+          "enCorto": [
+            "👀 En la imagen: tres colores en el suelo. 🟦 Azul = camiones · 🟨 Amarillo = carretillas y maquinaria · 🟩 Verde = peatones y trabajadores.",
+            "📚 Cada uno va por su carril y solo se cruzan en pasos marcados (los pasos de cebra).",
+            "🦺 Es la forma de cumplir el objetivo de seguridad: que personas y máquinas no compartan el mismo espacio."
+          ]
+        },
+        {
+          "id": "parte-muelles",
+          "emoji": "🏗️",
+          "titulo": "3 · Muelles y andenes",
+          "textoOficial": [],
+          "foto": {
+            "src": "/fotos/t1-2/acc-parte-3-muelles.jpg",
+            "alt": "Detalle del esquema: fachada del almacén con muelles y andenes, camiones aparcados de espaldas y rampas",
+            "ancho": 518,
+            "alto": 516,
+            "esquema": true
+          },
+          "enCorto": [
+            "👀 En la imagen: los camiones aparcados de espaldas a la fachada, cada uno en su muelle, con la rampa que une la caja del camión con el suelo del almacén.",
+            "📚 El andén es la plataforma elevada donde están los muelles; así el suelo del almacén queda a la altura de la caja del camión."
+          ]
+        },
+        {
+          "id": "parte-vias-puertas",
+          "emoji": "🚪",
+          "titulo": "4 · Vías de acceso, puertas, dimensiones y orientación",
+          "textoOficial": [],
+          "foto": {
+            "src": "/fotos/t1-2/acc-parte-4-vias-puertas.jpg",
+            "alt": "Detalle del esquema: entrada con barrera, caseta de control, vallado y carriles de entrada y salida",
+            "ancho": 342,
+            "alto": 350,
+            "esquema": true
+          },
+          "enCorto": [
+            "👀 En la imagen: la entrada con barrera y caseta de control, el vallado del recinto y los carriles de entrada y salida.",
+            "📚 La puerta de vehículos va separada de la de peatones, y en la caseta se controla quién entra.",
+            "📐 «Dimensiones y orientación»: el tamaño del recinto y hacia dónde mira el edificio también forman parte de la infraestructura exterior."
+          ]
+        },
+        {
+          "id": "parte-espera",
+          "emoji": "🅿️",
+          "titulo": "5 · Zonas de espera y maniobra",
+          "textoOficial": [],
+          "foto": {
+            "src": "/fotos/t1-2/acc-parte-5-espera.jpg",
+            "alt": "Detalle del esquema: zona de espera y maniobra con camiones aparcados en plazas marcadas",
+            "ancho": 344,
+            "alto": 486,
+            "esquema": true
+          },
+          "enCorto": [
+            "👀 En la imagen: plazas marcadas donde los camiones esperan su turno sin bloquear la entrada.",
+            "📚 Sirven para que el camión espere a que quede libre un muelle y para tener sitio al girar y dar marcha atrás."
+          ]
+        }
+      ],
+      "ejemplo": "Un camión llega por la autovía, toma la «Y», pasa la barrera de la caseta, circula por el carril azul hasta su muelle, descarga y, si el muelle está ocupado, espera en la zona de maniobra.",
+      "ojo": "«Infraestructura exterior» no es solo el edificio: incluye accesos, viales, muelles, puertas, zonas de espera y hasta la orientación de la nave."
+    },
+    {
       "id": "t1-2-l1-muelles",
       "tipo": "tarjetas",
       "titulo": "Muelles: dónde y cómo se colocan",
