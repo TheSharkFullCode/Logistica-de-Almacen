@@ -1,0 +1,41 @@
+{
+  "_nota": "BORRADOR del tema 1.2 (no se muestra en la web todavía). Texto oficial tal cual, según llega. Cuando el tema esté completo se clasifica en apartados y secciones.",
+  "tema": "1.2. Caracterización de las zonas comunes de un almacén y el diseño de la distribución de la planta",
+  "leccion": "Lección 1 de 4 · Relación y características de las zonas comunes: muelles de entrada, zona de protección, zonas de almacenamiento, zonas de expedición, y muelles de salida",
+  "bloques": [
+    {
+      "id": "t1-2-l1-introduccion",
+      "titulo": "Muelles de entrada · Introducción",
+      "estado": "completo",
+      "textoOficial": [
+        "La infraestructura de los almacenes afecta sobre todo a dos factores cruciales:",
+        "1. Productividad: entendemos como productividad el tiempo que se tarda en realizar tareas de traslado y manipulación de los materiales.",
+        "2. Seguridad: entendemos como seguridad todo aquello que repercute sobre los accidentes laborales y la prevención de riesgos."
+      ],
+      "destacado": "La infraestructura exterior del almacén abarca la orientación del local, las vías de acceso, muelles, andenes, rampas, puertas, dimensiones del edificio, etc."
+    },
+    {
+      "id": "t1-2-l1-zonas-acceso",
+      "titulo": "Zonas de acceso",
+      "estado": "parcial",
+      "nota": "Faltan los textos de las consideraciones #1 a #6 (pestañas desplegables). Solo llegó una: «Los accesos en forma de Y» (sin saber qué número es).",
+      "textoOficial": [
+        "Debemos enfocar la planificación de accesos y cerramientos de manera que se reduzca la posibilidad de accidentes así como las interferencias entre los camiones, los medios de carga y descarga y el personal.",
+        "De esta manera, debemos tener en cuenta las siguientes consideraciones:"
+      ],
+      "items": [
+        {
+          "titulo": "Los accesos en forma de «Y»",
+          "textoOficial": ["Son los que ofrecen mayores ventajas; los vehículos que entran en el almacén pueden abandonar rápidamente la carretera sin bloquear el tráfico; y los que salen pueden incorporarse al tráfico más fácilmente."]
+        }
+      ]
+    },
+    {
+      "id": "t1-2-l1-muelles",
+      "titulo": "Muelles",
+      "estado": "parcial",
+      "nota": "Texto cortado en la captura: falta el resto de la definición.",
+      "textoOficial": ["Los muelles son plataformas de hormigón adosadas al almacén cuyo [continúa]"]
+    }
+  ]
+}
