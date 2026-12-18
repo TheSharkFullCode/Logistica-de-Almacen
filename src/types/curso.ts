@@ -19,6 +19,8 @@ export interface Item {
   titulo: string;
   textoOficial: string[];
   enCorto: string[];
+  /** Imagen propia del item (p. ej. un paso de un esquema), con su explicación en enCorto. */
+  foto?: Foto;
 }
 
 export interface Foto {

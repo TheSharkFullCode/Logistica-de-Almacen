@@ -2,6 +2,7 @@
 import { useState, type KeyboardEvent } from 'react';
 import type { Item, TipoBloque } from '../../../types/curso';
 import Texto, { type Modo } from './Texto';
+import Galeria from './Galeria';
 import estilos from './Bloque.module.css';
 
 interface Props {
@@ -58,6 +59,7 @@ export default function Items({ tipo, items, modo }: Props) {
       {items.map((item) => (
         <article key={item.id} className={estilos.item}>
           <h4 className={estilos.itemTitulo}>{item.emoji} {item.titulo}</h4>
+          {item.foto ? <Galeria fotos={[item.foto]} /> : null}
           <Texto modo={modo} textoOficial={item.textoOficial} enCorto={item.enCorto} />
         </article>
       ))}

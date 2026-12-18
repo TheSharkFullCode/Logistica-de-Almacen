@@ -41,7 +41,7 @@ export function validarBloque(bloque: Bloque): string[] {
   if (bloque.tipo === 'audio' && bloque.estado === 'completo' && !bloque.transcripcion) {
     errores.push(`${donde}: audio sin transcripción`);
   }
-  errores.push(...validarFotos(donde, bloque.fotos ?? []));
+  errores.push(...validarFotos(donde, [...(bloque.fotos ?? []), ...(bloque.items ?? []).flatMap((i) => (i.foto ? [i.foto] : []))]));
   bloque.items?.forEach((item) => {
     const vacio = (item.textoOficial?.length ?? 0) + (item.enCorto?.length ?? 0) === 0;
     if (!item.titulo || vacio) {

@@ -245,6 +245,135 @@
       ]
     },
     {
+      "id": "t1-1-l1-cadena-interna",
+      "tipo": "pasos",
+      "titulo": "Cadena de suministro interna: el recorrido paso a paso",
+      "emoji": "🔗",
+      "estado": "completo",
+      "ideaClave": "Dentro del almacén, un producto hace siempre el mismo viaje: llega → se revisa → se guarda → se prepara → sale, y las oficinas dan soporte a todo.",
+      "textoOficial": [],
+      "enCorto": [
+        "Esta imagen resume las 6 zonas que acabas de ver, en el orden en que viaja un producto.",
+        "👀 = lo que ves en el dibujo · 📚 = la teoría que hay detrás."
+      ],
+      "items": [
+        {
+          "id": "llega",
+          "emoji": "🚚",
+          "titulo": "Paso 1 · Carga y descarga: llega",
+          "foto": {
+            "src": "/fotos/cadena-paso-1.jpg",
+            "alt": "Paso 1: un camión en el muelle con la rampa bajada y operarios descargando palés con transpaleta",
+            "ancho": 686,
+            "alto": 197,
+            "esquema": true
+          },
+          "enCorto": [
+            "👀 En la imagen: el camión atraca en el muelle con la rampa bajada; un operario saca los palés con la transpaleta y otro los lleva junto a las estanterías.",
+            "📚 Es la zona de muelles y rampas: por aquí entra (y sale) toda la mercancía.",
+            "🎯 Objetivo: descargar rápido y seguro, sin que el camión espere.",
+            "🧰 Equipos típicos: rampa niveladora, transpaleta y carretilla."
+          ],
+          "textoOficial": []
+        },
+        {
+          "id": "revisa",
+          "emoji": "🔍",
+          "titulo": "Paso 2 · Recepción y control: se revisa",
+          "foto": {
+            "src": "/fotos/cadena-paso-2.jpg",
+            "alt": "Paso 2: un operario escanea cajas y comprueba el albarán; una caja llega dañada",
+            "ancho": 686,
+            "alto": 190,
+            "esquema": true
+          },
+          "enCorto": [
+            "👀 En la imagen: el operario escanea las cajas y las compara con el albarán; una de ellas llega dañada.",
+            "📚 Se comprueba que llega lo pedido: papeles (albarán), cantidad, estado y embalaje.",
+            "❌ Si algo falla (caja rota, faltan unidades) se detecta aquí, ANTES de guardarlo.",
+            "📡 Al escanear, la mercancía queda registrada en el sistema: eso es la trazabilidad."
+          ],
+          "textoOficial": []
+        },
+        {
+          "id": "guarda",
+          "emoji": "🏬",
+          "titulo": "Paso 3 · Almacenaje: se guarda",
+          "foto": {
+            "src": "/fotos/cadena-paso-3.jpg",
+            "alt": "Paso 3: estanterías altas con cajas etiquetadas con código y RFID, y una carretilla elevadora colocando un palé",
+            "ancho": 686,
+            "alto": 190,
+            "esquema": true
+          },
+          "enCorto": [
+            "👀 En la imagen: estanterías altas con las cajas en orden, etiquetas con código y RFID, y una carretilla elevadora subiendo un palé.",
+            "📚 Es el corazón del almacén: cada palé va a su ubicación (pasillo, módulo y nivel), como la dirección de una casa.",
+            "🎯 Prioridades: aprovechar el espacio, seguridad, acceso fácil y buena rotación.",
+            "📡 El RFID y los códigos dicen al sistema qué hay y dónde está."
+          ],
+          "textoOficial": []
+        },
+        {
+          "id": "prepara",
+          "emoji": "🧺",
+          "titulo": "Paso 4 · Preparación o picking: se prepara",
+          "foto": {
+            "src": "/fotos/cadena-paso-4.jpg",
+            "alt": "Paso 4: un operario coge 2 tornillos y 1 taladro de la estantería, los empaqueta y la impresora saca la etiqueta",
+            "ancho": 686,
+            "alto": 190,
+            "esquema": true
+          },
+          "enCorto": [
+            "👀 En la imagen: el operario coge del estante lo que pide el cliente (2 tornillos + 1 taladro), lo mete en una caja, la cierra con cinta y la impresora saca la etiqueta.",
+            "📚 Picking = coger del almacén lo que ha pedido el cliente.",
+            "🔁 Orden: seleccionar → agrupar → empaquetar → etiquetar.",
+            "🎯 Objetivo: cero errores y rapidez."
+          ],
+          "textoOficial": []
+        },
+        {
+          "id": "sale",
+          "emoji": "📤",
+          "titulo": "Paso 5 · Expedición: sale",
+          "foto": {
+            "src": "/fotos/cadena-paso-5.jpg",
+            "alt": "Paso 5: palés retractilados llevados con transpaleta hasta el camión de reparto mientras otro operario revisa el envío",
+            "ancho": 686,
+            "alto": 192,
+            "esquema": true
+          },
+          "enCorto": [
+            "👀 En la imagen: palés ya preparados y retractilados; un operario los lleva con la transpaleta al camión y otro revisa la hoja del envío.",
+            "📚 Aquí se hace la revisión final, se paletiza y se preparan los papeles del transporte.",
+            "🔁 Picking PREPARA el pedido; expedición lo REVISA y lo ENVÍA."
+          ],
+          "textoOficial": []
+        },
+        {
+          "id": "soporte",
+          "emoji": "🏢",
+          "titulo": "Siempre · Oficinas y servicios: dan soporte",
+          "foto": {
+            "src": "/fotos/cadena-paso-6.jpg",
+            "alt": "Soporte continuo: personas en la oficina con ordenadores, panel de herramientas de mantenimiento y equipo de seguridad",
+            "ancho": 686,
+            "alto": 158,
+            "esquema": true
+          },
+          "enCorto": [
+            "👀 En la imagen: personas en la oficina con ordenadores y gráficas, un panel de herramientas y equipo de seguridad (casco, chaleco, botiquín).",
+            "📚 No mueven mercancía, pero sin ellas el almacén no funciona.",
+            "🗂️ Oficinas (gestión y SGA), 🔧 mantenimiento de los equipos y 🦺 seguridad laboral."
+          ],
+          "textoOficial": []
+        }
+      ],
+      "ejemplo": "Pides un taladro por internet: el camión del fabricante lo descarga (1), se escanea al llegar (2), se guarda en una estantería (3), un operario lo coge y lo empaqueta con tu etiqueta (4) y sale en la furgoneta de reparto (5).",
+      "ojo": "«Interna» = solo lo que pasa DENTRO del almacén. La cadena de suministro completa va desde el proveedor hasta el cliente final."
+    },
+    {
       "id": "t1-1-l1-elementos",
       "tipo": "tarjetas",
       "titulo": "Elementos materiales del almacén",
@@ -410,16 +539,7 @@
       ],
       "ilustracion": "ilu-metodo-abc",
       "ejemplo": "En el almacén de un súper, el agua y la leche (mucha rotación) están cerca de la zona de preparación; el turrón en agosto, al fondo.",
-      "ojo": "ABC = valor y demanda. Rotación = cada cuánto entra y sale. Son dos criterios distintos.",
-      "fotos": [
-        {
-          "src": "/fotos/cadena-suministro-paso-a-paso.jpg",
-          "alt": "Recorrido de un producto dentro del almacén paso a paso: carga y descarga, recepción y control, almacenaje, picking, expedición y soporte de oficinas",
-          "ancho": 756,
-          "alto": 1344,
-          "esquema": true
-        }
-      ]
+      "ojo": "ABC = valor y demanda. Rotación = cada cuánto entra y sale. Son dos criterios distintos."
     },
     {
       "id": "t1-1-l1-objetivos",

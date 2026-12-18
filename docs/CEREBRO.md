@@ -49,7 +49,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | cuándo cuenta un bloque como visto | src/features/temario/hooks/useMarcarAlVer.ts | progreso de toda la web |
 | tests y repasos (barajar, corregir, explicación) | src/features/evaluacion/components/Cuestionario.tsx, PreguntaCard.tsx | Tema (repasos), Evaluación |
 | ilustraciones de los bloques (textos, colores, tipo) | src/data/ilustraciones.json · se pintan con src/features/temario/components/ilustraciones/ | Tema, Materiales |
-| fotos y esquemas de un bloque | campo `fotos` del bloque en el JSON (`esquema: true` para imágenes con texto, `credito` si no es propia) · archivos en public/fotos/ · se pintan con src/features/temario/components/Galeria.tsx | Tema, Materiales |
+| fotos y esquemas de un bloque | campo `fotos` del bloque en el JSON (`esquema: true` para imágenes con texto, `credito` si no es propia); un item también puede llevar su `foto` (un paso de un esquema, explicado en su enCorto con 👀 lo que se ve y 📚 la teoría) · archivos en public/fotos/ · se pintan con src/features/temario/components/Galeria.tsx | Tema, Materiales |
 | glosario con buscador | src/features/glosario/GlosarioPage.tsx | Glosario |
 | materiales del tutor | src/features/materiales/ | Materiales |
 | comprobar que los datos están bien | src/lib/validarCurso.ts · src/lib/validarTema.ts (temas y secciones) + src/data/indice.test.ts | npm run check |
