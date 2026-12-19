@@ -3,6 +3,25 @@
   "numero": 3,
   "titulo": "Comparación de diferentes tipos de almacenes",
   "emoji": "🏗️",
+  "guia": {
+    "aprenderas": [
+      "Los 6 criterios para clasificar un almacén.",
+      "Los tipos de cada criterio: estructura, mercancía, localización, función, automatización y titularidad.",
+      "Conceptos clave: almacén de tránsito, cross-docking, leasing y buffer o pulmón."
+    ],
+    "orden": [
+      "1️⃣ Los 6 criterios de un vistazo: son el mapa del apartado.",
+      "2️⃣ Cómo es por fuera y qué guarda: estructura y mercancía.",
+      "3️⃣ Dónde está y para qué sirve: localización y función.",
+      "4️⃣ Cómo funciona y de quién es: automatización, titularidad y escalonamiento."
+    ],
+    "comoEstudiar": [
+      "Aprende primero los 6 criterios: cada sección es uno de ellos.",
+      "Memoriza cuántos tipos tiene cada criterio: 2, 6, 3, 4, 3 y 3.",
+      "Un mismo almacén entra en los 6 criterios a la vez: practica describiendo uno real con todos.",
+      "Haz cada pausa ☕ y, al final, repasa la chuleta y aprueba el test: abre el cierre del tema."
+    ]
+  },
   "bloques": [
     {
       "id": "t1-1-l3-intro",
@@ -20,7 +39,9 @@
         "6 formas de clasificar un almacén: ☂️ estructura · 📦 mercancía · 🧭 localización · 🏢 función · 🤖 automatización · 🔑 propiedad."
       ],
       "ilustracion": "ilu-6-clasificaciones",
-      "ejemplo": "Un mismo almacén entra en varios grupos a la vez: puede ser cubierto, de producto terminado, regional, automatizado y alquilado."
+      "ejemplo": "Un mismo almacén entra en varios grupos a la vez: puede ser cubierto, de producto terminado, regional, automatizado y alquilado.",
+      "examen": true,
+      "puente": "Vamos criterio a criterio. El primero es el más visible: ¿tiene techo o no?"
     },
     {
       "id": "t1-1-l3-estructura",
@@ -62,7 +83,8 @@
         }
       ],
       "ilustracion": "ilu-estructura",
-      "ejemplo": "Unos bloques de hormigón pueden estar al aire libre; unos ordenadores, nunca."
+      "ejemplo": "Unos bloques de hormigón pueden estar al aire libre; unos ordenadores, nunca.",
+      "puente": "Por fuera ya lo sabes. Ahora, por dentro: según la mercancía que guarda."
     },
     {
       "id": "t1-1-l3-mercancia",
@@ -149,7 +171,81 @@
           ]
         }
       ],
-      "ojo": "Productos intermedios = vienen de OTRAS industrias (cristales, ruedas). Producto en curso = el tuyo, a medio fabricar."
+      "ojo": "Productos intermedios = vienen de OTRAS industrias (cristales, ruedas). Producto en curso = el tuyo, a medio fabricar.",
+      "examen": true,
+      "puente": "Ya sabes qué guarda. Ahora, dónde está: entre la fábrica y las tiendas.",
+      "pausa": [
+        {
+          "id": "pz-l3-1-1",
+          "tipo": "test",
+          "enunciado": "Cristales, cables y ruedas que llegan de otras industrias para montar un coche se guardan en un almacén de…",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Productos intermedios"
+            },
+            {
+              "id": "b",
+              "texto": "Producto en curso"
+            },
+            {
+              "id": "c",
+              "texto": "Materias primas"
+            },
+            {
+              "id": "d",
+              "texto": "Materiales diversos"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Los productos intermedios vienen de OTRAS industrias para montarlos. El producto en curso es el tuyo, a medio fabricar.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-l3-1-2",
+          "tipo": "test",
+          "enunciado": "¿Cuál es el almacén más común y el más caro, cuyo objetivo es que el producto salga cuanto antes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El de producto terminado"
+            },
+            {
+              "id": "b",
+              "texto": "El de materias auxiliares"
+            },
+            {
+              "id": "c",
+              "texto": "El de materias primas"
+            },
+            {
+              "id": "d",
+              "texto": "El de materiales diversos"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "El almacén de producto terminado es el más común y el más caro de mantener: interesa que el producto salga cuanto antes.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-l3-1-3",
+          "tipo": "verdaderoFalso",
+          "enunciado": "Un almacén al aire libre no tiene techo y se delimita con vallas, líneas en el suelo o postes.",
+          "opciones": [
+            {
+              "id": "v",
+              "texto": "Verdadero"
+            },
+            {
+              "id": "f",
+              "texto": "Falso"
+            }
+          ],
+          "correcta": "v",
+          "explicacion": "Verdadero: según la estructura, el almacén al aire libre no tiene techo y se delimita así; el cubierto protege del sol, la lluvia y otros riesgos.",
+          "origen": "nexus"
+        }
+      ]
     },
     {
       "id": "t1-1-l3-localizacion",
@@ -160,7 +256,10 @@
       "ideaClave": "Según dónde están: central (junto a la fábrica), regional (cerca de las tiendas) y de tránsito (de paso, para rutas largas).",
       "concepto": {
         "termino": "Almacén de tránsito",
-        "definicion": "reciben pallets completos y expiden también pallets completos"
+        "definicion": "reciben pallets completos y expiden también pallets completos",
+        "claves": [
+          "pallets completos"
+        ]
       },
       "textoOficial": [
         "Los almacenes pueden ocupar localizaciones o puntos estratégicos de ubicación, entre el centro en el que tiene lugar la producción y los diferentes puntos de venta."
@@ -211,7 +310,9 @@
           ]
         }
       ],
-      "ejemplo": "Una marca de bebidas tiene el almacén central en su fábrica, regionales cerca de las grandes ciudades y una plataforma de tránsito en el puerto para pasar la mercancía del barco al camión."
+      "ejemplo": "Una marca de bebidas tiene el almacén central en su fábrica, regionales cerca de las grandes ciudades y una plataforma de tránsito en el puerto para pasar la mercancía del barco al camión.",
+      "examen": true,
+      "puente": "Además de dónde está, importa para qué sirve dentro de la empresa."
     },
     {
       "id": "t1-1-l3-funcion",
@@ -222,7 +323,11 @@
       "ideaClave": "Según para qué sirven: de servicio, reguladores y de distribución, generales de depósito y logísticos.",
       "concepto": {
         "termino": "Cross-docking",
-        "definicion": "se reenvía igual que se recibe o con pocas modificaciones"
+        "definicion": "se reenvía igual que se recibe o con pocas modificaciones",
+        "claves": [
+          "igual que se recibe",
+          "pocas modificaciones"
+        ]
       },
       "textoOficial": [
         "A lo largo de toda la cadena de suministro (desde las adquisiciones de materias primas hasta la venta al cliente final), una empresa debe disponer de una serie de almacenes dependiendo de la fase de agregación de valor que esté teniendo lugar."
@@ -283,7 +388,89 @@
       ],
       "ilustracion": "ilu-funcion-empresarial",
       "ejemplo": "Cross-docking: un camión descarga palés de varias marcas y en una hora salen repartidos en otros camiones hacia las tiendas.",
-      "ojo": "Los generales de depósito guardan mercancía de OTRAS empresas y cobran por ello."
+      "ojo": "Los generales de depósito guardan mercancía de OTRAS empresas y cobran por ello.",
+      "examen": true,
+      "puente": "Queda cómo funciona por dentro: su grado de automatización.",
+      "pausa": [
+        {
+          "id": "pz-l3-2-1",
+          "tipo": "test",
+          "enunciado": "¿Qué almacén está junto a la fábrica, mueve palés completos y abastece a los demás almacenes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Central o de planta"
+            },
+            {
+              "id": "b",
+              "texto": "Regional"
+            },
+            {
+              "id": "c",
+              "texto": "De tránsito"
+            },
+            {
+              "id": "d",
+              "texto": "General de depósito"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "El almacén central o de planta está pegado a la fábrica, es grande, trabaja con palés completos y camiones grandes y abastece a los demás.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-l3-2-2",
+          "tipo": "test",
+          "enunciado": "Un almacén regional se pone cerca de las tiendas de una zona porque…",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Las rutas cortas dan un servicio mejor y más barato"
+            },
+            {
+              "id": "b",
+              "texto": "Así puede guardar más mercancía"
+            },
+            {
+              "id": "c",
+              "texto": "Lo exige la normativa"
+            },
+            {
+              "id": "d",
+              "texto": "Así no necesita personal"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Estar cerca de los puntos de venta minimiza las rutas de distribución: el servicio es mejor y más económico.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-l3-2-3",
+          "tipo": "test",
+          "enunciado": "Los almacenes de servicio…",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Abastecen a la producción"
+            },
+            {
+              "id": "b",
+              "texto": "Guardan mercancía de otras empresas"
+            },
+            {
+              "id": "c",
+              "texto": "Reenvían la mercancía tal como llega"
+            },
+            {
+              "id": "d",
+              "texto": "Reagrupan cargas para los minoristas"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Según la función empresarial, los almacenes de servicio abastecen a la producción. Guardar mercancía de otros es de los generales de depósito; reenviar tal cual, de los logísticos.",
+          "origen": "nexus"
+        }
+      ]
     },
     {
       "id": "t1-1-l3-automatizacion",
@@ -294,7 +481,10 @@
       "ideaClave": "Cuanto más automatizado, más alto, con pasillos más estrechos y menos personas.",
       "concepto": {
         "termino": "Automatización",
-        "definicion": "hacer actividades propias del almacén con escasa o nula participación humana"
+        "definicion": "hacer actividades propias del almacén con escasa o nula participación humana",
+        "claves": [
+          "escasa o nula participación humana"
+        ]
       },
       "textoOficial": [
         "El mayor o menor grado en el que un almacén está automatizado (es decir, que consiga hacer actividades propias del almacén con escasa o nula participación humana) afecta directamente a la utilidad del mismo. Por lo tanto, este factor determina qué mercancías pueden o no almacenarse en él.",
@@ -335,7 +525,9 @@
         ]
       },
       "ilustracion": "ilu-alturas-almacen",
-      "ojo": "Convencional = hasta 10 m de altura y pasillos anchos, porque por ellos circulan personas y carretillas."
+      "ojo": "Convencional = hasta 10 m de altura y pasillos anchos, porque por ellos circulan personas y carretillas.",
+      "examen": true,
+      "puente": "Y por último, la inversión: ¿de quién es el almacén?"
     },
     {
       "id": "t1-1-l3-titularidad",
@@ -392,7 +584,9 @@
         }
       ],
       "ilustracion": "ilu-titularidad",
-      "ojo": "Leasing es un alquiler largo, no una compra."
+      "ojo": "Leasing es un alquiler largo, no una compra.",
+      "examen": true,
+      "puente": "Para cerrar, un tipo más: los almacenes buffer o pulmón."
     },
     {
       "id": "t1-1-l3-escalonamiento",
@@ -403,7 +597,11 @@
       "ideaClave": "Los almacenes buffer o pulmón abastecen a mayoristas y minoristas de una zona, cerca de los puntos de venta.",
       "concepto": {
         "termino": "Buffer o pulmón",
-        "definicion": "almacenes cuya función es suministrar a los clientes mayoristas y minoristas de una determinada región o comarca"
+        "definicion": "almacenes cuya función es suministrar a los clientes mayoristas y minoristas de una determinada región o comarca",
+        "claves": [
+          "mayoristas y minoristas",
+          "región o comarca"
+        ]
       },
       "nota": "En el PDF aparece al final un apartado «Escalonamiento» que repite centrales, tránsito, generales de depósito y logísticos, y añade «Buffer o pulmones» con el mismo texto que los regionales.",
       "textoOficial": [
@@ -412,7 +610,8 @@
       "enCorto": [
         "Buffer o pulmón: el temario lo describe con el mismo texto que los almacenes regionales (cerca de las tiendas, abastecen una zona)."
       ],
-      "ojo": "El temario usa casi el mismo texto para los almacenes regionales: los dos están cerca de los puntos de venta."
+      "ojo": "El temario usa casi el mismo texto para los almacenes regionales: los dos están cerca de los puntos de venta.",
+      "puente": "Fin de la teoría del apartado. Repasa la chuleta y aprueba el test para abrir el cierre del tema."
     }
   ],
   "resumen": [
@@ -423,6 +622,53 @@
     "Función: servicio, regulador y distribución, general de depósito o logístico.",
     "Automatización: convencional, automatizado o automático.",
     "Titularidad: en propiedad, en alquiler o en leasing."
+  ],
+  "chuleta": [
+    {
+      "emoji": "🗂️",
+      "concepto": "6 criterios",
+      "clave": "Estructura · mercancía · localización · función · automatización · titularidad."
+    },
+    {
+      "emoji": "☂️",
+      "concepto": "Estructura (2)",
+      "clave": "Al aire libre (sin techo, con vallas, líneas o postes) o cubierto (con techo)."
+    },
+    {
+      "emoji": "📦",
+      "concepto": "Mercancía (6)",
+      "clave": "Materias primas · materias auxiliares · producto en curso · productos intermedios · producto terminado · materiales diversos."
+    },
+    {
+      "emoji": "🧭",
+      "concepto": "Localización (3)",
+      "clave": "Central o de planta (junto a la fábrica) → regional (cerca de las tiendas) → de tránsito (entra y sale palé completo)."
+    },
+    {
+      "emoji": "🏢",
+      "concepto": "Función (4)",
+      "clave": "De servicio (abastece a producción) · regulador y distribución · general de depósito (mercancía de otros, cobra) · logístico (cross-docking, consolidación)."
+    },
+    {
+      "emoji": "🤖",
+      "concepto": "Automatización (3)",
+      "clave": "Convencional (hasta 10 m, pasillos anchos) · automatizado (de 15 a más de 40 m) · automático o de alta densidad."
+    },
+    {
+      "emoji": "🔑",
+      "concepto": "Titularidad (3)",
+      "clave": "En propiedad · en alquiler · en leasing (alquiler largo con derecho a compra)."
+    },
+    {
+      "emoji": "🫁",
+      "concepto": "Buffer o pulmón",
+      "clave": "Abastece a mayoristas y minoristas de una región o comarca, cerca de los puntos de venta."
+    },
+    {
+      "emoji": "🚩",
+      "concepto": "Trampas típicas",
+      "clave": "Intermedios (de otras industrias) ≠ en curso (tuyo a medias) · general de depósito = mercancía de otros · leasing no es una compra."
+    }
   ],
   "repaso": [
     {
