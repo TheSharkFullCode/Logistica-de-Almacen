@@ -26,6 +26,10 @@ const av = (zona, msg) => avisos.push(`⚠️ [${zona}] ${msg}`);
 const listar = (dir) => (fs.existsSync(dir) ? fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? listar(path.join(dir, e.name)) : [path.join(dir, e.name)])) : []);
 const rel = (p, desde = FOTOS) => path.relative(desde, p).split(path.sep).join('/');
 const sh = (c) => execSync(c, { cwd: RAIZ, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] });
+const sinTildes = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const VACIAS = new Set('misma mismo serie resaltando color vivo resto pastel apagado encuadre imagen vista donde sobre entre desde hacia mientras otro otra otros otras todos todas cada cuando tiene tienen sus esta este estos estas pero como para porque segun'.split(' '));
+const palabras = (t) => new Set((sinTildes(t).match(/[a-z]{5,}/g) ?? []).filter((w) => !VACIAS.has(w)).map((w) => w.slice(0, 6)));
+const cobertura = (de, en) => { const a = palabras(de); if (!a.size) return 1; const b = palabras(en); return [...a].filter((w) => b.has(w)).length / a.size; };
 const md5 = (p) => crypto.createHash('md5').update(fs.readFileSync(p)).digest('hex');
 
 // Las 5 imágenes sin uso (S3: se conservan y NO se rehacen). Ninguna más.
@@ -75,6 +79,7 @@ function verificarInventario() {
     if (!usadas.has(r)) av(Z, `${r}: no la encuentro usada en src/ (si no se usa, dilo en SUGERENCIAS)`);
     if (vacio(donde) || !/\.(json|tsx)|apartado|tema|material|ilustraciones/i.test(donde)) err(Z, `${r}: «Dónde se usa» vacío o sin archivo/sección real («${donde.slice(0, 40)}»)`);
     if (vacio(ensena) || ensena.length < 15) err(Z, `${r}: «Qué debe enseñar» vacío o demasiado corto`);
+    else if (/representaci[oó]n visual|ilustraci[oó]n did[aá]ctica|correspondiente a|\.(png|jpe?g)/i.test(ensena)) err(Z, `${r}: «Qué debe enseñar» es una plantilla («${ensena.slice(0, 50)}»). Di QUÉ se ve: objetos, personas y qué pasa`);
     if (vacio(problema) || problema.length < 20) err(Z, `${r}: «Problema concreto» vacío o genérico`);
     else if (repeticiones.get(problema) > 3) err(Z, `${r}: «Problema concreto» copiado en ${repeticiones.get(problema)} filas: mira ESTA imagen y di qué le falla a ella`);
     if (!/\d+\s*:\s*\d+.*→\s*\d+\s*[×x]\s*\d+/.test(gen)) err(Z, `${r}: «Gen → Recorte» debe tener la forma «16:9 → 1372×394»`);
@@ -89,6 +94,10 @@ function verificarInventario() {
       if (asunto.length < 25) err(Z, `${r}: el asunto del prompt es demasiado pobre («${asunto}»)`);
       if (prompts.has(asunto) && !/♻️/.test(accion + prompts.get(asunto).accion)) err(Z, `${r}: mismo asunto que ${prompts.get(asunto).r}. Cada imagen enseña lo suyo (o márcala ♻️ si es el mismo concepto)`);
       prompts.set(asunto, { r, accion });
+      const ojo = (c[4].match(/👀[^·]*/) ?? [''])[0];
+      const cob = cobertura(ensena + ' ' + ojo, asunto);
+      if (cob < 0.25) err(Z, `${r}: el asunto no enseña lo que dicen «Qué debe enseñar» y el 👀 (coinciden ${Math.round(cob * 100)} % de las palabras clave, mínimo 25 %)`);
+      if (ojo && cobertura(ojo, ensena) < 0.25) err(Z, `${r}: «Qué debe enseñar» contradice o ignora su 👀 («${ojo.slice(0, 60)}…»)`);
     }
   }
   for (const r of filas.keys()) if (!fs.existsSync(path.join(FOTOS, r)) && !NUEVAS.includes(r)) err(Z, `${r}: está en el inventario pero no existe en public/fotos/`);
@@ -107,7 +116,7 @@ function verificarInventario() {
 // ───────────────────────── 2. REGLAS ─────────────────────────
 const PROTEGIDOS = [
   /^docs\//, /^AGENTS\.md$/, /^CLAUDE\.md$/, /^README\.md$/, /^INSTRUCCIONES_ANTIGRAVITY\.md$/,
-  /^antigravity\/0[013]_.*\.md$/, /^antigravity\/scripts\//, /^antigravity\/cambios-aprobados\.json$/, /^antigravity\/PUNTO_DE_PARTIDA\.md$/,
+  /^antigravity\/0[0-9]_.*\.md$/, /^antigravity\/scripts\//, /^antigravity\/cambios-aprobados\.json$/, /^antigravity\/PUNTO_DE_PARTIDA\.md$/,
   /^src\/lib\/modoProfesor\.ts$/, /^src\/lib\/desbloqueo\.ts$/, /^src\/lib\/misiones\.ts$/, /^src\/lib\/corregir\.ts$/, /^src\/lib\/progreso\.ts$/,
   /^src\/store\//, /useAcceso\.ts$/, /useMisiones\.ts$/, /^src\/lib\/validar(Curso|Tema)\.ts$/, /^src\/lib\/parecido\.ts$/,
   /\.test\.tsx?$/, /^vite\.config\.ts$/, /^tsconfig.*\.json$/, /^eslint\.config\.js$/,
@@ -146,7 +155,7 @@ function compararJson(antes, despues, archivo, ruta, lista) {
 
 function verificarReglas() {
   const Z = 'reglas';
-  try { sh(`git cat-file -e ${BASE}^{commit}`); } catch { return err(Z, `No encuentro el commit base ${BASE}`); }
+  try { sh(`git rev-parse --verify --quiet ${BASE}`); } catch { return err(Z, `No encuentro el commit base ${BASE}`); }
   const cambios = sh(`git diff --name-status -M ${BASE}`).trim().split('\n').filter(Boolean).map((l) => l.split('\t'));
   const lista = aprobados();
   for (const [estado, a, b] of cambios) {
