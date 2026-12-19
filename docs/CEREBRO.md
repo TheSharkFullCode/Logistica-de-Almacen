@@ -2,7 +2,7 @@
 <p align="center">🚀   🎓   🐸👑   🪝   🏆   ✨</p>
 
 ## 📍 Estado
-**Academia completa según `docs/ESTANDAR_ACADEMIA.md`** (léelo antes de tocar contenido): los 4 apartados (1.1-1, 1.1-2, 1.1-3, 1.2-1) con guía, misiones, pausas, puentes, 🎯 examen, conceptos con claves y chuleta; cuestionario único (una pregunta cada vez) en pausas, tests y evaluaciones; cadena de desbloqueo misión → apartado → cierre → tema. Progreso en versión 2: empieza de cero. 137 tests en verde. Siguiente: el temario que pase Oscar (tema 1.2, lecciones 2-4), aplicando el estándar; luego Fase 9 (Vercel).
+**Academia completa según `docs/ESTANDAR_ACADEMIA.md`** (léelo antes de tocar contenido): los 4 apartados (1.1-1, 1.1-2, 1.1-3, 1.2-1) con guía, misiones, pausas, puentes, 🎯 examen, conceptos con claves y chuleta; cuestionario único (una pregunta cada vez) en pausas, tests y evaluaciones; cadena de desbloqueo misión → apartado → cierre → tema. Progreso en versión 2: empieza de cero. Botón 👨‍🏫 Modo profesor (T-71) para revisar toda la web sin desbloquearla. 143 tests en verde. Siguiente: el temario que pase Oscar (tema 1.2, lecciones 2-4), aplicando el estándar; luego Fase 9 (Vercel).
 
 ## ✨ Qué es
 Web-curso de «Organización del almacén» (COML0045): portada + interior estilo Moodle, temario explicado fácil, repasos y evaluaciones, y progreso real.
@@ -50,6 +50,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | 🗺️ misiones: el apartado por etapas que acaban en una pausa; solo se ve una y la siguiente se abre al aprobar la pausa | lógica en src/lib/misiones.ts (partirEnMisiones · misionesAbiertas · misionVisible) · hook features/temario/hooks/useMisiones.ts · components/misiones/MapaMisiones.tsx + FinMision.tsx · final del apartado en components/FinApartado.tsx | Apartado, índice (🔒) |
 | 🔓 cadena de desbloqueo y pantallas 🔒 | src/lib/desbloqueo.ts (accesoTema · accesoApartado · accesoCierre · apartadoParaSeguir) · hook features/temario/hooks/useAcceso.ts · components/Bloqueado.tsx · candados en Temario, Portada del tema, Índice, NavApartados, Cierre, Evaluación e Inicio | toda la navegación del temario |
 | 🎨 acento de color por apartado (guía, camino de misiones y chuleta) | `data-apartado` en ApartadoPage · variables `--acento-apartado(-fondo)` en src/styles/variables.css (1 azul · 2 morado · 3 cian · 4 verde) | Apartado |
+| 👨‍🏫 modo profesor: botón en la cabecera que abre toda la web (temas, apartados, cierres y misiones) + aviso «Modo profesor activo» | campo `modoProfesor` del progreso (progresoLogica.ts · acción `alternarModoProfesor`) · regla en src/lib/modoProfesor.ts · se aplica en hooks useAcceso.ts y useMisiones.ts · botón y aviso en src/app/Layout.tsx | toda la navegación del temario, Evaluación, Inicio |
 | tarjetas de repaso | src/features/temario/components/TarjetasRepaso.tsx (salen del glosario) | Cierre |
 | direcciones de las páginas de un tema | src/features/temario/rutas.ts | portada, temario, tema, evaluación |
 | maquetación de las páginas de un tema (columna del índice, lista de apartados, repaso) | src/features/temario/Tema.module.css | portada del tema, apartado, cierre |
@@ -115,9 +116,10 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | 2026-12-19 | Se alterna la forma según el contenido: texto largo → filas horizontales a todo el ancho (esquema apaisado arriba, foto normal al lado); texto corto → columnas. Diagramas en rueda con más de 4 partes en dos filas iguales | Oscar: todo en columnas obliga a mucho scroll y aburre; lo corto se lee de un plumazo en columnas |
 | 2026-12-19 | Misiones: una misión = las secciones hasta una pausa. Para abrir la siguiente hay que aprobar la pausa (nota mínima del curso). Al aprobar no se cambia de misión sola: aparece el botón «Siguiente». El #destino manda si la misión está abierta. La chuleta, el test y el paso al siguiente apartado van tras la última misión | Oscar: que no se pueda bajar y saltarse la pausa; la decisión de aprobar (y no solo hacerla) la tomó NEXUS |
 | 2026-12-19 | Se quita el «salto libre» entre temas: cada apartado, cierre y tema se abre al aprobar el anterior | Oscar: «si no se estudian, no se desbloquean» |
+| 2026-12-19 | Modo profesor (T-71): campo `modoProfesor` en el progreso, sin subir de versión (un progreso sin el campo se lee como apagado). Solo abre accesos y misiones; no toca notas ni vistos. «Seguir» sigue llevando al primer apartado sin aprobar; con todo abierto, el apartado empieza en la misión 1 | Oscar: revisar la web entera y proponer cambios sin hacer los ejercicios, y que al apagarlo todo siga como estaba |
 
 ## 🎫 Tickets abiertos
-- **T-71 · Modo profesor (pendiente, pedido por Oscar el 19-12-2026):** un botón «👨‍🏫 Modo profesor» en la cabecera que desbloquea TODA la web (temas, apartados, cierres y misiones) para leerla, revisarla y proponer cambios sin hacer los ejercicios. Al apagarlo, vuelve la cadena de desbloqueo con el progreso intacto. Idea de construcción: campo `modoProfesor` en el progreso (store) → `useAcceso` y `useMisiones` devuelven todo abierto si está activo → botón en Layout con aviso visible «Modo profesor activo». Con test de la lógica. Estimación: rápido (una fase, un commit).
+_(ninguno)_
 
 ---- (a partir de aquí, solo si hace falta) ----
 

@@ -1,4 +1,4 @@
-// Marco común de todas las páginas: menú, botón de tema claro/oscuro, contenido y pie con la firma.
+// Marco común de todas las páginas: menú, botón 👨‍🏫 modo profesor, botón claro/oscuro, contenido y pie con la firma.
 import { useEffect } from 'react';
 import { NavLink, Outlet, useLocation } from 'react-router';
 import { acciones, useProgreso } from '../store/progresoStore';
@@ -6,7 +6,7 @@ import { MENU } from '../data/menu';
 import estilos from './Layout.module.css';
 
 export default function Layout() {
-  const { tema } = useProgreso();
+  const { tema, modoProfesor } = useProgreso();
   const { pathname, hash, key } = useLocation();
 
   // Al cambiar de página: arriba del todo, o a la sección del enlace (#apartado, #modulo).
@@ -35,6 +35,15 @@ export default function Layout() {
         </nav>
         <button
           type="button"
+          className={modoProfesor ? `${estilos.botonProfesor} ${estilos.profesorActivo}` : estilos.botonProfesor}
+          onClick={acciones.alternarModoProfesor}
+          aria-pressed={modoProfesor}
+          title="Abre toda la web para revisarla sin hacer los ejercicios. Tu progreso no cambia."
+        >
+          <span aria-hidden="true">👨‍🏫</span> Modo profesor
+        </button>
+        <button
+          type="button"
           className={estilos.botonTema}
           onClick={acciones.alternarTema}
           aria-label={tema === 'oscuro' ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro'}
@@ -42,6 +51,11 @@ export default function Layout() {
           {tema === 'oscuro' ? '☀️' : '🌙'}
         </button>
       </header>
+      {modoProfesor && (
+        <p className={estilos.avisoProfesor} role="status">
+          👨‍🏫 <strong>Modo profesor activo:</strong> todo está abierto para revisar. Tu progreso no cambia; al apagarlo vuelven los 🔒.
+        </p>
+      )}
       <main className={estilos.contenido}>
         <Outlet />
       </main>

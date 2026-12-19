@@ -11,10 +11,12 @@ export interface EstadoProgreso {
   tareas: string[];
   notas: Record<string, number>;
   tema: Tema;
+  /** 👨‍🏫 Modo profesor: toda la web abierta para revisarla (no cambia notas ni vistos). */
+  modoProfesor: boolean;
 }
 
 export function estadoInicial(): EstadoProgreso {
-  return { version: VERSION_PROGRESO, vistos: [], tareas: [], notas: {}, tema: 'claro' };
+  return { version: VERSION_PROGRESO, vistos: [], tareas: [], notas: {}, tema: 'claro', modoProfesor: false };
 }
 
 function esListaDeTextos(valor: unknown): valor is string[] {
@@ -40,6 +42,7 @@ export function normalizar(datos: unknown): EstadoProgreso {
     tareas: esListaDeTextos(d.tareas) ? d.tareas : base.tareas,
     notas: esMapaDeNotas(d.notas) ? d.notas : base.notas,
     tema,
+    modoProfesor: d.modoProfesor === true,
   };
 }
 
@@ -64,4 +67,8 @@ export function conNota(estado: EstadoProgreso, cuestionarioId: string, nota: nu
 
 export function conTemaAlternado(estado: EstadoProgreso): EstadoProgreso {
   return { ...estado, tema: estado.tema === 'oscuro' ? 'claro' : 'oscuro' };
+}
+
+export function conModoProfesorAlternado(estado: EstadoProgreso): EstadoProgreso {
+  return { ...estado, modoProfesor: !estado.modoProfesor };
 }

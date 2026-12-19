@@ -71,3 +71,4 @@
 | 2026-12-19 | T-68 | Apartado 1.1-3 al estándar: guía, 3 misiones (2 pausas con 6 preguntas nuevas comprobadas con el texto oficial), puentes en las 8 secciones, 🎯 en 6, claves en 4 conceptos y chuleta de 9 filas. |
 | 2026-12-19 | T-69 | Apartado 1.2-1 al estándar: guía (recorrido de un camión), 4 misiones (3 pausas con 9 preguntas nuevas), puentes en las 10 secciones, 🎯 en 7, claves en 4 conceptos y chuleta de 9 filas. |
 | 2026-12-19 | T-70 | Acabado: acento de color por apartado (guía, camino y chuleta), progreso versión 2 (empieza de cero, conserva claro/oscuro; test), docs al día (Estado, Mapa, receta → ESTANDAR_ACADEMIA.md). Recorrido final: 16 páginas sin errores, móvil a 390 px. |
+| 2026-12-19 | T-71 | Modo profesor: botón 👨‍🏫 en la cabecera que abre toda la web (temas, apartados, cierres y misiones) con aviso visible; al apagarlo vuelven los 🔒 con el progreso intacto (lib/modoProfesor.ts + 6 tests). |

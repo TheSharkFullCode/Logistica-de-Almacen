@@ -65,6 +65,39 @@
   font-size: var(--texto-md);
 }
 
+.botonProfesor {
+  background: var(--color-superficie);
+  color: var(--color-texto-suave);
+  border: var(--grosor-borde) solid var(--color-borde);
+  border-radius: var(--radio-pildora);
+  padding: var(--espacio-2) var(--espacio-3);
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-medio);
+  white-space: nowrap;
+  transition: background var(--transicion), color var(--transicion);
+}
+
+.botonProfesor:hover {
+  color: var(--color-texto);
+}
+
+.profesorActivo,
+.profesorActivo:hover {
+  background: var(--color-aviso-fondo);
+  color: var(--color-aviso);
+  border-color: var(--color-aviso);
+}
+
+.avisoProfesor {
+  margin: 0;
+  padding: var(--espacio-2) var(--espacio-4);
+  text-align: center;
+  font-size: var(--texto-sm);
+  background: var(--color-aviso-fondo);
+  color: var(--color-aviso);
+  border-bottom: var(--grosor-borde) solid var(--color-aviso);
+}
+
 .contenido {
   flex: 1;
   width: 100%;

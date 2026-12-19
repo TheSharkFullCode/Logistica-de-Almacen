@@ -3,6 +3,7 @@ import { useSyncExternalStore } from 'react';
 import { guardarProgreso, leerProgreso } from './persistencia';
 import { aplicarTema } from './aplicarTema';
 import {
+  conModoProfesorAlternado,
   conNota,
   conTareaAlternada,
   conTemaAlternado,
@@ -38,4 +39,5 @@ export const acciones = {
   alternarTarea: (tareaId: string) => actualizar((e) => conTareaAlternada(e, tareaId)),
   guardarNota: (cuestionarioId: string, nota: number) => actualizar((e) => conNota(e, cuestionarioId, nota)),
   alternarTema: () => actualizar(conTemaAlternado),
+  alternarModoProfesor: () => actualizar(conModoProfesorAlternado),
 };
