@@ -1,17 +1,19 @@
 // Pinta los items de un bloque según su tipo: tarjetas, pasos numerados o pestañas.
 import { useState, type KeyboardEvent } from 'react';
-import type { Item, TipoBloque } from '../../../types/curso';
+import type { Disposicion, Item, TipoBloque } from '../../../types/curso';
 import Texto, { type Modo } from './Texto';
 import Galeria from './Galeria';
+import TarjetasHorizontales from './TarjetasHorizontales';
 import estilos from './Bloque.module.css';
 
 interface Props {
   tipo: TipoBloque;
   items: Item[];
   modo: Modo;
+  disposicion?: Disposicion;
 }
 
-function Pestanas({ items, modo }: Omit<Props, 'tipo'>) {
+function Pestanas({ items, modo }: Pick<Props, 'items' | 'modo'>) {
   const [activa, setActiva] = useState(items[0]?.id);
   const item = items.find((i) => i.id === activa) ?? items[0];
 
@@ -54,8 +56,9 @@ function Pestanas({ items, modo }: Omit<Props, 'tipo'>) {
 // Un esquema no cabe en una tarjeta estrecha: esa tarjeta ocupa toda la fila para que se lea.
 const esAncho = (item: Item) => Boolean(item.foto?.esquema && !item.foto.pequena);
 
-export default function Items({ tipo, items, modo }: Props) {
+export default function Items({ tipo, items, modo, disposicion }: Props) {
   if (tipo === 'pestanas') return <Pestanas items={items} modo={modo} />;
+  if (tipo === 'tarjetas' && disposicion === 'horizontal') return <TarjetasHorizontales items={items} modo={modo} />;
   const clase = tipo === 'pasos' ? estilos.pasos : estilos.tarjetas;
   return (
     <div className={clase}>

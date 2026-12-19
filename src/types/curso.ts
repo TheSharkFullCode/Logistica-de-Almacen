@@ -9,6 +9,10 @@ export const TIPOS_BLOQUE = [
 ] as const;
 export type TipoBloque = (typeof TIPOS_BLOQUE)[number];
 
+/** Cómo se colocan las tarjetas: «horizontal» = insignia con emoji a la izquierda y texto a la derecha. */
+export const DISPOSICIONES = ['horizontal'] as const;
+export type Disposicion = (typeof DISPOSICIONES)[number];
+
 export const ESTADOS_CONTENIDO = ['completo', 'parcial', 'pendiente'] as const;
 export type EstadoContenido = (typeof ESTADOS_CONTENIDO)[number];
 
@@ -63,6 +67,7 @@ export interface Bloque {
   ilustracion?: string;
   fotos?: Foto[];
   items?: Item[];
+  disposicion?: Disposicion;
   tabla?: Tabla;
   transcripcion?: string;
   estado: EstadoContenido;

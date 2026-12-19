@@ -59,7 +59,7 @@ export default function Bloque({ bloque, visto, nivel = 'h3' }: Props) {
       {bloque.fotos ? <Galeria fotos={bloque.fotos} /> : null}
 
       {bloque.transcripcion ? <blockquote className={estilos.transcripcion}>🔊 {bloque.transcripcion}</blockquote> : null}
-      {bloque.items ? <Items tipo={bloque.tipo} items={bloque.items} modo={modo} /> : null}
+      {bloque.items ? <Items tipo={bloque.tipo} items={bloque.items} modo={modo} disposicion={bloque.disposicion} /> : null}
       {bloque.ilustracion ? <Ilustracion id={bloque.ilustracion} /> : null}
       {bloque.tabla ? <Tabla tabla={bloque.tabla} /> : null}
       {bloque.ejemplo ? <Ejemplo texto={bloque.ejemplo} /> : null}

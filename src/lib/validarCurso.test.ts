@@ -17,6 +17,12 @@ describe('validarBloque', () => {
   it('tabla con fila incompleta', () => {
     expect(validarBloque({ ...base, tipo: 'tabla', tabla: { columnas: ['a', 'b'], filas: [['1']] } })).toHaveLength(1);
   });
+  it('disposición desconocida o en un bloque sin tarjetas', () => {
+    const items = [{ id: 'i', titulo: 'I', emoji: '📦', textoOficial: [], enCorto: ['x'] }];
+    expect(validarBloque({ ...base, tipo: 'tarjetas', items, disposicion: 'diagonal' as 'horizontal' })).toHaveLength(1);
+    expect(validarBloque({ ...base, disposicion: 'horizontal' })).toHaveLength(1);
+    expect(validarBloque({ ...base, tipo: 'tarjetas', items, disposicion: 'horizontal' })).toEqual([]);
+  });
   it('audio completo sin transcripción', () => expect(validarBloque({ ...base, tipo: 'audio' })).toHaveLength(1));
   it('foto fuera de public/fotos y sin texto alternativo', () => {
     expect(validarBloque({ ...base, fotos: [{ src: 'x.jpg', alt: ' ', ancho: 1, alto: 1 }] })).toHaveLength(2);

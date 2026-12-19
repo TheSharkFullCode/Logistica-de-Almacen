@@ -1,5 +1,5 @@
 // Validación de los datos del curso: devuelve la lista de errores encontrados (vacía = datos correctos).
-import { ESTADOS_CONTENIDO, TIPOS_BLOQUE } from '../types/curso';
+import { DISPOSICIONES, ESTADOS_CONTENIDO, TIPOS_BLOQUE } from '../types/curso';
 import type { Bloque, Foto, Pregunta, Tema, TipoBloque } from '../types/curso';
 import type { Evaluacion, FichaCurso, MaterialExtra, Termino } from '../types/plataforma';
 import { corregir, NOTA_MAXIMA } from './corregir';
@@ -31,6 +31,11 @@ export function validarBloque(bloque: Bloque): string[] {
   if (bloque.estado !== 'pendiente' && !tieneTexto) errores.push(`${donde}: sin contenido`);
   if (bloque.estado !== 'completo' && !bloque.nota) errores.push(`${donde}: no está completo y no explica qué falta`);
   if (TIPOS_CON_ITEMS.includes(bloque.tipo) && !bloque.items?.length) errores.push(`${donde}: le faltan items`);
+  if (bloque.disposicion && !DISPOSICIONES.includes(bloque.disposicion)) {
+    errores.push(`${donde}: disposición desconocida «${bloque.disposicion}»`);
+  } else if (bloque.disposicion && bloque.tipo !== 'tarjetas') {
+    errores.push(`${donde}: la disposición solo vale para tarjetas`);
+  }
   if (bloque.tipo === 'tabla') {
     if (!bloque.tabla) errores.push(`${donde}: le falta la tabla`);
     const columnas = bloque.tabla?.columnas.length ?? 0;

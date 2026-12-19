@@ -31,6 +31,7 @@
     {
       "id": "t1-1-l1-funciones",
       "tipo": "tarjetas",
+      "disposicion": "horizontal",
       "titulo": "Las funciones del almacén",
       "emoji": "⚙️",
       "estado": "completo",

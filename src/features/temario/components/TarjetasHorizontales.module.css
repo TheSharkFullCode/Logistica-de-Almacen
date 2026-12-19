@@ -1,0 +1,70 @@
+/* Tarjetas en horizontal: elegantes, cada una con su color, y reaccionan al pasar el ratón (no son botones). */
+.rejilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr));
+  gap: var(--espacio-4);
+  margin-top: var(--espacio-3);
+}
+
+.tarjeta {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: start;
+  gap: var(--espacio-4);
+  padding: var(--espacio-4) var(--espacio-5) var(--espacio-4) var(--espacio-4);
+  background: linear-gradient(135deg, var(--ilu-fondo), var(--color-fondo) 60%);
+  border: var(--grosor-borde) solid var(--color-borde);
+  border-left: var(--grosor-acento) solid var(--ilu);
+  border-radius: var(--radio-md);
+  transition: transform var(--transicion), box-shadow var(--transicion), border-color var(--transicion);
+}
+
+.tarjeta:hover,
+.tarjeta:focus-within {
+  transform: var(--elevar);
+  box-shadow: var(--sombra);
+  border-color: var(--ilu);
+}
+
+.insignia {
+  display: grid;
+  place-items: center;
+  width: 3.25rem;
+  height: 3.25rem;
+  border-radius: var(--radio-md);
+  font-size: 1.6rem;
+  background: var(--ilu-fondo);
+  border: var(--grosor-borde-fuerte) solid var(--ilu);
+  transition: transform var(--transicion);
+}
+
+.tarjeta:hover .insignia {
+  transform: scale(1.08) rotate(-6deg);
+}
+
+.cuerpo {
+  min-width: 0;
+}
+
+.titulo {
+  margin: var(--espacio-1) 0 var(--espacio-2);
+  font-size: var(--texto-md);
+  line-height: var(--interlineado-titulo);
+  color: var(--ilu);
+}
+
+.cuerpo ul {
+  margin: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tarjeta,
+  .insignia {
+    transition: none;
+  }
+
+  .tarjeta:hover,
+  .tarjeta:hover .insignia {
+    transform: none;
+  }
+}
