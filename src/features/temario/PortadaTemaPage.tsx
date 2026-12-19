@@ -13,6 +13,7 @@ import Ilustracion from './components/ilustraciones/Ilustracion';
 import NoEncontradaPage from '../../app/NoEncontradaPage';
 import { rutaApartado, rutaCierre } from './rutas';
 import { useAcceso } from './hooks/useAcceso';
+import SeccionesApartado from './components/arbol/SeccionesApartado';
 import Bloqueado from './components/Bloqueado';
 import estilos from './Tema.module.css';
 
@@ -35,6 +36,7 @@ export default function PortadaTemaPage() {
   return (
     <div data-unidad={tema.id}>
       <Hero
+        compacto
         etiqueta={`Módulo ${moduloDeTema(fichaCurso, tema.id)?.numero ?? ''} · Tema ${tema.codigo}`}
         titulo={`${tema.emoji} ${tema.titulo}`}
         subtitulo={`⏱️ ${minutosTema(tema)} min de estudio · ${tema.apartados.length} apartados · ${seccionesTema(tema)} secciones`}
@@ -73,24 +75,36 @@ export default function PortadaTemaPage() {
               );
             }
             return (
-              <li key={apartado.id}>
-                <Link to={rutaApartado(tema.id, apartado.id)} className={`${comun.tarjeta} ${estilos.apartado}`}>
-                  <span className={estilos.filaDatos}>
-                    <span className={comun.insignia}>Apartado {apartado.numero}</span>
-                    <span className={comun.insignia}>{estado.emoji} {estado.texto}</span>
-                    <span className={comun.tenue}>⏱️ {minutosApartado(apartado)} min · {seccionesApartado(apartado)} secciones</span>
+              <li key={apartado.id} className={estilos.conSecciones}>
+                <Link to={rutaApartado(tema.id, apartado.id)} className={`${comun.tarjeta} ${estilos.apartado} ${estilos.filaApartado}`}>
+                  <span className={estilos.numeroApartado} aria-hidden="true">{apartado.numero}</span>
+                  <span className={estilos.datosApartado}>
+                    <h3>{apartado.emoji} {apartado.titulo}</h3>
+                    <span className={estilos.filaDatos}>
+                      <span className={comun.insignia}>{estado.emoji} {estado.texto}</span>
+                      <span className={comun.tenue}>⏱️ {minutosApartado(apartado)} min · {seccionesApartado(apartado)} secciones</span>
+                    </span>
                   </span>
-                  <h3>{apartado.emoji} {apartado.titulo}</h3>
-                  <BarraProgreso valor={valor} etiqueta="Visto" />
+                  <span className={estilos.porcentaje}><strong>{valor}%</strong> visto<span className={estilos.entrar}>Entrar →</span></span>
                 </Link>
+                <SeccionesApartado temaId={tema.id} apartado={apartado} />
               </li>
             );
           })}
+          {tema.estado === 'parcial' ? (
+            <li>
+              <div className={`${comun.tarjeta} ${estilos.apartado} ${estilos.enPreparacion}`} role="note">
+                <h3>🚧 Más apartados en preparación</h3>
+                <span className={comun.tenue}>Este tema aún no está completo: los apartados que faltan se añaden cuando llegue su temario.</span>
+              </div>
+            </li>
+          ) : null}
           <li>
             {cierre.abierto ? (
               <Link to={rutaCierre(tema.id)} className={`${comun.tarjeta} ${estilos.apartado}`}>
                 <h3>🏁 Cierre del tema</h3>
                 <span className={comun.tenue}>Resumen, mapa, tarjetas de repaso y test del tema.</span>
+                <span className={estilos.entrar}>Entrar →</span>
               </Link>
             ) : (
               <div className={`${comun.tarjeta} ${estilos.apartado} ${estilos.apartadoCerrado}`}>

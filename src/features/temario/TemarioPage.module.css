@@ -26,15 +26,42 @@
 
 .tema {
   display: grid;
-  gap: var(--espacio-2);
-  color: var(--color-texto);
-  text-decoration: none;
+  gap: var(--espacio-3);
+  align-content: start;
+  /* Cada tema con su color (el mismo que dentro): franja arriba */
+  border-top: var(--grosor-franja) solid var(--color-acento);
   transition: border-color var(--transicion), transform var(--transicion);
 }
 
 .tema:hover {
-  border-color: var(--color-acento);
   transform: var(--elevar);
+}
+
+.enlaceTema {
+  display: grid;
+  gap: var(--espacio-2);
+  color: var(--color-texto);
+  text-decoration: none;
+}
+
+.entrar {
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-fuerte);
+  color: var(--color-acento);
+}
+
+.enlaceTema:hover .entrar {
+  text-decoration: underline;
+}
+
+.enPreparacion {
+  justify-self: start;
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-medio);
+  padding: var(--espacio-1) var(--espacio-3);
+  border-radius: var(--radio-pildora);
+  background: var(--color-aviso-fondo);
+  color: var(--color-aviso);
 }
 
 .tema h3,

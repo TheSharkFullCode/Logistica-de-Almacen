@@ -2,7 +2,7 @@
 import { describe, expect, it } from 'vitest';
 import type { Bloque, Pregunta } from '../types/curso';
 import { bloquePrueba } from './datosPrueba';
-import { idPausa, misionVisible, misionesAbiertas, partirEnMisiones } from './misiones';
+import { bloquesAbiertos, idPausa, misionVisible, misionesAbiertas, partirEnMisiones } from './misiones';
 
 const pregunta = { id: 'p' } as Pregunta;
 const conPausa = (id: string): Bloque => ({ ...bloquePrueba(id), pausa: [pregunta] });
@@ -38,4 +38,10 @@ describe('misionVisible', () => {
     expect(misionVisible(misiones, 3, 'repaso')).toBe(2);
     expect(misionVisible(misiones, 1, 'chuleta')).toBe(0);
   });
+});
+
+describe('bloquesAbiertos', () => {
+  it('al empezar, solo las secciones de la misión 1', () => expect([...bloquesAbiertos(bloques, {}, 5)]).toEqual(['a', 'b']));
+  it('con la pausa aprobada, también la misión 2', () => expect(bloquesAbiertos(bloques, { [idPausa('b')]: 7 }, 5).has('d')).toBe(true));
+  it('en modo profesor, todas', () => expect(bloquesAbiertos(bloques, {}, 5, true).size).toBe(5));
 });

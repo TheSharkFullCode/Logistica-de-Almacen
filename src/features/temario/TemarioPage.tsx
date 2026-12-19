@@ -10,6 +10,7 @@ import { buscarTema } from '../../lib/curso';
 import { progresoTema } from '../../lib/progreso';
 import { useProgreso } from '../../store/progresoStore';
 import { useAcceso } from './hooks/useAcceso';
+import ApartadosTema from './components/arbol/ApartadosTema';
 import estilos from './TemarioPage.module.css';
 
 export default function TemarioPage() {
@@ -42,12 +43,17 @@ export default function TemarioPage() {
                 );
               }
               return tema ? (
-                <Link key={resumen.id} to={rutaTema(tema.id)} className={`${comun.tarjeta} ${estilos.tema}`}>
-                  <span className={comun.insignia}>Tema {resumen.codigo}</span>
-                  <h3>{tema.emoji} {resumen.titulo}</h3>
-                  <p className={comun.tenue}>{tema.apartados.length} apartados · ⏱️ {minutosTema(tema)} min</p>
-                  <BarraProgreso valor={progresoTema(tema, vistos)} etiqueta="Visto" />
-                </Link>
+                <div key={resumen.id} className={`${comun.tarjeta} ${estilos.tema}`} data-unidad={tema.id}>
+                  <Link to={rutaTema(tema.id)} className={estilos.enlaceTema}>
+                    <span className={comun.insignia}>Tema {resumen.codigo}</span>
+                    <h3>{tema.emoji} {resumen.titulo}</h3>
+                    <p className={comun.tenue}>{tema.apartados.length} apartados · ⏱️ {minutosTema(tema)} min</p>
+                    {tema.estado === 'parcial' ? <span className={estilos.enPreparacion}>🚧 Faltan apartados por llegar</span> : null}
+                    <BarraProgreso valor={progresoTema(tema, vistos)} etiqueta="Visto" />
+                    <span className={estilos.entrar}>Entrar →</span>
+                  </Link>
+                  <ApartadosTema tema={tema} />
+                </div>
               ) : (
                 <div key={resumen.id} className={`${comun.tarjeta} ${estilos.bloqueado}`}>
                   <span className={comun.insignia}>Tema {resumen.codigo}</span>

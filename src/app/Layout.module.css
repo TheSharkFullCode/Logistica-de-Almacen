@@ -133,4 +133,8 @@
   .enlace {
     white-space: nowrap;
   }
+
+  .textoProfesor {
+    display: none;
+  }
 }

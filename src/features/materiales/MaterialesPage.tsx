@@ -13,6 +13,7 @@ export default function MaterialesPage() {
           <Link key={m.id} to={`/materiales/${m.id}`} className={comun.tarjeta}>
             <h3>{m.emoji} {m.titulo}</h3>
             <p className={comun.tenue}>{m.origen}</p>
+            <span className={comun.entrar}>Entrar →</span>
           </Link>
         ))}
       </div>

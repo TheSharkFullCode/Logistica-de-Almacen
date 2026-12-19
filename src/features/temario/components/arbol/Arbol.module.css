@@ -1,0 +1,65 @@
+/* Índice desplegable: apartados de un tema y secciones de un apartado. */
+.apartados,
+.secciones {
+  font-size: var(--texto-sm);
+}
+
+.apartados > summary,
+.secciones > summary {
+  cursor: pointer;
+  width: fit-content;
+  padding: var(--espacio-1) var(--espacio-3);
+  border-radius: var(--radio-pildora);
+  font-weight: var(--peso-medio);
+  color: var(--color-acento);
+  background: var(--color-superficie-alta);
+  transition: background var(--transicion);
+}
+
+.apartados > summary:hover,
+.secciones > summary:hover {
+  background: var(--color-indice-activo-fondo);
+}
+
+.apartados ol,
+.secciones ol {
+  margin: var(--espacio-2) 0 0;
+  padding-left: var(--espacio-4);
+  display: grid;
+  gap: var(--espacio-2);
+  list-style: none;
+}
+
+.apartados > ol > li {
+  display: grid;
+  gap: var(--espacio-1);
+  padding-left: var(--espacio-3);
+  border-left: var(--grosor-borde-fuerte) solid var(--color-acento);
+}
+
+.apartado {
+  font-weight: var(--peso-medio);
+  color: var(--color-texto);
+  text-decoration: none;
+}
+
+.apartado:hover,
+.secciones a:hover {
+  color: var(--color-acento);
+  text-decoration: underline;
+}
+
+.secciones a {
+  color: var(--color-texto-suave);
+  text-decoration: none;
+}
+
+.cerrada {
+  color: var(--color-texto-tenue);
+  cursor: not-allowed;
+}
+
+.preparacion {
+  color: var(--color-aviso);
+  font-weight: var(--peso-medio);
+}

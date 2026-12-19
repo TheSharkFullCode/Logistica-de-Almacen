@@ -1,8 +1,20 @@
 // 🧑‍🏫 Guía del profesor al empezar un apartado: qué vas a aprender, en qué orden y cómo estudiarlo.
+import type { CSSProperties } from 'react';
 import type { GuiaEstudio as Guia } from '../../../../types/curso';
 import ConSiglas from '../ConSiglas';
 import { esLargo } from '../../../../lib/disposicionAuto';
 import estilos from './Profesor.module.css';
+import leyenda from './Leyenda.module.css';
+
+// Un color por papel, siempre igual en toda la web (ver «Reglas propias» del CEREBRO).
+const LEYENDA = [
+  ['azul', '💡 Idea clave'],
+  ['morado', '🔑 Concepto'],
+  ['verde', '🏭 Ejemplo'],
+  ['naranja', '⚠️ Ojo'],
+  ['ambar', '☕ Pausa'],
+  ['rojo', '🎯 Cae en el examen'],
+];
 
 export default function GuiaEstudio({ guia }: { guia: Guia }) {
   // Si las cajas tienen mucho texto, cada una va en una fila a lo ancho; si no, en tres columnas.
@@ -24,6 +36,9 @@ export default function GuiaEstudio({ guia }: { guia: Guia }) {
           <ul>{guia.comoEstudiar.map((t) => <li key={t}><ConSiglas texto={t} /></li>)}</ul>
         </div>
       </div>
+      <ul className={leyenda.leyenda} aria-label="Qué significa cada color">
+        {LEYENDA.map(([color, texto]) => <li key={texto} style={{ '--color-leyenda': `var(--ilu-${color})` } as CSSProperties}>{texto}</li>)}
+      </ul>
     </section>
   );
 }

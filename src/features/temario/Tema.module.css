@@ -47,6 +47,60 @@
   border-color: var(--color-acento);
 }
 
+.conSecciones {
+  display: grid;
+  gap: var(--espacio-2);
+}
+
+/* Tarjeta de apartado en una fila: número en círculo · título y datos · % visto (doble clase: gana a a.tarjeta) */
+.apartado.filaApartado {
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--espacio-4);
+}
+
+.numeroApartado {
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: var(--radio-pildora);
+  background: var(--color-indice-activo-fondo);
+  color: var(--color-acento);
+  font-size: var(--texto-lg);
+  font-weight: var(--peso-fuerte);
+}
+
+.datosApartado {
+  display: grid;
+  gap: var(--espacio-2);
+}
+
+.porcentaje {
+  display: grid;
+  justify-items: end;
+  font-size: var(--texto-sm);
+  color: var(--color-texto-tenue);
+}
+
+.porcentaje strong {
+  font-size: var(--texto-lg);
+  color: var(--color-texto);
+}
+
+.entrar {
+  margin-top: var(--espacio-1);
+  font-weight: var(--peso-fuerte);
+  color: var(--color-acento);
+}
+
+.enPreparacion {
+  border-style: dashed;
+  border-color: var(--color-aviso);
+  background: var(--color-aviso-fondo);
+}
+
 .apartado h3 {
   margin: 0;
 }
@@ -79,5 +133,16 @@
   .conIndice > :first-child {
     position: static;
     max-height: none;
+  }
+}
+
+@media (max-width: 40rem) {
+  .apartado.filaApartado {
+    grid-template-columns: 2.5rem minmax(0, 1fr);
+  }
+
+  .porcentaje {
+    grid-column: 1 / -1;
+    justify-items: start;
   }
 }

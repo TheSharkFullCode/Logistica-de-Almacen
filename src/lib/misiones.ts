@@ -54,3 +54,10 @@ export function misionVisible(misiones: Mision[], abiertas: number, destino?: st
   if (enCurso !== undefined && enCurso >= 0 && enCurso < abiertas) return enCurso;
   return abiertas - 1;
 }
+
+/** Secciones (ids) de las misiones abiertas: las demás salen con 🔒 en los índices. `todas` = modo profesor. */
+export function bloquesAbiertos(bloques: Bloque[], notas: Record<string, number>, notaMinima: number, todas = false): Set<string> {
+  const misiones = partirEnMisiones(bloques);
+  const abiertas = todas ? misiones.length : misionesAbiertas(misiones, notas, notaMinima);
+  return new Set(misiones.slice(0, abiertas).flatMap((m) => m.bloques.map((b) => b.id)));
+}

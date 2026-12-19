@@ -1,0 +1,18 @@
+/* Leyenda de colores: qué es cada caja */
+.leyenda {
+  list-style: none;
+  margin: var(--espacio-4) 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espacio-2);
+}
+
+.leyenda li {
+  padding: var(--espacio-1) var(--espacio-3);
+  border-radius: var(--radio-pildora);
+  border: var(--grosor-borde) solid var(--color-leyenda);
+  color: var(--color-leyenda);
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-medio);
+}

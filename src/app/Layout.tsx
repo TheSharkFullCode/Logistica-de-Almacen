@@ -38,9 +38,10 @@ export default function Layout() {
           className={modoProfesor ? `${estilos.botonProfesor} ${estilos.profesorActivo}` : estilos.botonProfesor}
           onClick={acciones.alternarModoProfesor}
           aria-pressed={modoProfesor}
+          aria-label="Modo profesor"
           title="Abre toda la web para revisarla sin hacer los ejercicios. Tu progreso no cambia."
         >
-          <span aria-hidden="true">👨‍🏫</span> Modo profesor
+          <span aria-hidden="true">👨‍🏫</span> <span className={estilos.textoProfesor}>Modo profesor</span>
         </button>
         <button
           type="button"
