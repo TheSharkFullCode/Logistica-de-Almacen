@@ -50,7 +50,7 @@
 ## 🛣️ 4. Tareas (una fase = un commit)
 - [x] **F1 · Cuestionario único:** el motor de la pausa sirve también para el test del apartado, el test del tema y las evaluaciones (una pregunta cada vez, «N de M», qué repasar).
 - [x] **F2 · Cadena de desbloqueo:** `lib/desbloqueo.ts` con tests + 🔒 en temario, portada del tema, índice, botón siguiente, cierre y evaluación.
-- [ ] **F3 · Apartado 1.1-2 al estándar** (guía, misiones, puentes, examen, claves, chuleta).
+- [x] **F3 · Apartado 1.1-2 al estándar** (guía, misiones, puentes, examen, claves, chuleta).
 - [ ] **F4 · Apartado 1.1-3 al estándar.**
 - [ ] **F5 · Apartado 1.2-1 al estándar.**
 - [ ] **F6 · Acabado:** acento de color por apartado, progreso desde cero (versión 2), receta y docs al día, recorrido completo.

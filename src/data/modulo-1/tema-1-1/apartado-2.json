@@ -3,6 +3,26 @@
   "numero": 2,
   "titulo": "Diferencias según tipos de existencias a almacenar y formas de clasificación",
   "emoji": "🏷️",
+  "guia": {
+    "aprenderas": [
+      "Por qué hay que clasificar bien las existencias.",
+      "Las 5 consecuencias de clasificar mal.",
+      "Los 6 factores que deciden cuánta materia prima guardar.",
+      "Los 6 tipos de existencias: materias primas, en curso, terminado, mercaderías, otros aprovisionamientos y subproductos."
+    ],
+    "orden": [
+      "1️⃣ Para qué sirve clasificar: así entiendes por qué importa todo lo demás.",
+      "2️⃣ Qué pasa si se clasifica mal: las 5 consecuencias.",
+      "3️⃣ El primer tipo de existencia, la materia prima, y cuánta guardar.",
+      "4️⃣ Los otros 5 tipos de existencias."
+    ],
+    "comoEstudiar": [
+      "Las 5 consecuencias, los 6 factores y los 6 tipos son listas: apréndelas por su número.",
+      "Para cada tipo de existencia piensa en la panadería del ejemplo: así no se mezclan.",
+      "Fíjate en la diferencia materia prima ↔ mercadería: es la trampa más típica.",
+      "Haz cada pausa ☕ y, al final, repasa la chuleta y aprueba el test del apartado."
+    ]
+  },
   "bloques": [
     {
       "id": "t1-1-l2-importancia",
@@ -29,7 +49,8 @@
           "alto": 639
         }
       ],
-      "ejemplo": "Si los tornillos de cada medida están en su cajón etiquetado, el pedido se prepara en un minuto; si están mezclados, en diez."
+      "ejemplo": "Si los tornillos de cada medida están en su cajón etiquetado, el pedido se prepara en un minuto; si están mezclados, en diez.",
+      "puente": "Ya sabes para qué sirve clasificar. Escucha ahora por qué es tan importante conocer cada artículo."
     },
     {
       "id": "t1-1-l2-audio",
@@ -42,7 +63,8 @@
       "transcripcion": "Al entender la naturaleza y el propósito de cada artículo almacenado, las empresas pueden anticipar mejor los ciclos de demanda, ajustar sus niveles de stock de manera proactiva y reducir los costos asociados con el exceso de inventario o la escasez de productos.",
       "enCorto": [
         "Si sabes qué es cada producto y para qué sirve, ni te sobra ni te falta stock."
-      ]
+      ],
+      "puente": "¿Y si no se clasifica bien? Mira las 5 consecuencias."
     },
     {
       "id": "t1-1-l2-consecuencias",
@@ -53,7 +75,10 @@
       "ideaClave": "Clasificar mal sale caro: más costes, retrasos, producto caducado, stock descompensado y clientes perdidos.",
       "concepto": {
         "termino": "Inventario obsoleto",
-        "definicion": "productos que ya no pueden ser vendidos"
+        "definicion": "productos que ya no pueden ser vendidos",
+        "claves": [
+          "ya no pueden ser vendidos"
+        ]
       },
       "textoOficial": [],
       "enCorto": [
@@ -117,7 +142,81 @@
         }
       ],
       "ilustracion": "ilu-consecuencias",
-      "ejemplo": "Un almacén no sabe que tiene yogures a punto de caducar al fondo de una estantería: los encuentra tarde y los tira."
+      "ejemplo": "Un almacén no sabe que tiene yogures a punto de caducar al fondo de una estantería: los encuentra tarde y los tira.",
+      "examen": true,
+      "puente": "Para no caer en estos problemas hay que clasificar con un objetivo claro. Vamos a ello.",
+      "pausa": [
+        {
+          "id": "pz-l2-1-1",
+          "tipo": "test",
+          "enunciado": "Una mala clasificación obliga a alquilar más espacio y a gestionar un inventario más grande. ¿Qué consecuencia es?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Incremento en los costos de almacenamiento"
+            },
+            {
+              "id": "b",
+              "texto": "Retrasos en la entrega de productos"
+            },
+            {
+              "id": "c",
+              "texto": "Aumento del riesgo de obsolescencia"
+            },
+            {
+              "id": "d",
+              "texto": "Pérdida de competitividad"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "El uso ineficiente del espacio obliga a costes adicionales: el alquiler de más espacio y la gestión de un inventario más grande y difícil de manejar.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-l2-1-2",
+          "tipo": "test",
+          "enunciado": "El cliente cree que no hay stock porque la información no se encuentra a tiempo. A largo plazo, la empresa…",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Pierde oportunidades de venta y competitividad"
+            },
+            {
+              "id": "b",
+              "texto": "Reduce sus costes de almacenamiento"
+            },
+            {
+              "id": "c",
+              "texto": "Mejora la rotación de su stock"
+            },
+            {
+              "id": "d",
+              "texto": "Gana espacio en el almacén"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Sin información rápida y precisa se pierden ventas por la percepción de falta de stock, y los clientes buscan proveedores más fiables y eficientes.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-l2-1-3",
+          "tipo": "verdaderoFalso",
+          "enunciado": "Clasificar bien las existencias solo sirve para tener el almacén ordenado.",
+          "opciones": [
+            {
+              "id": "v",
+              "texto": "Verdadero"
+            },
+            {
+              "id": "f",
+              "texto": "Falso"
+            }
+          ],
+          "correcta": "f",
+          "explicacion": "Falso: según el curso mejora la precisión y la eficiencia, optimiza el almacenamiento, mejora la gestión de recursos y aumenta la satisfacción del cliente.",
+          "origen": "nexus"
+        }
+      ]
     },
     {
       "id": "t1-1-l2-hacia",
@@ -134,7 +233,8 @@
       "enCorto": [
         "Clasificar sirve para entender cómo contribuye cada tipo de existencia a los objetivos del negocio y gestionarla para ganar eficiencia y rentabilidad.",
         "👉 Lo que viene ahora: cada tipo de existencia y cómo se clasifica y se gestiona, para tener un almacén que se adapte rápido a lo que pide el mercado."
-      ]
+      ],
+      "puente": "Empezamos por el primer tipo de existencia: la materia prima."
     },
     {
       "id": "t1-1-l2-materias-primas",
@@ -145,7 +245,10 @@
       "ideaClave": "Materia prima = lo que entra a fabricarse. Solo existe en empresas que fabrican o transforman.",
       "concepto": {
         "termino": "Materias primas",
-        "definicion": "todos aquellos productos que serán entradas en el proceso productivo"
+        "definicion": "todos aquellos productos que serán entradas en el proceso productivo",
+        "claves": [
+          "entradas en el proceso productivo"
+        ]
       },
       "textoOficial": [
         "Este es un tipo de inventario que solo existe en las empresas que tienen como actividad la manufactura y la transformación.",
@@ -166,7 +269,9 @@
           "ancho": 794,
           "alto": 538
         }
-      ]
+      ],
+      "examen": true,
+      "puente": "¿Cuánta materia prima hay que guardar? Depende de 6 factores."
     },
     {
       "id": "t1-1-l2-factores",
@@ -254,7 +359,89 @@
         }
       ],
       "ilustracion": "ilu-factores-materia-prima",
-      "ejemplo": "Una tostadora de café compra mucho grano cuando el precio está bajo, aunque tenga que guardarlo meses."
+      "ejemplo": "Una tostadora de café compra mucho grano cuando el precio está bajo, aunque tenga que guardarlo meses.",
+      "examen": true,
+      "puente": "Además de las materias primas hay 5 tipos más de existencias. Es lo último del apartado.",
+      "pausa": [
+        {
+          "id": "pz-l2-2-1",
+          "tipo": "test",
+          "enunciado": "Una fábrica que trabaja con entradas perecederas (sector agroalimentario) suele seguir…",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Un enfoque más Just in Time"
+            },
+            {
+              "id": "b",
+              "texto": "Grandes reservas todo el año"
+            },
+            {
+              "id": "c",
+              "texto": "Una política de solo mercaderías"
+            },
+            {
+              "id": "d",
+              "texto": "Ningún control de inventario"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Es el factor «sector industrial»: si las entradas pueden caducar o quedarse obsoletas, conviene comprar justo lo necesario.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-l2-2-2",
+          "tipo": "test",
+          "enunciado": "El proveedor ofrece un descuento por comprar mucho volumen. ¿Qué factor empuja a guardar más materia prima?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Política de compras"
+            },
+            {
+              "id": "b",
+              "texto": "Estacionalidad de la actividad"
+            },
+            {
+              "id": "c",
+              "texto": "Sector industrial al que pertenece"
+            },
+            {
+              "id": "d",
+              "texto": "Cumplimiento del programa de producción"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "La política de compras puede dictar la cantidad de inventario: los descuentos por volumen resultan atractivos para el departamento de compras.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-l2-2-3",
+          "tipo": "test",
+          "enunciado": "Un chip, para la fábrica de ordenadores que lo monta, es…",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Materia prima"
+            },
+            {
+              "id": "b",
+              "texto": "Mercadería"
+            },
+            {
+              "id": "c",
+              "texto": "Producto terminado"
+            },
+            {
+              "id": "d",
+              "texto": "Subproducto"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Lo que para el proveedor es producto terminado, para quien lo compra y lo usa para fabricar es materia prima: es una entrada de su proceso productivo.",
+          "origen": "nexus"
+        }
+      ]
     },
     {
       "id": "t1-1-l2-tipos",
@@ -265,7 +452,11 @@
       "ideaClave": "Además de las materias primas hay 5 tipos de existencias: en curso, terminado, mercaderías, otros aprovisionamientos y subproductos.",
       "concepto": {
         "termino": "Otros aprovisionamientos",
-        "definicion": "si bien no son parte del producto terminado, son necesarios para la elaboración y comercialización del mismo"
+        "definicion": "si bien no son parte del producto terminado, son necesarios para la elaboración y comercialización del mismo",
+        "claves": [
+          "no son parte del producto terminado",
+          "necesarios para la elaboración y comercialización"
+        ]
       },
       "textoOficial": [],
       "enCorto": [
@@ -341,7 +532,9 @@
         }
       ],
       "ejemplo": "En una panadería: harina = materia prima · masa reposando = en curso · pan = producto terminado · bolsas de papel = otros aprovisionamientos · migas que sobran = subproducto.",
-      "ojo": "Embalajes y combustible son «otros aprovisionamientos»: hacen falta, pero no forman parte del producto. Fue la pregunta 7 del test inicial."
+      "ojo": "Embalajes y combustible son «otros aprovisionamientos»: hacen falta, pero no forman parte del producto. Fue la pregunta 7 del test inicial.",
+      "examen": true,
+      "puente": "Fin de la teoría del apartado. Repasa la chuleta y aprueba el test para abrir el apartado 3."
     }
   ],
   "resumen": [
@@ -349,6 +542,53 @@
     "Clasificar mal trae 5 problemas: costes, retrasos, obsolescencia, mala rotación y ventas perdidas.",
     "Cuánta materia prima guardar depende de 6 factores.",
     "6 tipos de existencias: materias primas, en curso, terminado, mercaderías, otros aprovisionamientos y subproductos."
+  ],
+  "chuleta": [
+    {
+      "emoji": "🗂️",
+      "concepto": "Existencias",
+      "clave": "Todo lo que la empresa tiene guardado (stock). Clasificarlas mejora la precisión, la eficiencia, el espacio y la satisfacción del cliente."
+    },
+    {
+      "emoji": "⚠️",
+      "concepto": "5 consecuencias de clasificar mal",
+      "clave": "Más costes de almacenamiento · retrasos en la entrega · riesgo de obsolescencia · mala rotación de stock · ventas y competitividad perdidas."
+    },
+    {
+      "emoji": "🗑️",
+      "concepto": "Inventario obsoleto",
+      "clave": "Productos que ya no pueden ser vendidos (caducados o pasados de moda)."
+    },
+    {
+      "emoji": "🌾",
+      "concepto": "Materia prima",
+      "clave": "Entradas del proceso productivo. Solo existe en empresas que fabrican o transforman."
+    },
+    {
+      "emoji": "📊",
+      "concepto": "6 factores (cuánta materia prima)",
+      "clave": "Política de inventarios · sector industrial · política de compras · estacionalidad · precios de mercado · programa de producción."
+    },
+    {
+      "emoji": "⏱️",
+      "concepto": "Tiempo de reposición",
+      "clave": "Desde que se hace el pedido hasta que se recibe el stock."
+    },
+    {
+      "emoji": "📦",
+      "concepto": "6 tipos de existencias",
+      "clave": "Materias primas · productos en curso · producto terminado · mercaderías · otros aprovisionamientos · subproductos."
+    },
+    {
+      "emoji": "🥖",
+      "concepto": "La panadería",
+      "clave": "Harina = materia prima · masa reposando = en curso · pan = terminado · bolsas = otros aprovisionamientos · migas = subproducto."
+    },
+    {
+      "emoji": "🚩",
+      "concepto": "Trampas típicas",
+      "clave": "Una tienda no tiene materias primas, tiene mercaderías · embalajes y combustible son otros aprovisionamientos, no parte del producto."
+    }
   ],
   "repaso": [
     {
