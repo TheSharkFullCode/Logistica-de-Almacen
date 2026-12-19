@@ -96,27 +96,6 @@
   color: var(--color-texto-suave);
 }
 
-/* ☕ Pausa */
-.pausa {
-  margin-top: var(--espacio-5);
-  padding: var(--espacio-4) var(--espacio-5);
-  border-radius: var(--radio-lg);
-  background: var(--ilu-ambar-fondo);
-  border: var(--grosor-borde-fuerte) dashed var(--ilu-ambar);
-}
-
-.pausaTitulo {
-  margin: 0 0 var(--espacio-1);
-  font-weight: var(--peso-fuerte);
-  color: var(--ilu-ambar);
-}
-
-.pausaTexto {
-  margin: 0 0 var(--espacio-3);
-  font-size: var(--texto-sm);
-  color: var(--color-texto-suave);
-}
-
 /* 🎯 Chuleta */
 .chuleta {
   margin-top: var(--espacio-6);

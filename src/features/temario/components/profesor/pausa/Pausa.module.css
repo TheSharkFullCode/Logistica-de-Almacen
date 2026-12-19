@@ -1,0 +1,167 @@
+/* ☕ Pausa: una pregunta cada vez, opciones en cuadrícula, corrección al momento y resultado amable. */
+.pausa {
+  position: relative;
+  margin-top: var(--espacio-5);
+  padding: var(--espacio-5);
+  border-radius: var(--radio-lg);
+  background: var(--ilu-ambar-fondo);
+  border: var(--grosor-borde-fuerte) solid var(--ilu-ambar);
+  overflow: hidden;
+}
+
+.cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--espacio-3);
+  margin-bottom: var(--espacio-3);
+}
+
+.titulo {
+  margin: 0;
+  font-weight: var(--peso-fuerte);
+  font-size: var(--texto-lg);
+  color: var(--ilu-ambar);
+}
+
+/* Puntos de progreso ● ● ○ */
+.puntos {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: var(--espacio-2);
+}
+
+.punto,
+.puntoActual,
+.puntoBien,
+.puntoMal {
+  width: 0.8rem;
+  height: 0.8rem;
+  border-radius: 50%;
+  background: var(--color-borde-fuerte);
+}
+
+.puntoActual {
+  background: var(--ilu-ambar);
+  box-shadow: 0 0 0 3px var(--color-fondo);
+}
+
+.puntoBien {
+  background: var(--color-exito);
+}
+
+.puntoMal {
+  background: var(--color-error);
+}
+
+.contador {
+  margin: 0;
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-medio);
+  color: var(--color-texto-tenue);
+}
+
+.enunciado {
+  margin: var(--espacio-1) 0 var(--espacio-4);
+  font-size: var(--texto-lg);
+  font-weight: var(--peso-medio);
+  line-height: var(--interlineado-titulo);
+}
+
+/* Opciones en cuadrícula 2 × 2 */
+.opciones,
+.dos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--espacio-3);
+}
+
+@media (max-width: 40rem) {
+  .opciones {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.opcion {
+  padding: var(--espacio-3) var(--espacio-4);
+  border-radius: var(--radio-md);
+  border: var(--grosor-borde-fuerte) solid var(--color-borde);
+  background: var(--color-fondo);
+  color: var(--color-texto);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: transform var(--transicion), border-color var(--transicion), box-shadow var(--transicion);
+}
+
+.opcion:not(:disabled):hover {
+  transform: var(--elevar);
+  border-color: var(--ilu-ambar);
+  box-shadow: var(--sombra);
+}
+
+.opcion:disabled {
+  cursor: default;
+}
+
+/* Colores sólidos (mezclados con el fondo de la página, no con el ámbar de la pausa) */
+.opcionBien {
+  border-color: var(--color-exito);
+  background: color-mix(in srgb, var(--color-exito) 14%, var(--color-fondo));
+  font-weight: var(--peso-medio);
+}
+
+.opcionMal {
+  border-color: var(--color-error);
+  background: color-mix(in srgb, var(--color-error) 12%, var(--color-fondo));
+}
+
+.opcionApagada {
+  opacity: 0.55;
+}
+
+/* Explicación al momento */
+.explicacionBien,
+.explicacionMal {
+  margin-top: var(--espacio-4);
+  padding: var(--espacio-4);
+  border-radius: var(--radio-md);
+  background: var(--color-fondo);
+  border-left: var(--grosor-acento) solid var(--color-exito);
+}
+
+.explicacionMal {
+  border-left-color: var(--color-error);
+}
+
+.explicacionBien p,
+.explicacionMal p {
+  margin: var(--espacio-2) 0 var(--espacio-3);
+  color: var(--color-texto-suave);
+}
+
+.boton,
+.botonSecundario {
+  padding: var(--espacio-2) var(--espacio-4);
+  border-radius: var(--radio-pildora);
+  border: none;
+  background: var(--degradado-boton);
+  color: var(--color-sobre-degradado);
+  font: inherit;
+  font-weight: var(--peso-medio);
+  cursor: pointer;
+}
+
+.botonSecundario {
+  background: var(--color-fondo);
+  color: var(--color-texto);
+  border: var(--grosor-borde) solid var(--color-borde-fuerte);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .opcion {
+    transition: none;
+  }
+}

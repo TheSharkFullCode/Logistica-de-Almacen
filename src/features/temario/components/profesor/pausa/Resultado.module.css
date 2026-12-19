@@ -1,0 +1,77 @@
+/* Resultado de la pausa y confeti. Los botones vienen de Pausa.module.css. */
+.resultadoBien,
+.resultadoMal,
+.superada {
+  text-align: center;
+}
+
+.superada {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--espacio-3);
+  text-align: left;
+}
+
+.superada p {
+  margin: 0;
+}
+
+.marcador {
+  margin: var(--espacio-2) 0 0;
+  font-size: var(--texto-xxl);
+  font-weight: var(--peso-fuerte);
+  line-height: 1;
+}
+
+.mensaje {
+  margin: var(--espacio-2) 0 var(--espacio-4);
+  font-size: var(--texto-lg);
+}
+
+.repasarTitulo {
+  list-style: none;
+  margin-left: calc(-1 * var(--espacio-3));
+  font-weight: var(--peso-medio);
+}
+
+.repasar {
+  margin: 0 auto var(--espacio-4);
+  max-width: var(--ancho-lectura);
+  padding: var(--espacio-3) var(--espacio-4) var(--espacio-3) var(--espacio-6);
+  border-radius: var(--radio-md);
+  background: var(--color-fondo);
+  text-align: left;
+  display: grid;
+  gap: var(--espacio-2);
+}
+
+/* 🎊 Confeti */
+.confeti {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.confeti span {
+  position: absolute;
+  top: -1rem;
+  width: 0.5rem;
+  height: 0.9rem;
+  border-radius: 2px;
+  animation: caer 1.6s ease-in forwards;
+}
+
+@keyframes caer {
+  to {
+    transform: translateY(26rem) rotate(540deg);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .confeti {
+    display: none;
+  }
+}
