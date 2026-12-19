@@ -7,6 +7,7 @@ import { ESTADOS_AVANCE } from '../../../data/estados';
 import { rutaApartado, rutaCierre, rutaTema } from '../rutas';
 import { usePantallaAncha } from '../hooks/usePantallaAncha';
 import { acciones } from '../../../store/progresoStore';
+import { useAcceso } from '../hooks/useAcceso';
 import estilos from './Navegacion.module.css';
 
 interface Props {
@@ -39,6 +40,8 @@ export default function IndiceLateral({ tema, vistos, apartadoId, seccionActual,
   const abiertoAlEmpezar = usePantallaAncha();
   const caja = useRef<HTMLDetailsElement>(null);
   useVerSeccionActual(caja, seccionActual);
+  const acceso = useAcceso();
+  const cierre = acceso.cierre(tema);
   return (
     <details ref={caja} open={abiertoAlEmpezar} className={estilos.indice}>
       <summary className={estilos.indiceTitulo}>📋 Índice del tema {tema.codigo}</summary>
@@ -48,6 +51,16 @@ export default function IndiceLateral({ tema, vistos, apartadoId, seccionActual,
           const estado = ESTADOS_AVANCE[estadoAvance(progresoApartado(apartado, vistos))];
           const actual = apartado.id === apartadoId;
           const ruta = rutaApartado(tema.id, apartado.id);
+          const permiso = acceso.apartado(tema, apartado.id);
+          if (!permiso.abierto) {
+            return (
+              <li key={apartado.id}>
+                <span className={`${estilos.enlace} ${estilos.enlaceCerrado}`} title={permiso.motivo}>
+                  🔒 {apartado.numero}. {apartado.titulo}<span className="sr-only"> (cerrado: {permiso.motivo})</span>
+                </span>
+              </li>
+            );
+          }
           return (
             <li key={apartado.id}>
               <Link to={ruta} aria-current={actual ? 'page' : undefined} className={actual ? estilos.enlaceActivo : estilos.enlace}>
@@ -96,9 +109,15 @@ export default function IndiceLateral({ tema, vistos, apartadoId, seccionActual,
           );
         })}
         <li>
-          <Link to={rutaCierre(tema.id)} aria-current={apartadoId ? undefined : 'page'} className={apartadoId ? estilos.enlace : estilos.enlaceActivo}>
-            🏁 Cierre del tema
-          </Link>
+          {cierre.abierto ? (
+            <Link to={rutaCierre(tema.id)} aria-current={apartadoId ? undefined : 'page'} className={apartadoId ? estilos.enlace : estilos.enlaceActivo}>
+              🏁 Cierre del tema
+            </Link>
+          ) : (
+            <span className={`${estilos.enlace} ${estilos.enlaceCerrado}`} title={cierre.motivo}>
+              🔒 Cierre del tema<span className="sr-only"> (cerrado: {cierre.motivo})</span>
+            </span>
+          )}
         </li>
       </ol>
     </details>

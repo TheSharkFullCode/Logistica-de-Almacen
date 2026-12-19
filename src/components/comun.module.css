@@ -101,3 +101,9 @@ a.tarjeta:hover {
 .botonSobreDegradado:hover {
   transform: var(--elevar);
 }
+
+/* Tarjeta de algo aún cerrado (cadena de desbloqueo) */
+.cerrada {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

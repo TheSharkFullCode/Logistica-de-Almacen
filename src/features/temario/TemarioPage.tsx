@@ -1,4 +1,4 @@
-// Temario: los módulos con sus temas, estado y progreso. Se puede entrar a cualquier tema con contenido.
+// Temario: los módulos con sus temas, estado y progreso. Cada tema se abre al aprobar el test del anterior.
 import { Link } from 'react-router';
 import { minutosTema } from '../../lib/tiempoLectura';
 import { rutaTema } from './rutas';
@@ -9,14 +9,16 @@ import { fichaCurso, temas } from '../../data/indice';
 import { buscarTema } from '../../lib/curso';
 import { progresoTema } from '../../lib/progreso';
 import { useProgreso } from '../../store/progresoStore';
+import { useAcceso } from './hooks/useAcceso';
 import estilos from './TemarioPage.module.css';
 
 export default function TemarioPage() {
   const vistos = new Set(useProgreso().vistos);
+  const acceso = useAcceso();
 
   return (
     <>
-      <Hero titulo="📚 Temario" subtitulo="Entra en cualquier tema. El progreso solo sube con lo que recorres de verdad." />
+      <Hero titulo="📚 Temario" subtitulo="Cada tema se abre al aprobar el test del anterior. El progreso solo sube con lo que estudias de verdad." />
       {fichaCurso.modulos.map((modulo) => (
         <section key={modulo.id} id={modulo.id} className={comun.seccion}>
           <div className={estilos.cabeceraModulo} style={{ borderTopColor: `var(--color-m${modulo.numero})` }}>
@@ -29,6 +31,16 @@ export default function TemarioPage() {
           <div className={estilos.listaTemas}>
             {modulo.temas.map((resumen) => {
               const tema = buscarTema(temas, resumen.id);
+              const permiso = tema ? acceso.tema(tema.id) : undefined;
+              if (tema && permiso && !permiso.abierto) {
+                return (
+                  <div key={resumen.id} className={`${comun.tarjeta} ${estilos.bloqueado}`}>
+                    <span className={comun.insignia}>Tema {resumen.codigo}</span>
+                    <h3>🔒 {resumen.titulo}</h3>
+                    <p className={comun.tenue}>{permiso.motivo}</p>
+                  </div>
+                );
+              }
               return tema ? (
                 <Link key={resumen.id} to={rutaTema(tema.id)} className={`${comun.tarjeta} ${estilos.tema}`}>
                   <span className={comun.insignia}>Tema {resumen.codigo}</span>

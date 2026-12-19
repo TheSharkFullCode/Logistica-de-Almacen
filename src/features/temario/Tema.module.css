@@ -37,7 +37,12 @@
   transition: transform var(--transicion), border-color var(--transicion);
 }
 
-.apartado:hover {
+.apartadoCerrado {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.apartado:not(.apartadoCerrado):hover {
   transform: var(--elevar);
   border-color: var(--color-acento);
 }

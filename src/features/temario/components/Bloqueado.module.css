@@ -1,0 +1,30 @@
+/* 🔒 Pantalla de algo cerrado */
+.bloqueado {
+  max-width: var(--ancho-lectura);
+  margin: var(--espacio-7) auto;
+  padding: var(--espacio-6);
+  border-radius: var(--radio-lg);
+  text-align: center;
+  background: var(--color-superficie-alta);
+  border: var(--grosor-borde-fuerte) dashed var(--color-borde-fuerte);
+}
+
+.icono {
+  font-size: 3rem;
+}
+
+.titulo {
+  margin: var(--espacio-3) 0 var(--espacio-2);
+  font-size: var(--texto-xl);
+}
+
+.motivo {
+  margin: 0 0 var(--espacio-2);
+  font-size: var(--texto-lg);
+  font-weight: var(--peso-medio);
+}
+
+.pista {
+  margin: 0 0 var(--espacio-5);
+  color: var(--color-texto-tenue);
+}

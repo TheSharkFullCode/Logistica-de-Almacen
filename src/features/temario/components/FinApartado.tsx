@@ -1,6 +1,7 @@
 // Final del apartado (tras la última misión): chuleta o resumen, test «Comprueba lo aprendido» y paso al siguiente apartado.
 import type { Apartado, Tema } from '../../../types/curso';
 import type { Vecinos } from '../../../lib/curso';
+import { idRepaso } from '../../../lib/desbloqueo';
 import Resumen from './seccion/Resumen';
 import Chuleta from './profesor/Chuleta';
 import NavApartados from './NavApartados';
@@ -15,7 +16,7 @@ interface Props {
 }
 
 export default function FinApartado({ tema, apartado, vecinos }: Props) {
-  const idRepaso = `repaso-${apartado.id}`;
+  const idTest = idRepaso(apartado.id);
   return (
     <>
       {apartado.chuleta?.length ? (
@@ -28,7 +29,7 @@ export default function FinApartado({ tema, apartado, vecinos }: Props) {
         <section id="repaso" className={estilos.repaso}>
           <h2>✅ Comprueba lo aprendido</h2>
           <p className={comun.tenue}>El test del apartado. Apruébalo para abrir el siguiente.</p>
-          <Cuestionario key={apartado.id} id={idRepaso} preguntas={apartado.repaso} alAprobar="¡Apartado superado! Ya puedes pasar al siguiente 👇" />
+          <Cuestionario key={apartado.id} id={idTest} preguntas={apartado.repaso} alAprobar="¡Apartado superado! Ya puedes pasar al siguiente 👇" />
         </section>
       ) : null}
 

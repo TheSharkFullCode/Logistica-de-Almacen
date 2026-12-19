@@ -5,25 +5,32 @@ import BarraProgreso from '../../components/BarraProgreso';
 import comun from '../../components/comun.module.css';
 import { fichaCurso, temas } from '../../data/indice';
 import { ESTADOS_AVANCE } from '../../data/estados';
-import { apartadoParaContinuar, buscarTema, moduloDeTema, seccionesApartado, seccionesTema } from '../../lib/curso';
+import { buscarTema, moduloDeTema, seccionesApartado, seccionesTema } from '../../lib/curso';
 import { estadoAvance, progresoApartado, progresoTema } from '../../lib/progreso';
 import { minutosApartado, minutosTema } from '../../lib/tiempoLectura';
 import { useProgreso } from '../../store/progresoStore';
 import Ilustracion from './components/ilustraciones/Ilustracion';
 import NoEncontradaPage from '../../app/NoEncontradaPage';
 import { rutaApartado, rutaCierre } from './rutas';
+import { useAcceso } from './hooks/useAcceso';
+import Bloqueado from './components/Bloqueado';
 import estilos from './Tema.module.css';
 
 export default function PortadaTemaPage() {
   const { temaId } = useParams();
   const { vistos } = useProgreso();
+  const acceso = useAcceso();
   const tema = buscarTema(temas, temaId);
   if (!tema) return <NoEncontradaPage />;
+  const permiso = acceso.tema(tema.id);
+  if (!permiso.abierto) return <Bloqueado que={`El tema ${tema.codigo}`} motivo={permiso.motivo} volver={{ to: '/temario', texto: '← Volver al temario' }} />;
 
   const vistosSet = new Set(vistos);
   const progreso = progresoTema(tema, vistosSet);
-  const continuar = apartadoParaContinuar(tema, vistosSet);
-  const textoBoton = progreso === 0 ? 'Empezar' : continuar ? 'Continuar' : 'Ir al cierre del tema';
+  // Se sigue por el primer apartado sin aprobar; si están todos, al cierre del tema.
+  const continuar = acceso.seguir(tema);
+  const cierre = acceso.cierre(tema);
+  const textoBoton = progreso === 0 ? 'Empezar' : continuar ? 'Seguir' : 'Ir al cierre del tema';
 
   return (
     <div data-unidad={tema.id}>
@@ -51,6 +58,20 @@ export default function PortadaTemaPage() {
           {tema.apartados.map((apartado) => {
             const valor = progresoApartado(apartado, vistosSet);
             const estado = ESTADOS_AVANCE[estadoAvance(valor)];
+            const abierto = acceso.apartado(tema, apartado.id);
+            if (!abierto.abierto) {
+              return (
+                <li key={apartado.id}>
+                  <div className={`${comun.tarjeta} ${estilos.apartado} ${estilos.apartadoCerrado}`}>
+                    <span className={estilos.filaDatos}>
+                      <span className={comun.insignia}>Apartado {apartado.numero}</span>
+                      <span className={comun.tenue}>🔒 {abierto.motivo}</span>
+                    </span>
+                    <h3>{apartado.emoji} {apartado.titulo}</h3>
+                  </div>
+                </li>
+              );
+            }
             return (
               <li key={apartado.id}>
                 <Link to={rutaApartado(tema.id, apartado.id)} className={`${comun.tarjeta} ${estilos.apartado}`}>
@@ -66,10 +87,17 @@ export default function PortadaTemaPage() {
             );
           })}
           <li>
-            <Link to={rutaCierre(tema.id)} className={`${comun.tarjeta} ${estilos.apartado}`}>
-              <h3>🏁 Cierre del tema</h3>
-              <span className={comun.tenue}>Resumen, mapa, tarjetas de repaso y test del tema.</span>
-            </Link>
+            {cierre.abierto ? (
+              <Link to={rutaCierre(tema.id)} className={`${comun.tarjeta} ${estilos.apartado}`}>
+                <h3>🏁 Cierre del tema</h3>
+                <span className={comun.tenue}>Resumen, mapa, tarjetas de repaso y test del tema.</span>
+              </Link>
+            ) : (
+              <div className={`${comun.tarjeta} ${estilos.apartado} ${estilos.apartadoCerrado}`}>
+                <h3>🔒 Cierre del tema</h3>
+                <span className={comun.tenue}>{cierre.motivo}</span>
+              </div>
+            )}
           </li>
         </ol>
       </section>

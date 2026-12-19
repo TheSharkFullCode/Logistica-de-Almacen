@@ -5,7 +5,8 @@ import BarraProgreso from '../../components/BarraProgreso';
 import comun from '../../components/comun.module.css';
 import { fichaCurso, temas } from '../../data/indice';
 import { PORTADA } from '../../data/portada';
-import { apartadoParaContinuar, idsTemasCurso, temaParaContinuar } from '../../lib/curso';
+import { idsTemasCurso } from '../../lib/curso';
+import { useAcceso } from '../temario/hooks/useAcceso';
 import { rutaApartado, rutaTema } from '../temario/rutas';
 import { progresoCurso } from '../../lib/progreso';
 import { useProgreso } from '../../store/progresoStore';
@@ -16,8 +17,10 @@ export default function PortadaPage() {
   const { vistos } = useProgreso();
   const vistosSet = new Set(vistos);
   const progreso = progresoCurso(idsTemasCurso(fichaCurso), temas, vistosSet);
-  const siguiente = temaParaContinuar(temas, vistosSet);
-  const apartado = siguiente ? apartadoParaContinuar(siguiente, vistosSet) : undefined;
+  // Se sigue por el último tema abierto y, dentro, por el primer apartado sin aprobar.
+  const acceso = useAcceso();
+  const siguiente = temas.filter((t) => acceso.tema(t.id).abierto).at(-1);
+  const apartado = siguiente ? acceso.seguir(siguiente) : undefined;
 
   return (
     <>

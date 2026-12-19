@@ -10,7 +10,9 @@ import { minutosApartado } from '../../lib/tiempoLectura';
 import { useProgreso } from '../../store/progresoStore';
 import { useSeccionActual } from './hooks/useSeccionActual';
 import { useMisiones } from './hooks/useMisiones';
-import { rutaApartado } from './rutas';
+import { useAcceso } from './hooks/useAcceso';
+import Bloqueado from './components/Bloqueado';
+import { rutaApartado, rutaTema } from './rutas';
 import Bloque from './components/Bloque';
 import IndiceLateral from './components/IndiceLateral';
 import GuiaEstudio from './components/profesor/GuiaEstudio';
@@ -23,12 +25,17 @@ import estilos from './Tema.module.css';
 export default function ApartadoPage() {
   const { temaId, apartadoId } = useParams();
   const { vistos, notas } = useProgreso();
+  const acceso = useAcceso();
   const tema = buscarTema(temas, temaId);
   const apartado = tema ? buscarApartado(tema, apartadoId) : undefined;
   const misiones = useMisiones(apartado, notas);
   const mision = misiones.lista[misiones.visible];
   const { actual, elegir } = useSeccionActual(mision?.bloques.map((b) => b.id) ?? []);
   if (!tema || !apartado || !mision) return <NoEncontradaPage />;
+  const permiso = acceso.apartado(tema, apartado.id);
+  if (!permiso.abierto) {
+    return <Bloqueado que={`El apartado ${apartado.numero}`} motivo={permiso.motivo} volver={{ to: rutaTema(tema.id), texto: `← Ir al tema ${tema.codigo}` }} />;
+  }
 
   const vistosSet = new Set(vistos);
   const vecinos = vecinosApartado(tema, apartado.id);

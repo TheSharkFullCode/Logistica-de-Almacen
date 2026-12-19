@@ -48,6 +48,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | ejemplo y ojo juntos en pestañas | src/features/temario/components/seccion/EjemploOjo.tsx (si solo hay uno, se ve tal cual) | toda sección con ejemplo y ojo |
 | filas o columnas según lo largo del texto (tarjetas sin `disposicion`, guía «Antes de empezar») | regla en src/lib/disposicionAuto.ts → esLargo (media > 150 caracteres o alguna > 220 = filas) · se usa en Items.tsx y profesor/GuiaEstudio.tsx | Tema, Materiales |
 | 🗺️ misiones: el apartado por etapas que acaban en una pausa; solo se ve una y la siguiente se abre al aprobar la pausa | lógica en src/lib/misiones.ts (partirEnMisiones · misionesAbiertas · misionVisible) · hook features/temario/hooks/useMisiones.ts · components/misiones/MapaMisiones.tsx + FinMision.tsx · final del apartado en components/FinApartado.tsx | Apartado, índice (🔒) |
+| 🔓 cadena de desbloqueo y pantallas 🔒 | src/lib/desbloqueo.ts (accesoTema · accesoApartado · accesoCierre · apartadoParaSeguir) · hook features/temario/hooks/useAcceso.ts · components/Bloqueado.tsx · candados en Temario, Portada del tema, Índice, NavApartados, Cierre, Evaluación e Inicio | toda la navegación del temario |
 | tarjetas de repaso | src/features/temario/components/TarjetasRepaso.tsx (salen del glosario) | Cierre |
 | direcciones de las páginas de un tema | src/features/temario/rutas.ts | portada, temario, tema, evaluación |
 | maquetación de las páginas de un tema (columna del índice, lista de apartados, repaso) | src/features/temario/Tema.module.css | portada del tema, apartado, cierre |
@@ -75,7 +76,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 - `origen` de una pregunta: `curso` = explicación oficial de la plataforma · `nexus` = explicación añadida.
 - Un bloque que no está `completo` lleva `nota` diciendo qué falta (lo exige el test).
 - **No se usan imágenes de los PDFs del curso.** Las ilustraciones son propias (ids `ilu-*` en el campo `ilustracion`). Las fotos de almacén de la cápsula sí se usan, recortadas de las capturas (campo `fotos`).
-- El progreso solo sube con bloques recorridos. Oscar puede saltar a cualquier tema, pero saltar no suma. Dentro de un apartado con pausas, las misiones se abren en orden (hay que aprobar cada pausa).
+- El progreso solo sube con bloques recorridos. **Cadena de desbloqueo** (lib/desbloqueo.ts): misión → apartado (aprobar su test) → cierre del tema (todos los tests de apartado) → tema siguiente (aprobar el test del tema). Libres: Inicio, Mi curso, Glosario, Materiales y Evaluación inicial. Lo cerrado sale con 🔒 y el motivo.
 - Progreso del curso = media de TODOS los temas de `curso.json`; un tema sin contenido cuenta 0 %. Se redondea hacia abajo (100 % solo con todo visto).
 - En los tests y repasos, las opciones se **barajan** al pintarlas (en los JSON la correcta suele ser la «a»).
 - Modo claro (fondo blanco) por defecto; degradado azul para lo importante; cada módulo con su color en franja, etiqueta y barra (`--color-m*`, `--texto-m*`). Modo oscuro opcional con el botón 🌙.
@@ -112,6 +113,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | 2026-12-19 | Capa del profesor: la teoría es la del curso; se añade guía, puentes, pausas (preguntas nuevas `origen: nexus`, explicadas con el texto oficial y sin repetir el repaso), chuleta y marcas de examen. Prueba en t1-1 apartado 1 | Pedido por Oscar: que se note una academia con un profesor que guía, sin volcar teoría |
 | 2026-12-19 | Se alterna la forma según el contenido: texto largo → filas horizontales a todo el ancho (esquema apaisado arriba, foto normal al lado); texto corto → columnas. Diagramas en rueda con más de 4 partes en dos filas iguales | Oscar: todo en columnas obliga a mucho scroll y aburre; lo corto se lee de un plumazo en columnas |
 | 2026-12-19 | Misiones: una misión = las secciones hasta una pausa. Para abrir la siguiente hay que aprobar la pausa (nota mínima del curso). Al aprobar no se cambia de misión sola: aparece el botón «Siguiente». El #destino manda si la misión está abierta. La chuleta, el test y el paso al siguiente apartado van tras la última misión | Oscar: que no se pueda bajar y saltarse la pausa; la decisión de aprobar (y no solo hacerla) la tomó NEXUS |
+| 2026-12-19 | Se quita el «salto libre» entre temas: cada apartado, cierre y tema se abre al aprobar el anterior | Oscar: «si no se estudian, no se desbloquean» |
 
 ## 🎫 Tickets abiertos
 _(ninguno)_

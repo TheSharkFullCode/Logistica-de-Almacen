@@ -12,17 +12,25 @@ import Ilustracion from './components/ilustraciones/Ilustracion';
 import Cuestionario from '../evaluacion/components/Cuestionario';
 import NoEncontradaPage from '../../app/NoEncontradaPage';
 import { rutaTema } from './rutas';
+import { useAcceso } from './hooks/useAcceso';
+import Bloqueado from './components/Bloqueado';
+import { idTestTema } from '../../lib/desbloqueo';
 import estilos from './Tema.module.css';
 
 export default function CierreTemaPage() {
   const { temaId } = useParams();
   const { vistos } = useProgreso();
+  const acceso = useAcceso();
   const tema = buscarTema(temas, temaId);
   if (!tema) return <NoEncontradaPage />;
+  const permiso = acceso.cierre(tema);
+  if (!permiso.abierto) {
+    return <Bloqueado que={`El cierre del tema ${tema.codigo}`} motivo={permiso.motivo} volver={{ to: rutaTema(tema.id), texto: `← Ir al tema ${tema.codigo}` }} />;
+  }
 
   const preguntas = preguntasTema(tema);
   const terminos = terminosTema(glosario, tema.id);
-  const idTest = `test-${tema.id}`;
+  const idTest = idTestTema(tema.id);
   const siguiente = siguienteTemaCurso(fichaCurso, tema.id);
   const siguienteConContenido = siguiente ? buscarTema(temas, siguiente.id) : undefined;
 
@@ -65,8 +73,10 @@ export default function CierreTemaPage() {
 
           <section className={comun.seccion}>
             <h2>➡️ Y ahora</h2>
-            {siguienteConContenido ? (
+            {siguienteConContenido && acceso.tema(siguienteConContenido.id).abierto ? (
               <Link to={rutaTema(siguienteConContenido.id)} className={comun.boton}>Empezar el tema {siguienteConContenido.codigo} →</Link>
+            ) : siguienteConContenido ? (
+              <p className={comun.tenue}>🔒 Aprueba el test de arriba para abrir el tema {siguienteConContenido.codigo}.</p>
             ) : (
               <p className={comun.tenue}>{siguiente ? `🔒 El tema ${siguiente.codigo} llegará cuando avances en el curso.` : '🎓 Es el último tema del curso.'}</p>
             )}
