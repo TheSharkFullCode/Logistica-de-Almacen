@@ -3,6 +3,26 @@
   "numero": 1,
   "titulo": "Zonas comunes: muelles, protección, almacenamiento y expedición",
   "emoji": "🚛",
+  "guia": {
+    "aprenderas": [
+      "Los 2 factores que decide la infraestructura: productividad y seguridad.",
+      "Las 6 claves de los accesos y los 5 factores para colocar los muelles.",
+      "Las 3 áreas de la zona de recepción y las 2 formas de almacenar.",
+      "La zonificación por rotación y los 2 tipos de picking."
+    ],
+    "orden": [
+      "1️⃣ Fuera del almacén: qué decide la infraestructura y cómo se entra (accesos).",
+      "2️⃣ El borde: los muelles, cuántos hacen falta y sus rampas.",
+      "3️⃣ Dentro: la recepción (3 áreas) y el almacenamiento (suelo o estanterías).",
+      "4️⃣ Hacia la salida: zonificación por rotación y picking."
+    ],
+    "comoEstudiar": [
+      "Sigue el recorrido de un camión: entra, descarga, se revisa, se guarda y se prepara. Es el orden del apartado.",
+      "Memoriza las listas por número: 2 factores, 6 claves de acceso, 5 factores de muelles, 3 áreas y 2 tipos de picking.",
+      "Mira cada esquema parte por parte: 👀 lo que se ve y 📚 la teoría.",
+      "Haz cada pausa ☕ y, al final, repasa la chuleta y aprueba el test del apartado."
+    ]
+  },
   "bloques": [
     {
       "id": "t1-2-l1-introduccion",
@@ -13,7 +33,11 @@
       "ideaClave": "Cómo está construido un almacén decide dos cosas: cuánto se tarda en mover la mercancía (productividad) y cuántos accidentes hay (seguridad).",
       "concepto": {
         "termino": "Productividad",
-        "definicion": "el tiempo que se tarda en realizar tareas de traslado y manipulación de los materiales"
+        "definicion": "el tiempo que se tarda en realizar tareas de traslado y manipulación de los materiales",
+        "claves": [
+          "tiempo",
+          "traslado y manipulación"
+        ]
       },
       "textoOficial": [
         "La infraestructura de los almacenes afecta sobre todo a dos factores cruciales:",
@@ -55,7 +79,9 @@
           "esquema": true
         }
       ],
-      "ejemplo": "Un muelle mal situado obliga a la carretilla a cruzar medio almacén: se pierde tiempo (productividad) y se cruza con personas (seguridad)."
+      "ejemplo": "Un muelle mal situado obliga a la carretilla a cruzar medio almacén: se pierde tiempo (productividad) y se cruza con personas (seguridad).",
+      "examen": true,
+      "puente": "Empezamos por fuera: por dónde entran y salen los camiones."
     },
     {
       "id": "t1-2-l1-zonas-acceso",
@@ -172,7 +198,9 @@
           }
         }
       ],
-      "ojo": "Tráfico al revés que las agujas del reloj, no a favor: es una pregunta fácil de confundir."
+      "ojo": "Tráfico al revés que las agujas del reloj, no a favor: es una pregunta fácil de confundir.",
+      "examen": true,
+      "puente": "Mira ahora el esquema de accesos parte por parte, como lo recorrería un camión."
     },
     {
       "id": "t1-2-l1-accesos-partes",
@@ -276,7 +304,88 @@
         }
       ],
       "ejemplo": "Un camión llega por la autovía, toma la «Y», pasa la barrera de la caseta, circula por el carril azul hasta su muelle, descarga y, si el muelle está ocupado, espera en la zona de maniobra.",
-      "ojo": "«Infraestructura exterior» no es solo el edificio: incluye accesos, viales, muelles, puertas, zonas de espera y hasta la orientación de la nave."
+      "ojo": "«Infraestructura exterior» no es solo el edificio: incluye accesos, viales, muelles, puertas, zonas de espera y hasta la orientación de la nave.",
+      "puente": "El camión ya ha llegado. Ahora, el punto de unión con el almacén: el muelle.",
+      "pausa": [
+        {
+          "id": "pz-t12-1-1",
+          "tipo": "test",
+          "enunciado": "Según el curso, la productividad de un almacén es…",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El tiempo que se tarda en trasladar y manipular los materiales"
+            },
+            {
+              "id": "b",
+              "texto": "El número de trabajadores del almacén"
+            },
+            {
+              "id": "c",
+              "texto": "El tamaño de la nave"
+            },
+            {
+              "id": "d",
+              "texto": "Lo que se vende al mes"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Es la definición oficial: el tiempo que se tarda en realizar tareas de traslado y manipulación de los materiales. El otro factor es la seguridad.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t12-1-2",
+          "tipo": "test",
+          "enunciado": "¿Qué longitud mínima debe tener la carretera de acceso directo al almacén?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El doble del camión más largo"
+            },
+            {
+              "id": "b",
+              "texto": "La de un camión"
+            },
+            {
+              "id": "c",
+              "texto": "100 metros"
+            },
+            {
+              "id": "d",
+              "texto": "No hay mínimo"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Debe ser preferentemente de doble calzada y su longitud no será inferior al doble del camión más largo.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t12-1-3",
+          "tipo": "test",
+          "enunciado": "Las puertas de acceso para peatones y para vehículos deben ser…",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Independientes"
+            },
+            {
+              "id": "b",
+              "texto": "La misma puerta, para ahorrar"
+            },
+            {
+              "id": "c",
+              "texto": "Solo para vehículos"
+            },
+            {
+              "id": "d",
+              "texto": "Siempre automáticas"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Tienen que ser independientes: así personas y vehículos no se cruzan y se reducen los accidentes.",
+          "origen": "nexus"
+        }
+      ]
     },
     {
       "id": "t1-2-l1-muelles",
@@ -287,7 +396,11 @@
       "ideaClave": "El muelle pone el suelo del almacén a la altura de la caja del camión; antes de colocarlo se estudian 5 factores.",
       "concepto": {
         "termino": "Muelles",
-        "definicion": "plataformas de hormigón adosadas al almacén cuyo propósito es que el suelo de este quede a la misma altura de la caja del camión"
+        "definicion": "plataformas de hormigón adosadas al almacén cuyo propósito es que el suelo de este quede a la misma altura de la caja del camión",
+        "claves": [
+          "plataformas de hormigón",
+          "misma altura de la caja del camión"
+        ]
       },
       "textoOficial": [
         "Los muelles son plataformas de hormigón adosadas al almacén cuyo propósito es que el suelo de este quede a la misma altura de la caja del camión. Antes de decidir dónde situarlos es necesario contemplar los siguientes factores:"
@@ -416,7 +529,9 @@
       "ejemplo": "Un almacén en «U»: los camiones descargan y cargan por el mismo lateral, y el mismo equipo de muelle atiende la recepción por la mañana y la expedición por la tarde.",
       "siglas": [
         "JIT"
-      ]
+      ],
+      "examen": true,
+      "puente": "¿Cuántos muelles hacen falta? Lo vemos en detalle."
     },
     {
       "id": "t1-2-l1-muelles-cuantos",
@@ -485,7 +600,8 @@
           ]
         }
       ],
-      "ojo": "Los muelles se calculan para la hora punta (cuando más camiones coinciden), no para la media del día, y siempre dejando hueco para crecer."
+      "ojo": "Los muelles se calculan para la hora punta (cuando más camiones coinciden), no para la media del día, y siempre dejando hueco para crecer.",
+      "puente": "Y para entrar en el camión hacen falta rampas: equipos, diseño y seguridad."
     },
     {
       "id": "t1-2-l1-rampas-detalle",
@@ -553,7 +669,88 @@
           ]
         }
       ],
-      "ojo": "Si el camión no está calzado o bloqueado, puede moverse con la carretilla encima de la rampa: es uno de los accidentes más graves en muelles."
+      "ojo": "Si el camión no está calzado o bloqueado, puede moverse con la carretilla encima de la rampa: es uno de los accidentes más graves en muelles.",
+      "puente": "La mercancía ya está dentro. Antes de guardarla se revisa: la zona de recepción.",
+      "pausa": [
+        {
+          "id": "pz-t12-2-1",
+          "tipo": "test",
+          "enunciado": "¿Por qué la zona junto a los muelles debe ser de hormigón?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Para que los semirremolques no se hundan sobre sus patas de apoyo"
+            },
+            {
+              "id": "b",
+              "texto": "Porque es más barato que el asfalto"
+            },
+            {
+              "id": "c",
+              "texto": "Para que se vea mejor de noche"
+            },
+            {
+              "id": "d",
+              "texto": "Para que las carretillas vayan más rápido"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Cuando el semirremolque se separa de la cabeza tractora queda apoyado en sus patas: sobre hormigón no se hunde.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t12-2-2",
+          "tipo": "test",
+          "enunciado": "Según ciertos expertos, ¿cuál es la mejor ubicación de los muelles?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "En la calle lateral del edificio, con diseño en «U»"
+            },
+            {
+              "id": "b",
+              "texto": "En la fachada principal"
+            },
+            {
+              "id": "c",
+              "texto": "En el centro de la nave"
+            },
+            {
+              "id": "d",
+              "texto": "Repartidos por todos los lados"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "En el lateral se puede hacer un diseño en «U» que junta recepción y expedición en la misma área y da más flexibilidad.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t12-2-3",
+          "tipo": "test",
+          "enunciado": "Las rampas y pendientes en la zona de los muelles deben…",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Reducirse al mínimo"
+            },
+            {
+              "id": "b",
+              "texto": "Ser lo más inclinadas posible"
+            },
+            {
+              "id": "c",
+              "texto": "Ponerse en todos los muelles"
+            },
+            {
+              "id": "d",
+              "texto": "Eliminarse de todo el almacén"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Hacen falta para que las carretillas lleguen a la zona de rodadura y al camión, pero en los muelles deben reducirse al mínimo.",
+          "origen": "nexus"
+        }
+      ]
     },
     {
       "id": "t1-2-l1-zona-proteccion",
@@ -564,7 +761,11 @@
       "ideaClave": "Lo que llega se revisa antes de guardarlo, en 3 áreas: control de calidad → clasificación → adaptación.",
       "concepto": {
         "termino": "Zona de recepción",
-        "definicion": "donde se deposita transitoriamente la mercancía procedente de la zona de descarga"
+        "definicion": "donde se deposita transitoriamente la mercancía procedente de la zona de descarga",
+        "claves": [
+          "transitoriamente",
+          "zona de descarga"
+        ]
       },
       "textoOficial": [
         "La protección de la mercancía tras su llegada al almacén tiene lugar en la zona de recepción, donde se deposita transitoriamente la mercancía procedente de la zona de descarga.",
@@ -652,7 +853,9 @@
       "ojo": "Zona de protección y zona de recepción son lo mismo: es donde se protege la mercancía al llegar.",
       "siglas": [
         "RFID"
-      ]
+      ],
+      "examen": true,
+      "puente": "Revisada la mercancía, se guarda: en el suelo o en estanterías."
     },
     {
       "id": "t1-2-l1-zona-almacenamiento",
@@ -663,7 +866,11 @@
       "ideaClave": "Aquí se guarda la mercancía hasta que un cliente la pide: directamente en el suelo o en estanterías.",
       "concepto": {
         "termino": "Zona de almacenamiento",
-        "definicion": "el lugar donde la mercancía quedará depositada y custodiada hasta que tenga lugar el pedido de un cliente y tenga que ser preparado"
+        "definicion": "el lugar donde la mercancía quedará depositada y custodiada hasta que tenga lugar el pedido de un cliente y tenga que ser preparado",
+        "claves": [
+          "depositada y custodiada",
+          "pedido de un cliente"
+        ]
       },
       "textoOficial": [
         "Veremos ahora lo que es la zona de almacenamiento propiamente dicha, el lugar donde la mercancía quedará depositada y custodiada hasta que tenga lugar el pedido de un cliente y tenga que ser preparado.",
@@ -697,7 +904,89 @@
           ]
         }
       ],
-      "ejemplo": "Un almacén de materiales de construcción deja la arena en el suelo, los sacos de cemento sobre palés y las cajas de azulejos en estanterías."
+      "ejemplo": "Un almacén de materiales de construcción deja la arena en el suelo, los sacos de cemento sobre palés y las cajas de azulejos en estanterías.",
+      "examen": true,
+      "puente": "¿Y dónde va cada producto? Según lo que se mueve: la zonificación.",
+      "pausa": [
+        {
+          "id": "pz-t12-3-1",
+          "tipo": "test",
+          "enunciado": "¿Dónde debe estar la zona de recepción?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Lo más próxima a la entrada y lo más independiente del resto del almacén"
+            },
+            {
+              "id": "b",
+              "texto": "En el centro del almacén"
+            },
+            {
+              "id": "c",
+              "texto": "Junto a la zona de picking"
+            },
+            {
+              "id": "d",
+              "texto": "Al fondo de la nave"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Cerca de la entrada, pero separada del resto, porque allí se hacen el control de calidad, la clasificación y la adaptación antes de guardar.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t12-3-2",
+          "tipo": "test",
+          "enunciado": "Llegan cajas en un palé que no sirve para las estanterías del almacén. ¿En qué área se pasan a otra unidad de carga?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Área de adaptación"
+            },
+            {
+              "id": "b",
+              "texto": "Área de control de calidad"
+            },
+            {
+              "id": "c",
+              "texto": "Área de clasificación"
+            },
+            {
+              "id": "d",
+              "texto": "Zona de expedición"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "El área de adaptación prepara la mercancía para almacenarla: si la unidad de carga recibida no es compatible, se hace el trasvase.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t12-3-3",
+          "tipo": "test",
+          "enunciado": "¿Qué mercancía se puede almacenar directamente en el suelo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Mercancía de gran resistencia, como áridos o bloques de hormigón"
+            },
+            {
+              "id": "b",
+              "texto": "Equipos electrónicos"
+            },
+            {
+              "id": "c",
+              "texto": "Mercancía que no se puede apilar"
+            },
+            {
+              "id": "d",
+              "texto": "Cajas pequeñas para picking"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "En el suelo, sin soporte, va la mercancía de gran resistencia. Lo que hay que guardar en altura y no se puede apilar va en estanterías.",
+          "origen": "nexus"
+        }
+      ]
     },
     {
       "id": "t1-2-l1-zonificacion",
@@ -739,7 +1028,9 @@
         }
       ],
       "ejemplo": "En un almacén de bebidas, el agua y los refrescos (alta rotación) van junto a la zona de picking; los zumos de temporada (rotación media), un poco más al fondo, en bloque.",
-      "ojo": "Alta rotación = muchas veces y poca cantidad. No es lo mismo que «mucho volumen»."
+      "ojo": "Alta rotación = muchas veces y poca cantidad. No es lo mismo que «mucho volumen».",
+      "examen": true,
+      "puente": "Lo que más se mueve va cerca del picking. Veamos qué es esa zona y sus 2 tipos."
     },
     {
       "id": "t1-2-l1-picking",
@@ -860,7 +1151,9 @@
           "/fotos/t1-2/iconos/integrado.png",
           "/fotos/t1-2/iconos/independiente.png"
         ]
-      }
+      },
+      "examen": true,
+      "puente": "Fin de la teoría de la lección 1. Repasa la chuleta y aprueba el test del apartado."
     }
   ],
   "resumen": [
@@ -870,6 +1163,53 @@
     "Recepción en 3 áreas: control de calidad, clasificación y adaptación.",
     "Almacenamiento en el suelo o en estanterías; lo de alta rotación, cerca del picking.",
     "Picking integrado (en las mismas estanterías) o independiente (zona aparte)."
+  ],
+  "chuleta": [
+    {
+      "emoji": "🏗️",
+      "concepto": "2 factores",
+      "clave": "Productividad (tiempo de traslado y manipulación) y seguridad (accidentes laborales y prevención de riesgos)."
+    },
+    {
+      "emoji": "🛣️",
+      "concepto": "6 claves de acceso",
+      "clave": "Carretera de doble calzada (mínimo el doble del camión más largo) · acceso en «Y» · vías simples (más seguras) · suelo para 25-70 t · tráfico al revés que el reloj · puertas separadas."
+    },
+    {
+      "emoji": "🚛",
+      "concepto": "Muelle",
+      "clave": "Plataforma de hormigón para que el suelo del almacén quede a la altura de la caja del camión."
+    },
+    {
+      "emoji": "📐",
+      "concepto": "5 factores de los muelles",
+      "clave": "Utilización del almacén · camiones de gran capacidad · rampas y pendientes · ubicación · posición de camiones."
+    },
+    {
+      "emoji": "📍",
+      "concepto": "Mejor ubicación",
+      "clave": "En el lateral, con diseño en «U»: recepción y expedición en la misma zona."
+    },
+    {
+      "emoji": "🔍",
+      "concepto": "Recepción (3 áreas)",
+      "clave": "Control de calidad → clasificación → adaptación. Pegada a la entrada y separada del resto."
+    },
+    {
+      "emoji": "🏬",
+      "concepto": "Almacenamiento",
+      "clave": "En el suelo (mercancía resistente: áridos, hormigón) o en estanterías (en altura, lo que no se apila)."
+    },
+    {
+      "emoji": "🔄",
+      "concepto": "Zonificación",
+      "clave": "Alta rotación (muchas veces, poca cantidad) junto al picking; rotación media, algo más lejos."
+    },
+    {
+      "emoji": "🧺",
+      "concepto": "Picking",
+      "clave": "Integrado (en las mismas estanterías) o independiente (zona aparte). No es obligatorio en todos los almacenes."
+    }
   ],
   "repaso": [
     {

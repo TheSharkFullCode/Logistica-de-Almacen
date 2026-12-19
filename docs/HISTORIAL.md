@@ -69,3 +69,4 @@
 | 2026-12-19 | T-66 | Cadena de desbloqueo (lib/desbloqueo.ts con 7 tests): apartado → cierre → tema. 🔒 con motivo en Temario, Portada del tema (botón «Seguir» al primer apartado sin aprobar), Índice, botón «Siguiente», Cierre, Evaluación; pantalla «todavía está cerrado» si se entra por dirección; Inicio sigue por el último tema abierto. |
 | 2026-12-19 | T-67 | Apartado 1.1-2 al estándar: guía, 3 misiones (2 pausas con 6 preguntas nuevas), puentes en las 7 secciones, 🎯 en 4, claves en 3 conceptos y chuleta de 9 filas. |
 | 2026-12-19 | T-68 | Apartado 1.1-3 al estándar: guía, 3 misiones (2 pausas con 6 preguntas nuevas comprobadas con el texto oficial), puentes en las 8 secciones, 🎯 en 6, claves en 4 conceptos y chuleta de 9 filas. |
+| 2026-12-19 | T-69 | Apartado 1.2-1 al estándar: guía (recorrido de un camión), 4 misiones (3 pausas con 9 preguntas nuevas), puentes en las 10 secciones, 🎯 en 7, claves en 4 conceptos y chuleta de 9 filas. |
