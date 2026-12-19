@@ -52,3 +52,4 @@
 | 2026-12-18 | T-49 | Tema 1.2: «Utilización del almacén» con la imagen de Oscar en lugar del esquema dibujado. |
 | 2026-12-18 | T-50 | Quitados los créditos «Imagen: …» de todas las fotos. |
 | 2026-12-18 | T-51 | Índice: pulsar una sección la marca como vista. Colores por unidad (data-unidad); tema 1.2 en verde azulado. |
+| 2026-12-19 | T-52 | «Las 4 cosas que hace un almacén»: dibujos de la imagen de Oscar (edificio + 4 iconos recortados, en public/fotos/ilu/) en lugar de los emojis; las ilustraciones admiten `imagen` en nodos y centro (validado por test). |

@@ -11,6 +11,8 @@ export type Dibujo = (typeof DIBUJOS)[number];
 
 export interface NodoIlustracion {
   emoji: string;
+  /** Dibujo propio (ruta en public/fotos) que sustituye al emoji. */
+  imagen?: string;
   texto: string;
   detalle?: string;
   color: ColorIlustracion;
@@ -20,7 +22,7 @@ export interface Ilustracion {
   id: string;
   tipo: TipoIlustracion;
   titulo: string;
-  centro?: { emoji: string; texto: string };
+  centro?: { emoji: string; texto: string; imagen?: string };
   nodos: NodoIlustracion[];
   dibujo?: Dibujo;
   pie?: string;

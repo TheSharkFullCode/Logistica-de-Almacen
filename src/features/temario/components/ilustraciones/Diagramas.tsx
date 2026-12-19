@@ -25,7 +25,11 @@ export function Rueda({ ilustracion }: { ilustracion: Ilustracion }) {
     <div className={estilos.rueda}>
       {ilustracion.centro ? (
         <div className={estilos.centro}>
-          <span className={estilos.centroEmoji} aria-hidden="true">{ilustracion.centro.emoji}</span>
+          {ilustracion.centro.imagen ? (
+            <img className={estilos.centroImagen} src={ilustracion.centro.imagen} alt="" loading="lazy" />
+          ) : (
+            <span className={estilos.centroEmoji} aria-hidden="true">{ilustracion.centro.emoji}</span>
+          )}
           <strong>{ilustracion.centro.texto}</strong>
         </div>
       ) : null}

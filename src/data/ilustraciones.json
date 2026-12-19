@@ -5,29 +5,34 @@
     "titulo": "Las 4 cosas que hace un almacén",
     "centro": {
       "emoji": "🏭",
+      "imagen": "/fotos/ilu/almacen-edificio.png",
       "texto": "Almacén"
     },
     "nodos": [
       {
         "emoji": "📥",
+        "imagen": "/fotos/ilu/almacen-recibir.png",
         "texto": "Recibir",
         "detalle": "Entra la mercancía",
         "color": "azul"
       },
       {
         "emoji": "🔒",
+        "imagen": "/fotos/ilu/almacen-guardar.png",
         "texto": "Guardar",
         "detalle": "Custodia",
         "color": "verde"
       },
       {
         "emoji": "🤲",
+        "imagen": "/fotos/ilu/almacen-manipular.png",
         "texto": "Manipular",
         "detalle": "Mover y preparar",
         "color": "naranja"
       },
       {
         "emoji": "📤",
+        "imagen": "/fotos/ilu/almacen-expedir.png",
         "texto": "Expedir",
         "detalle": "Sale hacia el cliente",
         "color": "morado"

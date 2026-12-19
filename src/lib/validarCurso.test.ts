@@ -1,7 +1,8 @@
 // Tests del validador: detecta datos mal formados.
 import { describe, expect, it } from 'vitest';
 import type { Bloque, Pregunta } from '../types/curso';
-import { validarBloque, validarGlosario, validarIdsUnicos, validarPregunta } from './validarCurso';
+import type { Ilustracion } from '../types/ilustracion';
+import { validarBloque, validarGlosario, validarIdsUnicos, validarIlustraciones, validarPregunta } from './validarCurso';
 
 const base: Bloque = { id: 'b', tipo: 'texto', titulo: 'T', emoji: '📦', estado: 'completo', textoOficial: ['x'], enCorto: [] };
 const pregunta: Pregunta = {
@@ -45,5 +46,24 @@ describe('validarBloque con datos rotos', () => {
   it('sin enCorto da un mensaje, no un error de JavaScript', () => {
     const roto = { ...base, enCorto: undefined } as unknown as Bloque;
     expect(validarBloque(roto)).toEqual(['bloque b: le falta textoOficial o enCorto']);
+  });
+});
+
+describe('validarIlustraciones con imágenes', () => {
+  const base: Ilustracion = {
+    id: 'ilu-x', tipo: 'rueda', titulo: 'X',
+    centro: { emoji: '🏭', texto: 'Almacén', imagen: 'fotos/edificio.png' },
+    nodos: [{ emoji: '📥', texto: 'Recibir', color: 'azul', imagen: '/otra/recibir.png' }],
+  };
+  it('imagen de nodo o de centro fuera de public/fotos', () => {
+    expect(validarIlustraciones([base], [])).toHaveLength(2);
+  });
+  it('imágenes en public/fotos: sin errores', () => {
+    const bien: Ilustracion = {
+      ...base,
+      centro: { emoji: '🏭', texto: 'Almacén', imagen: '/fotos/ilu/edificio.png' },
+      nodos: [{ emoji: '📥', texto: 'Recibir', color: 'azul', imagen: '/fotos/ilu/recibir.png' }],
+    };
+    expect(validarIlustraciones([bien], [])).toEqual([]);
   });
 });

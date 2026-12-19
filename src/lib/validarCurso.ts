@@ -128,6 +128,9 @@ export function validarIlustraciones(ilustraciones: Ilustracion[], idsPedidos: s
       ...(i.nodos.length === 0 ? [`ilustración ${i.id}: sin nodos`] : []),
       ...(i.tipo === 'dibujo' && !(i.dibujo && DIBUJOS.includes(i.dibujo)) ? [`ilustración ${i.id}: dibujo desconocido`] : []),
       ...i.nodos.filter((n) => !COLORES_ILUSTRACION.includes(n.color)).map((n) => `ilustración ${i.id}: color «${n.color}» desconocido`),
+      ...[i.centro?.imagen, ...i.nodos.map((n) => n.imagen)]
+        .filter((src): src is string => src !== undefined && !src.startsWith('/fotos/'))
+        .map((src) => `ilustración ${i.id}: la imagen ${src} debe estar en public/fotos`),
     ]),
   ];
 }

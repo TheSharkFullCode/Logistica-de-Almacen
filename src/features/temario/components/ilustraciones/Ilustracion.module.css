@@ -110,6 +110,25 @@
   font-size: 2.25rem;
 }
 
+/* Dibujos propios en lugar del emoji */
+.circuloImagen {
+  width: 5.5rem;
+  height: 5.5rem;
+  overflow: hidden;
+}
+
+.circuloImagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.centroImagen {
+  width: 7.5rem;
+  height: auto;
+}
+
 .radios,
 .comparar {
   list-style: none;
