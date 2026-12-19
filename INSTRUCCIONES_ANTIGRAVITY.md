@@ -8,6 +8,14 @@
 
 ---
 
+## 🎯 0. Objetivo nº 1: rehacer TODAS las imágenes
+- Hay que rehacer con **Nano Banana Pro** las **~139 imágenes** de la web, todas sin excepción: `public/fotos/iconos/` (62), `escenas/` (9), `ilu/` (5), `t1-2/` (29), `mat/` (4) y la raíz de `public/fotos/` (30).
+- Hoy muchas están mal recortadas, cortadas, borrosas o con estilos mezclados. El resultado tiene que ser un juego **bonito, nítido y con un estilo único**, como el de una academia online profesional.
+- Las fotos reales y los esquemas con texto también se rehacen, en versión ilustrada y sin texto dentro. Si al recrear uno cambiara lo que enseña, se propone en `SUGERENCIAS.md` antes de cambiarlo.
+- Los **emojis** también se revisan: que sean coherentes, se vean bien y sean bonitos.
+
+---
+
 ## ✨ 1. Qué es el proyecto
 - Es una academia online del curso COML0045, con esta estructura: **Módulo → Tema → Apartado → Sección**.
 - La teoría es el **texto oficial del curso, tal cual**. Encima va una capa de profesor: guía, misiones con pausas, puentes, 🎯 «cae en el examen», conceptos con palabras clave, chuleta y tests.
@@ -52,7 +60,7 @@ Revisa la web con ojo de profesor de academia online.
 **A · Imágenes (prioridad 1):** revisa **todas** las de `public/fotos/` (`iconos/`, `escenas/`, `ilu/`, `t1-2/`, `mat/` y raíz). Para cada una anota: dónde se usa, qué falla (mal recortada, borrosa, cortada, mal encuadrada, estilo distinto al resto, no explica la teoría de su sección) y qué hay que hacer.
 - Todas se rehacen con **Nano Banana Pro**, con el estilo común de `docs/IMAGENES_NANO_BANANA.md`: isométrico suave, pastel, **sin texto dentro** y el mismo icono para el mismo concepto en todo el curso.
 - Cada imagen tiene que explicar la teoría de la sección donde está.
-- Las fotos reales del curso y los esquemas con texto se valoran uno a uno. Si recrearlos cambia lo que enseñan, va a `SUGERENCIAS.md`.
+- Sin excepciones: las fotos reales y los esquemas con texto también se rehacen (punto 0).
 
 **B · Emojis e iconos:** comprueba que son coherentes (mismo concepto = mismo emoji o icono), que se ven bien en claro y en oscuro, y propón cuáles conviene pasar a icono ilustrado.
 
