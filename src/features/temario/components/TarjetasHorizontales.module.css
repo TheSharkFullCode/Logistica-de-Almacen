@@ -1,18 +1,15 @@
-/* Tarjetas en horizontal: elegantes, cada una con su color, y reaccionan al pasar el ratón (no son botones). */
+/* Tarjetas en horizontal: cada una ocupa toda la fila, con su color, y reacciona al pasar el ratón (no son botones). */
 .rejilla {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr));
-  gap: var(--espacio-4);
+  gap: var(--espacio-3);
   margin-top: var(--espacio-3);
 }
 
 .tarjeta {
   display: grid;
-  grid-template-columns: auto 1fr;
-  align-items: start;
-  gap: var(--espacio-4);
-  padding: var(--espacio-4) var(--espacio-5) var(--espacio-4) var(--espacio-4);
-  background: linear-gradient(135deg, var(--ilu-fondo), var(--color-fondo) 60%);
+  grid-template-columns: 15rem 1fr;
+  align-items: center;
+  background: linear-gradient(90deg, var(--ilu-fondo), var(--color-fondo) 45%);
   border: var(--grosor-borde) solid var(--color-borde);
   border-left: var(--grosor-acento) solid var(--ilu);
   border-radius: var(--radio-md);
@@ -26,13 +23,24 @@
   border-color: var(--ilu);
 }
 
+/* Izquierda: insignia y título, separados del texto por una línea fina del color de la tarjeta */
+.cabecera {
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  gap: var(--espacio-3);
+  padding: var(--espacio-4);
+  border-right: var(--grosor-borde) solid color-mix(in srgb, var(--ilu) 30%, transparent);
+}
+
 .insignia {
+  flex: none;
   display: grid;
   place-items: center;
-  width: 3.25rem;
-  height: 3.25rem;
+  width: 3.5rem;
+  height: 3.5rem;
   border-radius: var(--radio-md);
-  font-size: 1.6rem;
+  font-size: 1.75rem;
   background: var(--ilu-fondo);
   border: var(--grosor-borde-fuerte) solid var(--ilu);
   transition: transform var(--transicion);
@@ -42,19 +50,39 @@
   transform: scale(1.08) rotate(-6deg);
 }
 
-.cuerpo {
-  min-width: 0;
-}
-
 .titulo {
-  margin: var(--espacio-1) 0 var(--espacio-2);
+  margin: 0;
   font-size: var(--texto-md);
   line-height: var(--interlineado-titulo);
   color: var(--ilu);
 }
 
+/* Derecha: el texto */
+.cuerpo {
+  min-width: 0;
+  padding: var(--espacio-3) var(--espacio-5);
+}
+
 .cuerpo ul {
   margin: 0;
+}
+
+/* Móvil: título arriba y texto debajo */
+@media (max-width: 40rem) {
+  .tarjeta {
+    grid-template-columns: 1fr;
+    background: linear-gradient(180deg, var(--ilu-fondo), var(--color-fondo) 40%);
+  }
+
+  .cabecera {
+    border-right: none;
+    border-bottom: var(--grosor-borde) solid color-mix(in srgb, var(--ilu) 30%, transparent);
+    padding-bottom: var(--espacio-3);
+  }
+
+  .cuerpo {
+    padding: var(--espacio-3) var(--espacio-4) var(--espacio-4);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

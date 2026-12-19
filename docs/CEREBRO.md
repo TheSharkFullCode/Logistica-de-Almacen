@@ -39,7 +39,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | página de un apartado (secciones, resumen, repaso, ← →) | src/features/temario/ApartadoPage.tsx | Apartado |
 | cierre del tema (resumen, mapa, tarjetas, test, siguiente tema) | src/features/temario/CierreTemaPage.tsx | Cierre |
 | índice lateral, botones anterior/siguiente, marca de fin | src/features/temario/components/IndiceLateral.tsx · NavApartados.tsx · Navegacion.module.css | Apartado, Cierre |
-| tarjetas en horizontal (insignia de color con emoji, hover elegante) | campo `disposicion: "horizontal"` del bloque de tarjetas · src/features/temario/components/TarjetasHorizontales.tsx + .module.css | Tema, Materiales |
+| tarjetas en horizontal (cada una a toda la fila: insignia y título a la izquierda, texto a la derecha; hover elegante) | campo `disposicion: "horizontal"` del bloque de tarjetas · src/features/temario/components/TarjetasHorizontales.tsx + .module.css | Tema, Materiales |
 | tarjetas de repaso | src/features/temario/components/TarjetasRepaso.tsx (salen del glosario) | Cierre |
 | direcciones de las páginas de un tema | src/features/temario/rutas.ts | portada, temario, tema, evaluación |
 | maquetación de las páginas de un tema (columna del índice, lista de apartados, repaso) | src/features/temario/Tema.module.css | portada del tema, apartado, cierre |
