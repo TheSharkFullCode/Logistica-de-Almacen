@@ -1,4 +1,5 @@
-// Página de un apartado: índice del tema al lado, sus secciones, resumen, repaso y paso al siguiente.
+// Página de un apartado: índice del tema al lado y el apartado por misiones (guía, secciones, pausa),
+// con la chuleta, el repaso y el paso al siguiente apartado al terminar la última misión.
 import { useParams } from 'react-router';
 import Hero from '../../components/Hero';
 import BarraProgreso from '../../components/BarraProgreso';
@@ -8,15 +9,15 @@ import { progresoApartado } from '../../lib/progreso';
 import { minutosApartado } from '../../lib/tiempoLectura';
 import { useProgreso } from '../../store/progresoStore';
 import { useSeccionActual } from './hooks/useSeccionActual';
+import { useMisiones } from './hooks/useMisiones';
+import { rutaApartado } from './rutas';
 import Bloque from './components/Bloque';
 import IndiceLateral from './components/IndiceLateral';
-import NavApartados from './components/NavApartados';
-import Resumen from './components/seccion/Resumen';
 import GuiaEstudio from './components/profesor/GuiaEstudio';
-import Chuleta from './components/profesor/Chuleta';
-import Cuestionario from '../evaluacion/components/Cuestionario';
+import MapaMisiones from './components/misiones/MapaMisiones';
+import FinMision from './components/misiones/FinMision';
+import FinApartado from './components/FinApartado';
 import NoEncontradaPage from '../../app/NoEncontradaPage';
-import comun from '../../components/comun.module.css';
 import estilos from './Tema.module.css';
 
 export default function ApartadoPage() {
@@ -24,13 +25,16 @@ export default function ApartadoPage() {
   const { vistos, notas } = useProgreso();
   const tema = buscarTema(temas, temaId);
   const apartado = tema ? buscarApartado(tema, apartadoId) : undefined;
-  const { actual, elegir } = useSeccionActual(apartado?.bloques.map((b) => b.id) ?? []);
-  if (!tema || !apartado) return <NoEncontradaPage />;
+  const misiones = useMisiones(apartado, notas);
+  const mision = misiones.lista[misiones.visible];
+  const { actual, elegir } = useSeccionActual(mision?.bloques.map((b) => b.id) ?? []);
+  if (!tema || !apartado || !mision) return <NoEncontradaPage />;
 
   const vistosSet = new Set(vistos);
   const vecinos = vecinosApartado(tema, apartado.id);
-  const idRepaso = `repaso-${apartado.id}`;
   const modulo = moduloDeTema(fichaCurso, tema.id);
+  const ruta = rutaApartado(tema.id, apartado.id);
+  const siguiente = misiones.lista[misiones.visible + 1];
 
   return (
     <div data-unidad={tema.id}>
@@ -42,28 +46,29 @@ export default function ApartadoPage() {
       </Hero>
 
       <div className={estilos.conIndice}>
-        <IndiceLateral key={apartado.id} tema={tema} vistos={vistosSet} apartadoId={apartado.id} seccionActual={actual} onElegirSeccion={elegir} />
+        <IndiceLateral
+          key={apartado.id}
+          tema={tema}
+          vistos={vistosSet}
+          apartadoId={apartado.id}
+          seccionActual={actual}
+          onElegirSeccion={elegir}
+          bloqueadas={misiones.bloqueadas}
+        />
         <div>
-          {apartado.guia ? <GuiaEstudio guia={apartado.guia} /> : null}
-          {apartado.bloques.map((bloque) => (
+          {misiones.lista.length > 1 ? <MapaMisiones misiones={misiones.lista} abiertas={misiones.abiertas} visible={misiones.visible} ruta={ruta} /> : null}
+          {apartado.guia && misiones.visible === 0 ? <GuiaEstudio guia={apartado.guia} /> : null}
+
+          {/* Solo se ve la misión actual: la siguiente se abre al aprobar su pausa. */}
+          {mision.bloques.map((bloque) => (
             <Bloque key={bloque.id} bloque={bloque} visto={vistosSet.has(bloque.id)} nivel="h2" />
           ))}
 
-          {apartado.chuleta?.length ? (
-            <Chuleta titulo={`Chuleta del apartado ${apartado.numero}`} filas={apartado.chuleta} />
+          {siguiente ? (
+            <FinMision actual={mision} siguiente={siguiente} abierta={misiones.visible + 1 < misiones.abiertas} ruta={ruta} />
           ) : (
-            <Resumen titulo={`Resumen del apartado ${apartado.numero}`} puntos={apartado.resumen} />
+            <FinApartado tema={tema} apartado={apartado} vecinos={vecinos} notas={notas} />
           )}
-
-          {apartado.repaso.length > 0 ? (
-            <section id="repaso" className={estilos.repaso}>
-              <h2>✅ Comprueba lo aprendido</h2>
-              <p className={comun.tenue}>{notas[idRepaso] === undefined ? 'Aún no lo has hecho.' : `Tu mejor nota: ${notas[idRepaso]} / 10`}</p>
-              <Cuestionario key={apartado.id} id={idRepaso} preguntas={apartado.repaso} />
-            </section>
-          ) : null}
-
-          <NavApartados tema={tema} vecinos={vecinos} />
         </div>
       </div>
     </div>

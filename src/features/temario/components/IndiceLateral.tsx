@@ -17,6 +17,8 @@ interface Props {
   /** Sección que se está leyendo (se resalta) y aviso al pulsar una. */
   seccionActual?: string;
   onElegirSeccion?: (id: string) => void;
+  /** Secciones de misiones aún cerradas: salen con 🔒 y no se pueden abrir. */
+  bloqueadas?: ReadonlySet<string>;
 }
 
 // Si la sección resaltada se sale de la caja del índice, el índice se desplaza para enseñarla.
@@ -33,7 +35,7 @@ function useVerSeccionActual(caja: React.RefObject<HTMLDetailsElement | null>, s
   }, [caja, seccionActual]);
 }
 
-export default function IndiceLateral({ tema, vistos, apartadoId, seccionActual, onElegirSeccion }: Props) {
+export default function IndiceLateral({ tema, vistos, apartadoId, seccionActual, onElegirSeccion, bloqueadas }: Props) {
   const abiertoAlEmpezar = usePantallaAncha();
   const caja = useRef<HTMLDetailsElement>(null);
   useVerSeccionActual(caja, seccionActual);
@@ -62,6 +64,17 @@ export default function IndiceLateral({ tema, vistos, apartadoId, seccionActual,
                       acciones.marcarVisto(bloque.id);
                       onElegirSeccion?.(bloque.id);
                     };
+                    if (bloqueadas?.has(bloque.id)) {
+                      return (
+                        <li key={bloque.id}>
+                          <span className={`${estilos.seccion} ${estilos.seccionBloqueada}`} title="Se abre al aprobar la pausa anterior">
+                            <span aria-hidden="true" className={estilos.marca}>🔒</span>
+                            <span className="sr-only">Cerrada: </span>
+                            <span>{bloque.titulo}</span>
+                          </span>
+                        </li>
+                      );
+                    }
                     return (
                       <li key={bloque.id}>
                         <Link

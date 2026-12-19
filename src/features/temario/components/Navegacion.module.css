@@ -92,6 +92,16 @@
   line-height: 1;
 }
 
+.seccionBloqueada {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.seccionBloqueada .marca {
+  border-color: transparent;
+  font-size: var(--texto-xs);
+}
+
 .marcaVista {
   background: var(--color-exito);
   border-color: var(--color-exito);
