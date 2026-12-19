@@ -7,6 +7,7 @@ import { buscarApartado, buscarTema, moduloDeTema, vecinosApartado } from '../..
 import { progresoApartado } from '../../lib/progreso';
 import { minutosApartado } from '../../lib/tiempoLectura';
 import { useProgreso } from '../../store/progresoStore';
+import { useSeccionActual } from './hooks/useSeccionActual';
 import Bloque from './components/Bloque';
 import IndiceLateral from './components/IndiceLateral';
 import NavApartados from './components/NavApartados';
@@ -21,6 +22,7 @@ export default function ApartadoPage() {
   const { vistos, notas } = useProgreso();
   const tema = buscarTema(temas, temaId);
   const apartado = tema ? buscarApartado(tema, apartadoId) : undefined;
+  const { actual, elegir } = useSeccionActual(apartado?.bloques.map((b) => b.id) ?? []);
   if (!tema || !apartado) return <NoEncontradaPage />;
 
   const vistosSet = new Set(vistos);
@@ -38,7 +40,7 @@ export default function ApartadoPage() {
       </Hero>
 
       <div className={estilos.conIndice}>
-        <IndiceLateral key={apartado.id} tema={tema} vistos={vistosSet} apartadoId={apartado.id} />
+        <IndiceLateral key={apartado.id} tema={tema} vistos={vistosSet} apartadoId={apartado.id} seccionActual={actual} onElegirSeccion={elegir} />
         <div>
           {apartado.bloques.map((bloque) => (
             <Bloque key={bloque.id} bloque={bloque} visto={vistosSet.has(bloque.id)} nivel="h2" />

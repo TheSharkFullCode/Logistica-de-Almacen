@@ -52,13 +52,50 @@
 }
 
 .seccion {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--espacio-2);
+  padding: var(--espacio-1) var(--espacio-2);
+  border-radius: var(--radio-sm);
+  border-left: var(--grosor-acento) solid transparent;
   color: var(--color-texto-suave);
   text-decoration: none;
   font-size: var(--texto-xs);
+  transition: background var(--transicion), color var(--transicion), border-color var(--transicion);
 }
 
 .seccion:hover {
+  background: var(--color-superficie-alta);
   color: var(--color-acento);
+}
+
+/* La sección que estás leyendo */
+.seccionActiva,
+.seccionActiva:hover {
+  background: var(--color-indice-activo-fondo);
+  color: var(--color-indice-activo);
+  border-left-color: var(--color-indice-activo);
+  font-weight: var(--peso-medio);
+}
+
+/* Círculo de estado: vacío = sin ver, verde con ✓ = vista */
+.marca {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 1.1rem;
+  height: 1.1rem;
+  margin-top: 0.2rem;
+  border-radius: 50%;
+  border: var(--grosor-borde-fuerte) solid var(--color-borde-fuerte);
+  font-size: 0.65rem;
+  line-height: 1;
+}
+
+.marcaVista {
+  background: var(--color-exito);
+  border-color: var(--color-exito);
+  color: var(--color-sobre-degradado);
 }
 
 .final {
