@@ -12,6 +12,8 @@ import Bloque from './components/Bloque';
 import IndiceLateral from './components/IndiceLateral';
 import NavApartados from './components/NavApartados';
 import Resumen from './components/seccion/Resumen';
+import GuiaEstudio from './components/profesor/GuiaEstudio';
+import Chuleta from './components/profesor/Chuleta';
 import Cuestionario from '../evaluacion/components/Cuestionario';
 import NoEncontradaPage from '../../app/NoEncontradaPage';
 import comun from '../../components/comun.module.css';
@@ -42,11 +44,16 @@ export default function ApartadoPage() {
       <div className={estilos.conIndice}>
         <IndiceLateral key={apartado.id} tema={tema} vistos={vistosSet} apartadoId={apartado.id} seccionActual={actual} onElegirSeccion={elegir} />
         <div>
+          {apartado.guia ? <GuiaEstudio guia={apartado.guia} /> : null}
           {apartado.bloques.map((bloque) => (
             <Bloque key={bloque.id} bloque={bloque} visto={vistosSet.has(bloque.id)} nivel="h2" />
           ))}
 
-          <Resumen titulo={`Resumen del apartado ${apartado.numero}`} puntos={apartado.resumen} />
+          {apartado.chuleta?.length ? (
+            <Chuleta titulo={`Chuleta del apartado ${apartado.numero}`} filas={apartado.chuleta} />
+          ) : (
+            <Resumen titulo={`Resumen del apartado ${apartado.numero}`} puntos={apartado.resumen} />
+          )}
 
           {apartado.repaso.length > 0 ? (
             <section id="repaso" className={estilos.repaso}>

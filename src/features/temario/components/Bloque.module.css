@@ -35,12 +35,6 @@
   margin: 0 0 var(--espacio-3);
 }
 
-.marcaVisto {
-  font-size: var(--texto-xs);
-  color: var(--color-exito);
-  white-space: nowrap;
-}
-
 .modos {
   display: inline-flex;
   gap: var(--espacio-1);

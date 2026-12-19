@@ -1,0 +1,168 @@
+/* Capa del profesor: guía al empezar, puentes entre secciones, pausas con preguntas y chuleta para el examen. */
+
+/* 🧑‍🏫 Guía */
+.guia {
+  margin-bottom: var(--espacio-5);
+  padding: var(--espacio-5);
+  border-radius: var(--radio-lg);
+  background: linear-gradient(135deg, var(--ilu-azul-fondo), var(--color-fondo) 70%);
+  border: var(--grosor-borde) solid var(--color-borde);
+}
+
+.guiaTitulo {
+  margin: 0 0 var(--espacio-4);
+  font-size: var(--texto-lg);
+}
+
+.guiaColumnas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: var(--espacio-4);
+}
+
+.guiaCaja {
+  padding: var(--espacio-4);
+  border-radius: var(--radio-md);
+  background: var(--color-fondo);
+  border: var(--grosor-borde) solid var(--color-borde);
+  font-size: var(--texto-sm);
+}
+
+.guiaCaja ul,
+.guiaCaja ol {
+  margin: 0;
+  padding-left: var(--espacio-4);
+  display: grid;
+  gap: var(--espacio-2);
+}
+
+.guiaEtiqueta {
+  margin: 0 0 var(--espacio-3);
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-fuerte);
+  text-transform: uppercase;
+  letter-spacing: var(--espaciado-etiqueta);
+  color: var(--ilu-azul);
+}
+
+.sinNumeros {
+  list-style: none;
+  padding-left: 0 !important;
+}
+
+/* ➡️ Puente */
+.puente {
+  margin: var(--espacio-5) 0 0;
+  padding-top: var(--espacio-3);
+  border-top: var(--grosor-borde) dashed var(--color-borde-fuerte);
+  font-size: var(--texto-sm);
+  font-style: italic;
+  color: var(--color-texto-suave);
+}
+
+/* ☕ Pausa */
+.pausa {
+  margin-top: var(--espacio-5);
+  padding: var(--espacio-4) var(--espacio-5);
+  border-radius: var(--radio-lg);
+  background: var(--ilu-ambar-fondo);
+  border: var(--grosor-borde-fuerte) dashed var(--ilu-ambar);
+}
+
+.pausaTitulo {
+  margin: 0 0 var(--espacio-1);
+  font-weight: var(--peso-fuerte);
+  color: var(--ilu-ambar);
+}
+
+.pausaTexto {
+  margin: 0 0 var(--espacio-3);
+  font-size: var(--texto-sm);
+  color: var(--color-texto-suave);
+}
+
+/* 🎯 Chuleta */
+.chuleta {
+  margin-top: var(--espacio-6);
+  padding: var(--espacio-5);
+  border-radius: var(--radio-lg);
+  background: var(--color-superficie-alta);
+  border: var(--grosor-borde-fuerte) solid var(--color-borde);
+}
+
+.chuletaTitulo {
+  margin: 0;
+}
+
+.chuletaSub {
+  margin: var(--espacio-1) 0 var(--espacio-4);
+  font-size: var(--texto-sm);
+  color: var(--color-texto-tenue);
+}
+
+.chuletaRejilla {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+  gap: var(--espacio-3);
+}
+
+.chuletaFila {
+  display: flex;
+  gap: var(--espacio-3);
+  align-items: flex-start;
+  padding: var(--espacio-3) var(--espacio-4);
+  border-radius: var(--radio-md);
+  background: var(--color-fondo);
+  border-left: var(--grosor-acento) solid var(--ilu);
+}
+
+.chuletaEmoji {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: var(--ilu-fondo);
+  font-size: 1.1rem;
+}
+
+.chuletaConcepto {
+  display: block;
+  color: var(--ilu);
+  font-size: var(--texto-sm);
+}
+
+.chuletaClave {
+  margin: var(--espacio-1) 0 0;
+  font-size: var(--texto-sm);
+  line-height: var(--interlineado);
+  color: var(--color-texto-suave);
+}
+
+/* 🎯 Marcas de la cabecera de una sección */
+.marcas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--espacio-2);
+}
+
+.marcaVisto {
+  font-size: var(--texto-xs);
+  color: var(--color-exito);
+  white-space: nowrap;
+}
+
+.marcaExamen {
+  padding: 0 var(--espacio-2);
+  border-radius: var(--radio-pildora);
+  background: var(--ilu-rojo-fondo);
+  color: var(--ilu-rojo);
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-medio);
+  white-space: nowrap;
+}

@@ -1,4 +1,5 @@
-// Una sección (bloque): idea clave, concepto, explicación «En corto / Texto oficial», contenido según su tipo, ejemplo y ojo.
+// Una sección (bloque): idea clave, concepto, explicación «En corto / Texto oficial», contenido según su tipo, ejemplo y ojo;
+// y la capa del profesor: marca de examen, pausa con preguntas y puente a la siguiente sección.
 import { useState } from 'react';
 import type { Bloque as BloqueTipo } from '../../../types/curso';
 import { useMarcarAlVer } from '../hooks/useMarcarAlVer';
@@ -10,8 +11,10 @@ import Galeria from './Galeria';
 import IdeaClave from './seccion/IdeaClave';
 import Concepto from './seccion/Concepto';
 import Explicacion from './seccion/Explicacion';
-import Ejemplo from './seccion/Ejemplo';
-import Ojo from './seccion/Ojo';
+import EjemploOjo from './seccion/EjemploOjo';
+import Puente from './profesor/Puente';
+import Pausa from './profesor/Pausa';
+import Marcas from './profesor/Marcas';
 import SiglasSeccion from './seccion/SiglasSeccion';
 import estilos from './Bloque.module.css';
 
@@ -33,7 +36,7 @@ export default function Bloque({ bloque, visto, nivel = 'h3' }: Props) {
     <section ref={ref} id={bloque.id} className={clase} aria-label={bloque.titulo}>
       <div className={estilos.cabecera}>
         <Titulo className={estilos.titulo}>{bloque.emoji} {bloque.titulo}</Titulo>
-        {visto ? <span className={estilos.marcaVisto}>✅ Visto</span> : null}
+        <Marcas examen={bloque.examen} visto={visto} />
       </div>
       {bloque.ideaClave ? <IdeaClave texto={bloque.ideaClave} /> : null}
       {bloque.concepto ? <Concepto concepto={bloque.concepto} /> : null}
@@ -62,10 +65,11 @@ export default function Bloque({ bloque, visto, nivel = 'h3' }: Props) {
       {bloque.items ? <Items tipo={bloque.tipo} items={bloque.items} modo={modo} disposicion={bloque.disposicion} /> : null}
       {bloque.ilustracion ? <Ilustracion id={bloque.ilustracion} /> : null}
       {bloque.tabla ? <Tabla tabla={bloque.tabla} /> : null}
-      {bloque.ejemplo ? <Ejemplo texto={bloque.ejemplo} /> : null}
-      {bloque.ojo ? <Ojo texto={bloque.ojo} /> : null}
+      <EjemploOjo ejemplo={bloque.ejemplo} ojo={bloque.ojo} />
       {bloque.siglas ? <SiglasSeccion lista={bloque.siglas} /> : null}
       {bloque.nota ? <p className={estilos.nota}>ℹ️ {bloque.nota}</p> : null}
+      {bloque.pausa?.length ? <Pausa bloqueId={bloque.id} preguntas={bloque.pausa} /> : null}
+      {bloque.puente ? <Puente texto={bloque.puente} /> : null}
     </section>
   );
 }
