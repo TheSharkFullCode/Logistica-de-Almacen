@@ -45,6 +45,8 @@ export interface Foto {
 export interface Concepto {
   termino: string;
   definicion: string;
+  /** 🔑 Palabras clave que se resaltan con subrayador (deben estar tal cual en la definición). */
+  claves?: string[];
 }
 
 export interface Tabla {

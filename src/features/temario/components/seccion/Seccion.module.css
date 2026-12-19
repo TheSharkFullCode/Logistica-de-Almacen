@@ -36,24 +36,39 @@
   color: var(--color-texto);
 }
 
-.concepto {
-  border-left-color: var(--ilu-morado);
-  background: var(--color-superficie-alta);
+/* 🔑 Concepto: la definición que se pregunta, protagonista (no texto gris en cursiva) */
+.conceptoTarjeta {
+  margin: var(--espacio-4) 0 0;
+  padding: var(--espacio-4) var(--espacio-5);
+  border-radius: var(--radio-lg);
+  background: var(--ilu-morado-fondo);
+  border: var(--grosor-borde-fuerte) solid color-mix(in srgb, var(--ilu-morado) 35%, transparent);
 }
 
-.concepto .etiqueta {
+.conceptoTarjeta .etiqueta {
   color: var(--ilu-morado);
 }
 
 .termino {
-  margin: 0 0 var(--espacio-1);
+  margin: 0 0 var(--espacio-2);
+  font-size: var(--texto-lg);
   font-weight: var(--peso-fuerte);
+  color: var(--ilu-morado);
 }
 
 .definicion {
-  margin: 0 0 var(--espacio-2);
-  font-style: italic;
-  color: var(--color-texto-suave);
+  margin: 0;
+  font-size: var(--texto-md);
+  line-height: var(--interlineado);
+  color: var(--color-texto);
+}
+
+/* Subrayador: la mitad baja de la palabra pintada, como un rotulador */
+.subrayado {
+  padding: 0 0.1em;
+  color: inherit;
+  font-weight: var(--peso-medio);
+  background: linear-gradient(transparent 50%, var(--subrayador) 50%);
 }
 
 .explicacion {

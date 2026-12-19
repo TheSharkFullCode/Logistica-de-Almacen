@@ -54,6 +54,8 @@
   --ilu-rosa-fondo: #fce7f3;
   --ilu-morado: #6d28d9;
   --ilu-morado-fondo: #ede9fe;
+  /* Subrayador amarillo de las palabras clave del concepto */
+  --subrayador: #fde047;
 
   /* 🔤 Tipografía */
   --fuente-base: 'Poppins', system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -144,6 +146,7 @@
   --ilu-rosa-fondo: rgba(249, 168, 212, 0.14);
   --ilu-morado: #c4b5fd;
   --ilu-morado-fondo: rgba(196, 181, 253, 0.14);
+  --subrayador: rgba(250, 204, 21, 0.4);
   --sombra: 0 10px 26px rgba(0, 0, 0, 0.35);
   --sombra-brillo: 0 0 0 3px rgba(96, 165, 250, 0.45);
 }

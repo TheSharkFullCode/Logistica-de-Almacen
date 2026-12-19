@@ -21,6 +21,7 @@ export function validarSeccion(bloque: Bloque): string[] {
     else if (!textoOficialCompleto(bloque).includes(definicion)) {
       errores.push(`${donde}: la definición de «${termino}» no aparece tal cual en el texto oficial`);
     }
+    bloque.concepto.claves?.filter((c) => !definicion.includes(c)).forEach((c) => errores.push(`${donde}: la palabra clave «${c}» no está en la definición`));
   }
   if (bloque.ojo !== undefined && !bloque.ojo.trim()) errores.push(`${donde}: «ojo» vacío`);
   if (bloque.puente !== undefined && !bloque.puente.trim()) errores.push(`${donde}: «puente» vacío`);

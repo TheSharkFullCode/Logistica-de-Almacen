@@ -9,6 +9,11 @@ const conResumen = { ...temaPrueba, apartados: temaPrueba.apartados.map((a, i) =
 describe('validarSeccion', () => {
   it('sección correcta', () => expect(validarSeccion(seccion)).toEqual([]));
   it('exige idea clave', () => expect(validarSeccion({ ...seccion, ideaClave: ' ' })).toHaveLength(1));
+  it('las palabras clave del concepto deben estar en la definición', () => {
+    const concepto = { termino: 'Almacén', definicion: 'una instalación preparada' };
+    expect(validarSeccion({ ...seccion, concepto: { ...concepto, claves: ['instalación'] } })).toEqual([]);
+    expect(validarSeccion({ ...seccion, concepto: { ...concepto, claves: ['estantería'] } })).toHaveLength(1);
+  });
   it('la definición debe estar tal cual en el texto oficial', () => {
     expect(validarSeccion({ ...seccion, concepto: { termino: 'Almacén', definicion: 'una instalación preparada' } })).toEqual([]);
     expect(validarSeccion({ ...seccion, concepto: { termino: 'Almacén', definicion: 'un sitio para guardar' } })).toHaveLength(1);

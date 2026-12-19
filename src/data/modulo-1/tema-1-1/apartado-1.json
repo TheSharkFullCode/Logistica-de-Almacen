@@ -33,7 +33,14 @@
       "ideaClave": "Un almacén recibe, guarda, manipula y envía mercancía: no es un trastero, es una pieza clave de la cadena de suministro.",
       "concepto": {
         "termino": "Almacén",
-        "definicion": "una instalación especialmente diseñada y equipada para la recepción, custodia, manipulación y expedición de mercancías y productos"
+        "definicion": "una instalación especialmente diseñada y equipada para la recepción, custodia, manipulación y expedición de mercancías y productos",
+        "claves": [
+          "instalación",
+          "recepción",
+          "custodia",
+          "manipulación",
+          "expedición"
+        ]
       },
       "textoOficial": [
         "Un almacén es mucho más que un simple espacio físico donde se guardan mercancías. Se trata de un elemento estratégico dentro de la cadena de suministro que cumple funciones vitales para el éxito operativo de cualquier organización.",
@@ -60,7 +67,12 @@
       "ideaClave": "El almacén hace de colchón entre fabricar y vender, junta cargas para ahorrar transporte, trabaja el producto y da ventaja a la empresa.",
       "concepto": {
         "termino": "Consolidación de cargas",
-        "definicion": "puede recibir múltiples envíos pequeños de diferentes proveedores, consolidarlos en un mismo espacio, y posteriormente crear envíos optimizados hacia los clientes finales o puntos de venta"
+        "definicion": "puede recibir múltiples envíos pequeños de diferentes proveedores, consolidarlos en un mismo espacio, y posteriormente crear envíos optimizados hacia los clientes finales o puntos de venta",
+        "claves": [
+          "múltiples envíos pequeños",
+          "consolidarlos en un mismo espacio",
+          "envíos optimizados"
+        ]
       },
       "textoOficial": [],
       "enCorto": [
@@ -233,7 +245,13 @@
       "ideaClave": "La mercancía recorre 6 zonas: carga y descarga → recepción → almacenaje → picking → expedición, con las oficinas dando soporte a todo.",
       "concepto": {
         "termino": "Picking",
-        "definicion": "es el espacio donde se seleccionan, agrupan y preparan los productos solicitados por los clientes o las distintas áreas de la empresa"
+        "definicion": "es el espacio donde se seleccionan, agrupan y preparan los productos solicitados por los clientes o las distintas áreas de la empresa",
+        "claves": [
+          "seleccionan",
+          "agrupan",
+          "preparan",
+          "solicitados por los clientes"
+        ]
       },
       "textoOficial": [
         "Un almacén se compone de varias zonas físicas bien diferenciadas y de elementos materiales (estanterías, equipos de manutención, sistemas de información) que permiten recibir, almacenar, preparar y expedir mercancías de forma eficiente."
@@ -780,7 +798,11 @@
       "ideaClave": "Organizar es decidir dónde va cada cosa (ABC y rotación), cómo se trabaja (procesos escritos) y cómo se identifica (códigos y RFID).",
       "concepto": {
         "termino": "Método ABC",
-        "definicion": "El método ABC clasifica las existencias según su valor y nivel de demanda"
+        "definicion": "El método ABC clasifica las existencias según su valor y nivel de demanda",
+        "claves": [
+          "valor",
+          "nivel de demanda"
+        ]
       },
       "textoOficial": [],
       "enCorto": [
@@ -1039,7 +1061,11 @@
       "ideaClave": "Almacenamos porque nunca se consume justo en el momento en que se fabrica.",
       "concepto": {
         "termino": "Necesidad de almacenar",
-        "definicion": "la imposibilidad de reducir a cero el margen de tiempo entre la preparación para consumo de un elemento material y el acto en sí del consumo"
+        "definicion": "la imposibilidad de reducir a cero el margen de tiempo entre la preparación para consumo de un elemento material y el acto en sí del consumo",
+        "claves": [
+          "imposibilidad de reducir a cero",
+          "margen de tiempo"
+        ]
       },
       "textoOficial": [
         "El motivo principal por el que surge la necesidad de crear un almacén es debido a la imposibilidad de reducir a cero el margen de tiempo entre la preparación para consumo de un elemento material y el acto en sí del consumo, ya sea por la dificultad de ajustar oferta con demanda o por las propias características del producto.",
