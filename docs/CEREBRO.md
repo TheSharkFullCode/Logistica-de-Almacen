@@ -2,7 +2,7 @@
 <p align="center">🚀   🎓   🐸👑   🪝   🏆   ✨</p>
 
 ## 📍 Estado
-Web funcionando como academia: cada tema tiene portada (objetivos, minutos, apartados con estado), una página por apartado con índice lateral, secciones con idea clave / concepto / explicación / ejemplo / ojo, resumen y repaso, y un cierre con resumen, mapa, tarjetas y test del tema. Progreso guardado en el navegador. 99 tests en verde. Tema 1.2 en curso: lección 1 publicada (estado `parcial`); mañana se siguen las lecciones 2-4 con el mismo flujo. Luego Fase 9 (Vercel).
+Web funcionando como academia: cada tema tiene portada (objetivos, minutos, apartados con estado), una página por apartado con índice lateral, secciones con idea clave / concepto / explicación / ejemplo / ojo, resumen y repaso, y un cierre con resumen, mapa, tarjetas y test del tema. Progreso guardado en el navegador. 104 tests en verde. Capa del profesor (guía, puentes, pausas, chuleta, marcas de examen) en el tema 1.1 apartado 1 como prueba. Tema 1.2 en curso: lección 1 publicada (estado `parcial`); mañana se siguen las lecciones 2-4 con el mismo flujo. Luego Fase 9 (Vercel).
 
 ## ✨ Qué es
 Web-curso de «Organización del almacén» (COML0045): portada + interior estilo Moodle, temario explicado fácil, repasos y evaluaciones, y progreso real.
@@ -42,6 +42,9 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | sección resaltada en el índice al bajar o al pulsarla (círculo ✓ vista / vacío sin ver) | src/features/temario/hooks/useSeccionActual.ts (scroll) · regla en src/lib/seccionActual.ts (línea de lectura al 35 % de la pantalla) · se usa en ApartadoPage → IndiceLateral | Apartado |
 | tarjetas en horizontal (cada una a toda la fila: cabecera con insignia, título y número; texto con palabra clave resaltada y 🏭 ejemplo en recuadro; hover elegante) | campo `disposicion: "horizontal"` del bloque de tarjetas · src/features/temario/components/TarjetasHorizontales.tsx + .module.css · cómo se lee cada línea («Ejemplo:», «X =», «X:») en src/lib/lineaTarjeta.ts | Tema, Materiales |
 | resumen tipo infografía (mini tarjetas en rejilla con imagen, color y 1-2 líneas) | campo `disposicion: "resumen"` (tarjetas o pasos) · src/features/temario/components/TarjetasResumen.tsx + .module.css | Tema |
+| 🧑‍🏫 capa del profesor: guía «Antes de empezar» (vas a aprender · en este orden · cómo estudiarlo) y chuleta para el examen | campos `guia` y `chuleta` del apartado-N.json · src/features/temario/components/profesor/GuiaEstudio.tsx · Chuleta.tsx (sustituye a la lista de resumen si existe) | Apartado |
+| ➡️ puente, ☕ pausa con preguntas y 🎯 «Cae en el examen» de una sección | campos `puente`, `pausa` (preguntas, se guardan como nota `pausa-<id>`) y `examen` del bloque · profesor/Puente.tsx · Pausa.tsx · Marcas.tsx · estilos en profesor/Profesor.module.css | Apartado |
+| ejemplo y ojo juntos en pestañas | src/features/temario/components/seccion/EjemploOjo.tsx (si solo hay uno, se ve tal cual) | toda sección con ejemplo y ojo |
 | tarjetas de repaso | src/features/temario/components/TarjetasRepaso.tsx (salen del glosario) | Cierre |
 | direcciones de las páginas de un tema | src/features/temario/rutas.ts | portada, temario, tema, evaluación |
 | maquetación de las páginas de un tema (columna del índice, lista de apartados, repaso) | src/features/temario/Tema.module.css | portada del tema, apartado, cierre |
@@ -101,6 +104,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | 2026-12-17 | Tabla de palés: las celdas vacías del PDF se rellenan con el ancho de la fila anterior | Es la lectura lógica de la tabla original |
 | 2026-12-19 | La sección actual del índice es la última cuyo principio ha cruzado el 35 % superior de la pantalla; al pulsar en el índice se elige al momento (400 ms sin recalcular) | El resaltado sigue la lectura y no salta con el propio salto del clic |
 | 2026-12-19 | Cuando dos secciones cuentan lo mismo, una es la teoría completa (`horizontal`, foto pequeña al lado) y la otra un resumen (`resumen`, rejilla tipo infografía); los esquemas nunca se agrandan por encima de su tamaño real (máx. 24rem de alto) y las fotos van a 16rem | Pedido por Oscar: imágenes grandes y feas, y las zonas físicas explicadas dos veces seguidas |
+| 2026-12-19 | Capa del profesor: la teoría es la del curso; se añade guía, puentes, pausas (preguntas nuevas `origen: nexus`, explicadas con el texto oficial y sin repetir el repaso), chuleta y marcas de examen. Prueba en t1-1 apartado 1 | Pedido por Oscar: que se note una academia con un profesor que guía, sin volcar teoría |
 
 ## 🎫 Tickets abiertos
 _(ninguno)_
@@ -182,7 +186,8 @@ Todas en `src/data/ilustraciones.json`. Para añadir una: crearla ahí (tipo flu
 2. **Clasificar** (cuando el tema está entero): repartir en apartados (las lecciones del curso) y secciones (un concepto por sección).
 3. **Enriquecer cada sección:** 💡 `ideaClave` · 📖 `concepto` (definición copiada tal cual del texto oficial) · 🗣️ `enCorto` (explicación fácil con emojis) · 🏭 `ejemplo` real · ⚠️ `ojo` (error típico) · 🔤 `siglas` (cada sigla nueva a `siglas.json`).
 4. **Imágenes:** cada una en la sección o tarjeta cuya teoría explica, nunca suelta. Si es un esquema con varios pasos, se divide en sus pasos (👀 lo que se ve + 📚 la teoría, en secuencia). Ilustraciones propias en `ilustraciones.json`.
-5. **Cerrar el tema:** `resumen` de cada apartado, `repaso` (preguntas), `objetivos`, `cierre`, `mapa` y términos nuevos al glosario (salen como tarjetas). Estado `completo` en `tema.json` y en `curso.json`.
-6. **Comprobar y entregar:** `npm run check` y un vistazo rápido; un commit por entrega; Oscar solo hace `git push`.
+5. **Capa del profesor** (en cada apartado): `guia` (vas a aprender · orden · cómo estudiarlo), `examen` en las secciones clave, `puente` al final de cada sección, `pausa` cada 2-4 secciones (2-3 preguntas nuevas, explicadas con el texto oficial) y `chuleta` final. Todo sale de la teoría del curso, sin inventar.
+6. **Cerrar el tema:** `resumen` de cada apartado, `repaso` (preguntas), `objetivos`, `cierre`, `mapa` y términos nuevos al glosario (salen como tarjetas). Estado `completo` en `tema.json` y en `curso.json`.
+7. **Comprobar y entregar:** `npm run check` y un vistazo rápido; un commit por entrega; Oscar solo hace `git push`.
 
 <p align="center">Hecho por <b>Oscar Rodríguez</b></p>

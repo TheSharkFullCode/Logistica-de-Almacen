@@ -3,6 +3,26 @@
   "numero": 1,
   "titulo": "Definición de un almacén: sus componentes y objetivos",
   "emoji": "🏭",
+  "guia": {
+    "aprenderas": [
+      "Qué es un almacén según su definición profesional.",
+      "Sus 4 funciones: regulador, consolidación y desconsolidación de cargas, punto de valor añadido y activo estratégico.",
+      "De qué se compone: 6 zonas físicas, 4 elementos materiales y 3 componentes organizativos.",
+      "Sus 3 objetivos y por qué existe la necesidad de almacenar."
+    ],
+    "orden": [
+      "1️⃣ Qué es: la definición va primero porque todo lo demás sale de ella.",
+      "2️⃣ Para qué sirve: las 4 funciones y los tipos de almacén.",
+      "3️⃣ Cómo es por dentro: zonas → elementos materiales → componentes organizativos.",
+      "4️⃣ Para qué existe: los 3 objetivos y la necesidad de almacenar."
+    ],
+    "comoEstudiar": [
+      "Memoriza tal cual las definiciones del recuadro 📖 Concepto: son las que se preguntan.",
+      "Aprende las listas por su número: 4 acciones, 4 funciones, 6 zonas, 4 elementos, 3 componentes organizativos y 3 objetivos.",
+      "Las secciones con 🎯 son las que caen en el examen: dales más tiempo.",
+      "Haz cada pausa ☕ antes de seguir. Al final, repasa la chuleta y haz el test del apartado."
+    ]
+  },
   "bloques": [
     {
       "id": "t1-1-l1-definicion",
@@ -26,7 +46,9 @@
       ],
       "ilustracion": "ilu-almacen-4-funciones",
       "ejemplo": "Cuando compras por internet, el almacén ha recibido el producto del fabricante, lo ha guardado en una estantería, lo ha empaquetado y te lo ha enviado: las 4 cosas en un solo pedido.",
-      "ojo": "Custodia no es solo «guardar»: es guardar sin que la mercancía se estropee, se pierda o desaparezca."
+      "ojo": "Custodia no es solo «guardar»: es guardar sin que la mercancía se estropee, se pierda o desaparezca.",
+      "examen": true,
+      "puente": "Ya sabes QUÉ es un almacén. Pero, como dice el curso, esta definición «apenas rasca la superficie»: ahora vas a ver PARA QUÉ sirve."
     },
     {
       "id": "t1-1-l1-funciones",
@@ -99,7 +121,9 @@
         }
       ],
       "ilustracion": "ilu-funciones-almacen",
-      "ojo": "Consolidar = juntar. Desconsolidar = separar. Es fácil confundirlas en el test."
+      "ojo": "Consolidar = juntar. Desconsolidar = separar. Es fácil confundirlas en el test.",
+      "examen": true,
+      "puente": "Todo almacén cumple estas funciones, pero no todos son iguales. Antes de entrar dentro, mira qué tipos existen."
     },
     {
       "id": "t1-1-l1-tipos-intro",
@@ -116,7 +140,88 @@
       "enCorto": [
         "Cada almacén se organiza según lo que guarda y para qué sirve (lo verás a fondo en el Apartado 3)."
       ],
-      "ejemplo": "No se organiza igual el almacén de harina de una panadería industrial que el de una tienda online de ropa."
+      "ejemplo": "No se organiza igual el almacén de harina de una panadería industrial que el de una tienda online de ropa.",
+      "puente": "Ahora entramos dentro del almacén. Su primer componente son las zonas físicas: el recorrido que hace la mercancía.",
+      "pausa": [
+        {
+          "id": "pz1-1",
+          "tipo": "test",
+          "enunciado": "Un almacén recibe envíos pequeños de varios proveedores y prepara un solo envío para cada tienda. ¿Qué función cumple?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Consolidación y desconsolidación de cargas"
+            },
+            {
+              "id": "b",
+              "texto": "Regulador entre producción y demanda"
+            },
+            {
+              "id": "c",
+              "texto": "Punto de valor añadido"
+            },
+            {
+              "id": "d",
+              "texto": "Activo estratégico"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Consolidar es recibir múltiples envíos pequeños de diferentes proveedores, juntarlos en un mismo espacio y crear envíos optimizados hacia clientes o puntos de venta. Resultado: ahorro en transporte.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz1-2",
+          "tipo": "test",
+          "enunciado": "Etiquetar, hacer un embalaje personalizado o montar kits dentro del almacén lo convierte en…",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Un punto de valor añadido"
+            },
+            {
+              "id": "b",
+              "texto": "Un regulador entre producción y demanda"
+            },
+            {
+              "id": "c",
+              "texto": "Una zona de expedición"
+            },
+            {
+              "id": "d",
+              "texto": "Un activo financiero"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Son actividades complementarias que convierten al almacén en un centro de personalización: acercan el producto a lo que necesita cada cliente.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz1-3",
+          "tipo": "test",
+          "enunciado": "Un producto se fabrica todo el año pero se vende sobre todo en verano. ¿Qué función del almacén lo hace posible?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Regulador entre producción y demanda"
+            },
+            {
+              "id": "b",
+              "texto": "Consolidación de cargas"
+            },
+            {
+              "id": "c",
+              "texto": "Punto de valor añadido"
+            },
+            {
+              "id": "d",
+              "texto": "Expedición"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "El almacén regula entre producción y demanda: mantiene disponibilidad de producto aunque los ritmos de fabricación y de consumo no coincidan.",
+          "origen": "nexus"
+        }
+      ]
     },
     {
       "id": "t1-1-l1-zonas",
@@ -278,7 +383,9 @@
         }
       ],
       "ejemplo": "Llega un camión de agua (carga y descarga), se cuentan los palés y se revisa el albarán (recepción), se suben a la estantería (almacenaje), se cogen 3 packs para un súper (picking) y se cargan en su furgoneta (expedición).",
-      "ojo": "Picking no es expedición: en picking se PREPARA el pedido; en expedición se REVISA y se ENVÍA."
+      "ojo": "Picking no es expedición: en picking se PREPARA el pedido; en expedición se REVISA y se ENVÍA.",
+      "examen": true,
+      "puente": "Ya tienes la teoría completa de las 6 zonas. Repásalas de un vistazo antes de seguir."
     },
     {
       "id": "t1-1-l1-cadena-interna",
@@ -398,7 +505,80 @@
         }
       ],
       "ejemplo": "Pides un taladro por internet: el camión del fabricante lo descarga (1), se escanea al llegar (2), se guarda en una estantería (3), un operario lo coge y lo empaqueta con tu etiqueta (4) y sale en la furgoneta de reparto (5).",
-      "ojo": "«Interna» = solo lo que pasa DENTRO del almacén. La cadena de suministro completa va desde el proveedor hasta el cliente final."
+      "ojo": "«Interna» = solo lo que pasa DENTRO del almacén. La cadena de suministro completa va desde el proveedor hasta el cliente final.",
+      "puente": "Las zonas son el espacio. Ahora toca lo que hay dentro de ellas: los elementos materiales.",
+      "pausa": [
+        {
+          "id": "pz2-1",
+          "tipo": "test",
+          "enunciado": "¿En qué zona se seleccionan, agrupan y preparan los productos solicitados por los clientes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Zona de preparación de pedidos (picking)"
+            },
+            {
+              "id": "b",
+              "texto": "Zona de expedición"
+            },
+            {
+              "id": "c",
+              "texto": "Zona de recepción y control"
+            },
+            {
+              "id": "d",
+              "texto": "Zona de almacenaje"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Es la definición de la zona de picking. En expedición los pedidos ya llegan preparados: allí se hace la verificación final y se envían.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz2-2",
+          "tipo": "test",
+          "enunciado": "La verificación final, el paletizado y la documentación de transporte se hacen en la zona de…",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Expedición"
+            },
+            {
+              "id": "b",
+              "texto": "Picking"
+            },
+            {
+              "id": "c",
+              "texto": "Carga y descarga"
+            },
+            {
+              "id": "d",
+              "texto": "Recepción y control"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "En expedición se concentran los pedidos ya preparados para su salida y se hace la verificación final, el paletizado, la consolidación de cargas y la documentación de transporte.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz2-3",
+          "tipo": "verdaderoFalso",
+          "enunciado": "Las zonas de servicios y oficinas no mueven mercancía, así que no son importantes para el almacén.",
+          "opciones": [
+            {
+              "id": "v",
+              "texto": "Verdadero"
+            },
+            {
+              "id": "f",
+              "texto": "Falso"
+            }
+          ],
+          "correcta": "f",
+          "explicacion": "Falso: el curso dice que son fundamentales para garantizar un entorno seguro, eficiente y profesional, y el correcto funcionamiento del almacén.",
+          "origen": "nexus"
+        }
+      ]
     },
     {
       "id": "t1-1-l1-elementos",
@@ -491,7 +671,9 @@
         "RTLS",
         "RFID",
         "AGV"
-      ]
+      ],
+      "examen": true,
+      "puente": "Ya conoces los 4 elementos. Fíjate ahora en por qué son tan importantes."
     },
     {
       "id": "t1-1-l1-elementos-clave",
@@ -506,7 +688,88 @@
       "enCorto": [
         "Elegir bien + instalar bien + mantener bien = más productividad, menos costes y clientes contentos."
       ],
-      "ejemplo": "Una carretilla sin revisar se avería en plena campaña de Navidad: los pedidos se retrasan y hay que pagar horas extra."
+      "ejemplo": "Una carretilla sin revisar se avería en plena campaña de Navidad: los pedidos se retrasan y hay que pagar horas extra.",
+      "puente": "Con el espacio y los equipos no basta: hay que organizarlos. Vienen los componentes organizativos.",
+      "pausa": [
+        {
+          "id": "pz3-1",
+          "tipo": "test",
+          "enunciado": "Una transpaleta eléctrica es un…",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Equipo de manutención"
+            },
+            {
+              "id": "b",
+              "texto": "Sistema de almacenaje"
+            },
+            {
+              "id": "c",
+              "texto": "Equipo de acceso"
+            },
+            {
+              "id": "d",
+              "texto": "Sistema de información"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Los equipos de manutención son los dispositivos y vehículos que manipulan y mueven la mercancía dentro del almacén: carretillas, transpaletas, apiladores, cintas, AGV…",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz3-2",
+          "tipo": "test",
+          "enunciado": "El software de gestión de almacén (WMS) pertenece a los…",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Sistemas de información"
+            },
+            {
+              "id": "b",
+              "texto": "Equipos de manutención"
+            },
+            {
+              "id": "c",
+              "texto": "Sistemas de almacenaje"
+            },
+            {
+              "id": "d",
+              "texto": "Equipos de acceso"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Los sistemas de información incluyen el WMS, el control de inventario y la localización en tiempo real: controlan dónde está cada producto.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz3-3",
+          "tipo": "test",
+          "enunciado": "Seleccionar, implementar y mantener bien los elementos materiales contribuye directamente a…",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Más productividad, menos costes y más satisfacción del cliente"
+            },
+            {
+              "id": "b",
+              "texto": "Más espacio y más personal"
+            },
+            {
+              "id": "c",
+              "texto": "Menos impuestos y más ventas"
+            },
+            {
+              "id": "d",
+              "texto": "Menos proveedores y menos clientes"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Es la clave que da el texto oficial: mejora de la productividad, reducción de costes y aumento de la satisfacción del cliente final.",
+          "origen": "nexus"
+        }
+      ]
     },
     {
       "id": "t1-1-l1-organizativos",
@@ -573,7 +836,9 @@
       ],
       "ilustracion": "ilu-metodo-abc",
       "ejemplo": "En el almacén de un súper, el agua y la leche (mucha rotación) están cerca de la zona de preparación; el turrón en agosto, al fondo.",
-      "ojo": "ABC = valor y demanda. Rotación = cada cuánto entra y sale. Son dos criterios distintos."
+      "ojo": "ABC = valor y demanda. Rotación = cada cuánto entra y sale. Son dos criterios distintos.",
+      "examen": true,
+      "puente": "La tercera pestaña, identificación y trazabilidad, se entiende mejor paso a paso. Míralo a continuación."
     },
     {
       "id": "t1-1-l1-trazabilidad-pasos",
@@ -652,6 +917,61 @@
         "QR",
         "WMS",
         "SGA"
+      ],
+      "puente": "Ya conoces todos los componentes del almacén. Para cerrar, sus objetivos: las 3 formas de entenderlo.",
+      "pausa": [
+        {
+          "id": "pz4-1",
+          "tipo": "test",
+          "enunciado": "En la organización del almacén, la rotación es…",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La frecuencia con la que los productos ingresan y salen del almacén"
+            },
+            {
+              "id": "b",
+              "texto": "El valor económico de cada producto"
+            },
+            {
+              "id": "c",
+              "texto": "El orden de las estanterías"
+            },
+            {
+              "id": "d",
+              "texto": "El cambio de turno del personal"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Así lo define el curso. Sirve para diseñar ubicaciones y accesos que reduzcan los movimientos y los tiempos de manipulación.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz4-2",
+          "tipo": "test",
+          "enunciado": "¿En qué orden viajan los datos de un producto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Etiqueta → lectura → sistema de gestión (WMS)"
+            },
+            {
+              "id": "b",
+              "texto": "Lectura → etiqueta → WMS"
+            },
+            {
+              "id": "c",
+              "texto": "WMS → etiqueta → lectura"
+            },
+            {
+              "id": "d",
+              "texto": "Etiqueta → WMS → lectura"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Primero la etiqueta lleva los datos, después un dispositivo los capta y por último el WMS los recibe y los organiza.",
+          "origen": "nexus"
+        }
       ]
     },
     {
@@ -706,7 +1026,9 @@
         }
       ],
       "ilustracion": "ilu-objetivos",
-      "ejemplo": "Un trastero solo guarda (visión 1). Un almacén que además recibe, ubica y prepara pedidos trabaja con la mercancía (visión 2). Si también etiqueta y monta packs, añade valor (visión 3)."
+      "ejemplo": "Un trastero solo guarda (visión 1). Un almacén que además recibe, ubica y prepara pedidos trabaja con la mercancía (visión 2). Si también etiqueta y monta packs, añade valor (visión 3).",
+      "examen": true,
+      "puente": "Queda la pregunta de fondo de todo el apartado: ¿por qué hace falta almacenar?"
     },
     {
       "id": "t1-1-l1-por-que",
@@ -749,7 +1071,9 @@
           "alto": 315
         }
       ],
-      "ejemplo": "Los helados se fabrican todo el año, pero se comen sobre todo en verano: hay que guardarlos hasta entonces."
+      "ejemplo": "Los helados se fabrican todo el año, pero se comen sobre todo en verano: hay que guardarlos hasta entonces.",
+      "examen": true,
+      "puente": "Mira ahora un ejemplo de esta necesidad."
     },
     {
       "id": "t1-1-l1-ejemplo",
@@ -768,7 +1092,8 @@
         "El inventario no es solo un número en la contabilidad: es mercancía real que ocupa sitio y cuesta mover."
       ],
       "ejemplo": "Un bar compra 100 cajas de refrescos en vez de 10 porque así le hacen descuento. Ahorra dinero, pero necesita un almacén más grande para guardarlas.",
-      "ojo": "El inventario no es solo una cifra en la contabilidad: es mercancía que ocupa sitio y cuesta dinero guardar y mover."
+      "ojo": "El inventario no es solo una cifra en la contabilidad: es mercancía que ocupa sitio y cuesta dinero guardar y mover.",
+      "puente": "Fin de la teoría del apartado. Repasa la chuleta y comprueba lo aprendido con el test."
     }
   ],
   "resumen": [
@@ -777,6 +1102,53 @@
     "6 zonas: carga y descarga, recepción, almacenaje, picking, expedición y oficinas.",
     "4 elementos materiales: almacenaje, manutención, acceso e información.",
     "Se almacena porque no se consume en el mismo momento en que se fabrica."
+  ],
+  "chuleta": [
+    {
+      "emoji": "🏭",
+      "concepto": "Almacén",
+      "clave": "Instalación diseñada y equipada para la recepción, custodia, manipulación y expedición de mercancías. No es un simple espacio físico: es un elemento estratégico."
+    },
+    {
+      "emoji": "⚙️",
+      "concepto": "4 funciones",
+      "clave": "Regulador entre producción y demanda · consolidación y desconsolidación de cargas · punto de valor añadido · activo estratégico."
+    },
+    {
+      "emoji": "🗺️",
+      "concepto": "6 zonas físicas",
+      "clave": "Carga y descarga → recepción y control → almacenaje → picking → expedición. Las oficinas y servicios dan soporte a todas."
+    },
+    {
+      "emoji": "🧰",
+      "concepto": "4 elementos materiales",
+      "clave": "Sistemas de almacenaje (guardan) · equipos de manutención (mueven) · equipos de acceso (entra y sale) · sistemas de información (controlan)."
+    },
+    {
+      "emoji": "🗂️",
+      "concepto": "3 componentes organizativos",
+      "clave": "Métodos de organización (ABC = valor y nivel de demanda; rotación = frecuencia de entrada y salida) · procesos operativos · identificación y trazabilidad."
+    },
+    {
+      "emoji": "📡",
+      "concepto": "Trazabilidad",
+      "clave": "La etiqueta lleva los datos → el lector los capta → el WMS los gestiona."
+    },
+    {
+      "emoji": "🎯",
+      "concepto": "3 objetivos",
+      "clave": "Mantenimiento de inventarios → actividades tradicionales de almacenamiento → actividades base del proceso logístico (donde se añade valor)."
+    },
+    {
+      "emoji": "⏳",
+      "concepto": "Por qué almacenamos",
+      "clave": "Es imposible reducir a cero el tiempo entre que algo está preparado para su consumo y el consumo. A veces la razón es solo financiera."
+    },
+    {
+      "emoji": "⚠️",
+      "concepto": "Trampas típicas",
+      "clave": "Picking prepara; expedición revisa y envía · rampa niveladora = acceso, no manutención · carretilla = manutención · WMS = información."
+    }
   ],
   "repaso": [
     {
