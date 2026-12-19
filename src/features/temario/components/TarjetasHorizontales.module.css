@@ -1,18 +1,19 @@
 /* Tarjetas en horizontal: cada una ocupa toda la fila, con su color, y reacciona al pasar el ratón (no son botones). */
 .rejilla {
   display: grid;
-  gap: var(--espacio-3);
-  margin-top: var(--espacio-3);
+  gap: var(--espacio-4);
+  margin-top: var(--espacio-4);
 }
 
 .tarjeta {
-  display: grid;
-  grid-template-columns: 15rem 1fr;
-  align-items: center;
-  background: linear-gradient(90deg, var(--ilu-fondo), var(--color-fondo) 45%);
+  --hueco-insignia: calc(3rem + var(--espacio-4));
+  padding: var(--espacio-5) var(--espacio-6) var(--espacio-5) var(--espacio-5);
+  background:
+    radial-gradient(circle at 0 0, var(--ilu-fondo), transparent 45%),
+    var(--color-fondo);
   border: var(--grosor-borde) solid var(--color-borde);
   border-left: var(--grosor-acento) solid var(--ilu);
-  border-radius: var(--radio-md);
+  border-radius: var(--radio-lg);
   transition: transform var(--transicion), box-shadow var(--transicion), border-color var(--transicion);
 }
 
@@ -23,24 +24,21 @@
   border-color: var(--ilu);
 }
 
-/* Izquierda: insignia y título, separados del texto por una línea fina del color de la tarjeta */
+/* Cabecera: insignia · título · número */
 .cabecera {
-  align-self: stretch;
   display: flex;
   align-items: center;
-  gap: var(--espacio-3);
-  padding: var(--espacio-4);
-  border-right: var(--grosor-borde) solid color-mix(in srgb, var(--ilu) 30%, transparent);
+  gap: var(--espacio-4);
 }
 
 .insignia {
   flex: none;
   display: grid;
   place-items: center;
-  width: 3.5rem;
-  height: 3.5rem;
+  width: 3rem;
+  height: 3rem;
   border-radius: var(--radio-md);
-  font-size: 1.75rem;
+  font-size: 1.5rem;
   background: var(--ilu-fondo);
   border: var(--grosor-borde-fuerte) solid var(--ilu);
   transition: transform var(--transicion);
@@ -52,42 +50,87 @@
 
 .titulo {
   margin: 0;
-  font-size: var(--texto-md);
+  font-size: var(--texto-lg);
   line-height: var(--interlineado-titulo);
+  color: var(--color-texto);
+}
+
+.numero {
+  margin-left: auto;
+  font-size: var(--texto-xl);
+  font-weight: var(--peso-fuerte);
+  line-height: 1;
+  color: var(--ilu);
+  opacity: 0.25;
+  transition: opacity var(--transicion);
+}
+
+.tarjeta:hover .numero {
+  opacity: 0.6;
+}
+
+/* Cuerpo: alineado con el título */
+.cuerpo {
+  display: grid;
+  gap: var(--espacio-2);
+  margin-top: var(--espacio-3);
+  padding-left: var(--hueco-insignia);
+}
+
+.linea {
+  margin: 0;
+  color: var(--color-texto-suave);
+  line-height: var(--interlineado);
+}
+
+.etiqueta {
+  color: var(--ilu);
+  font-weight: var(--peso-medio);
+}
+
+.ejemplo {
+  margin: var(--espacio-1) 0 0;
+  padding: var(--espacio-3) var(--espacio-4);
+  border-radius: var(--radio-sm);
+  border-left: var(--grosor-borde-fuerte) solid var(--ilu);
+  background: var(--ilu-fondo);
+  color: var(--color-texto);
+  line-height: var(--interlineado);
+}
+
+.ejemploTitulo {
+  display: block;
+  margin-bottom: var(--espacio-1);
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-fuerte);
+  letter-spacing: var(--espaciado-etiqueta);
+  text-transform: uppercase;
   color: var(--ilu);
 }
 
-/* Derecha: el texto */
-.cuerpo {
-  min-width: 0;
-  padding: var(--espacio-3) var(--espacio-5);
-}
-
-.cuerpo ul {
-  margin: 0;
-}
-
-/* Móvil: título arriba y texto debajo */
+/* Móvil: el texto ocupa todo el ancho */
 @media (max-width: 40rem) {
   .tarjeta {
-    grid-template-columns: 1fr;
-    background: linear-gradient(180deg, var(--ilu-fondo), var(--color-fondo) 40%);
+    padding: var(--espacio-4);
   }
 
-  .cabecera {
-    border-right: none;
-    border-bottom: var(--grosor-borde) solid color-mix(in srgb, var(--ilu) 30%, transparent);
-    padding-bottom: var(--espacio-3);
+  .titulo {
+    font-size: var(--texto-md);
+  }
+
+  .numero {
+    font-size: var(--texto-lg);
   }
 
   .cuerpo {
-    padding: var(--espacio-3) var(--espacio-4) var(--espacio-4);
+    padding-left: 0;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .tarjeta,
-  .insignia {
+  .insignia,
+  .numero {
     transition: none;
   }
 

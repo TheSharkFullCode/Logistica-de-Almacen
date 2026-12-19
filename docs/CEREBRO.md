@@ -2,7 +2,7 @@
 <p align="center">🚀   🎓   🐸👑   🪝   🏆   ✨</p>
 
 ## 📍 Estado
-Web funcionando como academia: cada tema tiene portada (objetivos, minutos, apartados con estado), una página por apartado con índice lateral, secciones con idea clave / concepto / explicación / ejemplo / ojo, resumen y repaso, y un cierre con resumen, mapa, tarjetas y test del tema. Progreso guardado en el navegador. 90 tests en verde. Tema 1.2 en curso: lección 1 publicada (estado `parcial`); mañana se siguen las lecciones 2-4 con el mismo flujo. Luego Fase 9 (Vercel).
+Web funcionando como academia: cada tema tiene portada (objetivos, minutos, apartados con estado), una página por apartado con índice lateral, secciones con idea clave / concepto / explicación / ejemplo / ojo, resumen y repaso, y un cierre con resumen, mapa, tarjetas y test del tema. Progreso guardado en el navegador. 94 tests en verde. Tema 1.2 en curso: lección 1 publicada (estado `parcial`); mañana se siguen las lecciones 2-4 con el mismo flujo. Luego Fase 9 (Vercel).
 
 ## ✨ Qué es
 Web-curso de «Organización del almacén» (COML0045): portada + interior estilo Moodle, temario explicado fácil, repasos y evaluaciones, y progreso real.
@@ -39,7 +39,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | página de un apartado (secciones, resumen, repaso, ← →) | src/features/temario/ApartadoPage.tsx | Apartado |
 | cierre del tema (resumen, mapa, tarjetas, test, siguiente tema) | src/features/temario/CierreTemaPage.tsx | Cierre |
 | índice lateral, botones anterior/siguiente, marca de fin | src/features/temario/components/IndiceLateral.tsx · NavApartados.tsx · Navegacion.module.css | Apartado, Cierre |
-| tarjetas en horizontal (cada una a toda la fila: insignia y título a la izquierda, texto a la derecha; hover elegante) | campo `disposicion: "horizontal"` del bloque de tarjetas · src/features/temario/components/TarjetasHorizontales.tsx + .module.css | Tema, Materiales |
+| tarjetas en horizontal (cada una a toda la fila: cabecera con insignia, título y número; texto con palabra clave resaltada y 🏭 ejemplo en recuadro; hover elegante) | campo `disposicion: "horizontal"` del bloque de tarjetas · src/features/temario/components/TarjetasHorizontales.tsx + .module.css · cómo se lee cada línea («Ejemplo:», «X =», «X:») en src/lib/lineaTarjeta.ts | Tema, Materiales |
 | tarjetas de repaso | src/features/temario/components/TarjetasRepaso.tsx (salen del glosario) | Cierre |
 | direcciones de las páginas de un tema | src/features/temario/rutas.ts | portada, temario, tema, evaluación |
 | maquetación de las páginas de un tema (columna del índice, lista de apartados, repaso) | src/features/temario/Tema.module.css | portada del tema, apartado, cierre |

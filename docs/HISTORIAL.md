@@ -55,3 +55,4 @@
 | 2026-12-19 | T-52 | «Las 4 cosas que hace un almacén»: dibujos de la imagen de Oscar (edificio + 4 iconos recortados, en public/fotos/ilu/) en lugar de los emojis; las ilustraciones admiten `imagen` en nodos y centro (validado por test). |
 | 2026-12-19 | T-53 | Tarjetas en horizontal (`disposicion: "horizontal"`): insignia de color con el emoji, color propio por tarjeta y hover (se elevan, borde de color, insignia gira). Aplicado a «Las funciones del almacén» (tema 1.1). |
 | 2026-12-19 | T-54 | Tarjetas horizontales a toda la fila, una debajo de otra: insignia y título a la izquierda con línea fina de color, texto a la derecha; en el móvil, título arriba y texto debajo. |
+| 2026-12-19 | T-55 | Tarjetas horizontales rediseñadas: cabecera con insignia, título en una línea y número 01-04; texto sin viñetas alineado con el título, palabra clave en color y el ejemplo en recuadro 🏭 aparte (lib/lineaTarjeta.ts con test). |
