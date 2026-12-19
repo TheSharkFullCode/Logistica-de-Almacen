@@ -35,10 +35,29 @@
 - **Propuesta:** Mantener la ampliación al clic (lupa 🔍), pero si una ilustración nueva sin texto se lee mejor en disposición lateral (40/60) que ocupando todo el ancho arriba, propondré qué bloques concretos ganan en compactación tras generar las imágenes.
 - **Tu decisión:** `[ OK / NO ]`
 
-### S8 · Partir misiones que superen 3.000 px en PC tras el rediseño compacto (N-32) 🆕
+### S8 · Partir misiones que superen 3.000 px en PC tras el rediseño compacto (N-32) ✅ OK (primero diseño)
 - **Dónde:** Especialmente `t1-2-l1` Misión 1 (6.816 px) y Misión 2 (6.713 px), y `t1-1-l1` M1/M2/M5 (~5.360–5.605 px).
-- **Motivo:** Aunque el diseño compacto (tarjetas, márgenes, barra fija) reducirá la altura, dividir una misión de 6.800 px requiere añadir o mover una pausa ☕ en el JSON (decisión de estructura/contenido).
-- **Propuesta:** En el Commit 9, primero aplico todo el diseño compacto; si alguna misión sigue pasando de 3.000 px en PC, te propongo aquí el punto exacto donde añadir una pausa antes de tocar ningún JSON.
+- **Motivo:** En el Commit 9 se aplica primero todo el diseño compacto; si alguna misión sigue pasando de 3.000 px en PC, se propone aquí el punto exacto donde añadir una pausa antes de tocar ningún JSON.
+
+### S9 · Tarjeta de bienvenida del primer día en Inicio (`PortadaPage.tsx`, ex AG-03) 🆕
+- **Dónde:** `src/features/portada/PortadaPage.tsx`.
+- **Propuesta:** Cuando el progreso del alumno sea 0 %, mostrar junto al profesor (`prof-saluda`) un texto corto de bienvenida («Qué aprenderás hoy · Paso 1») encima del botón «Seguir donde lo dejaste →».
+- **Tu decisión:** `[ OK / NO ]`
+
+### S10 · Mensaje tranquilizador del profesor antes de evaluar (`EvaluacionesPage.tsx`, ex AG-04) 🆕
+- **Dónde:** `src/features/evaluacion/EvaluacionesPage.tsx`.
+- **Propuesta:** Añadir una frase breve con mini-avatar `prof-explica` recordando que la mejor nota se guarda y los tests se pueden repetir, para que la evaluación no asuste al alumno.
+- **Tu decisión:** `[ OK / NO ]`
+
+### S11 · Botón «Ir a la pausa / Volver arriba» en móvil (`ApartadoPage.tsx`, ex AG-08) 🆕
+- **Dónde:** `src/features/temario/ApartadoPage.tsx`.
+- **Propuesta:** Añadir en móvil (390 px) un botón flotante o al pie de secciones largas para saltar rápido a la pausa de la misión o volver al índice sin tanto scroll.
+- **Tu decisión:** `[ OK / NO ]`
+
+### S12 · Bug en Windows (`cmd.exe`) al comprobar `nexus-base^{commit}` en `antigravity/scripts/verificar.mjs` 🆕
+- **Dónde:** `antigravity/scripts/verificar.mjs`, línea 149 (`sh(\`git cat-file -e ${BASE}^{commit}\`)`).
+- **Prueba:** `git tag` y `git log -n 1 --decorate` confirman que la etiqueta `nexus-base` existe en `6054fc4`, pero `execSync` en Windows usa `cmd.exe`, que interpreta `^` como carácter de escape y ejecuta `nexus-base{commit}`, devolviendo `❌ [reglas] No encuentro el commit base nexus-base`.
+- **Propuesta:** Que NEXUS (o con vuestro OK) cambie `git cat-file -e ${BASE}^{commit}` por `git rev-parse --verify ${BASE}` (sin `^`) para que `verificar.mjs reglas` funcione en Windows. (No he tocado `antigravity/scripts/` por la regla 3).
 - **Tu decisión:** `[ OK / NO ]`
 
 <p align="center">Hecho por <b>Oscar Rodríguez</b></p>

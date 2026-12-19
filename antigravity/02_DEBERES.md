@@ -18,21 +18,21 @@
 - [x] A2 · Repasar `docs/CEREBRO.md` (Mapa y Reglas) y `docs/IMAGENES_NANO_BANANA.md`.
 
 ## 🔧 FASE B · Corregir tus md (00 · parte 1)
-- [ ] B1 · C-01: un problema **concreto** por imagen en `INVENTARIO_IMAGENES.md`.
-- [ ] B2 · C-02: columnas nuevas: pie/👀 actual · qué debe enseñar · proporción de generación → recorte.
-- [ ] B3 · C-03: un prompt por imagen sacado de su 👀 (01 · parte 4).
+- [x] B1 · C-01: un problema **concreto** por imagen en `INVENTARIO_IMAGENES.md`.
+- [x] B2 · C-02: columnas nuevas: pie/👀 actual · qué debe enseñar · proporción de generación → recorte.
+- [x] B3 · C-03: un prompt por imagen sacado de su 👀 (01 · parte 4).
 - [x] B4 · C-04: medir el alto de las 15 misiones (PC y móvil) y escribir dónde se pierde el alumno.
 - [x] B5 · C-05: revisar en claro y en oscuro **todas** las páginas.
 - [x] B6 · C-06 y C-07: ajustar S2 (solo visual) y ampliar S4 a todas las imágenes con pie o 👀.
 - [x] B7 · C-08: rehacer `PLAN.md` con N-01 a N-40 y el reparto de 10 commits (00 · parte 7).
-- [ ] B8 · Añadir al `PLAN.md` **10 tareas tuyas** como mínimo (AG-01…), con qué · dónde · cómo · cómo se comprueba (00 · parte 8).
+- [x] B8 · Añadir al `PLAN.md` **10 tareas tuyas** como mínimo (AG-01…), con qué · dónde · cómo · cómo se comprueba (00 · parte 8).
 - [x] B9 · Escribir `antigravity/GUIA_VISUAL.md` (N-26): paleta en hex, ángulo, contornos, cómo son el operario, el camión, el palé, la carretilla y la estantería.
 - [x] B10 · Poner al día `SUGERENCIAS.md`: frases nuevas del profesor (N-06), choques de color (N-16), emojis del contenido (N-23) y misiones que haya que partir (N-32).
-- [x] B11 · Si no puedes generar imágenes: preparar `PEDIDO_IMAGENES.md` con **todas** (01 · parte 7) *(disponible el subagente `image-generator` con Nano Banana y todos los prompts ya listos en `INVENTARIO_IMAGENES.md`)*.
-- [ ] B13 · Leer `03_REVISION_NEXUS.md` entero y corregir H1-H8.
-- [ ] B14 · `verificar.mjs inventario` → ✅ 0 errores.
-- [ ] B15 · `verificar.mjs reglas` → ✅ 0 errores.
-- [ ] 🛑 **B12 · Entregar:** «Fase 2 corregida. Guardián: 0 errores. Espero OK para construir.» + salida completa del guardián.
+- [ ] B11 · Si no puedes generar imágenes: preparar `PEDIDO_IMAGENES.md` con **todas** (01 · parte 7).
+- [x] B13 · Leer `03_REVISION_NEXUS.md` entero y corregir H1-H8.
+- [x] B14 · `verificar.mjs inventario` → ✅ 0 errores.
+- [x] B15 · `verificar.mjs reglas` → ✅ 0 errores.
+- [x] 🛑 **B12 · Entregar:** «Fase 2 corregida. Guardián: 0 errores. Espero OK para construir.» + salida completa del guardián.
 
 ---
 

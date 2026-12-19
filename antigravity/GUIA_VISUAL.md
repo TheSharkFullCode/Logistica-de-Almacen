@@ -4,16 +4,18 @@
 ---
 
 ## 1. Paleta oficial en hex (extraída de `src/styles/variables.css`)
-| Uso | Color principal (trazo / acento) | Relleno pastel suave |
+> **Regla pastel (H8):** Toda la ilustración usa **rellenos pastel suaves**. Los tonos de acento (`#1d4ed8`, `#c2410c`, etc.) se reservan **exclusivamente para detalles pequeños** (flechas, balizas, bordes de acento o etiquetas mínimas), nunca para rellenos grandes.
+
+| Uso | Relleno pastel principal (superficies y objetos) | Tono de acento (solo detalles pequeños: flechas, balizas, bordes) |
 |---|---|---|
-| **Azul logística** (estructura, cajas, estanterías) | `#1d4ed8` (`--ilu-azul`) | `#dbeafe` (`--ilu-azul-fondo`) |
-| **Cian** (tecnología, flujo, datos) | `#0e7490` (`--ilu-cian`) | `#cffafe` (`--ilu-cian-fondo`) |
-| **Verde** (éxito, stock correcto, expedición) | `#15803d` (`--ilu-verde`) | `#dcfce7` (`--ilu-verde-fondo`) |
-| **Ámbar** (pausas, luz cálida, cartón) | `#b45309` (`--ilu-ambar`) | `#fef3c7` (`--ilu-ambar-fondo`) |
-| **Naranja** (chalecos, carretillas, aviso) | `#c2410c` (`--ilu-naranja`) | `#ffedd5` (`--ilu-naranja-fondo`) |
-| **Rojo** (examen, alerta, frenos) | `#b91c1c` (`--ilu-rojo`) | `#fee2e2` (`--ilu-rojo-fondo`) |
-| **Morado** (conceptos, SGA, trazabilidad) | `#6d28d9` (`--ilu-morado`) | `#ede9fe` (`--ilu-morado-fondo`) |
-| **Neutros** (nave, suelo, contornos) | Contorno `#374151` | Suelo `#f3f4f6` · Paredes `#e5e7eb` · Blanco `#ffffff` |
+| **Azul logística** (estructura, cajas, estanterías) | `#dbeafe` (`--ilu-azul-fondo`) | `#1d4ed8` (`--ilu-azul`) |
+| **Cian** (tecnología, flujo, datos) | `#cffafe` (`--ilu-cian-fondo`) | `#0e7490` (`--ilu-cian`) |
+| **Verde** (éxito, stock correcto, expedición) | `#dcfce7` (`--ilu-verde-fondo`) | `#15803d` (`--ilu-verde`) |
+| **Ámbar** (pausas, luz cálida, cartón) | `#fef3c7` (`--ilu-ambar-fondo`) | `#b45309` (`--ilu-ambar`) |
+| **Naranja** (chalecos, carretillas, aviso) | `#ffedd5` (`--ilu-naranja-fondo`) | `#c2410c` (`--ilu-naranja`) |
+| **Rojo** (examen, alerta, frenos) | `#fee2e2` (`--ilu-rojo-fondo`) | `#b91c1c` (`--ilu-rojo`) |
+| **Morado** (conceptos, SGA, trazabilidad) | `#ede9fe` (`--ilu-morado-fondo`) | `#6d28d9` (`--ilu-morado`) |
+| **Neutros** (nave, suelo, contornos) | Suelo `#f3f4f6` · Paredes `#e5e7eb` · Blanco `#ffffff` | Contorno fino `#374151` |
 
 ---
 
