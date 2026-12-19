@@ -20,6 +20,42 @@
   gap: var(--espacio-4);
 }
 
+.guiaFilas {
+  display: grid;
+  gap: var(--espacio-3);
+}
+
+/* En filas: etiqueta a la izquierda y los puntos en dos columnas a la derecha */
+.guiaFilas .guiaCaja {
+  display: grid;
+  grid-template-columns: 11rem 1fr;
+  gap: var(--espacio-4);
+  align-items: start;
+}
+
+.guiaFilas .guiaCaja ul,
+.guiaFilas .guiaCaja ol {
+  display: block;
+  columns: 2 16rem;
+  column-gap: var(--espacio-5);
+}
+
+.guiaFilas .guiaCaja li {
+  break-inside: avoid;
+  margin-bottom: var(--espacio-2);
+}
+
+.guiaFilas .guiaEtiqueta {
+  margin: 0;
+}
+
+@media (max-width: 40rem) {
+  .guiaFilas .guiaCaja {
+    grid-template-columns: 1fr;
+    gap: var(--espacio-2);
+  }
+}
+
 .guiaCaja {
   padding: var(--espacio-4);
   border-radius: var(--radio-md);

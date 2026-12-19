@@ -136,7 +136,8 @@
   padding: 0;
   width: 100%;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+  /* --por-fila (rueda): cuántas caben por fila en pantalla ancha; en pantallas estrechas bajan solas. */
+  grid-template-columns: repeat(auto-fit, minmax(max(var(--min-celda, 8rem), calc(100% / var(--por-fila, 99) - var(--espacio-4))), 1fr));
   gap: var(--espacio-4);
 }
 

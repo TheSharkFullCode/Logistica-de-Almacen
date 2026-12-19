@@ -1,5 +1,5 @@
 // Los tres tipos de diagrama: flujo (pasos con flechas), rueda (idea central y sus partes) y comparar (columnas).
-import { Fragment } from 'react';
+import { Fragment, type CSSProperties } from 'react';
 import type { Ilustracion } from '../../../../types/ilustracion';
 import Nodo from './Nodo';
 import estilos from './Ilustracion.module.css';
@@ -20,6 +20,9 @@ export function Flujo({ ilustracion }: { ilustracion: Ilustracion }) {
   );
 }
 
+// Con más de 4 partes se reparten en dos filas iguales (6 → 3 + 3) para que ninguna quede suelta.
+const porFila = (n: number) => (n <= 4 ? n : Math.ceil(n / 2));
+
 export function Rueda({ ilustracion }: { ilustracion: Ilustracion }) {
   return (
     <div className={estilos.rueda}>
@@ -33,7 +36,7 @@ export function Rueda({ ilustracion }: { ilustracion: Ilustracion }) {
           <strong>{ilustracion.centro.texto}</strong>
         </div>
       ) : null}
-      <ul className={estilos.radios}>
+      <ul className={estilos.radios} style={{ '--por-fila': porFila(ilustracion.nodos.length), '--min-celda': '6.5rem' } as CSSProperties}>
         {ilustracion.nodos.map((nodo) => (
           <li key={nodo.texto}><Nodo nodo={nodo} /></li>
         ))}

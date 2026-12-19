@@ -31,7 +31,11 @@ function Linea({ linea }: { linea: string }) {
   );
 }
 
-// Foto pequeña al lado del texto, con «👀 lo que se ve» debajo.
+// Un esquema apaisado no se lee en una columna estrecha: va arriba, a todo el ancho de la tarjeta.
+const PROPORCION_APAISADA = 1.3;
+const fotoArriba = (item: Item) => Boolean(item.foto?.esquema && item.foto.ancho / item.foto.alto >= PROPORCION_APAISADA);
+
+// Foto con «👀 lo que se ve» debajo (al lado del texto o arriba si es un esquema apaisado).
 function ColumnaFoto({ item }: { item: Item }) {
   const queSeVe = item.enCorto.map(clasificarLinea).find((l) => l.tipo === 'imagen');
   return (
@@ -52,7 +56,7 @@ export default function TarjetasHorizontales({ items, modo }: { items: Item[]; m
             <h4 className={estilos.titulo}>{item.titulo}</h4>
             <span className={estilos.numero} aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
           </header>
-          <div className={item.foto ? `${estilos.cuerpo} ${estilos.cuerpoConFoto}` : estilos.cuerpo}>
+          <div className={item.foto && !fotoArriba(item) ? `${estilos.cuerpo} ${estilos.cuerpoConFoto}` : estilos.cuerpo}>
             {item.foto ? <ColumnaFoto item={item} /> : null}
             <div className={estilos.texto}>
               {modo === 'corto' && item.enCorto.length > 0

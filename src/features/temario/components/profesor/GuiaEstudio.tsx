@@ -1,13 +1,16 @@
 // 🧑‍🏫 Guía del profesor al empezar un apartado: qué vas a aprender, en qué orden y cómo estudiarlo.
 import type { GuiaEstudio as Guia } from '../../../../types/curso';
 import ConSiglas from '../ConSiglas';
+import { esLargo } from '../../../../lib/disposicionAuto';
 import estilos from './Profesor.module.css';
 
 export default function GuiaEstudio({ guia }: { guia: Guia }) {
+  // Si las cajas tienen mucho texto, cada una va en una fila a lo ancho; si no, en tres columnas.
+  const filas = esLargo([guia.aprenderas, guia.orden, guia.comoEstudiar].map((l) => l.join(' ')));
   return (
     <section className={estilos.guia} aria-labelledby="guia-titulo">
       <h2 id="guia-titulo" className={estilos.guiaTitulo}>🧑‍🏫 Antes de empezar</h2>
-      <div className={estilos.guiaColumnas}>
+      <div className={filas ? estilos.guiaFilas : estilos.guiaColumnas}>
         <div className={estilos.guiaCaja}>
           <h3 className={estilos.guiaEtiqueta}>🎯 Vas a aprender</h3>
           <ul>{guia.aprenderas.map((t) => <li key={t}><ConSiglas texto={t} /></li>)}</ul>

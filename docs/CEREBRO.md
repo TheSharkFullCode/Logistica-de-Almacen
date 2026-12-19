@@ -2,7 +2,7 @@
 <p align="center">🚀   🎓   🐸👑   🪝   🏆   ✨</p>
 
 ## 📍 Estado
-Web funcionando como academia: cada tema tiene portada (objetivos, minutos, apartados con estado), una página por apartado con índice lateral, secciones con idea clave / concepto / explicación / ejemplo / ojo, resumen y repaso, y un cierre con resumen, mapa, tarjetas y test del tema. Progreso guardado en el navegador. 104 tests en verde. Capa del profesor (guía, puentes, pausas, chuleta, marcas de examen) en el tema 1.1 apartado 1 como prueba. Tema 1.2 en curso: lección 1 publicada (estado `parcial`); mañana se siguen las lecciones 2-4 con el mismo flujo. Luego Fase 9 (Vercel).
+Web funcionando como academia: cada tema tiene portada (objetivos, minutos, apartados con estado), una página por apartado con índice lateral, secciones con idea clave / concepto / explicación / ejemplo / ojo, resumen y repaso, y un cierre con resumen, mapa, tarjetas y test del tema. Progreso guardado en el navegador. 108 tests en verde. Capa del profesor (guía, puentes, pausas, chuleta, marcas de examen) en el tema 1.1 apartado 1 como prueba. Tema 1.2 en curso: lección 1 publicada (estado `parcial`); mañana se siguen las lecciones 2-4 con el mismo flujo. Luego Fase 9 (Vercel).
 
 ## ✨ Qué es
 Web-curso de «Organización del almacén» (COML0045): portada + interior estilo Moodle, temario explicado fácil, repasos y evaluaciones, y progreso real.
@@ -45,6 +45,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | 🧑‍🏫 capa del profesor: guía «Antes de empezar» (vas a aprender · en este orden · cómo estudiarlo) y chuleta para el examen | campos `guia` y `chuleta` del apartado-N.json · src/features/temario/components/profesor/GuiaEstudio.tsx · Chuleta.tsx (sustituye a la lista de resumen si existe) | Apartado |
 | ➡️ puente, ☕ pausa con preguntas y 🎯 «Cae en el examen» de una sección | campos `puente`, `pausa` (preguntas, se guardan como nota `pausa-<id>`) y `examen` del bloque · profesor/Puente.tsx · Pausa.tsx · Marcas.tsx · estilos en profesor/Profesor.module.css | Apartado |
 | ejemplo y ojo juntos en pestañas | src/features/temario/components/seccion/EjemploOjo.tsx (si solo hay uno, se ve tal cual) | toda sección con ejemplo y ojo |
+| filas o columnas según lo largo del texto (tarjetas sin `disposicion`, guía «Antes de empezar») | regla en src/lib/disposicionAuto.ts → esLargo (media > 150 caracteres o alguna > 220 = filas) · se usa en Items.tsx y profesor/GuiaEstudio.tsx | Tema, Materiales |
 | tarjetas de repaso | src/features/temario/components/TarjetasRepaso.tsx (salen del glosario) | Cierre |
 | direcciones de las páginas de un tema | src/features/temario/rutas.ts | portada, temario, tema, evaluación |
 | maquetación de las páginas de un tema (columna del índice, lista de apartados, repaso) | src/features/temario/Tema.module.css | portada del tema, apartado, cierre |
@@ -105,6 +106,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | 2026-12-19 | La sección actual del índice es la última cuyo principio ha cruzado el 35 % superior de la pantalla; al pulsar en el índice se elige al momento (400 ms sin recalcular) | El resaltado sigue la lectura y no salta con el propio salto del clic |
 | 2026-12-19 | Cuando dos secciones cuentan lo mismo, una es la teoría completa (`horizontal`, foto pequeña al lado) y la otra un resumen (`resumen`, rejilla tipo infografía); los esquemas nunca se agrandan por encima de su tamaño real (máx. 24rem de alto) y las fotos van a 16rem | Pedido por Oscar: imágenes grandes y feas, y las zonas físicas explicadas dos veces seguidas |
 | 2026-12-19 | Capa del profesor: la teoría es la del curso; se añade guía, puentes, pausas (preguntas nuevas `origen: nexus`, explicadas con el texto oficial y sin repetir el repaso), chuleta y marcas de examen. Prueba en t1-1 apartado 1 | Pedido por Oscar: que se note una academia con un profesor que guía, sin volcar teoría |
+| 2026-12-19 | Se alterna la forma según el contenido: texto largo → filas horizontales a todo el ancho (esquema apaisado arriba, foto normal al lado); texto corto → columnas. Diagramas en rueda con más de 4 partes en dos filas iguales | Oscar: todo en columnas obliga a mucho scroll y aburre; lo corto se lee de un plumazo en columnas |
 
 ## 🎫 Tickets abiertos
 _(ninguno)_

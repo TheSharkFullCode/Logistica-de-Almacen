@@ -5,6 +5,7 @@ import Texto, { type Modo } from './Texto';
 import Galeria from './Galeria';
 import TarjetasHorizontales from './TarjetasHorizontales';
 import TarjetasResumen from './TarjetasResumen';
+import { esLargo } from '../../../lib/disposicionAuto';
 import estilos from './Bloque.module.css';
 
 interface Props {
@@ -59,7 +60,10 @@ const esAncho = (item: Item) => Boolean(item.foto?.esquema && !item.foto.pequena
 
 export default function Items({ tipo, items, modo, disposicion }: Props) {
   if (tipo === 'pestanas') return <Pestanas items={items} modo={modo} />;
-  if (disposicion === 'horizontal') return <TarjetasHorizontales items={items} modo={modo} />;
+  // Sin disposición escrita en el JSON, unas tarjetas con texto largo pasan solas a filas horizontales.
+  const textoDe = (item: Item) => (item.enCorto.length ? item.enCorto : item.textoOficial).join(' ');
+  const filas = disposicion === 'horizontal' || (!disposicion && tipo === 'tarjetas' && esLargo(items.map(textoDe)));
+  if (filas) return <TarjetasHorizontales items={items} modo={modo} />;
   if (disposicion === 'resumen') return <TarjetasResumen items={items} modo={modo} />;
   const clase = tipo === 'pasos' ? estilos.pasos : estilos.tarjetas;
   return (
