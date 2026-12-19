@@ -22,6 +22,7 @@ describe('validarBloque', () => {
     expect(validarBloque({ ...base, tipo: 'tarjetas', items, disposicion: 'diagonal' as 'horizontal' })).toHaveLength(1);
     expect(validarBloque({ ...base, disposicion: 'horizontal' })).toHaveLength(1);
     expect(validarBloque({ ...base, tipo: 'tarjetas', items, disposicion: 'horizontal' })).toEqual([]);
+    expect(validarBloque({ ...base, tipo: 'pasos', items, disposicion: 'resumen' })).toEqual([]);
   });
   it('audio completo sin transcripción', () => expect(validarBloque({ ...base, tipo: 'audio' })).toHaveLength(1));
   it('foto fuera de public/fotos y sin texto alternativo', () => {

@@ -1,5 +1,6 @@
 // Tarjetas en horizontal: cada una ocupa toda la fila. Cabecera con insignia, título y número;
-// debajo el texto con su palabra clave resaltada y el ejemplo en un recuadro aparte.
+// debajo el texto con su palabra clave resaltada y el ejemplo en un recuadro aparte. Si hay foto, va al lado (pequeña)
+// con «👀 lo que se ve» de pie.
 import type { Item } from '../../../types/curso';
 import { clasificarLinea } from '../../../lib/lineaTarjeta';
 import { estiloColor } from './ilustraciones/estiloColor';
@@ -13,6 +14,7 @@ const COLORES = ['azul', 'verde', 'naranja', 'morado', 'cian', 'rosa'];
 
 function Linea({ linea }: { linea: string }) {
   const { tipo, etiqueta, texto } = clasificarLinea(linea);
+  if (tipo === 'imagen') return null;
   if (tipo === 'ejemplo') {
     return (
       <p className={estilos.ejemplo}>
@@ -29,6 +31,17 @@ function Linea({ linea }: { linea: string }) {
   );
 }
 
+// Foto pequeña al lado del texto, con «👀 lo que se ve» debajo.
+function ColumnaFoto({ item }: { item: Item }) {
+  const queSeVe = item.enCorto.map(clasificarLinea).find((l) => l.tipo === 'imagen');
+  return (
+    <div className={estilos.columnaFoto}>
+      {item.foto ? <Galeria fotos={[item.foto]} /> : null}
+      {queSeVe ? <p className={estilos.queSeVe}>👀 <ConSiglas texto={queSeVe.texto} /></p> : null}
+    </div>
+  );
+}
+
 export default function TarjetasHorizontales({ items, modo }: { items: Item[]; modo: Modo }) {
   return (
     <div className={estilos.rejilla}>
@@ -39,11 +52,13 @@ export default function TarjetasHorizontales({ items, modo }: { items: Item[]; m
             <h4 className={estilos.titulo}>{item.titulo}</h4>
             <span className={estilos.numero} aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
           </header>
-          <div className={estilos.cuerpo}>
-            {item.foto ? <Galeria fotos={[item.foto]} /> : null}
-            {modo === 'corto' && item.enCorto.length > 0
-              ? item.enCorto.map((linea, n) => <Linea key={`${n}-${linea}`} linea={linea} />)
-              : <Texto modo={modo} textoOficial={item.textoOficial} enCorto={item.enCorto} />}
+          <div className={item.foto ? `${estilos.cuerpo} ${estilos.cuerpoConFoto}` : estilos.cuerpo}>
+            {item.foto ? <ColumnaFoto item={item} /> : null}
+            <div className={estilos.texto}>
+              {modo === 'corto' && item.enCorto.length > 0
+                ? item.enCorto.map((linea, n) => <Linea key={`${n}-${linea}`} linea={linea} />)
+                : <Texto modo={modo} textoOficial={item.textoOficial} enCorto={item.enCorto} />}
+            </div>
           </div>
         </article>
       ))}

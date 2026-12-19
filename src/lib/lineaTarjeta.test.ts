@@ -13,6 +13,9 @@ describe('clasificarLinea', () => {
   it('una frase larga antes de «:» no es etiqueta', () => {
     expect(clasificarLinea('Un buen almacén permite: comprar barato.')).toEqual({ tipo: 'normal', texto: 'Un buen almacén permite: comprar barato.' });
   });
+  it('«👀 En la imagen:» es el pie de la foto, sin el prefijo', () => {
+    expect(clasificarLinea('👀 En la imagen: el camión en el muelle.')).toEqual({ tipo: 'imagen', texto: 'El camión en el muelle.' });
+  });
   it('línea sin etiqueta queda igual', () => {
     expect(clasificarLinea('Se fabrica a un ritmo y se vende a otro.')).toEqual({ tipo: 'normal', texto: 'Se fabrica a un ritmo y se vende a otro.' });
   });

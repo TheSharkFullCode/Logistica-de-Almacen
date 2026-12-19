@@ -4,6 +4,7 @@ import type { Disposicion, Item, TipoBloque } from '../../../types/curso';
 import Texto, { type Modo } from './Texto';
 import Galeria from './Galeria';
 import TarjetasHorizontales from './TarjetasHorizontales';
+import TarjetasResumen from './TarjetasResumen';
 import estilos from './Bloque.module.css';
 
 interface Props {
@@ -58,7 +59,8 @@ const esAncho = (item: Item) => Boolean(item.foto?.esquema && !item.foto.pequena
 
 export default function Items({ tipo, items, modo, disposicion }: Props) {
   if (tipo === 'pestanas') return <Pestanas items={items} modo={modo} />;
-  if (tipo === 'tarjetas' && disposicion === 'horizontal') return <TarjetasHorizontales items={items} modo={modo} />;
+  if (disposicion === 'horizontal') return <TarjetasHorizontales items={items} modo={modo} />;
+  if (disposicion === 'resumen') return <TarjetasResumen items={items} modo={modo} />;
   const clase = tipo === 'pasos' ? estilos.pasos : estilos.tarjetas;
   return (
     <div className={clase}>

@@ -71,10 +71,33 @@
 
 /* Cuerpo: alineado con el título */
 .cuerpo {
-  display: grid;
-  gap: var(--espacio-2);
   margin-top: var(--espacio-3);
   padding-left: var(--hueco-insignia);
+}
+
+.texto {
+  display: grid;
+  gap: var(--espacio-2);
+  min-width: 0;
+}
+
+/* Con foto: foto pequeña a la izquierda y texto a la derecha */
+.cuerpoConFoto {
+  display: grid;
+  grid-template-columns: minmax(0, 17rem) 1fr;
+  gap: var(--espacio-5);
+  align-items: start;
+}
+
+.columnaFoto > div {
+  margin: 0;
+}
+
+.queSeVe {
+  margin: var(--espacio-2) 0 0;
+  font-size: var(--texto-xs);
+  line-height: var(--interlineado);
+  color: var(--color-texto-tenue);
 }
 
 .linea {
@@ -124,6 +147,10 @@
 
   .cuerpo {
     padding-left: 0;
+  }
+
+  .cuerpoConFoto {
+    grid-template-columns: 1fr;
   }
 }
 

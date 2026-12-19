@@ -2,7 +2,7 @@
 <p align="center">🚀   🎓   🐸👑   🪝   🏆   ✨</p>
 
 ## 📍 Estado
-Web funcionando como academia: cada tema tiene portada (objetivos, minutos, apartados con estado), una página por apartado con índice lateral, secciones con idea clave / concepto / explicación / ejemplo / ojo, resumen y repaso, y un cierre con resumen, mapa, tarjetas y test del tema. Progreso guardado en el navegador. 98 tests en verde. Tema 1.2 en curso: lección 1 publicada (estado `parcial`); mañana se siguen las lecciones 2-4 con el mismo flujo. Luego Fase 9 (Vercel).
+Web funcionando como academia: cada tema tiene portada (objetivos, minutos, apartados con estado), una página por apartado con índice lateral, secciones con idea clave / concepto / explicación / ejemplo / ojo, resumen y repaso, y un cierre con resumen, mapa, tarjetas y test del tema. Progreso guardado en el navegador. 99 tests en verde. Tema 1.2 en curso: lección 1 publicada (estado `parcial`); mañana se siguen las lecciones 2-4 con el mismo flujo. Luego Fase 9 (Vercel).
 
 ## ✨ Qué es
 Web-curso de «Organización del almacén» (COML0045): portada + interior estilo Moodle, temario explicado fácil, repasos y evaluaciones, y progreso real.
@@ -41,6 +41,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | índice lateral, botones anterior/siguiente, marca de fin | src/features/temario/components/IndiceLateral.tsx · NavApartados.tsx · Navegacion.module.css | Apartado, Cierre |
 | sección resaltada en el índice al bajar o al pulsarla (círculo ✓ vista / vacío sin ver) | src/features/temario/hooks/useSeccionActual.ts (scroll) · regla en src/lib/seccionActual.ts (línea de lectura al 35 % de la pantalla) · se usa en ApartadoPage → IndiceLateral | Apartado |
 | tarjetas en horizontal (cada una a toda la fila: cabecera con insignia, título y número; texto con palabra clave resaltada y 🏭 ejemplo en recuadro; hover elegante) | campo `disposicion: "horizontal"` del bloque de tarjetas · src/features/temario/components/TarjetasHorizontales.tsx + .module.css · cómo se lee cada línea («Ejemplo:», «X =», «X:») en src/lib/lineaTarjeta.ts | Tema, Materiales |
+| resumen tipo infografía (mini tarjetas en rejilla con imagen, color y 1-2 líneas) | campo `disposicion: "resumen"` (tarjetas o pasos) · src/features/temario/components/TarjetasResumen.tsx + .module.css | Tema |
 | tarjetas de repaso | src/features/temario/components/TarjetasRepaso.tsx (salen del glosario) | Cierre |
 | direcciones de las páginas de un tema | src/features/temario/rutas.ts | portada, temario, tema, evaluación |
 | maquetación de las páginas de un tema (columna del índice, lista de apartados, repaso) | src/features/temario/Tema.module.css | portada del tema, apartado, cierre |
@@ -99,6 +100,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | 2026-12-18 | 8 imágenes de Oscar en las secciones (`public/fotos/`). Las que tienen texto van como `esquema` (enteras, a todo el ancho, clic para ampliar); las de otras webs llevan `credito` | Una imagen asienta el concepto; los esquemas recortados no se leen |
 | 2026-12-17 | Tabla de palés: las celdas vacías del PDF se rellenan con el ancho de la fila anterior | Es la lectura lógica de la tabla original |
 | 2026-12-19 | La sección actual del índice es la última cuyo principio ha cruzado el 35 % superior de la pantalla; al pulsar en el índice se elige al momento (400 ms sin recalcular) | El resaltado sigue la lectura y no salta con el propio salto del clic |
+| 2026-12-19 | Cuando dos secciones cuentan lo mismo, una es la teoría completa (`horizontal`, foto pequeña al lado) y la otra un resumen (`resumen`, rejilla tipo infografía); los esquemas nunca se agrandan por encima de su tamaño real (máx. 24rem de alto) y las fotos van a 16rem | Pedido por Oscar: imágenes grandes y feas, y las zonas físicas explicadas dos veces seguidas |
 
 ## 🎫 Tickets abiertos
 _(ninguno)_
@@ -130,7 +132,7 @@ _(ninguno)_
 ## 💾 Datos (forma)
 - **FichaCurso** (`curso.json`): código, horas, semanas, tutor, notaMinima, resumen[], evaluacion[{porcentaje…}], criteriosParticipacion[], modulos[{id, temas[{id, codigo, titulo, estado}]}].
 - **Tema** = `tema.json` (id, codigo, titulo, emoji, estado, objetivos[], mapa?, cierre{textoOficial[], enCorto[]}) + `apartados[]`. **Apartado**: id, numero, titulo, emoji, bloques[], resumen[], repaso[].
-- **Bloque** (= sección): id, tipo (texto · tarjetas · pestanas · lista · tabla · desplegable · audio · video · destacado · pasos), disposicion? (horizontal, solo tarjetas), titulo, emoji, estado, textoOficial[], enCorto[], ideaClave?, concepto?{termino, definicion}, ejemplo?, ojo?, ilustracion?, fotos?[], items?[], tabla?, transcripcion?, nota?.
+- **Bloque** (= sección): id, tipo (texto · tarjetas · pestanas · lista · tabla · desplegable · audio · video · destacado · pasos), disposicion? (horizontal = teoría a toda la fila con foto al lado · resumen = rejilla tipo infografía; tarjetas o pasos), titulo, emoji, estado, textoOficial[], enCorto[], ideaClave?, concepto?{termino, definicion}, ejemplo?, ojo?, ilustracion?, fotos?[], items?[], tabla?, transcripcion?, nota?.
 - **Pregunta**: id, tipo (test · verdaderoFalso), enunciado, opciones[], correcta, explicacion, origen.
 - **Evaluacion**: id, tipo, preguntas[], intentos[{fecha, nota, sobre, respuestasDadas}].
 

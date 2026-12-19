@@ -1,0 +1,81 @@
+/* Resumen tipo infografía: mini tarjetas en rejilla con imagen arriba, color propio y hover (no son botones). */
+.rejilla {
+  list-style: none;
+  margin: var(--espacio-4) 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+  gap: var(--espacio-4);
+}
+
+.tarjeta {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--color-fondo);
+  border: var(--grosor-borde) solid var(--color-borde);
+  border-top: var(--grosor-acento) solid var(--ilu);
+  border-radius: var(--radio-lg);
+  transition: transform var(--transicion), box-shadow var(--transicion), border-color var(--transicion);
+}
+
+.tarjeta:hover,
+.tarjeta:focus-within {
+  transform: var(--elevar);
+  box-shadow: var(--sombra);
+  border-color: var(--ilu);
+}
+
+.foto {
+  padding: var(--espacio-3) var(--espacio-3) 0;
+  background: var(--ilu-fondo);
+}
+
+.foto > div {
+  margin: 0 0 var(--espacio-2);
+}
+
+.cabecera {
+  display: flex;
+  align-items: center;
+  gap: var(--espacio-3);
+  padding: var(--espacio-3) var(--espacio-4) 0;
+}
+
+.insignia {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  font-size: 1.1rem;
+  background: var(--ilu-fondo);
+  border: var(--grosor-borde-fuerte) solid var(--ilu);
+}
+
+.titulo {
+  margin: 0;
+  font-size: var(--texto-sm);
+  line-height: var(--interlineado-titulo);
+  color: var(--ilu);
+}
+
+.texto {
+  padding: var(--espacio-2) var(--espacio-4) var(--espacio-4);
+  font-size: var(--texto-sm);
+}
+
+.texto ul {
+  margin: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tarjeta {
+    transition: none;
+  }
+
+  .tarjeta:hover {
+    transform: none;
+  }
+}

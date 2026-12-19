@@ -121,6 +121,7 @@
     {
       "id": "t1-1-l1-zonas",
       "tipo": "tarjetas",
+      "disposicion": "horizontal",
       "titulo": "Componentes del almacén: zonas físicas principales",
       "emoji": "🗺️",
       "estado": "completo",
@@ -133,9 +134,8 @@
         "Un almacén se compone de varias zonas físicas bien diferenciadas y de elementos materiales (estanterías, equipos de manutención, sistemas de información) que permiten recibir, almacenar, preparar y expedir mercancías de forma eficiente."
       ],
       "enCorto": [
-        "6 zonas, en el orden en que viaja la mercancía: 🚚 llega → 🔍 se revisa → 🏬 se guarda → 🧺 se prepara → 📤 sale. Más 🏢 oficinas, que dan soporte a todo."
+        "La teoría completa de las 6 zonas, en el orden en que viaja la mercancía: 🚚 llega → 🔍 se revisa → 🏬 se guarda → 🧺 se prepara → 📤 sale. Más 🏢 oficinas, que dan soporte a todo."
       ],
-      "ilustracion": "ilu-recorrido-6-zonas",
       "items": [
         {
           "id": "carga-descarga",
@@ -148,6 +148,7 @@
           "enCorto": [
             "Para qué: que lleguen y salgan camiones y furgonetas.",
             "Tiene: muelles y rampas.",
+            "Equipos típicos: rampa niveladora, transpaleta y carretilla.",
             "Consigue: pasar la mercancía rápido y seguro, sin esperas.",
             "Moderna: control de accesos automático, señales y equipo para mercancía peligrosa.",
             "👀 En la imagen: el camión pegado al muelle numerado, la rampa bajada y un operario sacando la mercancía con la transpaleta."
@@ -171,7 +172,7 @@
           "enCorto": [
             "Para qué: apuntar TODO lo que entra.",
             "Se revisa: papeles (albarán), estado del producto, cantidad y embalaje.",
-            "Se detectan fallos y se hace una primera clasificación.",
+            "Fallos (caja rota, faltan unidades): se detectan aquí, ANTES de guardar, y se hace una primera clasificación.",
             "Consigue: trazabilidad = saber de dónde viene y dónde está cada cosa.",
             "👀 En la imagen: mesas donde se revisan las cajas, un operario con el lector de códigos y una cinta que pasa por un escáner de control."
           ],
@@ -194,6 +195,7 @@
           "enCorto": [
             "El corazón del almacén: aquí se guarda.",
             "Dónde: estanterías, palés o apilado.",
+            "Ubicación: cada palé tiene su sitio (pasillo, módulo y nivel), como la dirección de una casa.",
             "Prioridades: 📐 espacio, 🦺 seguridad, 🤲 acceso fácil y 🔄 buena rotación.",
             "Control: señales + RFID (etiquetas que se leen por radio) y códigos de barras.",
             "👀 En la imagen: estanterías altas en filas, carretillas elevadoras moviendo palés y los iconos de código de barras y RFID que controlan cada ubicación."
@@ -217,6 +219,7 @@
           "enCorto": [
             "Picking = coger del almacén lo que ha pedido el cliente.",
             "Se hace: seleccionar, agrupar, reenvasar, empaquetar y etiquetar.",
+            "Orden: seleccionar → agrupar → empaquetar → etiquetar.",
             "Objetivo: cero errores y entrega rápida.",
             "Ejemplo: piden 2 cajas de tornillos y 1 taladro → los coges, los juntas, los empaquetas y etiquetas.",
             "👀 En la imagen: operarios cogiendo productos de las estanterías pequeñas y juntándolos en mesas para empaquetarlos; las flechas marcan el camino hacia expedición."
@@ -261,7 +264,8 @@
           ],
           "enCorto": [
             "No mueven mercancía, pero sin ellas el almacén no funciona.",
-            "Hay: 🗂️ oficinas, 🚿 vestuarios, 🔧 zona técnica de mantenimiento y 🎓 sala de formación y reuniones.",
+            "Hay: 🗂️ oficinas (gestión y SGA), 🚿 vestuarios, 🔧 zona técnica de mantenimiento y 🎓 sala de formación y reuniones.",
+            "Consiguen: un entorno seguro, buena comunicación interna y que todo funcione.",
             "👀 En la imagen: despachos con ordenadores, una sala de reuniones y los servicios; desde aquí se controla todo sin tocar la mercancía."
           ],
           "foto": {
@@ -279,15 +283,16 @@
     {
       "id": "t1-1-l1-cadena-interna",
       "tipo": "pasos",
-      "titulo": "Cadena de suministro interna: el recorrido paso a paso",
-      "emoji": "🔗",
+      "disposicion": "resumen",
+      "titulo": "Resumen: el recorrido de la mercancía en 6 pasos",
+      "emoji": "🧭",
       "estado": "completo",
       "ideaClave": "Dentro del almacén, un producto hace siempre el mismo viaje: llega → se revisa → se guarda → se prepara → sale, y las oficinas dan soporte a todo.",
       "textoOficial": [],
       "enCorto": [
-        "Esta imagen resume las 6 zonas que acabas de ver, en el orden en que viaja un producto.",
-        "👀 = lo que ves en el dibujo · 📚 = la teoría que hay detrás."
+        "Repaso de un vistazo de las 6 zonas que acabas de estudiar: un paso por zona y lo esencial en dos líneas. La teoría completa está en la sección anterior."
       ],
+      "ilustracion": "ilu-recorrido-6-zonas",
       "items": [
         {
           "id": "llega",
@@ -301,10 +306,8 @@
             "esquema": true
           },
           "enCorto": [
-            "👀 En la imagen: el camión atraca en el muelle con la rampa bajada; un operario saca los palés con la transpaleta y otro los lleva junto a las estanterías.",
-            "📚 Es la zona de muelles y rampas: por aquí entra (y sale) toda la mercancía.",
-            "🎯 Objetivo: descargar rápido y seguro, sin que el camión espere.",
-            "🧰 Equipos típicos: rampa niveladora, transpaleta y carretilla."
+            "El camión atraca en el muelle y se descarga con rampa y transpaleta.",
+            "🎯 Rápido y seguro, sin que el camión espere."
           ],
           "textoOficial": []
         },
@@ -320,10 +323,8 @@
             "esquema": true
           },
           "enCorto": [
-            "👀 En la imagen: el operario escanea las cajas y las compara con el albarán; una de ellas llega dañada.",
-            "📚 Se comprueba que llega lo pedido: papeles (albarán), cantidad, estado y embalaje.",
-            "❌ Si algo falla (caja rota, faltan unidades) se detecta aquí, ANTES de guardarlo.",
-            "📡 Al escanear, la mercancía queda registrada en el sistema: eso es la trazabilidad."
+            "Se escanea y se compara con el albarán: cantidad, estado y embalaje.",
+            "❌ Los fallos se detectan aquí, antes de guardar."
           ],
           "textoOficial": []
         },
@@ -339,17 +340,15 @@
             "esquema": true
           },
           "enCorto": [
-            "👀 En la imagen: estanterías altas con las cajas en orden, etiquetas con código y RFID, y una carretilla elevadora subiendo un palé.",
-            "📚 Es el corazón del almacén: cada palé va a su ubicación (pasillo, módulo y nivel), como la dirección de una casa.",
-            "🎯 Prioridades: aprovechar el espacio, seguridad, acceso fácil y buena rotación.",
-            "📡 El RFID (etiquetas con chip que se leen por radio, sin verlas) y los códigos de barras dicen al sistema qué hay y dónde está."
+            "Cada palé va a su ubicación: pasillo, módulo y nivel.",
+            "📡 RFID y códigos de barras dicen qué hay y dónde."
           ],
           "textoOficial": []
         },
         {
           "id": "prepara",
           "emoji": "🧺",
-          "titulo": "Paso 4 · Preparación o picking: se prepara",
+          "titulo": "Paso 4 · Picking: se prepara",
           "foto": {
             "src": "/fotos/cadena-paso-4.jpg",
             "alt": "Paso 4: un operario coge 2 tornillos y 1 taladro de la estantería, los empaqueta y la impresora saca la etiqueta",
@@ -358,10 +357,8 @@
             "esquema": true
           },
           "enCorto": [
-            "👀 En la imagen: el operario coge del estante lo que pide el cliente (2 tornillos + 1 taladro), lo mete en una caja, la cierra con cinta y la impresora saca la etiqueta.",
-            "📚 Picking = coger del almacén lo que ha pedido el cliente.",
-            "🔁 Orden: seleccionar → agrupar → empaquetar → etiquetar.",
-            "🎯 Objetivo: cero errores y rapidez."
+            "Se coge lo que pide el cliente, se empaqueta y se etiqueta.",
+            "🎯 Cero errores y rapidez."
           ],
           "textoOficial": []
         },
@@ -377,9 +374,8 @@
             "esquema": true
           },
           "enCorto": [
-            "👀 En la imagen: palés ya preparados y retractilados; un operario los lleva con la transpaleta al camión y otro revisa la hoja del envío.",
-            "📚 Aquí se hace la revisión final, se paletiza y se preparan los papeles del transporte.",
-            "🔁 Picking PREPARA el pedido; expedición lo REVISA y lo ENVÍA."
+            "Revisión final, paletizado y papeles del transporte.",
+            "🔁 Picking PREPARA; expedición REVISA y ENVÍA."
           ],
           "textoOficial": []
         },
@@ -395,9 +391,8 @@
             "esquema": true
           },
           "enCorto": [
-            "👀 En la imagen: personas en la oficina con ordenadores y gráficas, un panel de herramientas y equipo de seguridad (casco, chaleco, botiquín).",
-            "📚 No mueven mercancía, pero sin ellas el almacén no funciona.",
-            "🗂️ Oficinas (gestión y SGA), 🔧 mantenimiento de los equipos y 🦺 seguridad laboral."
+            "Gestión (SGA), mantenimiento y seguridad.",
+            "No mueven mercancía, pero sin ellas nada funciona."
           ],
           "textoOficial": []
         }

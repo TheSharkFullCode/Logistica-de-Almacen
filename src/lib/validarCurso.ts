@@ -33,8 +33,8 @@ export function validarBloque(bloque: Bloque): string[] {
   if (TIPOS_CON_ITEMS.includes(bloque.tipo) && !bloque.items?.length) errores.push(`${donde}: le faltan items`);
   if (bloque.disposicion && !DISPOSICIONES.includes(bloque.disposicion)) {
     errores.push(`${donde}: disposición desconocida «${bloque.disposicion}»`);
-  } else if (bloque.disposicion && bloque.tipo !== 'tarjetas') {
-    errores.push(`${donde}: la disposición solo vale para tarjetas`);
+  } else if (bloque.disposicion && bloque.tipo !== 'tarjetas' && bloque.tipo !== 'pasos') {
+    errores.push(`${donde}: la disposición solo vale para tarjetas o pasos`);
   }
   if (bloque.tipo === 'tabla') {
     if (!bloque.tabla) errores.push(`${donde}: le falta la tabla`);
