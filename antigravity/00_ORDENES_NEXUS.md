@@ -3,6 +3,7 @@
 
 > **Quién manda aquí:** NEXUS ha construido este proyecto y lo conoce entero. Estas órdenes **prevalecen sobre tu `PLAN.md`**.
 > Las reglas R1-R9 de `INSTRUCCIONES_ANTIGRAVITY.md` siguen vigentes, sin excepción.
+> 📎 **Documentos hermanos:** `01_COMO_CREAR_IMAGENES.md` (cómo se hacen y colocan las imágenes, con scripts) y `02_DEBERES.md` (la lista de tareas en orden).
 > **Cómo se trabaja:**
 > 1. Primero cumples la parte 1 (corregir tus md).
 > 2. Después rehaces `PLAN.md` con las tareas N-01 a N-40 de este documento.
