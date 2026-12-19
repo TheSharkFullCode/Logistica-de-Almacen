@@ -6,10 +6,11 @@ import { preguntasTema } from '../../lib/curso';
 import comun from '../../components/comun.module.css';
 import { evaluaciones, temas } from '../../data/indice';
 import { useProgreso } from '../../store/progresoStore';
+import { aciertosDeNota } from '../../lib/corregir';
 
 export default function EvaluacionesPage() {
   const { notas } = useProgreso();
-  const nota = (id: string) => (notas[id] === undefined ? 'Sin hacer' : `Mejor nota: ${notas[id]} / 10`);
+  const nota = (id: string, total: number) => (notas[id] === undefined ? 'Sin hacer' : `Mejor resultado: ${aciertosDeNota(notas[id], total)} de ${total}`);
 
   return (
     <>
@@ -21,7 +22,7 @@ export default function EvaluacionesPage() {
             <Link key={ev.id} to={`/evaluacion/${ev.id}`} className={comun.tarjeta}>
               <h3>{ev.titulo}</h3>
               <p className={comun.suave}>{ev.preguntas.length} preguntas</p>
-              <span className={comun.insignia}>{nota(ev.id)}</span>
+              <span className={comun.insignia}>{nota(ev.id, ev.preguntas.length)}</span>
             </Link>
           ))}
         </div>
@@ -34,7 +35,7 @@ export default function EvaluacionesPage() {
               <span className={comun.insignia}>Tema {tema.codigo}</span>
               <h3>{tema.emoji} {tema.titulo}</h3>
               <p className={comun.suave}>{preguntasTema(tema).length} preguntas de todos sus apartados</p>
-              <span className={comun.insignia}>{nota(`test-${tema.id}`)}</span>
+              <span className={comun.insignia}>{nota(`test-${tema.id}`, preguntasTema(tema).length)}</span>
             </Link>
           ))}
         </div>
@@ -47,7 +48,7 @@ export default function EvaluacionesPage() {
               <Link key={apartado.id} to={{ pathname: rutaApartado(tema.id, apartado.id), hash: 'repaso' }} className={comun.tarjeta}>
                 <span className={comun.insignia}>Tema {tema.codigo} · Apartado {apartado.numero}</span>
                 <h3>{apartado.emoji} {apartado.titulo}</h3>
-                <p className={comun.tenue}>{nota(`repaso-${apartado.id}`)}</p>
+                <p className={comun.tenue}>{nota(`repaso-${apartado.id}`, apartado.repaso.length)}</p>
               </Link>
             )),
           )}

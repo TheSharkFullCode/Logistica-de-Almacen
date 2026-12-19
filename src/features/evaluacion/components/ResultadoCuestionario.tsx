@@ -1,19 +1,20 @@
-// Resultado de la pausa, sin decimales: «3 de 3 · ¡Misión superada!» con confeti, o qué repasar y repetir.
-import type { Pregunta } from '../../../../../types/curso';
-import { aprobado, corregir } from '../../../../../lib/corregir';
-import { fichaCurso } from '../../../../../data/indice';
-import ConSiglas from '../../ConSiglas';
+// Resultado del cuestionario, sin decimales: «3 de 3» con confeti al aprobar, o qué repasar y repetir.
+import type { Pregunta } from '../../../types/curso';
+import { aprobado, corregir } from '../../../lib/corregir';
+import { fichaCurso } from '../../../data/indice';
+import ConSiglas from '../../temario/components/ConSiglas';
 import Confeti from './Confeti';
 import estilos from './Resultado.module.css';
-import botones from './Pausa.module.css';
+import botones from './Cuestionario.module.css';
 
 interface Props {
   preguntas: Pregunta[];
   respuestas: Record<string, string>;
+  alAprobar: string;
   onRepetir: () => void;
 }
 
-export default function ResultadoPausa({ preguntas, respuestas, onRepetir }: Props) {
+export default function ResultadoCuestionario({ preguntas, respuestas, alAprobar, onRepetir }: Props) {
   const { aciertos, total, nota, falladas } = corregir(preguntas, respuestas);
   const bien = aprobado(nota, fichaCurso.notaMinima);
   return (
@@ -21,7 +22,7 @@ export default function ResultadoPausa({ preguntas, respuestas, onRepetir }: Pro
       {bien ? <Confeti /> : null}
       <p className={estilos.marcador}>{bien ? '🎉' : '💪'} {aciertos} de {total}</p>
       <p className={estilos.mensaje}>
-        {bien ? '¡Misión superada! Abajo tienes el botón para seguir 👇' : `Aún no: necesitas acertar más de la mitad para abrir la siguiente misión.`}
+        {bien ? alAprobar : 'Aún no: necesitas acertar al menos la mitad para aprobar.'}
       </p>
       {falladas.length ? (
         <ul className={estilos.repasar} aria-label="Repasa">

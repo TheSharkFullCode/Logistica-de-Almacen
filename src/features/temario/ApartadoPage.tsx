@@ -67,7 +67,7 @@ export default function ApartadoPage() {
           {siguiente ? (
             <FinMision actual={mision} siguiente={siguiente} abierta={misiones.visible + 1 < misiones.abiertas} ruta={ruta} />
           ) : (
-            <FinApartado tema={tema} apartado={apartado} vecinos={vecinos} notas={notas} />
+            <FinApartado tema={tema} apartado={apartado} vecinos={vecinos} />
           )}
         </div>
       </div>

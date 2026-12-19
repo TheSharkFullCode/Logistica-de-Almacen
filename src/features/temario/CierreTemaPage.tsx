@@ -16,7 +16,7 @@ import estilos from './Tema.module.css';
 
 export default function CierreTemaPage() {
   const { temaId } = useParams();
-  const { vistos, notas } = useProgreso();
+  const { vistos } = useProgreso();
   const tema = buscarTema(temas, temaId);
   if (!tema) return <NoEncontradaPage />;
 
@@ -58,10 +58,8 @@ export default function CierreTemaPage() {
           {preguntas.length > 0 ? (
             <section id="test" className={estilos.repaso}>
               <h2>📝 Test del tema {tema.codigo}</h2>
-              <p className={comun.tenue}>
-                {preguntas.length} preguntas de todos los apartados. {notas[idTest] === undefined ? 'Aún no lo has hecho.' : `Tu mejor nota: ${notas[idTest]} / 10`}
-              </p>
-              <Cuestionario key={tema.id} id={idTest} preguntas={preguntas} />
+              <p className={comun.tenue}>{preguntas.length} preguntas de todos los apartados. Apruébalo para abrir el siguiente tema.</p>
+              <Cuestionario key={tema.id} id={idTest} preguntas={preguntas} alAprobar="¡Tema superado! Ya puedes pasar al siguiente tema 👇" />
             </section>
           ) : null}
 

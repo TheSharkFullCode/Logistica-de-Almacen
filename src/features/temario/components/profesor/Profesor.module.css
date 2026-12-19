@@ -96,6 +96,17 @@
   color: var(--color-texto-suave);
 }
 
+/* ☕ Pausa: caja ámbar que envuelve al cuestionario */
+.pausa {
+  --acento-cuestionario: var(--ilu-ambar);
+  margin-top: var(--espacio-5);
+  padding: var(--espacio-5);
+  border-radius: var(--radio-lg);
+  background: var(--ilu-ambar-fondo);
+  border: var(--grosor-borde-fuerte) solid var(--ilu-ambar);
+  overflow: hidden;
+}
+
 /* 🎯 Chuleta */
 .chuleta {
   margin-top: var(--espacio-6);

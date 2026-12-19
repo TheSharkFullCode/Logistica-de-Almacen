@@ -12,10 +12,9 @@ interface Props {
   tema: Tema;
   apartado: Apartado;
   vecinos: Vecinos;
-  notas: Record<string, number>;
 }
 
-export default function FinApartado({ tema, apartado, vecinos, notas }: Props) {
+export default function FinApartado({ tema, apartado, vecinos }: Props) {
   const idRepaso = `repaso-${apartado.id}`;
   return (
     <>
@@ -28,8 +27,8 @@ export default function FinApartado({ tema, apartado, vecinos, notas }: Props) {
       {apartado.repaso.length > 0 ? (
         <section id="repaso" className={estilos.repaso}>
           <h2>✅ Comprueba lo aprendido</h2>
-          <p className={comun.tenue}>{notas[idRepaso] === undefined ? 'Aún no lo has hecho.' : `Tu mejor nota: ${notas[idRepaso]} / 10`}</p>
-          <Cuestionario key={apartado.id} id={idRepaso} preguntas={apartado.repaso} />
+          <p className={comun.tenue}>El test del apartado. Apruébalo para abrir el siguiente.</p>
+          <Cuestionario key={apartado.id} id={idRepaso} preguntas={apartado.repaso} alAprobar="¡Apartado superado! Ya puedes pasar al siguiente 👇" />
         </section>
       ) : null}
 

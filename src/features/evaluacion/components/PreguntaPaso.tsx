@@ -1,7 +1,7 @@
-// Una pregunta de la pausa: opciones en cuadrícula y, al elegir, ✅ / ❌ con la explicación al momento.
-import type { Pregunta } from '../../../../../types/curso';
-import ConSiglas from '../../ConSiglas';
-import estilos from './Pausa.module.css';
+// Una pregunta del cuestionario: opciones en cuadrícula y, al elegir, ✅ / ❌ con la explicación al momento.
+import type { Pregunta } from '../../../types/curso';
+import ConSiglas from '../../temario/components/ConSiglas';
+import estilos from './Cuestionario.module.css';
 
 interface Props {
   numero: number;
@@ -13,7 +13,7 @@ interface Props {
   onSiguiente: () => void;
 }
 
-export default function PreguntaPausa({ numero, total, pregunta, orden, elegida, onElegir, onSiguiente }: Props) {
+export default function PreguntaPaso({ numero, total, pregunta, orden, elegida, onElegir, onSiguiente }: Props) {
   const acertada = elegida === pregunta.correcta;
   const correcta = pregunta.opciones.find((o) => o.id === pregunta.correcta);
   const clase = (id: string) => {

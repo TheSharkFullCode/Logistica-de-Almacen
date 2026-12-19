@@ -28,3 +28,8 @@ export function corregir(preguntas: Pregunta[], respuestas: Record<string, strin
 export function aprobado(nota: number, notaMinima: number): boolean {
   return nota >= notaMinima;
 }
+
+/** Pasa una nota guardada (sobre 10) a aciertos, para enseñarla como «N de M» sin decimales. */
+export function aciertosDeNota(nota: number, total: number): number {
+  return Math.round((nota / NOTA_MAXIMA) * total);
+}

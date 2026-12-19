@@ -4,6 +4,7 @@ import comun from '../../components/comun.module.css';
 import { evaluaciones, fichaCurso, planSemanal } from '../../data/indice';
 import { acciones, useProgreso } from '../../store/progresoStore';
 import estilos from './MiCursoPage.module.css';
+import { aciertosDeNota } from '../../lib/corregir';
 
 function formatearFecha(iso: string): string {
   return new Date(`${iso}T12:00:00`).toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long' });
@@ -70,7 +71,7 @@ export default function MiCursoPage() {
               <div key={ev.id} className={comun.tarjeta}>
                 <h3>{ev.titulo}</h3>
                 <p>En la plataforma: <strong>{plataforma ? `${plataforma.nota} / ${plataforma.sobre}` : '—'}</strong></p>
-                <p>Mejor práctica aquí: <strong>{practica === undefined ? '—' : `${practica} / 10`}</strong></p>
+                <p>Mejor práctica aquí: <strong>{practica === undefined ? '—' : `${aciertosDeNota(practica, ev.preguntas.length)} de ${ev.preguntas.length}`}</strong></p>
               </div>
             );
           })}

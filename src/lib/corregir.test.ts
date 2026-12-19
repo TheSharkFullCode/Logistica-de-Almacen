@@ -1,7 +1,7 @@
 // Tests de la corrección de preguntas.
 import { describe, expect, it } from 'vitest';
 import type { Pregunta } from '../types/curso';
-import { aprobado, corregir } from './corregir';
+import { aciertosDeNota, aprobado, corregir } from './corregir';
 
 const pregunta = (id: string, correcta: string): Pregunta => ({
   id, tipo: 'test', enunciado: id, correcta, explicacion: 'x', origen: 'curso',
@@ -20,4 +20,12 @@ describe('corregir', () => {
 describe('aprobado', () => {
   it('5 es apto', () => expect(aprobado(5, 5)).toBe(true));
   it('4,99 no es apto', () => expect(aprobado(4.99, 5)).toBe(false));
+});
+
+describe('aciertosDeNota', () => {
+  it('pasa la nota guardada a «N de M» sin decimales', () => {
+    expect(aciertosDeNota(6.67, 3)).toBe(2);
+    expect(aciertosDeNota(10, 5)).toBe(5);
+    expect(aciertosDeNota(0, 4)).toBe(0);
+  });
 });
