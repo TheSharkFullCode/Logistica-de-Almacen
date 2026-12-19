@@ -62,8 +62,9 @@ export default function Bloque({ bloque, visto, nivel = 'h3' }: Props) {
       {bloque.fotos ? <Galeria fotos={bloque.fotos} /> : null}
 
       {bloque.transcripcion ? <blockquote className={estilos.transcripcion}>🔊 {bloque.transcripcion}</blockquote> : null}
-      {bloque.items ? <Items tipo={bloque.tipo} items={bloque.items} modo={modo} disposicion={bloque.disposicion} /> : null}
+      {/* Primero el dibujo (el mapa) y después las tarjetas (los detalles). */}
       {bloque.ilustracion ? <Ilustracion id={bloque.ilustracion} /> : null}
+      {bloque.items ? <Items tipo={bloque.tipo} items={bloque.items} modo={modo} disposicion={bloque.disposicion} /> : null}
       {bloque.tabla ? <Tabla tabla={bloque.tabla} /> : null}
       <EjemploOjo ejemplo={bloque.ejemplo} ojo={bloque.ojo} />
       {bloque.siglas ? <SiglasSeccion lista={bloque.siglas} /> : null}

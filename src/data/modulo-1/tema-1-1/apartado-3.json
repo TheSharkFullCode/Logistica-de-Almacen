@@ -304,7 +304,7 @@
         "Automáticos: También llamados almacenes de alta densidad, se habla de almacenes automáticos cuando la relación capacidad/volumen supera el 50%, siempre que el índice de accesibilidad sea del 100%. Cuanto más rutinario sea el movimiento de las mercancías, mayor podrá ser el grado de automatización. El máximo grado de automatización se da cuando todos los movimientos los realizan máquinas a la orden del ordenador central. Para esto, las cargas deben ser totalmente homogéneas o con variaciones muy pequeñas y teniendo instalados aparatos totalmente automáticos y programables para la carga y descarga de las estanterías y otros sistemas en los que se alojen las mercancías (carruseles, miniloads, etc.)."
       ],
       "enCorto": [
-        "Cuanto más automático, más alto, pasillos más estrechos y menos personas."
+        "3 tipos: 🧍 convencionales (hasta 10 m, manual o carretillas, pasillos anchos) → 🤖 automatizados (de 15 a más de 40 m, casi todo con máquinas) → 💻 automáticos o de alta densidad (todo lo mueven máquinas a la orden del ordenador central)."
       ],
       "tabla": {
         "columnas": [

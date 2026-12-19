@@ -150,7 +150,7 @@
         "Cada tipo responde a necesidades operativas diferentes y requiere enfoques organizativos específicos."
       ],
       "enCorto": [
-        "Cada almacén se organiza según lo que guarda y para qué sirve (lo verás a fondo en el Apartado 3)."
+        "4 tipos según lo que guardan: 🌾 materias primas (alimentan la fabricación) · ⚙️ productos en proceso (apoyan la fabricación) · 📦 producto terminado (abastece al mercado) · 🚚 distribución (nodo intermedio de la red). Lo verás a fondo en el Apartado 3."
       ],
       "ejemplo": "No se organiza igual el almacén de harina de una panadería industrial que el de una tienda online de ropa.",
       "puente": "Ahora entramos dentro del almacén. Su primer componente son las zonas físicas: el recorrido que hace la mercancía.",
@@ -704,7 +704,7 @@
         "La adecuada selección, implementación y mantenimiento de estos elementos materiales son claves para el éxito de cualquier almacén moderno, contribuyendo directamente a la mejora de la productividad, la reducción de costes y el aumento de la satisfacción del cliente final."
       ],
       "enCorto": [
-        "Elegir bien + instalar bien + mantener bien = más productividad, menos costes y clientes contentos."
+        "3 pasos con los elementos: 🛒 seleccionarlos · 🔧 implementarlos · 🛠️ mantenerlos. 3 premios: 📈 productividad · 💶 menos costes · 😊 cliente final satisfecho."
       ],
       "ejemplo": "Una carretilla sin revisar se avería en plena campaña de Navidad: los pedidos se retrasan y hay que pagar horas extra.",
       "puente": "Con el espacio y los equipos no basta: hay que organizarlos. Vienen los componentes organizativos.",
@@ -1007,7 +1007,7 @@
         "Por lo tanto, podemos entender el almacén desde varios puntos de vista diferentes."
       ],
       "enCorto": [
-        "3 formas de ver el almacén, de menos a más: 1️⃣ un sitio donde espera la mercancía → 2️⃣ un sitio donde se trabaja con ella → 3️⃣ un sitio donde se le añade valor."
+        "Cada forma incluye a la anterior y suma algo más: 1️⃣ mantenimiento de inventarios (la mercancía espera) → 2️⃣ actividades tradicionales (recibir, mover, guardar, preparar, expedir) → 3️⃣ actividades base del proceso logístico (consolidar, etiquetar, envasar, montar…)."
       ],
       "items": [
         {
@@ -1072,7 +1072,7 @@
         "Esto no delimita las circunstancias del producto almacenado, por este motivo se puede aplicar tanto a necesidades externas como a necesidades internas entre diversas áreas o procesos. También es necesario recalcar que existen otras razones de naturaleza financiera únicamente, que dan sentido al uso de almacenes por parte de una empresa."
       ],
       "enCorto": [
-        "Almacenamos porque nunca se consume en el mismo instante en que se fabrica.",
+        "El tiempo entre preparar algo para consumirlo y consumirlo nunca es cero: cuesta ajustar oferta y demanda, o el propio producto lo exige.",
         "Sirve para clientes de fuera y también entre departamentos de la propia empresa.",
         "A veces la razón es solo de dinero (comprar más para que salga más barato)."
       ],
@@ -1114,7 +1114,7 @@
         "Tradicionalmente el inventario no era más que una cifra en la columna del activo de la empresa. Todavía en muchas empresas se presenta igual, pero la realidad es que esta forma de ver los inventarios no está completa porque no deja ver la situación real con respecto a la operativa de la empresa."
       ],
       "enCorto": [
-        "Comprar mucho de golpe = más barato, pero necesitas más sitio y más movimientos.",
+        "Es un intercambio: 💶 ganas en precio ↔ 📦 pagas en espacio y en movimientos de material más complejos.",
         "El inventario no es solo un número en la contabilidad: es mercancía real que ocupa sitio y cuesta mover."
       ],
       "ejemplo": "Un bar compra 100 cajas de refrescos en vez de 10 porque así le hacen descuento. Ahorra dinero, pero necesita un almacén más grande para guardarlas.",

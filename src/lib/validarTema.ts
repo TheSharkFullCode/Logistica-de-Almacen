@@ -1,6 +1,7 @@
 // Validación de un tema: estructura Tema → Apartado → Sección (bloque) y rigor de cada sección.
 import type { Bloque, Tema } from '../types/curso';
 import { validarBloque, validarIdsUnicos, validarPregunta } from './validarCurso';
+import { parecido, UMBRAL_REPETIDA } from './parecido';
 
 /** Todo el texto oficial de un bloque y sus items, para comprobar que una definición sale de ahí. */
 function textoOficialCompleto(bloque: Bloque): string {
@@ -15,6 +16,10 @@ export function validarSeccion(bloque: Bloque): string[] {
   const donde = `sección ${bloque.id}`;
   const errores: string[] = [];
   if (!bloque.ideaClave?.trim()) errores.push(`${donde}: le falta la idea clave`);
+  const idea = bloque.ideaClave ?? '';
+  bloque.enCorto
+    .filter((linea) => idea && parecido(idea, linea) >= UMBRAL_REPETIDA)
+    .forEach((linea) => errores.push(`${donde}: el «en corto» repite la idea clave: «${linea.slice(0, 60)}…»`));
   if (bloque.concepto) {
     const { termino, definicion } = bloque.concepto;
     if (!termino.trim() || !definicion.trim()) errores.push(`${donde}: concepto incompleto`);

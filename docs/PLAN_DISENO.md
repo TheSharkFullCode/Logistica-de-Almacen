@@ -48,13 +48,16 @@
 - Margen al saltar a una sección, para que el título no quede bajo el menú.
 - La etiqueta del encabezado («Módulo 1 · Tema 1.1 · …») sin cortes feos en el móvil.
 
+## ✅ Resultado
+El apartado 1 pasa de 27.333 px seguidos a misiones de ~6.000 px. Sin errores de consola en las 14 páginas y sin desbordar en el móvil (390 px).
+
 ## 🛣️ 3. Orden de trabajo (una fase = un commit)
 - [x] **Fase 1 · Arreglos** (E): móvil, margen de salto, etiqueta del encabezado.
 - [x] **Fase 2 · Misiones** (A): etapas, mapa de misiones, desbloqueo por pausa e índice con 🔒. Tests de la lógica.
 - [x] **Fase 3 · Pausas nuevas** (B): una pregunta cada vez, 2 × 2, corrección al momento, resultado amable y confeti.
 - [x] **Fase 4 · Concepto protagonista** (C): tarjeta de definición con palabras clave. Test de que las claves están en la definición.
-- [ ] **Fase 5 · Jerarquía y orden** (D): colores por papel, menos etiquetas, dibujo primero, frases repetidas fuera.
-- [ ] **Fase 6 · Comprobar:** claro / oscuro, PC / móvil y un recorrido completo del apartado como alumno.
+- [x] **Fase 5 · Jerarquía y orden** (D): colores por papel, menos etiquetas, dibujo primero, frases repetidas fuera.
+- [x] **Fase 6 · Comprobar:** claro / oscuro, PC / móvil y un recorrido completo del apartado como alumno.
 - [ ] **Después:** extender la capa del profesor y las misiones a los apartados 2 y 3, y al tema 1.2.
 
 <p align="center">Hecho por <b>Oscar Rodríguez</b></p>

@@ -2,7 +2,7 @@
 <p align="center">🚀   🎓   🐸👑   🪝   🏆   ✨</p>
 
 ## 📍 Estado
-Web funcionando como academia: cada tema tiene portada (objetivos, minutos, apartados con estado), una página por apartado con índice lateral, secciones con idea clave / concepto / explicación / ejemplo / ojo, resumen y repaso, y un cierre con resumen, mapa, tarjetas y test del tema. Progreso guardado en el navegador. 120 tests en verde. Apartados por misiones (se abren al aprobar la pausa). Capa del profesor (guía, puentes, pausas, chuleta, marcas de examen) en el tema 1.1 apartado 1 como prueba. Tema 1.2 en curso: lección 1 publicada (estado `parcial`); mañana se siguen las lecciones 2-4 con el mismo flujo. Luego Fase 9 (Vercel).
+Web funcionando como academia: cada tema tiene portada (objetivos, minutos, apartados con estado), una página por apartado con índice lateral, secciones con idea clave / concepto / explicación / ejemplo / ojo, resumen y repaso, y un cierre con resumen, mapa, tarjetas y test del tema. Progreso guardado en el navegador. 128 tests en verde. Apartados por misiones (se abren al aprobar la pausa). Capa del profesor (guía, puentes, pausas, chuleta, marcas de examen) en el tema 1.1 apartado 1 como prueba. Tema 1.2 en curso: lección 1 publicada (estado `parcial`); mañana se siguen las lecciones 2-4 con el mismo flujo. Luego Fase 9 (Vercel).
 
 ## ✨ Qué es
 Web-curso de «Organización del almacén» (COML0045): portada + interior estilo Moodle, temario explicado fácil, repasos y evaluaciones, y progreso real.
@@ -67,7 +67,8 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 
 ## 📏 Reglas propias
 - Estructura fija: **Módulo → Tema (unidad didáctica) → Apartado → Sección**. En los datos, una sección es un bloque.
-- Cada bloque lleva **`textoOficial`** (texto del curso, entero y sin tocar) y **`enCorto`** (explicación fácil con emojis). Nunca se mezclan.
+- Cada bloque lleva **`textoOficial`** (texto del curso, entero y sin tocar) y **`enCorto`** (explicación fácil con emojis). Nunca se mezclan. El `enCorto` **no puede repetir la idea clave** con otras palabras: tiene que añadir algo (el test lo comprueba con lib/parecido.ts).
+- Un color por papel, siempre igual: azul idea clave · morado concepto · verde ejemplo · naranja ojo · ámbar pausa · rojo «cae en el examen». En una sección, el dibujo resumen va antes de las tarjetas.
 - Cada sección de un tema lleva **`ideaClave`** (obligatoria). Opcionales: `concepto` (con `claves` para subrayar), `ejemplo`, `ojo`. La definición del `concepto` se copia **tal cual** del texto oficial (el test lo comprueba). No se muestra la fuente: todo sale del propio curso.
 - Cada apartado lleva `resumen`; cada tema, `objetivos` y `cierre`.
 - **Toda sigla se explica**: va en `src/data/siglas.json` (original, traducción y qué es) y la sección que la usa la lista en su campo `siglas` (recuadro 🔤 corto al final). No se meten definiciones largas dentro de las tarjetas. En la web sale subrayada y al pulsarla se abre una burbuja con su significado (SiglaPulsable); también en Glosario → 🔤 Siglas. El test falla si aparece una sigla sin explicar (las palabras en mayúsculas para remarcar van en `PALABRAS_EN_MAYUSCULAS` de indice.test.ts).

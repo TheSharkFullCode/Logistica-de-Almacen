@@ -85,13 +85,14 @@
   color: var(--ilu-verde);
 }
 
+/* Un color por papel: azul idea · morado concepto · verde ejemplo · naranja ojo · ámbar pausa · rojo examen */
 .ojo {
-  border-left-color: var(--ilu-ambar);
-  background: var(--ilu-ambar-fondo);
+  border-left-color: var(--ilu-naranja);
+  background: var(--ilu-naranja-fondo);
 }
 
 .ojo .etiqueta {
-  color: var(--ilu-ambar);
+  color: var(--ilu-naranja);
 }
 
 .resumen {

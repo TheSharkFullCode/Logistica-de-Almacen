@@ -9,6 +9,11 @@ const conResumen = { ...temaPrueba, apartados: temaPrueba.apartados.map((a, i) =
 describe('validarSeccion', () => {
   it('sección correcta', () => expect(validarSeccion(seccion)).toEqual([]));
   it('exige idea clave', () => expect(validarSeccion({ ...seccion, ideaClave: ' ' })).toHaveLength(1));
+  it('el «en corto» no puede repetir la idea clave con otras palabras', () => {
+    const idea = 'Almacenamos porque nunca se consume justo en el momento en que se fabrica.';
+    expect(validarSeccion({ ...seccion, ideaClave: idea, enCorto: ['Almacenamos porque nunca se consume en el mismo instante en que se fabrica.'] })).toHaveLength(1);
+    expect(validarSeccion({ ...seccion, ideaClave: idea, enCorto: ['El tiempo entre preparar algo y consumirlo nunca es cero.'] })).toEqual([]);
+  });
   it('las palabras clave del concepto deben estar en la definición', () => {
     const concepto = { termino: 'Almacén', definicion: 'una instalación preparada' };
     expect(validarSeccion({ ...seccion, concepto: { ...concepto, claves: ['instalación'] } })).toEqual([]);

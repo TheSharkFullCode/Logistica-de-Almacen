@@ -23,7 +23,8 @@ export default function EjemploOjo({ ejemplo, ojo }: { ejemplo?: string; ojo?: s
         {boton('ejemplo', '🏭 Ejemplo real')}
         {boton('ojo', '⚠️ Ojo, error típico')}
       </div>
-      <div role="tabpanel">{activa === 'ejemplo' ? <Ejemplo texto={ejemplo} /> : <Ojo texto={ojo} />}</div>
+      {/* La pestaña ya dice qué es: dentro, sin rótulo repetido. */}
+      <div role="tabpanel">{activa === 'ejemplo' ? <Ejemplo texto={ejemplo} sinRotulo /> : <Ojo texto={ojo} sinRotulo />}</div>
     </div>
   );
 }

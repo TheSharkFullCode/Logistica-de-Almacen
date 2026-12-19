@@ -2,9 +2,9 @@
 import Pieza from './Pieza';
 import ConSiglas from '../ConSiglas';
 
-export default function Ojo({ texto }: { texto: string }) {
+export default function Ojo({ texto, sinRotulo = false }: { texto: string; sinRotulo?: boolean }) {
   return (
-    <Pieza variante="ojo" emoji="⚠️" etiqueta="Ojo, error típico">
+    <Pieza variante="ojo" emoji={sinRotulo ? undefined : '⚠️'} etiqueta={sinRotulo ? undefined : 'Ojo, error típico'}>
       <p><ConSiglas texto={texto} /></p>
     </Pieza>
   );
