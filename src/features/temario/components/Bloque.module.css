@@ -62,6 +62,8 @@
 }
 
 .enCorto {
+  /* Líneas de unos 70 caracteres: más largas, el ojo pierde la línea siguiente */
+  max-width: 70ch;
   margin: 0 0 var(--espacio-3);
   padding-left: var(--espacio-5);
   display: grid;
@@ -69,19 +71,43 @@
 }
 
 .oficial {
+  max-width: 70ch;
   color: var(--color-texto-suave);
+}
+
+.posicion {
+  display: block;
+  margin-bottom: var(--espacio-1);
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-medio);
+  letter-spacing: var(--espaciado-etiqueta);
+  text-transform: uppercase;
+  color: var(--color-texto-tenue);
+}
+
+/* Idea clave y concepto lado a lado cuando los dos son cortos */
+.duo {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--espacio-3);
+  align-items: stretch;
+}
+
+.duo > * {
+  margin: 0;
 }
 
 .tarjetas {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  /* --columnas sale de lib/disposicionAuto.ts (columnasRejilla): nunca queda una tarjeta suelta */
+  grid-template-columns: repeat(var(--columnas, 3), minmax(0, 1fr));
   gap: var(--espacio-3);
   margin-top: var(--espacio-3);
 }
 
 .pasos {
   display: grid;
-  gap: var(--espacio-3);
+  gap: var(--espacio-5);
   margin-top: var(--espacio-3);
 }
 
@@ -186,4 +212,11 @@
 
 .tabla th {
   color: var(--color-acento);
+}
+
+@media (max-width: 40rem) {
+  .duo,
+  .tarjetas {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }

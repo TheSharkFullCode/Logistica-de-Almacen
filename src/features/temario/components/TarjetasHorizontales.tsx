@@ -7,6 +7,7 @@ import { estiloColor } from './ilustraciones/estiloColor';
 import ConSiglas from './ConSiglas';
 import Texto, { type Modo } from './Texto';
 import Galeria from './Galeria';
+import FilaIconos from './FilaIconos';
 import estilos from './TarjetasHorizontales.module.css';
 
 // Colores que se van alternando, del mismo juego que las ilustraciones.
@@ -31,8 +32,8 @@ function Linea({ linea }: { linea: string }) {
   );
 }
 
-// Un esquema apaisado no se lee en una columna estrecha: va arriba, a todo el ancho de la tarjeta.
-const PROPORCION_APAISADA = 1.3;
+// Solo una tira muy apaisada va arriba; lo demás, al lado del texto (como en una ficha infografía).
+const PROPORCION_APAISADA = 2.4;
 const fotoArriba = (item: Item) => Boolean(item.foto?.esquema && item.foto.ancho / item.foto.alto >= PROPORCION_APAISADA);
 
 // Foto con «👀 lo que se ve» debajo (al lado del texto o arriba si es un esquema apaisado).
@@ -52,13 +53,16 @@ export default function TarjetasHorizontales({ items, modo }: { items: Item[]; m
       {items.map((item, i) => (
         <article key={item.id} className={estilos.tarjeta} style={estiloColor(COLORES[i % COLORES.length])}>
           <header className={estilos.cabecera}>
-            <span className={estilos.insignia} aria-hidden="true">{item.emoji}</span>
+            <span className={item.icono ? `${estilos.insignia} ${estilos.insigniaIcono}` : estilos.insignia} aria-hidden="true">
+              {item.icono ? <img src={item.icono} alt="" loading="lazy" /> : item.emoji}
+            </span>
             <h4 className={estilos.titulo}>{item.titulo}</h4>
             <span className={estilos.numero} aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
           </header>
-          <div className={item.foto && !fotoArriba(item) ? `${estilos.cuerpo} ${estilos.cuerpoConFoto}` : estilos.cuerpo}>
+          <div className={[estilos.cuerpo, item.foto && !fotoArriba(item) ? estilos.cuerpoConFoto : ''].join(' ')}>
             {item.foto ? <ColumnaFoto item={item} /> : null}
             <div className={estilos.texto}>
+              {item.iconos ? <FilaIconos iconos={item.iconos} /> : null}
               {modo === 'corto' && item.enCorto.length > 0
                 ? item.enCorto.map((linea, n) => <Linea key={`${n}-${linea}`} linea={linea} />)
                 : <Texto modo={modo} textoOficial={item.textoOficial} enCorto={item.enCorto} />}

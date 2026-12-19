@@ -25,6 +25,17 @@ export interface Item {
   enCorto: string[];
   /** Imagen propia del item (p. ej. un paso de un esquema), con su explicación en enCorto. */
   foto?: Foto;
+  /** Icono propio (public/fotos/iconos/…): sustituye al emoji en la tarjeta. */
+  icono?: string;
+  /** Fila de iconos con su nombre (p. ej. los 3 factores de un paso). */
+  iconos?: IconoConTexto[];
+  /** true = este paso va al lado del siguiente (dos cosas que se comparan). */
+  pareja?: boolean;
+}
+
+export interface IconoConTexto {
+  src: string;
+  texto: string;
 }
 
 export interface Foto {
@@ -39,6 +50,8 @@ export interface Foto {
   esquema?: boolean;
   /** true = foto de acompañamiento: se ve pequeña, solo para que no sea todo texto. */
   pequena?: boolean;
+  /** Pie corto debajo de la imagen (p. ej. «Convencional»). */
+  pie?: string;
 }
 
 /** Definición tal cual aparece en el temario oficial (el test comprueba que el texto está en el bloque). */

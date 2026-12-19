@@ -90,7 +90,8 @@
           "enCorto": [
             "Se fabrica a un ritmo y se vende a otro: el almacén hace de «colchón».",
             "Ejemplo: los turrones se fabrican todo el otoño y se venden casi todos en diciembre."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-regulador.png"
         },
         {
           "id": "consolidacion",
@@ -104,7 +105,8 @@
             "Consolidar = juntar muchos envíos pequeños en uno grande.",
             "Desconsolidar = separar un envío grande en varios pequeños.",
             "Resultado: menos viajes de camión y menos gasto en transporte."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-consolidacion.png"
         },
         {
           "id": "valor-anadido",
@@ -117,7 +119,8 @@
           "enCorto": [
             "Dentro del almacén también se trabaja el producto: etiquetar, embalar, montar packs, controlar la calidad.",
             "Ejemplo: montar cestas de Navidad con productos que llegan por separado."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-valor-anadido.png"
         },
         {
           "id": "estrategico",
@@ -129,10 +132,10 @@
           ],
           "enCorto": [
             "Un buen almacén permite: comprar barato cuando hay oferta, aguantar si un proveedor falla y entregar rápido."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-activo-estrategico.png"
         }
       ],
-      "ilustracion": "ilu-funciones-almacen",
       "ojo": "Consolidar = juntar. Desconsolidar = separar. Es fácil confundirlas en el test.",
       "examen": true,
       "puente": "Todo almacén cumple estas funciones, pero no todos son iguales. Antes de entrar dentro, mira qué tipos existen."
@@ -623,7 +626,8 @@
           "enCorto": [
             "Donde se GUARDA: estanterías modulares, móviles, drive-in, push-back…",
             "Aprovechan el espacio a lo alto y a lo ancho y separan productos por peso, volumen y rotación."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-sistemas-almacenaje.png"
         },
         {
           "id": "equipos-manutencion",
@@ -636,7 +640,8 @@
           "enCorto": [
             "Lo que MUEVE: carretillas, transpaletas, apiladores, recogepedidos, cintas y AGV (vehículos que se mueven solos).",
             "⚠️ Pregunta de examen: las carretillas son manutención; el WMS NO."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-equipos-manutencion.png"
         },
         {
           "id": "equipos-acceso",
@@ -656,7 +661,8 @@
             "alt": "Fachada de un almacén con muelles de carga numerados, abrigos negros y rampas niveladoras",
             "ancho": 1115,
             "alto": 715
-          }
+          },
+          "icono": "/fotos/iconos/ico-equipos-acceso.png"
         },
         {
           "id": "sistemas-informacion",
@@ -677,10 +683,10 @@
             "ancho": 397,
             "alto": 400,
             "esquema": true
-          }
+          },
+          "icono": "/fotos/iconos/ico-sistemas-informacion.png"
         }
       ],
-      "ilustracion": "ilu-4-elementos",
       "ejemplo": "Estantería = almacenaje · transpaleta = manutención · rampa niveladora = acceso · lector de códigos + WMS = información.",
       "ojo": "Las carretillas son equipos de manutención; el WMS es un sistema de información. Cae en los tests.",
       "siglas": [
@@ -1019,7 +1025,8 @@
           ],
           "enCorto": [
             "La visión más simple: la mercancía está ahí esperando a salir."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-mantenimiento-inventario.png"
         },
         {
           "id": "actividades-tradicionales",
@@ -1031,7 +1038,8 @@
           ],
           "enCorto": [
             "6 actividades: 📥 recepción · 📤 preparación y expedición · 📍 ubicación y actualización de cantidades · 🗂️ tareas administrativas y contables · ➕ operaciones complementarias · 🚜 movimiento, almacenamiento, manutención y custodia."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-actividades-tradicionales.png"
         },
         {
           "id": "actividades-base-logistica",
@@ -1044,10 +1052,10 @@
           "enCorto": [
             "Aquí el almacén AÑADE VALOR: consolidar y desconsolidar, etiquetar, envasar, montar y ensamblar, y recibir material de lejos o entregas «just in time».",
             "Just in time = llega justo cuando se necesita, sin acumular stock."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-actividades-logisticas.png"
         }
       ],
-      "ilustracion": "ilu-objetivos",
       "ejemplo": "Un trastero solo guarda (visión 1). Un almacén que además recibe, ubica y prepara pedidos trabaja con la mercancía (visión 2). Si también etiqueta y monta packs, añade valor (visión 3).",
       "examen": true,
       "puente": "Queda la pregunta de fondo de todo el apartado: ¿por qué hace falta almacenar?"
@@ -1085,10 +1093,10 @@
           "alto": 271
         },
         {
-          "src": "/fotos/operario-escalera.jpg",
-          "alt": "Operario subido a una escalera colocando mercancía en una estantería",
-          "ancho": 344,
-          "alto": 605
+          "src": "/fotos/escenas/esc-por-que-revisar-estanteria.jpg",
+          "alt": "Operario subido a una escalera revisando cajas en una estantería alta",
+          "ancho": 1200,
+          "alto": 900
         },
         {
           "src": "/fotos/estanterias-palets.jpg",

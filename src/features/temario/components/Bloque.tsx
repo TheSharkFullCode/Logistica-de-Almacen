@@ -23,23 +23,33 @@ interface Props {
   visto: boolean;
   /** Nivel del título: h2 si la sección cuelga directamente del título de la página. */
   nivel?: 'h2' | 'h3';
+  /** «Sección N de M» encima del título, para saber en qué punto del apartado estás. */
+  posicion?: { numero: number; total: number };
 }
 
-export default function Bloque({ bloque, visto, nivel = 'h3' }: Props) {
+// Idea clave y concepto van lado a lado si los dos son cortos (se leen de un vistazo).
+const CORTO_IDEA = 170;
+const CORTO_DEFINICION = 230;
+
+export default function Bloque({ bloque, visto, nivel = 'h3', posicion }: Props) {
   const Titulo = nivel;
   const [modo, setModo] = useState<Modo>('corto');
   const ref = useMarcarAlVer<HTMLElement>(bloque.id, visto);
   const tieneOficial = bloque.textoOficial.length > 0 || Boolean(bloque.items?.some((i) => i.textoOficial.length));
+  const duo = Boolean(bloque.ideaClave && bloque.concepto && bloque.ideaClave.length <= CORTO_IDEA && bloque.concepto.definicion.length <= CORTO_DEFINICION);
   const clase = [estilos.bloque, visto ? estilos.visto : estilos.porVer, bloque.tipo === 'destacado' ? estilos.destacado : ''].join(' ');
 
   return (
     <section ref={ref} id={bloque.id} className={clase} aria-label={bloque.titulo}>
+      {posicion ? <span className={estilos.posicion}>Sección {posicion.numero} de {posicion.total}</span> : null}
       <div className={estilos.cabecera}>
         <Titulo className={estilos.titulo}>{bloque.emoji} {bloque.titulo}</Titulo>
         <Marcas examen={bloque.examen} visto={visto} />
       </div>
-      {bloque.ideaClave ? <IdeaClave texto={bloque.ideaClave} /> : null}
-      {bloque.concepto ? <Concepto concepto={bloque.concepto} /> : null}
+      <div className={duo ? estilos.duo : undefined}>
+        {bloque.ideaClave ? <IdeaClave texto={bloque.ideaClave} /> : null}
+        {bloque.concepto ? <Concepto concepto={bloque.concepto} /> : null}
+      </div>
 
       <Explicacion>
         {tieneOficial ? (

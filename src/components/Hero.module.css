@@ -28,3 +28,17 @@
   margin: 0;
   font-size: var(--texto-lg);
 }
+
+/* Compacta: menos alto y título más pequeño */
+.compacto {
+  padding: var(--espacio-5);
+  gap: var(--espacio-2);
+}
+
+.compacto .titulo {
+  font-size: var(--texto-xl);
+}
+
+.compacto .subtitulo {
+  font-size: var(--texto-md);
+}

@@ -56,7 +56,8 @@
           ],
           "enCorto": [
             "Menos tiempo moviendo y manipulando mercancía = más productividad."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-productividad.png"
         },
         {
           "id": "seguridad",
@@ -67,16 +68,8 @@
           ],
           "enCorto": [
             "Todo lo que tiene que ver con evitar accidentes y prevenir riesgos."
-          ]
-        }
-      ],
-      "fotos": [
-        {
-          "src": "/fotos/t1-2/infra-productividad-seguridad.jpg",
-          "alt": "Los dos factores: productividad (menos tiempo de traslado) y seguridad (cero accidentes)",
-          "ancho": 557,
-          "alto": 77,
-          "esquema": true
+          ],
+          "icono": "/fotos/iconos/ico-seguridad.png"
         }
       ],
       "ejemplo": "Un muelle mal situado obliga a la carretilla a cruzar medio almacén: se pierde tiempo (productividad) y se cruza con personas (seguridad).",
@@ -135,7 +128,13 @@
           ],
           "enCorto": [
             "Los mejores: el camión sale de la carretera sin frenar a los demás y vuelve a incorporarse fácil."
-          ]
+          ],
+          "foto": {
+            "src": "/fotos/t1-2/acc-parte-1-acceso-y.jpg",
+            "alt": "Desvío en forma de «Y» desde la carretera hasta el almacén",
+            "ancho": 610,
+            "alto": 380
+          }
         },
         {
           "id": "vias-servicio",
@@ -165,7 +164,8 @@
           ],
           "enCorto": [
             "El suelo tiene que aguantar camiones de 25 a 70 toneladas, y también el hielo si en la zona hiela."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-superficie-rodadura.png"
         },
         {
           "id": "trafico",
@@ -177,7 +177,13 @@
           "enCorto": [
             "Se circula al revés que las agujas del reloj.",
             "¿Por qué? El conductor va sentado a la izquierda y así ve mejor al dar marcha atrás hacia el muelle."
-          ]
+          ],
+          "foto": {
+            "src": "/fotos/escenas/esc-trafico-antihorario.jpg",
+            "alt": "Patio visto desde arriba con la circulación al revés de las agujas del reloj",
+            "ancho": 1200,
+            "alto": 900
+          }
         },
         {
           "id": "puertas",
@@ -551,18 +557,25 @@
           "emoji": "⚖️",
           "titulo": "1 · Los 3 factores que deciden el número de muelles",
           "textoOficial": [],
-          "foto": {
-            "src": "/fotos/t1-2/muelles-factores.jpg",
-            "alt": "Tres factores: volumen de entregas, tiempo de descarga y traslado, y medios de manipulación",
-            "ancho": 1370,
-            "alto": 332,
-            "esquema": true
-          },
           "enCorto": [
             "👀 En la imagen: cajas y camión, un cronómetro con una rampa, y una carretilla con una transpaleta.",
             "📚 Volumen de entregas: cuántos camiones llegan al día y en qué horas hay picos.",
             "📚 Tiempo de descarga y traslado: cuánto tarda cada camión; cuanto más rápido, menos muelles hacen falta.",
             "📚 Medios de manipulación: con pocas carretillas, transpaletas u operarios, sobran muelles porque no se pueden atender a la vez."
+          ],
+          "iconos": [
+            {
+              "src": "/fotos/iconos/ico-volumen-entregas.png",
+              "texto": "Volumen de entregas"
+            },
+            {
+              "src": "/fotos/iconos/ico-tiempo-descarga.png",
+              "texto": "Tiempo de descarga y traslado"
+            },
+            {
+              "src": "/fotos/iconos/ico-medios-manipulacion.png",
+              "texto": "Medios de manipulación"
+            }
           ]
         },
         {
@@ -580,7 +593,8 @@
           "enCorto": [
             "👀 En la imagen: de 8:00 a 12:00, camiones en los muelles de recepción, operarios descargando y carretillas metiendo la mercancía.",
             "📚 Por la mañana los muelles trabajan para recepción: descarga, control de la mercancía y entrada al almacén."
-          ]
+          ],
+          "pareja": true
         },
         {
           "id": "tarde",
@@ -631,7 +645,8 @@
           "enCorto": [
             "👀 En la imagen: a la izquierda, una mesa de tijera que sube el palé hasta la altura del camión; a la derecha, un muelle hidráulico que se inclina y se ajusta a la caja.",
             "📚 Salvan grandes diferencias de altura, sirven para furgonetas y remolques de alturas distintas y la elevación hidráulica es segura y robusta."
-          ]
+          ],
+          "pareja": true
         },
         {
           "id": "regla",
@@ -655,17 +670,24 @@
           "emoji": "🦺",
           "titulo": "3 · Claves de seguridad en muelles",
           "textoOficial": [],
-          "foto": {
-            "src": "/fotos/t1-2/rampa-claves-seguridad.jpg",
-            "alt": "Claves de seguridad: capacidad de carga de hasta 6.000 kg o más, bloqueo de camión con calzos y retenedores de rueda, y pendiente mínima con superficies antideslizantes",
-            "ancho": 1320,
-            "alto": 180,
-            "esquema": true
-          },
           "enCorto": [
             "📚 Capacidad de carga: la rampa debe aguantar 6.000 kg o más (carretilla + carga).",
             "📚 Bloqueo del camión: calzos y retenedores de rueda para que no se mueva mientras se carga.",
             "📚 Pendiente mínima y suelo antideslizante."
+          ],
+          "iconos": [
+            {
+              "src": "/fotos/iconos/ico-capacidad-carga-rampa.png",
+              "texto": "Capacidad de carga"
+            },
+            {
+              "src": "/fotos/iconos/ico-bloqueo-camion.png",
+              "texto": "Bloqueo del camión"
+            },
+            {
+              "src": "/fotos/iconos/ico-suelo-antideslizante.png",
+              "texto": "Suelo antideslizante"
+            }
           ]
         }
       ],
@@ -890,7 +912,13 @@
           "enCorto": [
             "Sin soporte, solo para lo muy resistente: áridos, bloques de hormigón.",
             "Sacos de semillas o fertilizantes y granito: en el suelo, pero sobre un palé."
-          ]
+          ],
+          "foto": {
+            "src": "/fotos/escenas/esc-almacenaje-suelo.jpg",
+            "alt": "Bloques de hormigón y áridos en el suelo, y sacos sobre palés",
+            "ancho": 1200,
+            "alto": 900
+          }
         },
         {
           "id": "estanterias",
@@ -901,7 +929,13 @@
           ],
           "enCorto": [
             "Cuando hay que guardar en altura y la mercancía no se puede apilar."
-          ]
+          ],
+          "foto": {
+            "src": "/fotos/escenas/esc-almacenaje-estanterias.jpg",
+            "alt": "La misma nave con estanterías de palés en altura",
+            "ancho": 1200,
+            "alto": 900
+          }
         }
       ],
       "ejemplo": "Un almacén de materiales de construcción deja la arena en el suelo, los sacos de cemento sobre palés y las cajas de azulejos en estanterías.",
@@ -1012,7 +1046,8 @@
           "enCorto": [
             "Se pide muchas veces, pero poca cantidad.",
             "Va lo más cerca posible del picking y con más espacio."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-alta-rotacion.png"
         },
         {
           "id": "media",
@@ -1024,7 +1059,8 @@
           "enCorto": [
             "Se piden más unidades cada vez (palés completos), con una frecuencia más o menos fija.",
             "A media distancia del picking; se puede guardar en bloque, una ubicación por referencia."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-rotacion-media.png"
         }
       ],
       "ejemplo": "En un almacén de bebidas, el agua y los refrescos (alta rotación) van junto a la zona de picking; los zumos de temporada (rotación media), un poco más al fondo, en bloque.",

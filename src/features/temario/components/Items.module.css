@@ -1,0 +1,98 @@
+/* Tarjetas y pasos al estilo ficha infografía: icono propio, foto al lado del texto, pasos con flecha y parejas lado a lado. */
+.itemIcono {
+  display: block;
+  width: 5rem;
+  height: 5rem;
+  max-width: none;
+  margin-bottom: var(--espacio-2);
+  object-fit: contain;
+}
+
+.itemCuerpo > div:last-child {
+  min-width: 0;
+}
+
+/* Paso con foto: foto a la izquierda (40 %) y explicación a la derecha */
+.itemFila .itemCuerpo {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: var(--espacio-5);
+  align-items: start;
+}
+
+.itemFila .itemCuerpo > :first-child {
+  margin: 0;
+}
+
+/* Flecha ↓ entre pasos: se lee como un flujo */
+.paso,
+.pareja {
+  position: relative;
+}
+
+.paso:not(:last-child)::after,
+.pareja:not(:last-child)::after {
+  content: '↓';
+  position: absolute;
+  left: 50%;
+  bottom: calc(-1 * var(--espacio-5));
+  transform: translate(-50%, 15%);
+  font-size: var(--texto-lg);
+  line-height: 1;
+  color: var(--color-acento);
+}
+
+.pareja {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--espacio-3);
+}
+
+/* Pestaña con foto: foto al lado del texto */
+.panelConFoto {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: var(--espacio-5);
+  align-items: start;
+}
+
+.panelConFoto > :first-child {
+  margin: 0;
+}
+
+/* Fila de iconos con su nombre debajo */
+.filaIconos {
+  list-style: none;
+  margin: 0 0 var(--espacio-3);
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr));
+  gap: var(--espacio-3);
+}
+
+.filaIconos li {
+  display: grid;
+  justify-items: center;
+  gap: var(--espacio-1);
+  padding: var(--espacio-3) var(--espacio-2);
+  border-radius: var(--radio-md);
+  background: var(--color-superficie-alta);
+  text-align: center;
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-medio);
+  line-height: var(--interlineado-titulo);
+}
+
+.filaIconos img {
+  width: 4.5rem;
+  height: 4.5rem;
+  object-fit: contain;
+}
+
+@media (max-width: 40rem) {
+  .itemFila .itemCuerpo,
+  .pareja,
+  .panelConFoto {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -1,4 +1,5 @@
 // Comprueba que TODOS los datos reales del curso son correctos y coherentes.
+/// <reference types="node" />
 import { describe, expect, it } from 'vitest';
 import { evaluaciones, fichaCurso, glosario, ilustraciones, materiales, planSemanal, siglas, temas } from './indice';
 import { candidatasASigla } from '../lib/siglas';
@@ -58,5 +59,19 @@ describe('datos del curso', () => {
     expect(siglas.every((s) => s.original && s.traduccion && s.queEs)).toBe(true);
     const pedidas = [...temas.flatMap((t) => t.apartados.flatMap((a) => a.bloques)), ...materiales.flatMap((m) => m.bloques)].flatMap((b) => b.siglas ?? []);
     expect(pedidas.filter((s) => !explicadas.has(s))).toEqual([]);
+  });
+});
+
+describe('imágenes', () => {
+  it('toda imagen que usan los datos existe en public/', async () => {
+    const { existsSync } = await import('node:fs');
+    const bloques = [...temas.flatMap((t) => t.apartados.flatMap((a) => a.bloques)), ...materiales.flatMap((m) => m.bloques)];
+    const rutas = [
+      ...bloques.flatMap((b) => (b.fotos ?? []).map((f) => f.src)),
+      ...bloques.flatMap((b) => (b.items ?? []).flatMap((i) => [i.foto?.src, i.icono, ...(i.iconos ?? []).map((x) => x.src)])),
+      ...ilustraciones.flatMap((il) => [il.centro?.imagen, ...il.nodos.map((n) => n.imagen)]),
+    ].filter((r): r is string => Boolean(r));
+    const faltan = [...new Set(rutas)].filter((r) => !existsSync(`public${r}`));
+    expect(faltan).toEqual([]);
   });
 });

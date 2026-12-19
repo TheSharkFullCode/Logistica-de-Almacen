@@ -68,7 +68,13 @@
           "enCorto": [
             "Sin techo. Se delimitan con vallas, líneas en el suelo o postes.",
             "Ejemplo: un patio de contenedores o de ladrillos."
-          ]
+          ],
+          "foto": {
+            "src": "/fotos/escenas/esc-almacen-aire-libre.jpg",
+            "alt": "Patio de almacenaje sin techo con contenedores y palés, delimitado por vallas",
+            "ancho": 1200,
+            "alto": 900
+          }
         },
         {
           "id": "cubiertos",
@@ -79,10 +85,15 @@
           ],
           "enCorto": [
             "Con techo: protegen del sol, la lluvia y otros riesgos."
-          ]
+          ],
+          "foto": {
+            "src": "/fotos/escenas/esc-almacen-cubierto.jpg",
+            "alt": "La misma parcela con una nave con techo que protege la mercancía",
+            "ancho": 1200,
+            "alto": 900
+          }
         }
       ],
-      "ilustracion": "ilu-estructura",
       "ejemplo": "Unos bloques de hormigón pueden estar al aire libre; unos ordenadores, nunca.",
       "puente": "Por fuera ya lo sabes. Ahora, por dentro: según la mercancía que guarda."
     },
@@ -110,7 +121,8 @@
           "enCorto": [
             "Dentro de la fábrica. Guardan lo que entra a producción.",
             "Ejemplo: tablones para muebles, caucho para neumáticos."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-materia-prima.png"
         },
         {
           "id": "alm-materias-auxiliares",
@@ -122,7 +134,8 @@
           ],
           "enCorto": [
             "Piezas compradas que se añaden al producto: envases, etiquetas, accesorios. Rotación alta."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-materias-auxiliares.png"
         },
         {
           "id": "alm-producto-en-curso",
@@ -134,7 +147,8 @@
           "enCorto": [
             "Lo que está a medias esperando el siguiente paso.",
             "Ejemplo: carrocería esperando pintura."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-producto-en-curso.png"
         },
         {
           "id": "alm-productos-intermedios",
@@ -146,7 +160,8 @@
           "enCorto": [
             "Productos que vienen de OTRAS industrias para montarlos.",
             "Ejemplo: cristales, cables y ruedas para un coche."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-productos-intermedios.png"
         },
         {
           "id": "alm-producto-terminado",
@@ -157,7 +172,8 @@
           ],
           "enCorto": [
             "El más común y el más caro. Objetivo: que el producto salga cuanto antes."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-producto-terminado.png"
         },
         {
           "id": "alm-materiales-diversos",
@@ -168,7 +184,8 @@
           ],
           "enCorto": [
             "Recambios, herramientas, combustible, tornillos… Entre la fábrica y las demás zonas."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-materiales-diversos.png"
         }
       ],
       "ojo": "Productos intermedios = vienen de OTRAS industrias (cristales, ruedas). Producto en curso = el tuyo, a medio fabricar.",
@@ -280,7 +297,8 @@
           ],
           "enCorto": [
             "Pegado a la fábrica. Grande, mueve palés completos y camiones grandes. Abastece a los demás almacenes."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-almacen-central.png"
         },
         {
           "id": "regional",
@@ -292,7 +310,8 @@
           ],
           "enCorto": [
             "Cerca de las tiendas de una zona. Rutas cortas = servicio mejor y más barato."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-almacen-regional.png"
         },
         {
           "id": "transito",
@@ -307,7 +326,8 @@
             "Para rutas de más de un día. La mercancía está POCO tiempo.",
             "Entra palé completo y sale palé completo: casi sin almacenaje ni picking.",
             "Multimodal = cambiar de transporte (barco → camión)."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-almacen-transito.png"
         }
       ],
       "ejemplo": "Una marca de bebidas tiene el almacén central en su fábrica, regionales cerca de las grandes ciudades y una plataforma de tránsito en el puerto para pasar la mercancía del barco al camión.",
@@ -345,7 +365,8 @@
           ],
           "enCorto": [
             "Abastecen a la producción."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-almacen-servicio.png"
         },
         {
           "id": "regulador-distribucion",
@@ -357,7 +378,8 @@
           "enCorto": [
             "Punto intermedio que reagrupa cargas para los minoristas.",
             "⚠️ Pregunta del test inicial (la 10)."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-almacen-regulador.png"
         },
         {
           "id": "general-deposito",
@@ -370,7 +392,8 @@
           ],
           "enCorto": [
             "Guardan mercancía DE OTROS y cobran por valor o por m³. También gestionan aduanas, seguros y financiación."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-almacen-deposito.png"
         },
         {
           "id": "logisticos",
@@ -383,10 +406,10 @@
           "enCorto": [
             "Cross-docking: sale igual que entra, casi sin guardarse.",
             "Consolidación: muchos envíos pequeños → una sola carga."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-almacen-logistico.png"
         }
       ],
-      "ilustracion": "ilu-funcion-empresarial",
       "ejemplo": "Cross-docking: un camión descarga palés de varias marcas y en una hora salen repartidos en otros camiones hacia las tiendas.",
       "ojo": "Los generales de depósito guardan mercancía de OTRAS empresas y cobran por ello.",
       "examen": true,
@@ -524,10 +547,32 @@
           ]
         ]
       },
-      "ilustracion": "ilu-alturas-almacen",
       "ojo": "Convencional = hasta 10 m de altura y pasillos anchos, porque por ellos circulan personas y carretillas.",
       "examen": true,
-      "puente": "Y por último, la inversión: ¿de quién es el almacén?"
+      "puente": "Y por último, la inversión: ¿de quién es el almacén?",
+      "fotos": [
+        {
+          "src": "/fotos/escenas/esc-almacen-convencional.jpg",
+          "alt": "Nave baja con estanterías de 3 alturas, pasillos anchos y carretilla",
+          "ancho": 1200,
+          "alto": 900,
+          "pie": "🧑‍🔧 Convencional"
+        },
+        {
+          "src": "/fotos/escenas/esc-almacen-automatizado.jpg",
+          "alt": "Nave muy alta con pasillos estrechos y transelevadores",
+          "ancho": 1200,
+          "alto": 900,
+          "pie": "⚙️ Automatizado"
+        },
+        {
+          "src": "/fotos/escenas/esc-almacen-automatico.jpg",
+          "alt": "Estanterías compactas con lanzaderas y sala de control, sin personas",
+          "ancho": 1200,
+          "alto": 900,
+          "pie": "🤖 Automático"
+        }
+      ]
     },
     {
       "id": "t1-1-l3-titularidad",
@@ -554,7 +599,8 @@
           "enCorto": [
             "Es tuyo y pagas todos los gastos.",
             "Compensa si lo usas siempre o necesitas algo especial (farmacia, vino, carne)."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-propiedad.png"
         },
         {
           "id": "alquiler",
@@ -567,7 +613,8 @@
           "enCorto": [
             "No inviertes nada, pagas según uses y te olvidas de averías.",
             "Puedes alquilar solo el local o también el servicio logístico completo."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-alquiler.png"
         },
         {
           "id": "leasing",
@@ -580,10 +627,10 @@
           "enCorto": [
             "Alquiler largo con derecho a compra si el dueño quiere vender.",
             "✅ Más barato que alquilar y más control · ❌ si te vas antes, pagas penalización."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-leasing.png"
         }
       ],
-      "ilustracion": "ilu-titularidad",
       "ojo": "Leasing es un alquiler largo, no una compra.",
       "examen": true,
       "puente": "Para cerrar, un tipo más: los almacenes buffer o pulmón."
@@ -611,7 +658,16 @@
         "Buffer o pulmón: el temario lo describe con el mismo texto que los almacenes regionales (cerca de las tiendas, abastecen una zona)."
       ],
       "ojo": "El temario usa casi el mismo texto para los almacenes regionales: los dos están cerca de los puntos de venta.",
-      "puente": "Fin de la teoría del apartado. Repasa la chuleta y aprueba el test para abrir el cierre del tema."
+      "puente": "Fin de la teoría del apartado. Repasa la chuleta y aprueba el test para abrir el cierre del tema.",
+      "fotos": [
+        {
+          "src": "/fotos/iconos/ico-almacen-pulmon.png",
+          "alt": "Almacén pulmón: le llega mucho de golpe y sale poco a poco",
+          "ancho": 256,
+          "alto": 256,
+          "pequena": true
+        }
+      ]
     }
   ],
   "resumen": [

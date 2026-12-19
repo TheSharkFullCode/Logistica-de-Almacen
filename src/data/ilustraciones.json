@@ -206,19 +206,22 @@
         "emoji": "🏭",
         "texto": "Se fabrica",
         "detalle": "A su ritmo",
-        "color": "azul"
+        "color": "azul",
+        "imagen": "/fotos/iconos/ico-se-fabrica.png"
       },
       {
         "emoji": "⏳",
         "texto": "Espera en el almacén",
         "detalle": "El hueco de tiempo",
-        "color": "ambar"
+        "color": "ambar",
+        "imagen": "/fotos/iconos/ico-espera-almacen.png"
       },
       {
         "emoji": "🛒",
         "texto": "Se consume",
         "detalle": "A otro ritmo",
-        "color": "verde"
+        "color": "verde",
+        "imagen": "/fotos/iconos/ico-se-consume.png"
       }
     ],
     "pie": "Ese tiempo de espera nunca es cero: por eso existe el almacén."
@@ -309,19 +312,22 @@
         "emoji": "🌾",
         "texto": "Materia prima",
         "detalle": "Entra a fabricarse",
-        "color": "verde"
+        "color": "verde",
+        "imagen": "/fotos/iconos/ico-materia-prima.png"
       },
       {
         "emoji": "⚙️",
         "texto": "Producto en curso",
         "detalle": "A medio hacer",
-        "color": "ambar"
+        "color": "ambar",
+        "imagen": "/fotos/iconos/ico-producto-en-curso.png"
       },
       {
         "emoji": "✅",
         "texto": "Producto terminado",
         "detalle": "Listo para vender",
-        "color": "azul"
+        "color": "azul",
+        "imagen": "/fotos/iconos/ico-producto-terminado.png"
       }
     ],
     "pie": "Aparte: 🛒 mercaderías (se revenden tal cual) · 🔧 otros aprovisionamientos (ayudan, pero no forman parte) · ♻️ subproductos (lo que sobra)."
@@ -339,37 +345,43 @@
         "emoji": "☂️",
         "texto": "Estructura",
         "detalle": "¿Tiene techo?",
-        "color": "cian"
+        "color": "cian",
+        "imagen": "/fotos/iconos/ico-crit-estructura.png"
       },
       {
         "emoji": "📦",
         "texto": "Mercancía",
         "detalle": "¿Qué guarda?",
-        "color": "verde"
+        "color": "verde",
+        "imagen": "/fotos/iconos/ico-crit-mercancia.png"
       },
       {
         "emoji": "🧭",
         "texto": "Localización",
         "detalle": "¿Dónde está?",
-        "color": "azul"
+        "color": "azul",
+        "imagen": "/fotos/iconos/ico-crit-localizacion.png"
       },
       {
         "emoji": "🏢",
         "texto": "Función",
         "detalle": "¿Para qué sirve?",
-        "color": "morado"
+        "color": "morado",
+        "imagen": "/fotos/iconos/ico-crit-funcion.png"
       },
       {
         "emoji": "🤖",
         "texto": "Automatización",
         "detalle": "¿Máquinas o personas?",
-        "color": "naranja"
+        "color": "naranja",
+        "imagen": "/fotos/iconos/ico-crit-automatizacion.png"
       },
       {
         "emoji": "🔑",
         "texto": "Propiedad",
         "detalle": "¿De quién es?",
-        "color": "rosa"
+        "color": "rosa",
+        "imagen": "/fotos/iconos/ico-crit-titularidad.png"
       }
     ]
   },
@@ -400,30 +412,35 @@
       {
         "emoji": "🏭",
         "texto": "Fábrica",
-        "color": "azul"
+        "color": "azul",
+        "imagen": "/fotos/iconos/ico-se-fabrica.png"
       },
       {
         "emoji": "🏬",
         "texto": "Almacén central",
         "detalle": "Pegado a la fábrica, palés completos",
-        "color": "morado"
+        "color": "morado",
+        "imagen": "/fotos/iconos/ico-almacen-central.png"
       },
       {
         "emoji": "🔀",
         "texto": "Tránsito o plataforma",
         "detalle": "Rutas largas, poco tiempo",
-        "color": "ambar"
+        "color": "ambar",
+        "imagen": "/fotos/iconos/ico-almacen-transito.png"
       },
       {
         "emoji": "📍",
         "texto": "Almacén regional",
         "detalle": "Cerca de las tiendas",
-        "color": "verde"
+        "color": "verde",
+        "imagen": "/fotos/iconos/ico-almacen-regional.png"
       },
       {
         "emoji": "🛍️",
         "texto": "Tiendas",
-        "color": "rosa"
+        "color": "rosa",
+        "imagen": "/fotos/iconos/ico-se-consume.png"
       }
     ]
   },

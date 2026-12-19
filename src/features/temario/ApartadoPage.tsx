@@ -46,6 +46,7 @@ export default function ApartadoPage() {
   return (
     <div data-unidad={tema.id} data-apartado={apartado.numero}>
       <Hero
+        compacto
         etiqueta={`Módulo ${modulo?.numero ?? ''} · Tema ${tema.codigo} · Apartado ${vecinos.posicion} de ${vecinos.total} · ⏱️ ${minutosApartado(apartado)} min`}
         titulo={`${apartado.emoji} ${apartado.titulo}`}
       >
@@ -68,7 +69,13 @@ export default function ApartadoPage() {
 
           {/* Solo se ve la misión actual: la siguiente se abre al aprobar su pausa. */}
           {mision.bloques.map((bloque) => (
-            <Bloque key={bloque.id} bloque={bloque} visto={vistosSet.has(bloque.id)} nivel="h2" />
+            <Bloque
+              key={bloque.id}
+              bloque={bloque}
+              visto={vistosSet.has(bloque.id)}
+              nivel="h2"
+              posicion={{ numero: apartado.bloques.indexOf(bloque) + 1, total: apartado.bloques.length }}
+            />
           ))}
 
           {siguiente ? (

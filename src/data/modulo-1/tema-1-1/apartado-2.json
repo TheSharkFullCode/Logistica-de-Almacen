@@ -94,7 +94,8 @@
           ],
           "enCorto": [
             "Se desaprovecha el sitio y hay que alquilar más y gastar más en mover."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-mas-costes.png"
         },
         {
           "id": "retrasos",
@@ -105,7 +106,8 @@
           ],
           "enCorto": [
             "Cuesta encontrar las cosas → los pedidos salen tarde → el cliente se enfada."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-retrasos.png"
         },
         {
           "id": "obsolescencia",
@@ -116,7 +118,8 @@
           ],
           "enCorto": [
             "Obsoleto = ya no se puede vender (caducado o pasado de moda). Es dinero tirado."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-obsolescencia.png"
         },
         {
           "id": "rotacion",
@@ -127,7 +130,8 @@
           ],
           "enCorto": [
             "No sabes qué se vende mucho y qué está parado → te sobra de lo que no sale y te falta de lo que sí."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-rotacion-descompensada.png"
         },
         {
           "id": "ventas",
@@ -138,10 +142,10 @@
           ],
           "enCorto": [
             "Crees que no tienes algo (y sí lo tienes) → pierdes la venta → el cliente se va a la competencia."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-perdida-ventas.png"
         }
       ],
-      "ilustracion": "ilu-consecuencias",
       "ejemplo": "Un almacén no sabe que tiene yogures a punto de caducar al fondo de una estantería: los encuentra tarde y los tira.",
       "examen": true,
       "puente": "Para no caer en estos problemas hay que clasificar con un objetivo claro. Vamos a ello.",
@@ -297,7 +301,8 @@
           ],
           "enCorto": [
             "Unas empresas guardan poco (ahorran), otras mucho (si el proveedor tarda o falla)."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-politica-inventarios.png"
         },
         {
           "id": "sector",
@@ -308,7 +313,8 @@
           ],
           "enCorto": [
             "Si se estropea (alimentación), se compra justo lo necesario (just in time)."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-sector-industrial.png"
         },
         {
           "id": "politica-compras",
@@ -319,7 +325,8 @@
           ],
           "enCorto": [
             "Si el proveedor hace descuento por cantidad, se compra más."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-politica-compras.png"
         },
         {
           "id": "estacionalidad",
@@ -330,7 +337,8 @@
           ],
           "enCorto": [
             "Hay temporadas altas y bajas. En la baja, no conviene tener el almacén lleno."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-estacionalidad.png"
         },
         {
           "id": "precios",
@@ -342,7 +350,8 @@
           ],
           "enCorto": [
             "Commodities = materias primas a granel (trigo, café, petróleo…). Si están baratas o van a subir, se compra mucho."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-precios-mercado.png"
         },
         {
           "id": "programa-produccion",
@@ -355,10 +364,10 @@
           "enCorto": [
             "Con un contrato grande, se guarda de más para no quedarse sin material.",
             "Tiempo de reposición = desde que pides hasta que te llega."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-programa-produccion.png"
         }
       ],
-      "ilustracion": "ilu-factores-materia-prima",
       "ejemplo": "Una tostadora de café compra mucho grano cuando el precio está bajo, aunque tenga que guardarlo meses.",
       "examen": true,
       "puente": "Además de las materias primas hay 5 tipos más de existencias. Es lo último del apartado.",
@@ -477,7 +486,8 @@
           "enCorto": [
             "A medio fabricar. Vale más que la materia prima, pero no se puede vender así («poco líquido»).",
             "Cuanto más tiempo está a medias, más dinero tiene parado la empresa."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-producto-en-curso.png"
         },
         {
           "id": "producto-terminado",
@@ -491,7 +501,8 @@
           "enCorto": [
             "Ya acabado y listo para vender.",
             "Lo ideal: tener poco, y que los clientes te digan cuánto van a necesitar."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-producto-terminado.png"
         },
         {
           "id": "mercaderias",
@@ -503,7 +514,8 @@
           "enCorto": [
             "Se compran hechos y se revenden TAL CUAL.",
             "Ejemplo: una tienda que compra móviles y los vende."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-mercaderias.png"
         },
         {
           "id": "otros-aprovisionamientos",
@@ -516,7 +528,8 @@
             "Hacen falta para fabricar o vender, pero NO forman parte del producto.",
             "Ejemplos: combustible, repuestos, material de oficina, embalajes.",
             "⚠️ Pregunta del test inicial (la 7)."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-otros-aprovisionamientos.png"
         },
         {
           "id": "subproductos",
@@ -528,7 +541,8 @@
           "enCorto": [
             "Lo que SOBRA al fabricar y se aprovecha, se vende o se tira.",
             "Ejemplo: el serrín de una carpintería."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-subproductos.png"
         }
       ],
       "ejemplo": "En una panadería: harina = materia prima · masa reposando = en curso · pan = producto terminado · bolsas de papel = otros aprovisionamientos · migas que sobran = subproducto.",
