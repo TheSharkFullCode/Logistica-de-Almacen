@@ -90,6 +90,8 @@
   --color-fondo-icono: #ffffff;
 
   /* 🔲 Formas, sombras y movimiento */
+  /* Hueco al saltar a una sección (#id): la barra del menú + los 16 px que sube una sección al marcarse vista */
+  --margen-salto: calc(var(--espacio-8) + var(--espacio-5));
   --radio-sm: 0.5rem;
   --radio-md: 0.875rem;
   --radio-lg: 1.375rem;

@@ -15,7 +15,9 @@
   font-size: var(--texto-xs);
   font-weight: var(--peso-fuerte);
   padding: var(--espacio-1) var(--espacio-3);
-  border-radius: var(--radio-pildora);
+  /* Radio moderado: si la etiqueta ocupa dos líneas en el móvil, no queda deformada */
+  border-radius: var(--radio-md);
+  line-height: var(--interlineado-titulo);
 }
 
 .titulo {

@@ -58,7 +58,7 @@
   padding: var(--espacio-5);
   border-radius: var(--radio-lg);
   border: var(--grosor-borde-fuerte) dashed var(--color-acento);
-  scroll-margin-top: var(--espacio-8);
+  scroll-margin-top: var(--margen-salto);
 }
 
 .repaso h2 {
@@ -66,8 +66,9 @@
 }
 
 @media (max-width: 59.99rem) {
+  /* minmax(0, 1fr): el índice no puede ensanchar la página en el móvil */
   .conIndice {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .conIndice > :first-child {

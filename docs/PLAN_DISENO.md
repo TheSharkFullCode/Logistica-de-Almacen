@@ -49,7 +49,7 @@
 - La etiqueta del encabezado («Módulo 1 · Tema 1.1 · …») sin cortes feos en el móvil.
 
 ## 🛣️ 3. Orden de trabajo (una fase = un commit)
-- [ ] **Fase 1 · Arreglos** (E): móvil, margen de salto, etiqueta del encabezado.
+- [x] **Fase 1 · Arreglos** (E): móvil, margen de salto, etiqueta del encabezado.
 - [ ] **Fase 2 · Misiones** (A): etapas, mapa de misiones, desbloqueo por pausa e índice con 🔒. Tests de la lógica.
 - [ ] **Fase 3 · Pausas nuevas** (B): una pregunta cada vez, 2 × 2, corrección al momento, resultado amable y confeti.
 - [ ] **Fase 4 · Concepto protagonista** (C): tarjeta de definición con palabras clave. Test de que las claves están en la definición.

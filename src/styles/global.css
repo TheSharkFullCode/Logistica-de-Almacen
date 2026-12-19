@@ -94,3 +94,8 @@ button {
     animation-duration: 0.01ms !important;
   }
 }
+
+/* Al saltar a una sección desde el índice, que el título no quede bajo la barra del menú */
+[id] {
+  scroll-margin-top: var(--margen-salto);
+}

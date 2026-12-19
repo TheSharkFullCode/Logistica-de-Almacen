@@ -125,8 +125,9 @@
 }
 
 .centroImagen {
-  width: 7.5rem;
-  height: auto;
+  /* Alto fijo: el hueco se reserva antes de que cargue la imagen y la página no salta */
+  height: 5.5rem;
+  width: auto;
 }
 
 .radios,
