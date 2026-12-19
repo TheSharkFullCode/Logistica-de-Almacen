@@ -79,6 +79,12 @@ export interface Bloque {
   /** Siglas que se usan en la sección: se explican en un recuadro corto al final (datos en siglas.json). */
   siglas?: string[];
   nota?: string;
+  /** 🎯 Concepto que cae en el examen: se marca en la cabecera de la sección. */
+  examen?: boolean;
+  /** ➡️ Frase del profesor que enlaza esta sección con la siguiente. */
+  puente?: string;
+  /** ☕ Pausa al final de la sección: preguntas rápidas para comprobar que se ha entendido antes de seguir. */
+  pausa?: Pregunta[];
 }
 
 export type TipoPregunta = 'test' | 'verdaderoFalso';
@@ -107,6 +113,23 @@ export interface Apartado {
   bloques: Bloque[];
   resumen: string[];
   repaso: Pregunta[];
+  /** Guía del profesor al empezar el apartado. */
+  guia?: GuiaEstudio;
+  /** Chuleta para el examen al terminar el apartado (si existe, se enseña en lugar de la lista de resumen). */
+  chuleta?: FilaChuleta[];
+}
+
+/** 🎯 Qué vas a aprender · 🧭 en qué orden · 📚 cómo estudiarlo. */
+export interface GuiaEstudio {
+  aprenderas: string[];
+  orden: string[];
+  comoEstudiar: string[];
+}
+
+export interface FilaChuleta {
+  emoji: string;
+  concepto: string;
+  clave: string;
 }
 
 /** Texto de la pantalla de fin de tema. */

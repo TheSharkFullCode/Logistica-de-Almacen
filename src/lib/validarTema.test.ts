@@ -34,3 +34,36 @@ describe('id reservado', () => {
     expect(validarTema(tema).some((e) => e.includes('reservado'))).toBe(true);
   });
 });
+
+describe('capa del profesor', () => {
+  const pregunta = {
+    id: 'p1', tipo: 'test' as const, enunciado: '¿?', correcta: 'a', explicacion: 'x', origen: 'nexus' as const,
+    opciones: [{ id: 'a', texto: 'A' }, { id: 'b', texto: 'B' }],
+  };
+  const conApartado = (cambios: object, cambiosBloque: object = {}) => ({
+    ...conResumen,
+    apartados: [
+      { ...conResumen.apartados[0], ...cambios, bloques: [{ ...conResumen.apartados[0].bloques[0], ...cambiosBloque }, conResumen.apartados[0].bloques[1]] },
+      conResumen.apartados[1],
+    ],
+  });
+  it('guía, puente, pausa y chuleta bien hechos: sin errores', () => {
+    const guia = { aprenderas: ['a'], orden: ['b'], comoEstudiar: ['c'] };
+    const chuleta = [{ emoji: '🏭', concepto: 'Almacén', clave: 'recibe y guarda' }];
+    expect(validarTema(conApartado({ guia, chuleta }, { puente: 'Ahora…', pausa: [pregunta], examen: true }))).toEqual([]);
+  });
+  it('guía con una lista vacía', () => {
+    expect(validarTema(conApartado({ guia: { aprenderas: [], orden: ['b'], comoEstudiar: ['c'] } }))).toContain('apartado a1: la guía de estudio tiene una lista vacía');
+  });
+  it('fila de chuleta incompleta', () => {
+    expect(validarTema(conApartado({ chuleta: [{ emoji: '🏭', concepto: ' ', clave: 'x' }] }))).toContain('apartado a1: fila 1 de la chuleta incompleta');
+  });
+  it('puente vacío', () => {
+    expect(validarTema(conApartado({}, { puente: ' ' }))).toContain('sección a: «puente» vacío');
+  });
+  it('pregunta de pausa mal hecha y con id repetido', () => {
+    const errores = validarTema(conApartado({ repaso: [pregunta] }, { pausa: [{ ...pregunta, correcta: 'z' }] }));
+    expect(errores.some((e) => e.includes('p1'))).toBe(true);
+    expect(errores.length).toBeGreaterThanOrEqual(2);
+  });
+});

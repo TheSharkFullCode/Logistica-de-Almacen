@@ -23,12 +23,13 @@ export function validarSeccion(bloque: Bloque): string[] {
     }
   }
   if (bloque.ojo !== undefined && !bloque.ojo.trim()) errores.push(`${donde}: «ojo» vacío`);
+  if (bloque.puente !== undefined && !bloque.puente.trim()) errores.push(`${donde}: «puente» vacío`);
   return errores;
 }
 
 export function validarTema(tema: Tema): string[] {
   const bloques = tema.apartados.flatMap((a) => a.bloques);
-  const preguntas = tema.apartados.flatMap((a) => a.repaso);
+  const preguntas = [...tema.apartados.flatMap((a) => a.repaso), ...bloques.flatMap((b) => b.pausa ?? [])];
   const errores: string[] = [];
   if (!tema.objetivos?.length) errores.push(`tema ${tema.id}: sin objetivos`);
   if (!tema.cierre?.textoOficial.length && !tema.cierre?.enCorto.length) errores.push(`tema ${tema.id}: sin texto de cierre`);
@@ -38,6 +39,12 @@ export function validarTema(tema: Tema): string[] {
     if (a.numero !== i + 1) errores.push(`apartado ${a.id}: es el ${i + 1}º pero dice número ${a.numero}`);
     if (a.bloques.length === 0) errores.push(`apartado ${a.id}: sin secciones`);
     if (!a.resumen?.length) errores.push(`apartado ${a.id}: sin resumen`);
+    if (a.guia && [a.guia.aprenderas, a.guia.orden, a.guia.comoEstudiar].some((lista) => !lista?.length)) {
+      errores.push(`apartado ${a.id}: la guía de estudio tiene una lista vacía`);
+    }
+    a.chuleta?.forEach((fila, n) => {
+      if (!fila.concepto.trim() || !fila.clave.trim()) errores.push(`apartado ${a.id}: fila ${n + 1} de la chuleta incompleta`);
+    });
   });
   return [
     ...errores,
