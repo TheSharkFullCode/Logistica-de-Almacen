@@ -9,8 +9,11 @@ describe('normalizar', () => {
   });
   it('otra versión se descarta', () => expect(normalizar({ version: 99, vistos: ['a'] })).toEqual(estadoInicial()));
   it('campos con forma incorrecta se sustituyen', () => {
-    const r = normalizar({ version: 1, vistos: 'x', tareas: ['t'], notas: { a: 'diez' }, tema: 'oscuro' });
-    expect(r).toEqual({ version: 1, vistos: [], tareas: ['t'], notas: {}, tema: 'oscuro' });
+    const r = normalizar({ version: 2, vistos: 'x', tareas: ['t'], notas: { a: 'diez' }, tema: 'oscuro' });
+    expect(r).toEqual({ version: 2, vistos: [], tareas: ['t'], notas: {}, tema: 'oscuro' });
+  });
+  it('la versión 1 (pruebas antiguas) empieza de cero, pero conserva claro/oscuro', () => {
+    expect(normalizar({ version: 1, vistos: ['a'], tareas: ['t'], notas: { x: 8 }, tema: 'oscuro' })).toEqual({ ...estadoInicial(), tema: 'oscuro' });
   });
 });
 

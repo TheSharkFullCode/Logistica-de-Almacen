@@ -1,6 +1,7 @@
 // Lógica pura del progreso del alumno: forma del estado guardado y cómo cambia (sin React ni localStorage).
 
-export const VERSION_PROGRESO = 1;
+/** Versión 2 (19-12-2026): la academia empieza de cero con misiones y cadena de desbloqueo. */
+export const VERSION_PROGRESO = 2;
 
 export type Tema = 'oscuro' | 'claro';
 
@@ -30,13 +31,15 @@ export function normalizar(datos: unknown): EstadoProgreso {
   const base = estadoInicial();
   if (typeof datos !== 'object' || datos === null) return base;
   const d = datos as Record<string, unknown>;
-  if (d.version !== VERSION_PROGRESO) return base;
+  const tema: Tema = d.tema === 'oscuro' ? 'oscuro' : 'claro';
+  // Otra versión: se empieza de cero, pero se respeta si usaba el modo oscuro.
+  if (d.version !== VERSION_PROGRESO) return { ...base, tema: d.version === 1 ? tema : base.tema };
   return {
     version: VERSION_PROGRESO,
     vistos: esListaDeTextos(d.vistos) ? d.vistos : base.vistos,
     tareas: esListaDeTextos(d.tareas) ? d.tareas : base.tareas,
     notas: esMapaDeNotas(d.notas) ? d.notas : base.notas,
-    tema: d.tema === 'oscuro' ? 'oscuro' : 'claro',
+    tema,
   };
 }
 

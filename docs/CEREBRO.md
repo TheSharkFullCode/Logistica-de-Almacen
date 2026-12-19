@@ -2,7 +2,7 @@
 <p align="center">🚀   🎓   🐸👑   🪝   🏆   ✨</p>
 
 ## 📍 Estado
-Web funcionando como academia: cada tema tiene portada (objetivos, minutos, apartados con estado), una página por apartado con índice lateral, secciones con idea clave / concepto / explicación / ejemplo / ojo, resumen y repaso, y un cierre con resumen, mapa, tarjetas y test del tema. Progreso guardado en el navegador. 128 tests en verde. Apartados por misiones (se abren al aprobar la pausa). Capa del profesor (guía, puentes, pausas, chuleta, marcas de examen) en el tema 1.1 apartado 1 como prueba. Tema 1.2 en curso: lección 1 publicada (estado `parcial`); mañana se siguen las lecciones 2-4 con el mismo flujo. Luego Fase 9 (Vercel).
+**Academia completa según `docs/ESTANDAR_ACADEMIA.md`** (léelo antes de tocar contenido): los 4 apartados (1.1-1, 1.1-2, 1.1-3, 1.2-1) con guía, misiones, pausas, puentes, 🎯 examen, conceptos con claves y chuleta; cuestionario único (una pregunta cada vez) en pausas, tests y evaluaciones; cadena de desbloqueo misión → apartado → cierre → tema. Progreso en versión 2: empieza de cero. 137 tests en verde. Siguiente: el temario que pase Oscar (tema 1.2, lecciones 2-4), aplicando el estándar; luego Fase 9 (Vercel).
 
 ## ✨ Qué es
 Web-curso de «Organización del almacén» (COML0045): portada + interior estilo Moodle, temario explicado fácil, repasos y evaluaciones, y progreso real.
@@ -49,6 +49,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | filas o columnas según lo largo del texto (tarjetas sin `disposicion`, guía «Antes de empezar») | regla en src/lib/disposicionAuto.ts → esLargo (media > 150 caracteres o alguna > 220 = filas) · se usa en Items.tsx y profesor/GuiaEstudio.tsx | Tema, Materiales |
 | 🗺️ misiones: el apartado por etapas que acaban en una pausa; solo se ve una y la siguiente se abre al aprobar la pausa | lógica en src/lib/misiones.ts (partirEnMisiones · misionesAbiertas · misionVisible) · hook features/temario/hooks/useMisiones.ts · components/misiones/MapaMisiones.tsx + FinMision.tsx · final del apartado en components/FinApartado.tsx | Apartado, índice (🔒) |
 | 🔓 cadena de desbloqueo y pantallas 🔒 | src/lib/desbloqueo.ts (accesoTema · accesoApartado · accesoCierre · apartadoParaSeguir) · hook features/temario/hooks/useAcceso.ts · components/Bloqueado.tsx · candados en Temario, Portada del tema, Índice, NavApartados, Cierre, Evaluación e Inicio | toda la navegación del temario |
+| 🎨 acento de color por apartado (guía, camino de misiones y chuleta) | `data-apartado` en ApartadoPage · variables `--acento-apartado(-fondo)` en src/styles/variables.css (1 azul · 2 morado · 3 cian · 4 verde) | Apartado |
 | tarjetas de repaso | src/features/temario/components/TarjetasRepaso.tsx (salen del glosario) | Cierre |
 | direcciones de las páginas de un tema | src/features/temario/rutas.ts | portada, temario, tema, evaluación |
 | maquetación de las páginas de un tema (columna del índice, lista de apartados, repaso) | src/features/temario/Tema.module.css | portada del tema, apartado, cierre |
@@ -190,7 +191,7 @@ Todas en `src/data/ilustraciones.json`. Para añadir una: crearla ahí (tipo flu
 **Añadir un apartado nuevo:** crear `src/data/modulo-N/tema-N-N/apartado-N.json` (copiar la forma de uno existente: cada sección con `ideaClave`, y el apartado con `resumen`) → importarlo en `src/data/indice.ts` → `npm run check`. Si algo está mal, el test dice qué y dónde.
 **Añadir un tema nuevo:** `tema.json` (con objetivos, cierre y mapa) + apartados → añadirlo a `temas` en `indice.ts` → cambiar su `estado` en `curso.json`.
 
-**🎓 Flujo para cada tema nuevo (formato academia, el que quiere Oscar):**
+**🎓 Flujo para cada tema nuevo (formato academia, el que quiere Oscar):** el checklist completo está en `docs/ESTANDAR_ACADEMIA.md` (tabla 1); un apartado no está terminado hasta cumplirlo entero.
 1. **Recibir:** Oscar pasa capturas o PDF sección a sección. Cada entrega se pasa enseguida a JSON en `src/data/modulo-N/tema-N-N/` con el texto oficial **tal cual** en `textoOficial` (estado `parcial`, con `nota` de lo que falta). Nada se pierde.
 2. **Clasificar** (cuando el tema está entero): repartir en apartados (las lecciones del curso) y secciones (un concepto por sección).
 3. **Enriquecer cada sección:** 💡 `ideaClave` · 📖 `concepto` (definición copiada tal cual del texto oficial) · 🗣️ `enCorto` (explicación fácil con emojis) · 🏭 `ejemplo` real · ⚠️ `ojo` (error típico) · 🔤 `siglas` (cada sigla nueva a `siglas.json`).

@@ -7,6 +7,7 @@
   border-radius: var(--radio-lg);
   background: var(--color-superficie);
   border: var(--grosor-borde) solid var(--color-borde);
+  border-top: var(--grosor-acento) solid var(--acento-apartado);
 }
 
 .mapaTitulo {

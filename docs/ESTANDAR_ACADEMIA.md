@@ -53,7 +53,10 @@
 - [x] **F3 · Apartado 1.1-2 al estándar** (guía, misiones, puentes, examen, claves, chuleta).
 - [x] **F4 · Apartado 1.1-3 al estándar.**
 - [x] **F5 · Apartado 1.2-1 al estándar.**
-- [ ] **F6 · Acabado:** acento de color por apartado, progreso desde cero (versión 2), receta y docs al día, recorrido completo.
+- [x] **F6 · Acabado:** acento de color por apartado, progreso desde cero (versión 2), receta y docs al día, recorrido completo.
+
+## ✅ Resultado (19-12-2026)
+Los 4 apartados cumplen el estándar. Alturas: 1.1-1 27.333 → 5.857 px · 1.1-2 10.693 → 5.166 · 1.1-3 12.065 → 5.009 · 1.2-1 23.571 → 6.708 · cierre 8.421 → 3.693. Sin errores de consola; móvil a 390 px en las 16 páginas. Progreso en versión 2 (empieza de cero, conserva claro/oscuro).
 
 ## 🍳 5. Receta: cuando llegue temario nuevo
 1. Oscar pasa capturas/PDF → JSON con el texto oficial tal cual (estado `parcial`).

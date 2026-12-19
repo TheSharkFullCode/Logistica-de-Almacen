@@ -166,3 +166,25 @@
   --color-indice-activo: #5eead4;
   --color-indice-activo-fondo: rgba(45, 212, 191, 0.14);
 }
+
+/* 🎨 Acento de cada apartado (guía, camino de misiones y chuleta), para que no todos se vean iguales.
+   Se aplica con data-apartado en la página del apartado; el 1 usa el azul general. */
+:root {
+  --acento-apartado: var(--ilu-azul);
+  --acento-apartado-fondo: var(--ilu-azul-fondo);
+}
+
+[data-apartado='2'] {
+  --acento-apartado: var(--ilu-morado);
+  --acento-apartado-fondo: var(--ilu-morado-fondo);
+}
+
+[data-apartado='3'] {
+  --acento-apartado: var(--ilu-cian);
+  --acento-apartado-fondo: var(--ilu-cian-fondo);
+}
+
+[data-apartado='4'] {
+  --acento-apartado: var(--ilu-verde);
+  --acento-apartado-fondo: var(--ilu-verde-fondo);
+}
