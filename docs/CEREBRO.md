@@ -117,7 +117,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | 2026-12-19 | Se quita el «salto libre» entre temas: cada apartado, cierre y tema se abre al aprobar el anterior | Oscar: «si no se estudian, no se desbloquean» |
 
 ## 🎫 Tickets abiertos
-_(ninguno)_
+- **T-71 · Modo profesor (pendiente, pedido por Oscar el 19-12-2026):** un botón «👨‍🏫 Modo profesor» en la cabecera que desbloquea TODA la web (temas, apartados, cierres y misiones) para leerla, revisarla y proponer cambios sin hacer los ejercicios. Al apagarlo, vuelve la cadena de desbloqueo con el progreso intacto. Idea de construcción: campo `modoProfesor` en el progreso (store) → `useAcceso` y `useMisiones` devuelven todo abierto si está activo → botón en Layout con aviso visible «Modo profesor activo». Con test de la lógica. Estimación: rápido (una fase, un commit).
 
 ---- (a partir de aquí, solo si hace falta) ----
 
