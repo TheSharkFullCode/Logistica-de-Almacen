@@ -159,18 +159,21 @@
     "nodos": [
       {
         "emoji": "🅰️",
+        "letra": "A",
         "texto": "Artículos A",
         "detalle": "Mucho valor o mucha demanda → mejor sitio, cerca de la salida",
         "color": "verde"
       },
       {
         "emoji": "🅱️",
+        "letra": "B",
         "texto": "Artículos B",
         "detalle": "Valor y demanda medios → zona intermedia",
         "color": "ambar"
       },
       {
         "emoji": "©️",
+        "letra": "C",
         "texto": "Artículos C",
         "detalle": "Poco valor o poca demanda → al fondo o arriba",
         "color": "rojo"

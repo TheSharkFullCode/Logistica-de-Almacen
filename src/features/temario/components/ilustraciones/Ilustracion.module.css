@@ -250,3 +250,12 @@
     transform: rotate(90deg);
   }
 }
+
+/* Letra grande en el círculo (Método ABC…): el color de su grupo, sin emoji */
+.letra {
+  font-size: 2.1rem;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--ilu);
+}
+

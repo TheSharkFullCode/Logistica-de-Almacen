@@ -13,6 +13,8 @@ export interface NodoIlustracion {
   emoji: string;
   /** Dibujo propio (ruta en public/fotos) que sustituye al emoji. */
   imagen?: string;
+  /** Letra grande (p. ej. A, B, C) que sustituye al emoji. */
+  letra?: string;
   texto: string;
   detalle?: string;
   color: ColorIlustracion;
