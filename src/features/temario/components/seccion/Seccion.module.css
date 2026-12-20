@@ -7,14 +7,6 @@
   border-radius: 0 var(--radio-md) var(--radio-md) 0;
 }
 
-.miniAvatar {
-  float: right;
-  width: 2rem;
-  height: 2rem;
-  object-fit: contain;
-  margin-left: var(--espacio-2);
-}
-
 .pieza p:last-child,
 .pieza ul:last-child {
   margin-bottom: 0;

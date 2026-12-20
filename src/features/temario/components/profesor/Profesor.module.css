@@ -125,10 +125,6 @@
   border-left: 5px solid var(--acento-apartado);
 }
 
-.chuletaCabecera {
-  margin-bottom: var(--espacio-4);
-}
-
 .chuletaTitulo {
   margin: 0;
 }
@@ -207,10 +203,4 @@
   font-size: var(--texto-xs);
   font-weight: var(--peso-medio);
   white-space: nowrap;
-}
-
-.marcaAvatar {
-  width: 1.35rem;
-  height: 1.35rem;
-  object-fit: contain;
 }

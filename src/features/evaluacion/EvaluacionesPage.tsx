@@ -2,7 +2,6 @@
 // Los tests de tema y los repasos siguen la cadena de desbloqueo (🔒 con lo que falta).
 import { Link } from 'react-router';
 import Hero from '../../components/Hero';
-import Profesor from '../../components/Profesor';
 import { rutaApartado, rutaCierre } from '../temario/rutas';
 import { preguntasTema } from '../../lib/curso';
 import comun from '../../components/comun.module.css';
@@ -21,9 +20,7 @@ export default function EvaluacionesPage() {
     <>
       <Hero titulo="📝 Evaluación" subtitulo="Practica los tests del curso todas las veces que quieras. Cuenta tu mejor nota." />
       <section className={comun.seccion}>
-        <Profesor pose="explica" tamano="pequeno">
-          <p><strong>Sin presión:</strong> aquí practicas a tu ritmo. Siempre se guarda tu mejor nota y puedes repetir cada test todas las veces que quieras.</p>
-        </Profesor>
+        <p><strong>Sin presión:</strong> aquí practicas a tu ritmo. Siempre se guarda tu mejor nota y puedes repetir cada test todas las veces que quieras.</p>
       </section>
       <section className={comun.seccion}>
         <h2>🎯 Tests del curso</h2>

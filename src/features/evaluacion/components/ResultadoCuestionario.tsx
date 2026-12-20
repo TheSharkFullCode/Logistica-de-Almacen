@@ -3,7 +3,6 @@ import type { Pregunta } from '../../../types/curso';
 import { aprobado, corregir } from '../../../lib/corregir';
 import { fichaCurso } from '../../../data/indice';
 import ConSiglas from '../../temario/components/ConSiglas';
-import Profesor from '../../../components/Profesor';
 import Confeti from './Confeti';
 import estilos from './Resultado.module.css';
 import botones from './Cuestionario.module.css';
@@ -21,12 +20,10 @@ export default function ResultadoCuestionario({ preguntas, respuestas, alAprobar
   return (
     <div className={bien ? estilos.resultadoBien : estilos.resultadoMal} role="status">
       {bien ? <Confeti /> : null}
-      <Profesor pose={bien ? 'celebra' : 'piensa'} tamano="pequeno">
-        <p className={estilos.marcador}>{bien ? '🎉' : '💪'} {aciertos} de {total}</p>
-        <p className={estilos.mensaje}>
-          {bien ? alAprobar : 'Aún no: necesitas acertar al menos la mitad para aprobar.'}
-        </p>
-      </Profesor>
+      <p className={estilos.marcador}>{bien ? '🎉' : '💪'} {aciertos} de {total}</p>
+      <p className={estilos.mensaje}>
+        {bien ? alAprobar : 'Aún no: necesitas acertar al menos la mitad para aprobar.'}
+      </p>
       {falladas.length ? (
         <ul className={estilos.repasar} aria-label="Repasa">
           <li className={estilos.repasarTitulo}>{falladas.length === 1 ? '📌 Repasa la que fallaste:' : '📌 Repasa las que fallaste:'}</li>

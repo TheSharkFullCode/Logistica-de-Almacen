@@ -6,7 +6,6 @@ import Resumen from './seccion/Resumen';
 import Chuleta from './profesor/Chuleta';
 import NavApartados from './NavApartados';
 import Cuestionario from '../../evaluacion/components/Cuestionario';
-import Profesor from '../../../components/Profesor';
 import comun from '../../../components/comun.module.css';
 import estilos from '../Tema.module.css';
 
@@ -20,11 +19,6 @@ export default function FinApartado({ tema, apartado, vecinos }: Props) {
   const idTest = idRepaso(apartado.id);
   return (
     <>
-      <div className={comun.seccion}>
-        <Profesor pose="celebra" tamano="pequeno">
-          <p><strong>¡Has llegado al final del apartado {apartado.numero}!</strong> Repasa la chuleta y haz el test para desbloquear el siguiente paso.</p>
-        </Profesor>
-      </div>
       {apartado.chuleta?.length ? (
         <Chuleta titulo={`Chuleta del apartado ${apartado.numero}`} filas={apartado.chuleta} />
       ) : (

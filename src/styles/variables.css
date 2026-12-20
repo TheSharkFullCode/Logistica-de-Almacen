@@ -82,14 +82,6 @@
   --espacio-6: 2rem;
   --espacio-7: 3rem;
   --espacio-8: 4rem;
-  --esp-1: var(--espacio-1);
-  --esp-2: var(--espacio-2);
-  --esp-3: var(--espacio-3);
-  --esp-4: var(--espacio-4);
-  --esp-5: var(--espacio-5);
-  --esp-6: var(--espacio-6);
-  --esp-7: var(--espacio-7);
-  --esp-8: var(--espacio-8);
   --ancho-contenido: 72rem;
   --ancho-lectura: 46rem;
   --ancho-indice: 17rem;
@@ -163,10 +155,7 @@
 /* 🎨 Colores de cada unidad (tema). Sin entrada, la unidad usa los colores generales (azul).
    Se aplica con data-unidad en las páginas del tema: portada, apartados y cierre. */
 [data-unidad='t1-1'] {
-  --tema-color: #1d4ed8;
-  --tema-color-suave: rgba(29, 78, 216, 0.1);
   --tema-degradado: linear-gradient(135deg, #1d4ed8, #4338ca);
-  --tema-icono: url('/fotos/temas/tema-t1-1.png');
   --degradado-principal: var(--tema-degradado);
   --degradado-boton: linear-gradient(135deg, #1d4ed8, #6d28d9);
   --color-acento: #1d4ed8;
@@ -175,18 +164,13 @@
 }
 
 :root[data-tema='oscuro'] [data-unidad='t1-1'] {
-  --tema-color: #93c5fd;
-  --tema-color-suave: rgba(147, 197, 253, 0.12);
   --color-acento: #60a5fa;
   --color-indice-activo: #93c5fd;
   --color-indice-activo-fondo: rgba(147, 197, 253, 0.14);
 }
 
 [data-unidad='t1-2'] {
-  --tema-color: #0f766e;
-  --tema-color-suave: rgba(15, 118, 110, 0.1);
   --tema-degradado: linear-gradient(135deg, #0f766e, #0e7490);
-  --tema-icono: url('/fotos/temas/tema-t1-2.png');
   --degradado-principal: var(--tema-degradado);
   --degradado-boton: linear-gradient(135deg, #0f766e, #0369a1);
   --color-acento: #0f766e;
@@ -195,8 +179,6 @@
 }
 
 :root[data-tema='oscuro'] [data-unidad='t1-2'] {
-  --tema-color: #5eead4;
-  --tema-color-suave: rgba(45, 212, 191, 0.12);
   --color-acento: #2dd4bf;
   --color-indice-activo: #5eead4;
   --color-indice-activo-fondo: rgba(45, 212, 191, 0.14);
@@ -210,10 +192,7 @@
 }
 
 [data-unidad='t1-3'] {
-  --tema-color: #4338ca;
-  --tema-color-suave: rgba(67, 56, 202, 0.1);
   --tema-degradado: linear-gradient(135deg, #4338ca, #6d28d9);
-  --tema-icono: url('/fotos/temas/tema-t1-3.png');
   --degradado-principal: var(--tema-degradado);
   --degradado-boton: linear-gradient(135deg, #4338ca, #7c3aed);
   --color-acento: #4338ca;
@@ -222,8 +201,6 @@
 }
 
 :root[data-tema='oscuro'] [data-unidad='t1-3'] {
-  --tema-color: #a5b4fc;
-  --tema-color-suave: rgba(165, 180, 252, 0.12);
   --color-acento: #a5b4fc;
   --color-indice-activo: #c7d2fe;
   --color-indice-activo-fondo: rgba(165, 180, 252, 0.14);
