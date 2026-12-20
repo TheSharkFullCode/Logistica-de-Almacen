@@ -128,6 +128,14 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | 2026-12-19 | Iconos e ilustraciones nuevas hechas por Oscar con Nano Banana (estilo isométrico, sin texto); los emojis de los títulos se quedan | Pedido por Oscar; mismo concepto = mismo icono en todo el curso |
 | 2026-12-19 | Modo profesor (T-71): campo `modoProfesor` en el progreso, sin subir de versión (un progreso sin el campo se lee como apagado). Solo abre accesos y misiones; no toca notas ni vistos. «Seguir» sigue llevando al primer apartado sin aprobar; con todo abierto, el apartado empieza en la misión 1 | Oscar: revisar la web entera y proponer cambios sin hacer los ejercicios, y que al apagarlo todo siga como estaba |
 
+## 🗓️ Flujo acordado con Oscar (20-12-2026)
+- **Plataforma = cumplir:** Oscar desbloquea las cápsulas y entrega las actividades (NEXUS se las hace en PDF sencillo). Módulo 1 terminado en la plataforma (evaluación 1: 8/10); sigue con el módulo 2.
+- **Para la web solo pasa el PDF de cada tema** (en `Gestión de almacen/`). Nada de capturas, vídeos ni audios.
+- **Temas nuevos en modo completo** (como el 1.1: misiones, pausas, guía, puentes, chuleta y tests). Texto e imágenes se piden a Gemini.
+- **Lo que sale en las actividades es lo importante** → sección «Actividades» en la web (pregunta + teoría corta + respuesta entregada + 2-3 preguntas de test) y marca 🎯 «Clave» en la chuleta. Actividades del módulo 1: 1.1 almacén y estrategia logística · 1.2 tipos de almacén · 1.3 zonas del almacén · 1.4 drive in o drive through.
+- **Pendiente:** PDF del 1.3 · montar el tema 1.2 desde `bruto/` · T-74 · guardar en `material-curso/` los PDF de las actividades 1.3 y 1.4.
+- **Forma de trabajar:** una sola parada al principio (resumen + OK de Oscar), luego de un tirón y solo lo pedido.
+
 ## 🎫 Tickets abiertos
 - **T-74** · Pasar a la web el test de práctica del módulo 1 que hizo Oscar en la plataforma (8/10): está en `src/data/evaluaciones/bruto/test-modulo1-practica.json`, sin conectar.
 
