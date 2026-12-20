@@ -93,7 +93,7 @@ export default function Bloque({ bloque, visto, nivel = 'h3', posicion, siguient
       {/* Las fotos de la sección van pegadas a su explicación, antes de las tarjetas, para que no queden sueltas. */}
       {bloque.fotos ? <Galeria fotos={bloque.fotos} /> : null}
 
-      {bloque.transcripcion ? <blockquote className={estilos.transcripcion}>🔊 {bloque.transcripcion}</blockquote> : null}
+      {bloque.transcripcion ? <blockquote className={estilos.transcripcion}><strong>📖 Lo que dice el curso:</strong> {bloque.transcripcion}</blockquote> : null}
       {/* Primero el dibujo (el mapa) y después las tarjetas (los detalles). */}
       {bloque.ilustracion && !nodosDesglose ? <Ilustracion id={bloque.ilustracion} /> : null}
       {bloque.items ? <Items tipo={bloque.tipo} items={bloque.items} modo={modo} disposicion={bloque.disposicion} /> : null}
