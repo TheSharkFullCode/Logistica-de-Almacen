@@ -56,16 +56,16 @@ Datos sacados del PDF del curso, **sin conectar a la web**. Se montan otro día 
 - **Metas · Nivel de servicio** (págs. 106–111) · 6 img
 - **Comodidad y seguridad de los profesionales** (págs. 111–113) · 5 img
 
-## 📸 Pendiente de la cápsula (lo único que no trae el PDF)
-- [ ] L1 · Muelles de salida: Elemento multimedia en la cápsula (número «031» en el PDF, probablemente audio): no viene en el PDF (junto a «¡Importante!»).
-- [ ] L2 · Factores a tener en cuenta para escoger el tipo de almacenamiento: Vídeo de 02:47 (pág. 52): el PDF solo trae la duración. Captura de la transcripción si la tiene.
-- [ ] L2 · Número de almacenes: Elemento multimedia en la cápsula (número «016» en el PDF, probablemente audio): no viene en el PDF (pág. 53).
-- [ ] L2 · Localización de las unidades de producción: Vídeo de 03:08 (pág. 70, «La ubicación de los almacenes»): el PDF solo trae la duración. Captura de la transcripción si la tiene.
-- [ ] L2 · Localización de las unidades de producción: Elemento multimedia en la cápsula (número «031» en el PDF, probablemente audio): no viene en el PDF (pág. 71, «¡Importante!»).
-- [ ] L2 · Método de analogía mecánica · Ubicación de almacenes: «Supongamos...» con número «050» (pág. 82): elemento multimedia de la cápsula que no viene en el PDF.
-- [ ] L3 · Aproximando el producto al mercado: Elemento multimedia en la cápsula (número «015» en el PDF, probablemente audio): no viene en el PDF (pág. 101).
-- [ ] L3 · Canal de aproximación: «¿Quieres saber más sobre la desintermediación? CLIC AQUÍ» (pág. 106): enlace de la cápsula, no viene la dirección.
-- [ ] L3 · Metas · Nivel de servicio: Elemento multimedia en la cápsula (número «008» en el PDF, probablemente audio): no viene en el PDF (pág. 106).
+## 📸 Lo que no trae el PDF — DESCARTADO por Oscar (20-12-2026): no hace falta pedirlo, se monta sin ello
+- ~~L1 · Muelles de salida: Elemento multimedia en la cápsula (número «031» en el PDF, probablemente audio): no viene en el PDF (junto a «¡Importante!»).~~
+- ~~L2 · Factores a tener en cuenta para escoger el tipo de almacenamiento: Vídeo de 02:47 (pág. 52): el PDF solo trae la duración. Captura de la transcripción si la tiene.~~
+- ~~L2 · Número de almacenes: Elemento multimedia en la cápsula (número «016» en el PDF, probablemente audio): no viene en el PDF (pág. 53).~~
+- ~~L2 · Localización de las unidades de producción: Vídeo de 03:08 (pág. 70, «La ubicación de los almacenes»): el PDF solo trae la duración. Captura de la transcripción si la tiene.~~
+- ~~L2 · Localización de las unidades de producción: Elemento multimedia en la cápsula (número «031» en el PDF, probablemente audio): no viene en el PDF (pág. 71, «¡Importante!»).~~
+- ~~L2 · Método de analogía mecánica · Ubicación de almacenes: «Supongamos...» con número «050» (pág. 82): elemento multimedia de la cápsula que no viene en el PDF.~~
+- ~~L3 · Aproximando el producto al mercado: Elemento multimedia en la cápsula (número «015» en el PDF, probablemente audio): no viene en el PDF (pág. 101).~~
+- ~~L3 · Canal de aproximación: «¿Quieres saber más sobre la desintermediación? CLIC AQUÍ» (pág. 106): enlace de la cápsula, no viene la dirección.~~
+- ~~L3 · Metas · Nivel de servicio: Elemento multimedia en la cápsula (número «008» en el PDF, probablemente audio): no viene en el PDF (pág. 106).~~
 
 ## 🖼️ Imágenes
 

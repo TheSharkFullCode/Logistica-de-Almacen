@@ -166,7 +166,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 Ninguna por ahora.
 
 ## 🧩 Contenido pendiente de recibir
-Tema 1.2: ya está todo en bruto (ver `bruto/INDICE.md`); de la cápsula solo faltan los pendientes de ese índice (2 vídeos, audios, 2 tarjetas cortadas, un enlace). Después: tema 1.3, módulos 2 y 3, tests parciales y examen final. Del menú del curso también faltan el «Glosario» oficial y «Módulo 1. Texto para el módulo».
+Tema 1.2: ya está todo en bruto (ver `bruto/INDICE.md`); las tarjetas cortadas ya están completas; vídeos, audios, enlace y «Texto para el módulo» DESCARTADOS por Oscar: no pedirlos. Después: tema 1.3, módulos 2 y 3, tests parciales y examen final. Del menú del curso también faltan el «Glosario» oficial y «Módulo 1. Texto para el módulo».
 Lo que no se ha pasado del tema 1.1 y de manutención no se incluye por ahora.
 
 ## 🔔 Recordar a Oscar cuando haga el repaso (opcional)
