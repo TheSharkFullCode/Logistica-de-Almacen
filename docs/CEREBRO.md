@@ -2,7 +2,7 @@
 <p align="center">🚀   🎓   🐸👑   🪝   🏆   ✨</p>
 
 ## 📍 Estado
-**Academia completa según `docs/ESTANDAR_ACADEMIA.md`** (léelo antes de tocar contenido): los 4 apartados (1.1-1, 1.1-2, 1.1-3, 1.2-1) con guía, misiones, pausas, puentes, 🎯 examen, conceptos con claves y chuleta; cuestionario único (una pregunta cada vez) en pausas, tests y evaluaciones; cadena de desbloqueo misión → apartado → cierre → tema. Progreso en versión 2: empieza de cero. Botón 👨‍🏫 Modo profesor (T-71). **Rediseño tipo ficha Docker (T-72/T-73):** 71 imágenes de Nano Banana (62 iconos + 9 escenas) en su sección, imagen al lado del texto, pasos con flecha y en pareja, rejillas sin cojos, cabecera compacta, «Sección N de M», índice desplegable de apartados y secciones. 148 tests en verde. Detalle en `docs/REVISION_DISENO.md` e `docs/IMAGENES_NANO_BANANA.md`. Siguiente: el temario que pase Oscar (tema 1.2, lecciones 2-4), aplicando el estándar; luego Fase 9 (Vercel).
+**Academia completa según `docs/ESTANDAR_ACADEMIA.md`** (léelo antes de tocar contenido): los 4 apartados (1.1-1, 1.1-2, 1.1-3, 1.2-1) con guía, misiones, pausas, puentes, 🎯 examen, conceptos con claves y chuleta; cuestionario único (una pregunta cada vez) en pausas, tests y evaluaciones; cadena de desbloqueo misión → apartado → cierre → tema. Progreso en versión 2: empieza de cero. Botón 👨‍🏫 Modo profesor (T-71). **Rediseño tipo ficha Docker (T-72/T-73):** 71 imágenes de Nano Banana (62 iconos + 9 escenas) en su sección, imagen al lado del texto, pasos con flecha y en pareja, rejillas sin cojos, cabecera compacta, «Sección N de M», índice desplegable de apartados y secciones. 148 tests en verde. Detalle en `docs/REVISION_DISENO.md` e `docs/IMAGENES_NANO_BANANA.md`. **Tema 1.2 entero en bruto (20-12-2026):** sacado del PDF con pdftotext en `src/data/modulo-1/tema-1-2/bruto/` (leccion-1..3.json + INDICE.md con pendientes), sin conectar a la web. Siguiente: montar el tema 1.2 desde ese bruto (completar apartado 1 con las secciones 🆕 y crear apartados 2 y 3) aplicando el estándar; luego Fase 9 (Vercel).
 
 ## ✨ Qué es
 Web-curso de «Organización del almacén» (COML0045): portada + interior estilo Moodle, temario explicado fácil, repasos y evaluaciones, y progreso real.
@@ -73,6 +73,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | glosario con buscador y sección 🔤 Siglas | src/features/glosario/GlosarioPage.tsx | Glosario |
 | siglas (WMS, RFID, AGV…): significado y traducción | src/data/siglas.json · se marcan en el texto con src/features/temario/components/ConSiglas.tsx + SiglaPulsable.tsx (burbuja al pulsar) · búsqueda en src/lib/siglas.ts | todo el texto del temario, materiales, tests y glosario |
 | materiales del tutor | src/features/materiales/ | Materiales |
+| temario en bruto sacado del PDF (texto literal por sección, imágenes por página, pendientes de la cápsula) | src/data/modulo-N/tema-N-N/bruto/leccion-N.json + INDICE.md · NO se importa en indice.ts · PDFs e imágenes en material-curso/ (fuera de git) | nada (solo es material para montar) |
 | comprobar que los datos están bien | src/lib/validarCurso.ts · src/lib/validarTema.ts (temas y secciones) + src/data/indice.test.ts | npm run check |
 
 ## 📏 Reglas propias
@@ -165,7 +166,7 @@ _(ninguno)_
 Ninguna por ahora.
 
 ## 🧩 Contenido pendiente de recibir
-Tema 1.2: lecciones 2, 3 y 4 (la 1 ya está en la web). Después: tema 1.3, módulos 2 y 3, tests parciales y examen final. Del menú del curso también faltan el «Glosario» oficial y «Módulo 1. Texto para el módulo».
+Tema 1.2: ya está todo en bruto (ver `bruto/INDICE.md`); de la cápsula solo faltan los pendientes de ese índice (2 vídeos, audios, 2 tarjetas cortadas, un enlace). Después: tema 1.3, módulos 2 y 3, tests parciales y examen final. Del menú del curso también faltan el «Glosario» oficial y «Módulo 1. Texto para el módulo».
 Lo que no se ha pasado del tema 1.1 y de manutención no se incluye por ahora.
 
 ## 🔔 Recordar a Oscar cuando haga el repaso (opcional)

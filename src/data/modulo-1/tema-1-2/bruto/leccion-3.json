@@ -1,0 +1,214 @@
+{
+  "tema": "1.2",
+  "leccion": 3,
+  "titulo": "Objetivos de diseño para mejorar el uso del espacio y la comodidad y seguridad de trabajadores y trabajadoras",
+  "paginas": [
+    100,
+    113
+  ],
+  "estado": "bruto",
+  "fuente": "PDF «1.2. Caracterización de las zonas comunes…» (texto sacado con pdftotext). Texto oficial literal; lo marcado «reconstruido» se ha recompuesto de páginas con texto superpuesto.",
+  "secciones": [
+    {
+      "id": "t1-2-l3-beneficios",
+      "titulo": "Beneficios de la gestión de almacenes",
+      "paginas": [
+        100,
+        101
+      ],
+      "textoOficial": [],
+      "lista": [
+        "Agilidad del desarrollo del resto de procesos logísticos.",
+        "Mejora de la calidad del producto.",
+        "Optimización de costes.",
+        "Nivel de satisfacción del cliente.",
+        "Optimización de la gestión del nivel de inversión en activo circulante.",
+        "Reducción de tareas administrativas.",
+        "Reducción de tiempos de proceso."
+      ],
+      "imagenes": []
+    },
+    {
+      "id": "t1-2-l3-aproximando-producto",
+      "titulo": "Aproximando el producto al mercado",
+      "paginas": [
+        101,
+        101
+      ],
+      "textoOficial": [
+        "Uno de los primeros factores que hacen patente la necesidad del almacenamiento es que, obviamente, los centros de producción y consumo no están en el mismo lugar.",
+        "Estas distancias se deben a que tanto las materias primas y componentes con que se fabrican los productos como las empresas especializadas en creación de valor se hallan en puntos alejados de la geografía."
+      ],
+      "pendiente": [
+        "Elemento multimedia en la cápsula (número «015» en el PDF, probablemente audio): no viene en el PDF (pág. 101)."
+      ],
+      "imagenes": []
+    },
+    {
+      "id": "t1-2-l3-aproximacion-producto",
+      "titulo": "Aproximación al producto",
+      "paginas": [
+        102,
+        102
+      ],
+      "textoOficial": [
+        "Es el proceso logístico que se realiza a través de las actividades de transformación, almacenaje y",
+        "transporte. Las actividades de transformación y transporte originan el movimiento físico del producto, mientras que las de almacenaje mantienen el producto en reposo y sirven de enlace entre unas y otras."
+      ],
+      "imagenes": []
+    },
+    {
+      "id": "t1-2-l3-canal-aproximacion",
+      "titulo": "Canal de aproximación",
+      "paginas": [
+        102,
+        106
+      ],
+      "textoOficial": [
+        "El recorrido que siguen las materias primas desde su extracción hasta su transformación y consumo como producto final se denomina canal de aproximación. Este se divide en dos etapas: el canal de aprovisionamiento, que abarca desde la extracción hasta la llegada a la fábrica, y el canal de distribución, que comprende desde la fábrica hasta el consumidor final.",
+        "El canal de aproximación tiene tres longitudes:"
+      ],
+      "items": [
+        {
+          "titulo": "Directo",
+          "texto": [
+            "No hay intermediarios entre fabricante y consumidor. Es una venta directa de productos cuyo valor unitario es muy alto (maquinaria industrial, mainframes, aviación, etc.)."
+          ]
+        },
+        {
+          "titulo": "Corto",
+          "texto": [
+            "Existe un solo intermediario (mayorista o minorista) antes de que el producto llegue al consumidor."
+          ]
+        },
+        {
+          "titulo": "Largo",
+          "texto": [
+            "Existen al menos dos intermediarios antes de llegar al cliente final (mayorista y minorista) y, en ocasiones, intervienen más intermediarios, como pueden ser distribuidores, agentes comerciales, representantes, etc."
+          ]
+        }
+      ],
+      "textoFinal": [
+        "Cada intermediario se considera una etapa del canal y en cada etapa se produce un movimiento físico del almacén del vendedor al comprador. Ni que decir tiene también que cada etapa supone un recargo sobre el precio final del producto, debido a los costes de almacenamiento, transporte y márgenes comerciales.",
+        "Tendencias de actualidad como el e-commerce colaboran en la desintermediación y es uno de los motivos por el que los consumidores están encontrando precios cada vez más ventajosos para los productos."
+      ],
+      "enlace": "«¿Quieres saber más sobre la desintermediación? CLIC AQUÍ» (pág. 106): enlace de la cápsula, no viene la dirección.",
+      "imagenes": [
+        "material-curso/img/tema-1-2/p103-1.jpg",
+        "material-curso/img/tema-1-2/p103-2.jpg"
+      ]
+    },
+    {
+      "id": "t1-2-l3-metas-nivel-servicio",
+      "titulo": "Metas · Nivel de servicio",
+      "paginas": [
+        106,
+        111
+      ],
+      "textoOficial": [
+        "Podemos definir el nivel de servicio como el beneficio máximo al que opta una empresa, es decir aquel que se conseguiría si se atendiese el 100% de los pedidos del 100% de los clientes.",
+        "Por tanto, un nivel de servicio determinado es en la práctica la capacidad que tiene la empresa para atender la demanda de sus productos y servicios. 008",
+        "Obviamente cumplir un pedido determinado conlleva un uso de recursos concreto. Por la naturaleza de los distintos recursos existe siempre un punto en el que alcanzar un determinado nivel de servicio deja de ser rentable. Esto se encuentra tremendamente asociado con el nivel de inventarios y con los gastos semivariables (aquellos que son fijos para un tramo de actividad de x pero que aumentan en x+1, tardándose en rentabilidad otro tramo del mismo valor que x."
+      ],
+      "ejemplo": {
+        "titulo": "¡Veamos un ejemplo!",
+        "texto": [
+          "Poniendo un ejemplo muy sencillo, una máquina produce 1.000 unidades de un producto concreto sobre el que recibo pedidos. Suelo recibir 1.050 pedidos, de los que atiendo 1.000 porque es mi capacidad productiva. Esto quiere decir que mi nivel de servicio es de 1.000/1.050 = 95%, un nivel de servicio más que aceptable.",
+          "Ahora imagina que, independientemente del coste de comprar una nueva máquina, el coste de operarla anualmente es de 500€. Tus costes unitarios totales para producir 1000 unidades son 100€, es decir 0,10€ por producto. Los costes logísticos y otros costes asociados a la venta son otros 100€. Vendes tus productos a 1€. Por lo",
+          "tanto, tu margen actual es de 1.000-500-100-100 = 200€, es decir un 20%. Si decidieses atender esos 50 pedidos para alcanzar un nivel de servicio del 100%, tus nuevos gastos serían:"
+        ],
+        "cuentas": [
+          "Coste de operar dos máquinas: 500€ + 500€ = 1.000€",
+          "Coste de materiales: 0,10 por unidad x 1.050 unidades = 105€",
+          "Otros costes asociados: 0,10 por unidad x 1.050 unidades = 105€",
+          "Ventas: 1.050 unidades a 1€/unidad = 1.050€"
+        ],
+        "resultado": [
+          "Con lo cual, el nuevo resultado sería:",
+          "1.050 – 500 – 500 – 105 – 105 = -160, es decir ya estaría perdiendo dinero.",
+          "En la práctica los cálculos serían mucho más complejos con otras variables en juego pero como ejemplo valdrá para ilustrar la importancia de escoger un nivel de servicio adecuado."
+        ]
+      },
+      "textoFinal": [
+        "Uno de los aspectos intrínsecamente ligados al nivel de servicio todo lo vinculado a los niveles de inventario. En ocasiones la capacidad de atender la demanda depende de cuánto podemos o queremos almacenar en nuestras instalaciones.",
+        "Aquí lo que debemos plantearnos es lo que queremos cambiar:"
+      ],
+      "lista": [
+        "¿El proceso de inventario?",
+        "¿El nivel de servicio?"
+      ],
+      "textoCierre": [
+        "En cualquier caso, se trata de dos conceptos estrechamente interrelacionados. Conviene tener en cuenta que no todo se reduce al margen, en determinadas situaciones puede resultar conveniente elevar el nivel de servicio, aun cuando ello implique una ligera reducción del margen, por razones estratégicas, comerciales o de desarrollo de mercado.",
+        "Además, si se dejan de atender de forma recurrente numerosos pedidos, el mercado puede empezar a percibir a la empresa como un proveedor poco fiable o incapaz de satisfacer adecuadamente las necesidades de sus clientes.",
+        "Es importante ser consciente de que un cambio en esta materia puede tener consecuencias muy serias."
+      ],
+      "pendiente": [
+        "Elemento multimedia en la cápsula (número «008» en el PDF, probablemente audio): no viene en el PDF (pág. 106)."
+      ],
+      "nota": "Se han quitado los títulos sueltos «Método numérico analítico» y «Media ponderada» que salen superpuestos en la pág. 108.",
+      "imagenes": [
+        "material-curso/img/tema-1-2/p107-1.jpg",
+        "material-curso/img/tema-1-2/p107-2.jpg",
+        "material-curso/img/tema-1-2/p107-3.jpg",
+        "material-curso/img/tema-1-2/p108-1.jpg",
+        "material-curso/img/tema-1-2/p109-1.jpg",
+        "material-curso/img/tema-1-2/p109-2.jpg"
+      ]
+    },
+    {
+      "id": "t1-2-l3-comodidad-seguridad",
+      "titulo": "Comodidad y seguridad de los profesionales",
+      "paginas": [
+        111,
+        113
+      ],
+      "textoOficial": [
+        "El diseño del almacén también debe tener como objetivos reducir los riesgos de accidente y lesión, minimizar la carga física y mental, y favorecer un entorno de trabajo cómodo, saludable y eficiente."
+      ],
+      "items": [
+        {
+          "titulo": "Objetivos generales de seguridad",
+          "texto": [
+            "Prevenir accidentes laborales (atropellos, caídas, golpes con estanterías o cargas) mediante una distribución segura de pasillos, zonas peatonales y equipos.",
+            "Cumplir la normativa de prevención de riesgos laborales, garantizando protecciones colectivas, equipos de protección individual y planes de emergencia adecuados.",
+            "Asegurar la estabilidad de estructuras y cargas, con sistemas de almacenaje dimensionados, señalizados y mantenidos para evitar vuelcos y desplomes."
+          ]
+        },
+        {
+          "titulo": "Objetivos ergonómicos físicos",
+          "texto": [
+            "Adaptar alturas de estanterías y puestos de trabajo para mantener las zonas de manipulación habitual entre 60 y 180 cm, evitando posturas forzadas y sobreesfuerzos.",
+            "Reducir manipulación manual de cargas mediante ayudas mecánicas (carretillas, mesas elevadoras, brazos hidráulicos) y pesos unitarios compatibles con la capacidad humana.",
+            "Diseñar recorridos y flujos que minimicen desplazamientos, giros y movimientos repetitivos, mejorando la accesibilidad a productos de alta rotación."
+          ]
+        },
+        {
+          "titulo": "Objetivos de confort y bienestar",
+          "texto": [
+            "Disponer de iluminación adecuada, ventilación, control de temperatura y niveles de ruido aceptables para disminuir fatiga y errores.",
+            "Organizar espacios de trabajo ordenados, limpios y despejados, con criterios 5S, reduciendo estrés y riesgos derivados del desorden.",
+            "Habilitar zonas de descanso, vestuarios y servicios suficientes y cercanos, favoreciendo la recuperación y la satisfacción laboral."
+          ]
+        },
+        {
+          "titulo": "Objetivos organizativos y formativos",
+          "texto": [
+            "Estandarizar procedimientos seguros de recepción, almacenamiento, picking y expedición, integrando instrucciones ergonómicas (formas de levantar, empujar, colocar).",
+            "Formar a toda la plantilla en seguridad, ergonomía y uso correcto de equipos, promoviendo una cultura preventiva participativa.",
+            "Utilizar sistemas de información (WMS) para reducir presión temporal, errores y retrabajos, facilitando tareas claras y bien planificadas."
+          ]
+        }
+      ],
+      "siglas": [
+        "WMS"
+      ],
+      "imagenes": [
+        "material-curso/img/tema-1-2/p112-1.jpg",
+        "material-curso/img/tema-1-2/p112-2.jpg",
+        "material-curso/img/tema-1-2/p112-3.jpg",
+        "material-curso/img/tema-1-2/p113-1.jpg",
+        "material-curso/img/tema-1-2/p113-2.jpg"
+      ]
+    }
+  ]
+}

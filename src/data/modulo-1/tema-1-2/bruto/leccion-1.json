@@ -1,0 +1,507 @@
+{
+  "tema": "1.2",
+  "leccion": 1,
+  "titulo": "Relación y características de las zonas comunes: muelles de entrada, zona de protección, zonas de almacenamiento, zonas de expedición, y muelles de salida",
+  "paginas": [
+    2,
+    35
+  ],
+  "estado": "bruto",
+  "fuente": "PDF «1.2. Caracterización de las zonas comunes…» (texto sacado con pdftotext). Texto oficial literal; lo marcado «reconstruido» se ha recompuesto de páginas con texto superpuesto.",
+  "secciones": [
+    {
+      "id": "t1-2-l1-introduccion",
+      "titulo": "Muelles de entrada · Introducción",
+      "paginas": [
+        2,
+        3
+      ],
+      "textoOficial": [
+        "La infraestructura de los almacenes afecta sobre todo a dos factores cruciales:"
+      ],
+      "items": [
+        {
+          "titulo": "Productividad",
+          "texto": [
+            "Entendemos como productividad el tiempo que se tarda en realizar tareas de traslado y manipulación de los materiales."
+          ],
+          "reconstruido": true
+        },
+        {
+          "titulo": "Seguridad",
+          "texto": [
+            "Entendemos como seguridad todo aquello que repercute sobre los accidentes laborales y la prevención de riesgos."
+          ],
+          "reconstruido": true
+        }
+      ],
+      "textoFinal": [
+        "La infraestructura exterior del almacén abarca la orientación del local, las vías de acceso, muelles, andenes, rampas, puertas, dimensiones del edificio, etc."
+      ],
+      "enWeb": "t1-2-l1-introduccion",
+      "imagenes": [
+        "material-curso/img/tema-1-2/p003-1.jpg",
+        "material-curso/img/tema-1-2/p003-2.jpg"
+      ]
+    },
+    {
+      "id": "t1-2-l1-zonas-acceso",
+      "titulo": "Zonas de acceso",
+      "paginas": [
+        3,
+        9
+      ],
+      "textoOficial": [
+        "Debemos enfocar la planificación de accesos y cerramientos de manera que se reduzca la posibilidad de accidentes así como las interferencias entre los camiones, los medios de carga y descarga y el personal.",
+        "De esta manera, debemos tener en cuenta las siguientes consideraciones:"
+      ],
+      "items": [
+        {
+          "titulo": "Los accesos en forma de “Y”",
+          "texto": [
+            "Son los que ofrecen mayores ventajas; los vehículos que entran en el almacén pueden abandonar rápidamente la carretera sin bloquear el tráfico; y los que salen pueden incorporarse al tráfico más fácilmente."
+          ]
+        },
+        {
+          "titulo": "La carretera de acceso directo",
+          "texto": [
+            "Al almacén deberá ser - preferentemente - de doble calzada, y su longitud no será inferior al doble del camión más largo."
+          ]
+        },
+        {
+          "titulo": "Las vías de servicio",
+          "texto": [
+            "Pueden ser dobles (de anchura superior a 8 metros) o simples (de anchura superior a 4 metros), siendo estas últimas las que permiten la circulación más segura."
+          ]
+        },
+        {
+          "titulo": "Las superficies de rodadura",
+          "texto": [
+            "Deben soportar el peso de los camiones (entre 25 y 70 toneladas) y grandes escarchas (bloques de hielo que la superficie debe soportar eventualmente) si las condiciones medioambientales dan lugar a ello."
+          ]
+        },
+        {
+          "titulo": "El tráfico",
+          "texto": [
+            "Debe ordenarse en el sentido contrario a las agujas del reloj, de esta manera la visibilidad del conductor (sentado al lado izquierdo) es mejor cuando maniobra y retrocede hacia los muelles."
+          ]
+        },
+        {
+          "titulo": "Las puertas de acceso",
+          "texto": [
+            "Tienen que ser independientes para peatones y para vehículos."
+          ]
+        }
+      ],
+      "enWeb": "t1-2-l1-zonas-acceso",
+      "imagenes": [
+        "material-curso/img/tema-1-2/p003-1.jpg",
+        "material-curso/img/tema-1-2/p003-2.jpg",
+        "material-curso/img/tema-1-2/p009-1.jpg"
+      ]
+    },
+    {
+      "id": "t1-2-l1-muelles",
+      "titulo": "Muelles",
+      "paginas": [
+        9,
+        10
+      ],
+      "textoOficial": [
+        "Los muelles son plataformas de hormigón adosadas al almacén cuyo propósito es que el suelo de este quede a la misma altura de la caja del camión. Antes de decidir dónde situarlos es necesario contemplar los siguientes factores:"
+      ],
+      "items": [
+        {
+          "titulo": "Utilización del almacén",
+          "texto": [
+            "Se debe realizar un estudio de los tipos de carga, la frecuencia de los ingresos, la necesidad de espacio para los camiones, etc. También es posible asignar las entradas que se pueden atender en cada muelle y destinar unos muelles para entradas JIT (Just in Time)."
+          ]
+        },
+        {
+          "titulo": "Camiones de gran capacidad",
+          "texto": [
+            "La zona adyacente a los muelles debe ser de hormigón para evitar que los semirremolques se hundan cuando están separados de las cabezas tractoras y quedan suspendidos sobre las patas de apoyo. También se debe reservar una zona para aproximación, maniobra y aculatamiento de camiones grandes."
+          ]
+        },
+        {
+          "titulo": "Rampas y pendientes de acceso",
+          "texto": [
+            "Son necesarias para que las carretillas elevadoras puedan acceder a la zona de rodadura y al interior de los camiones, pero estas deben reducirse al mínimo en las zonas de los muelles. Para camiones de gran volumen es necesario contar con dispositivos especiales como muelles de regulación hidráulica o tijeras elevadoras instaladas en el suelo."
+          ]
+        },
+        {
+          "titulo": "Ubicación de los muelles",
+          "texto": [
+            "Según ciertos expertos, la mejor ubicación de los muelles es en la calle lateral del edificio, lo cual permite un diseño funcional en forma de \"U\", combinando así en una misma área la recepción y la expedición, permitiendo una mayor flexibilidad en la carga y descarga de vehículos, dado que se puede dar una mayor utilización al personal y al equipo. Sin embargo, esta no es la única alternativa, también existen diseños en forma de \"T\" y en línea recta, cuya necesidad de aplicarlos la indicará el flujo de mercancías."
+          ]
+        },
+        {
+          "titulo": "Posición de camiones",
+          "texto": [
+            "La cantidad de muelles o exposiciones de camión dependen del volumen de entregas, del tiempo que se requiere para efectuar las descargas y el traslado de las mercancías recibidas, además de los medios de manipulación existentes. El número de puestos debe ser igual al número máximo de camiones que cargan al mismo tiempo, considerando que los transportistas, generalmente, hacen entregas por la mañana y las recogidas por la tarde. Un factor no menos importante a considerar es la posibilidad de expansión e instalación de muelles adicionales."
+          ]
+        }
+      ],
+      "enWeb": "t1-2-l1-muelles · t1-2-l1-muelles-cuantos · t1-2-l1-rampas-detalle",
+      "imagenes": [
+        "material-curso/img/tema-1-2/p009-1.jpg",
+        "material-curso/img/tema-1-2/p010-1.jpg"
+      ]
+    },
+    {
+      "id": "t1-2-l1-zona-proteccion",
+      "titulo": "Zonas de protección",
+      "paginas": [
+        11,
+        16
+      ],
+      "textoOficial": [
+        "La protección de la mercancía tras su llegada al almacén tiene lugar en la zona de recepción, donde se deposita transitoriamente la mercancía procedente de la zona de descarga.",
+        "Su ubicación debe ser lo más próxima posible a la zona de entrada, pero lo más independiente posible del resto del almacén.",
+        "La razón por la que debe cumplir con estos requisitos es que en esta zona se realizan tres funciones fundamentales para el resto de las operaciones de almacenamiento:"
+      ],
+      "items": [
+        {
+          "titulo": "Área de control de calidad",
+          "texto": [
+            "Destinada a la comprobación de las mercancías recibidas, asegurándonos que estas se correspondan con las solicitadas en el pedido. Además, se deben cotejar las cantidades del envío con las que figuran en el albarán así como con las pedidas.",
+            "Por último, se debe comprobar que las características y calidad de la mercancía se correspondan con lo acordado con el proveedor."
+          ]
+        },
+        {
+          "titulo": "Área de clasificación",
+          "texto": [
+            "En la cual se clasifican y codifican las mercancías recibidas. Normalmente, cualquier producto a ser manejado en un almacén se identificará con un código de barras o un chip RFID que ayudará a ubicar el producto informáticamente.",
+            "El ordenador generará la etiqueta de ubicación, la cual será utilizada por el operario para proceder a la colocación en el lugar correspondiente."
+          ]
+        },
+        {
+          "titulo": "Área de adaptación",
+          "texto": [
+            "Donde se preparan las mercancías para su posterior almacenamiento.",
+            "Cuando las unidades de carga recibidas son incompatibles con las utilizadas en la zona de almacenamiento, el área de adaptación adopta un papel fundamental ayudando a realizar un trasvase de la mercancía a unidades almacenables por el sistema."
+          ]
+        }
+      ],
+      "lista": [
+        "Control de calidad.",
+        "Clasificación.",
+        "Adaptación de unidades de carga."
+      ],
+      "textoAntesItems": [
+        "Subdividimos la zona de recepción en tres áreas diferentes:"
+      ],
+      "enWeb": "t1-2-l1-zona-proteccion",
+      "imagenes": [
+        "material-curso/img/tema-1-2/p011-1.jpg",
+        "material-curso/img/tema-1-2/p011-2.jpg",
+        "material-curso/img/tema-1-2/p012-1.jpg",
+        "material-curso/img/tema-1-2/p012-2.jpg",
+        "material-curso/img/tema-1-2/p012-3.jpg",
+        "material-curso/img/tema-1-2/p012-4.jpg",
+        "material-curso/img/tema-1-2/p012-5.jpg",
+        "material-curso/img/tema-1-2/p013-1.jpg",
+        "material-curso/img/tema-1-2/p013-2.jpg",
+        "material-curso/img/tema-1-2/p013-3.jpg",
+        "material-curso/img/tema-1-2/p014-1.jpg",
+        "material-curso/img/tema-1-2/p015-1.jpg",
+        "material-curso/img/tema-1-2/p016-1.jpg"
+      ]
+    },
+    {
+      "id": "t1-2-l1-zona-almacenamiento",
+      "titulo": "Zonas de almacenamiento",
+      "paginas": [
+        16,
+        17
+      ],
+      "textoOficial": [
+        "Veremos ahora lo que es la zona de almacenamiento propiamente dicha, el lugar donde la mercancía quedará depositada y custodiada hasta que tenga lugar el pedido de un cliente y tenga que ser preparado.",
+        "En primer lugar, debemos tener en cuenta la zona en la que la mercancía quedará depositada:"
+      ],
+      "items": [
+        {
+          "titulo": "Almacenamiento en el suelo",
+          "texto": [
+            "Se almacena sin ningún tipo de soporte, directamente en el suelo y se utiliza para mercancías de gran resistencia: áridos, bloques de hormigón, etc. Otras mercancías como sacos de fertilizantes o semillas, bloques de granito, etc. pueden ser almacenadas en el suelo pero con una paleta u otro tipo de soporte que las separe del suelo."
+          ]
+        },
+        {
+          "titulo": "Almacenamiento en estanterías",
+          "texto": [
+            "Se realiza cuando se tiene que almacenar en altura y las mercancías no pueden apilarse unas sobre otras."
+          ]
+        }
+      ],
+      "enWeb": "t1-2-l1-zona-almacenamiento",
+      "imagenes": [
+        "material-curso/img/tema-1-2/p016-1.jpg",
+        "material-curso/img/tema-1-2/p017-1.jpg",
+        "material-curso/img/tema-1-2/p017-2.jpg"
+      ]
+    },
+    {
+      "id": "t1-2-l1-zonificacion",
+      "titulo": "Zonificación del almacenamiento",
+      "paginas": [
+        17,
+        18
+      ],
+      "textoOficial": [
+        "Podemos contar con las siguientes zonas, con el objetivo de optimizar recorridos y preparación de pedidos:"
+      ],
+      "items": [
+        {
+          "titulo": "Zona de productos de alta rotación",
+          "texto": [
+            "En este sentido, estamos hablando de mercancías que se solicitan muchas veces pero en cantidades pequeñas. Puesto que se va a acudir muchas veces en búsqueda de estos productos, la zona de productos de alta rotación debe ser también la más próxima a la zona de picking, así como debe contar con un mayor espacio de almacenamiento."
+          ]
+        },
+        {
+          "titulo": "Zona de productos de rotación media",
+          "texto": [
+            "En este caso, se necesita también de un volumen considerable y de un acceso medianamente cercano a la zona de preparación de pedidos. Las cantidades por pedido suelen ser mayores que en el caso de los productos de alta rotación, normalmente palets completos pedidos por cada cliente con una frecuencia más o menos periódica. Por lo tanto, en esta zona se puede almacenar en bloque, destinando una ubicación para cada referencia del mismo producto."
+          ]
+        }
+      ],
+      "enWeb": "t1-2-l1-zonificacion",
+      "imagenes": [
+        "material-curso/img/tema-1-2/p017-1.jpg",
+        "material-curso/img/tema-1-2/p017-2.jpg",
+        "material-curso/img/tema-1-2/p018-1.jpg"
+      ]
+    },
+    {
+      "id": "t1-2-l1-picking",
+      "titulo": "Zonas de expedición · Zona de picking",
+      "paginas": [
+        18,
+        19
+      ],
+      "textoOficial": [
+        "Esta zona no es obligatoria en todos los almacenes, pero sí es imprescindible en aquellos casos en los que las mercancías salen del almacén en una configuración o composición diferente a la que tenían en la zona de almacenaje.",
+        "Hablaremos de dos tipos de zonas de preparación de pedidos:"
+      ],
+      "items": [
+        {
+          "titulo": "Zona de picking integrada",
+          "texto": [
+            "Esta zona es conveniente cuando hay que separar los productos almacenados de su unidad de carga original para hacer pedidos individuales y, por lo tanto, el picking se hace en las estanterías de almacenaje. Hablaremos a su vez de picking mecánico o manual."
+          ]
+        },
+        {
+          "titulo": "Zona de picking independiente",
+          "texto": [
+            "Esto ocurre cuando existen dos zonas claramente separadas de almacenaje y picking. Esta preparación de pedidos puede tener lugar sobre el suelo o sobre estanterías. Cuando hablamos de preparación sobre el suelo, normalmente lo que ocurre es que las unidades de carga en las estanterías son pallets y que por lo tanto se deben extraer para poder preparar pedidos con unidades más pequeñas. El picking se realizará directamente sobre las estanterías cuando éstas estén diseñadas específicamente para picking."
+          ]
+        }
+      ],
+      "enWeb": "t1-2-l1-picking",
+      "imagenes": [
+        "material-curso/img/tema-1-2/p018-1.jpg"
+      ]
+    },
+    {
+      "id": "t1-2-l1-zona-expedicion",
+      "titulo": "Zona de expedición",
+      "paginas": [
+        19,
+        24
+      ],
+      "textoOficial": [
+        "Es la zona en la que se ubican de manera temporal las mercancías que saldrán del almacén. Esta zona se debe situar próxima a los accesos de carga, para minimizar el tiempo de tránsito de la mercancía hasta los medios de transporte. Cuando los muelles de carga y descarga están situados en el edificio del almacén, las zonas de recepción y expedición deben estar claramente identificadas para evitar errores y confusiones de los transportistas.",
+        "En la zona de expedición se realizan las actividades de embalaje, etiquetado de destino y comprobación de los productos seleccionados, además de consolidación de pedidos y agrupación de mercancías.",
+        "Dependiendo de la cantidad de pedidos, la zona de expedición puede dividirse en varias secciones:"
+      ],
+      "items": [
+        {
+          "titulo": "Área de consolidación",
+          "texto": [
+            "En ella se agrupan y preparan las cargas de un mismo destino, si los productos se expiden en cantidades diferentes a la unidad de carga original."
+          ]
+        },
+        {
+          "titulo": "Área de embalaje",
+          "texto": [
+            "En ella se preparan las mercancías que, por las características propias del embalaje o el volumen del pedido, no se pueden consolidar en el área de picking."
+          ]
+        },
+        {
+          "titulo": "Área de control de salidas",
+          "texto": [
+            "En esta área se hace la comprobación de las mercancías preparadas, para cotejarlas con los pedidos de clientes y comprobar que el embalaje es el adecuado, así como los documentos que acompañan al pedido."
+          ]
+        }
+      ],
+      "enWeb": "revisar: parte puede estar ya en t1-2-l1-picking",
+      "imagenes": [
+        "material-curso/img/tema-1-2/p020-1.jpg",
+        "material-curso/img/tema-1-2/p020-2.jpg",
+        "material-curso/img/tema-1-2/p021-1.jpg",
+        "material-curso/img/tema-1-2/p021-2.jpg",
+        "material-curso/img/tema-1-2/p024-1.jpg",
+        "material-curso/img/tema-1-2/p024-2.jpg"
+      ]
+    },
+    {
+      "id": "t1-2-l1-muelles-salida",
+      "titulo": "Muelles de salida",
+      "paginas": [
+        24,
+        25
+      ],
+      "textoOficial": [
+        "Entendemos los muelles de salida como sinónimo de zona de carga y descarga para los casos de almacenes en los que el flujo es circular. Las zonas de carga y descarga son aquellas a las que tienen acceso los camiones o vehículos de transporte y reparto de mercancías.",
+        "Las zonas de carga y descarga pueden ser de varios tipos dependiendo del medio de transporte utilizado.",
+        "Tenemos, por lo tanto, zonas de carga y descarga para camiones, ferrocarril, buques y aviones.",
+        "Lo ideal es que la zona de carga y la zona de descarga estén en lados opuestos si se dispone de espacio suficiente, ya que en un almacén organizado es conveniente que ambas zonas estén debidamente separadas y diferenciadas. La razón tras esto es que de esta manera la ruta interna que seguirán las"
+      ],
+      "pendiente": [
+        "Texto cortado en el PDF (tarjeta con scroll, pág. 25): falta el final de «…la ruta interna que seguirán las…». Captura de la cápsula.",
+        "Elemento multimedia en la cápsula (número «031» en el PDF, probablemente audio): no viene en el PDF (junto a «¡Importante!»)."
+      ],
+      "enWeb": null,
+      "imagenes": [
+        "material-curso/img/tema-1-2/p024-1.jpg",
+        "material-curso/img/tema-1-2/p024-2.jpg",
+        "material-curso/img/tema-1-2/p025-1.jpg",
+        "material-curso/img/tema-1-2/p025-2.jpg",
+        "material-curso/img/tema-1-2/p025-3.jpg"
+      ]
+    },
+    {
+      "id": "t1-2-l1-carga-camiones",
+      "titulo": "Zona de carga y descarga para camiones",
+      "paginas": [
+        26,
+        29
+      ],
+      "textoOficial": [
+        "Distinguiremos en este caso entre dos tipos de zonas:"
+      ],
+      "items": [
+        {
+          "titulo": "Zonas integradas en el almacén",
+          "texto": [
+            "Son aquellas zonas construidas directamente en los laterales del almacén. De esta forma, la descarga de mercancías es un proceso que se efectúa directamente desde la salida del camión a la zona de recepción y la carga desde la zona de expedición. Así, ni la carga ni los operarios necesitan efectuar ningún tipo de rodeo ni exponer la carga a factores de riesgo adicionales.",
+            "Este tipo de zonas de carga y descarga pueden estar unidos al almacén con puerta de acceso o estar separados del almacén por un andén.",
+            "La diferencia entre ambos radica en que los muelles separados son necesarios en aquellos casos en los que una puerta que se abre para la carga de camiones pueda comprometer las condiciones de almacenamiento de las cargas. Dentro de los muelles adosados al almacén podemos encontrar puertas con cierre metálico o seccional y puertas con fuelle de abrigo (imágenes de la izquierda y derecha, respectivamente)."
+          ]
+        },
+        {
+          "titulo": "Zonas de carga y descarga independientes",
+          "texto": [
+            "Son aquellas que están ubicadas fuera del almacén, aunque no obstante siempre se hallan en su entorno. Se denominan así porque su funcionamiento es independiente al almacén propiamente dicho. Una de las ventajas de este tipo de sistemas es que no se emplea tanto tiempo en adosar el camión al",
+            "almacén y además la carga y descarga de los camiones se puede llevar a cabo de manera independiente al ciclo de trabajo del almacén, es decir, no interfieren en otras actividades que se estén desarrollando dentro del mismo.",
+            "La carga o descarga del camión en esta modalidad se puede realizar de dos maneras diferentes:"
+          ]
+        },
+        {
+          "titulo": "Por medio de rampas",
+          "texto": [
+            "Se realiza el acceso al camión con carretillas elevadoras mediante rampas normalmente metálicas, que se adosan al camión de forma manual o mecánica. Asimismo, dentro del tipo de rampas disponibles hoy en día, encontramos dos: rampas modulares (metálicas, móviles y con superficie antideslizante) y rampas adosadas (de obra, en ladrillo u hormigón)."
+          ]
+        },
+        {
+          "titulo": "Mediante deslizaderas mecánicas",
+          "texto": [
+            "Este tipo de sistema permite colocar las cargas sin necesidad de acceder a los camiones. Para esto debemos disponer de unos carriles dentro de estos que permitan deslizar las cargas a lo largo de toda la caja del camión, mediante el empuje de unas cargas a otras. El sistema funcionará como sigue: 1. Colocación de una carga en la parte trasera del camión. 2. Empuje de la primera carga con una segunda. 3. Repetir hasta completar la carga del camión."
+          ]
+        }
+      ],
+      "nota": "Los dos últimos items («Por medio de rampas» y «Mediante deslizaderas mecánicas») son las dos maneras de cargar en las zonas independientes.",
+      "enWeb": null,
+      "imagenes": [
+        "material-curso/img/tema-1-2/p029-1.jpg"
+      ]
+    },
+    {
+      "id": "t1-2-l1-carga-ferrocarril",
+      "titulo": "Zona de carga y descarga para ferrocarril",
+      "paginas": [
+        29,
+        31
+      ],
+      "textoOficial": [
+        "Comúnmente, cuando pensamos en el transporte terrestre pensamos en camiones (más versátiles).",
+        "En muchos países europeos, muchos almacenes cuentan con un apartadero de ferrocarril y, por tanto, con una zona de carga y descarga diseñada al efecto.",
+        "Al igual que en el caso de los camiones, las zonas de carga y de descarga pueden estar o no integradas en el almacén."
+      ],
+      "items": [
+        {
+          "titulo": "Cuando la zona está integrada en el almacén",
+          "texto": [
+            "Cuando la zona está integrada en el almacén, se necesita que este cuente con muelles de carga situados a la altura de los vagones, de manera que los medios mecánicos utilizados en las actividades de carga y descarga puedan acceder a su interior. El proceso se ve dificultado en ocasiones debido a que la aproximación a los vagones no siempre es posible."
+          ]
+        },
+        {
+          "titulo": "Cuando la zona no está integrada en el almacén",
+          "texto": [
+            "En zonas no integradas en el almacén habrá que disponer de rampas similares a las descritas en el apartado de las zonas de carga y descarga para camiones, con la recomendación de que los trenes cuenten con mecanismos de deslizamiento transversal de cargas, ya que la carga siempre se va a realizar desde los laterales de los vagones, dificultando esto cualquier intento de movimiento interno de la carga con medios mecánicos."
+          ]
+        }
+      ],
+      "enWeb": null,
+      "imagenes": [
+        "material-curso/img/tema-1-2/p029-1.jpg",
+        "material-curso/img/tema-1-2/p030-1.jpg",
+        "material-curso/img/tema-1-2/p030-2.jpg",
+        "material-curso/img/tema-1-2/p031-1.jpg",
+        "material-curso/img/tema-1-2/p031-2.jpg"
+      ]
+    },
+    {
+      "id": "t1-2-l1-carga-buques",
+      "titulo": "Zona de carga y descarga para buques",
+      "paginas": [
+        31,
+        34
+      ],
+      "textoOficial": [
+        "En lo referente al diseño de almacenes, solo consideramos las zonas de carga y descarga de buques como zonas no integradas en el almacén, ya que esta operación se debe realizar con otros remedios y sistemas.",
+        "En los almacenes portuarios se realizan fundamentalmente dos funciones:"
+      ],
+      "items": [
+        {
+          "titulo": "Exportación de mercancías",
+          "texto": [
+            "El proceso en la exportación es la recepción por vías de transporte terrestres (camiones y ferrocarril) de mercancías, ya sean consolidadas en contenedores o en cargas menores que requieran consolidación en zonas del puerto, que posteriormente serán cargadas mediante grúas en los buques para zarpar."
+          ]
+        },
+        {
+          "titulo": "Importación de mercancías",
+          "texto": [
+            "En la importación el proceso se invierte, y son las grúas las que descargan de los buques para que continúe el transporte por medios terrestres hasta su destino."
+          ]
+        }
+      ],
+      "textoFinal": [
+        "Puede haber inspecciones durante este proceso y, si procede, el pago de aranceles de importación."
+      ],
+      "enWeb": null,
+      "imagenes": [
+        "material-curso/img/tema-1-2/p031-1.jpg",
+        "material-curso/img/tema-1-2/p031-2.jpg",
+        "material-curso/img/tema-1-2/p032-1.jpg",
+        "material-curso/img/tema-1-2/p032-2.jpg"
+      ]
+    },
+    {
+      "id": "t1-2-l1-carga-aviones",
+      "titulo": "Zona de carga y descarga para aviones",
+      "paginas": [
+        35,
+        35
+      ],
+      "textoOficial": [
+        "En este sentido, los almacenes destinados al tráfico de carga aérea poseen características muy",
+        "similares a las de tráfico marítimo, con las diferencias implícitas a cada medio de transporte. Al igual que en el caso de los buques, el medio de transporte aéreo es una continuación de otros medios de transporte terrestre, o sirve como precedente a estos."
+      ],
+      "enWeb": null,
+      "imagenes": [
+        "material-curso/img/tema-1-2/p035-1.jpg",
+        "material-curso/img/tema-1-2/p035-2.jpg"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,824 @@
+{
+  "tema": "1.2",
+  "leccion": 2,
+  "titulo": "Elementos básicos de diseño de la distribución de la planta",
+  "paginas": [
+    36,
+    99
+  ],
+  "estado": "bruto",
+  "fuente": "PDF «1.2. Caracterización de las zonas comunes…» (texto sacado con pdftotext). Texto oficial literal; lo marcado «reconstruido» se ha recompuesto de páginas con texto superpuesto.",
+  "secciones": [
+    {
+      "id": "t1-2-l2-introduccion",
+      "titulo": "Introducción",
+      "paginas": [
+        36,
+        45
+      ],
+      "textoOficial": [
+        "Aunque aparentemente es algo sencillo, la distribución del espacio disponible en un almacén es algo que requiere un elevado grado de estudio.",
+        "Tanto el tipo de carga almacenada como el espacio disponible y los factores externos suponen una limitación a la hora de diseñar un almacén. Podemos distinguir entre tres situaciones diferentes que requieren la actividad de diseño de zonas de almacenamiento."
+      ],
+      "lista": [
+        "La instalación de un nuevo almacén.",
+        "Ampliación de un almacén existente.",
+        "Reorganización de un almacén actual."
+      ],
+      "textoFinal": [
+        "Las decisiones sobre la distribución del almacén deben satisfacer las siguientes necesidades:"
+      ],
+      "lista2": [
+        "Alta eficiencia del aprovechamiento del espacio.",
+        "Maximización del índice de rotación.",
+        "Maximizar la flexibilidad de la colocación de productos.",
+        "Reducción al mínimo de manipulación de materiales.",
+        "Facilidad de acceso al producto almacenado.",
+        "Hacer fácil el control de las cantidades almacenadas."
+      ],
+      "imagenes": []
+    },
+    {
+      "id": "t1-2-l2-forma-u",
+      "titulo": "Almacenes en forma de U",
+      "paginas": [
+        45,
+        46
+      ],
+      "textoOficial": [
+        "El almacén en forma de U es el Layout más típico que podemos encontrarnos dentro de los almacenes.",
+        "El flujo de materiales se inicia en la recepción, sigue hasta el almacenamiento en la parte posterior del almacén y luego a la zona de despacho de materiales, el cual estará ubicado adyacente a la recepción."
+      ],
+      "items": [
+        {
+          "titulo": "Ventajas",
+          "texto": [
+            "Excelente utilización de los recursos de muelles de carga y descarga puesto que los procesos de recepción y de despacho comparten las puertas del muelle.",
+            "Facilita las tareas de Cross Docking (envío directo tras recepción sin alterar las cargas o solamente separando unidades grandes en unidades más pequeñas para envío directo) ya que permite que los materiales pasen directamente de la recepción al despacho de materiales.",
+            "Excelente uso de los montacargas puesto que los recorridos de introducción en stock y de picking se combinan fácilmente.",
+            "Permite ampliar el almacén en tres direcciones.",
+            "Excelente seguridad ya que el almacén tiene un solo acceso, que es el costado en el que se hallan recepción y despacho."
+          ]
+        }
+      ],
+      "lista": [
+        "Recepción",
+        "Envío",
+        "Almacenamiento",
+        "Recogida"
+      ],
+      "nota": "«Recepción, Envío, Almacenamiento, Recogida» son las etiquetas del dibujo del layout en U.",
+      "imagenes": []
+    },
+    {
+      "id": "t1-2-l2-flujo-directo",
+      "titulo": "Almacenes de flujo directo",
+      "paginas": [
+        46,
+        46
+      ],
+      "textoOficial": [
+        "El almacén de flujo directo es el ideal cuando solamente se van a realizar operaciones de cross docking. La principal desventaja es que plantea problemas para la organización de los materiales en sistemas ABC (sistema de almacenamiento según rotaciones)."
+      ],
+      "imagenes": []
+    },
+    {
+      "id": "t1-2-l2-diseno",
+      "titulo": "El diseño de un almacén debe tener en cuenta...",
+      "paginas": [
+        47,
+        47
+      ],
+      "textoOficial": [],
+      "items": [
+        {
+          "titulo": "Plantas de almacén",
+          "texto": [
+            "Diseño en vista de la planta del almacén."
+          ]
+        },
+        {
+          "titulo": "Número de plantas",
+          "texto": [
+            "Lo ideal son almacenes de una planta."
+          ]
+        },
+        {
+          "titulo": "Instalaciones principales",
+          "texto": [
+            "Columnado, instalación eléctrica, ventilación, sistemas antiincendios, seguridad, medio ambiente, eliminación de barreras arquitectónicas."
+          ]
+        },
+        {
+          "titulo": "Los materiales",
+          "texto": [
+            "Principalmente los suelos, para lo cuales se debe tener presente la resistencia al movimiento de los equipos de manutención, la higiene y la seguridad."
+          ]
+        }
+      ],
+      "imagenes": [
+        "material-curso/img/tema-1-2/p047-1.jpg"
+      ]
+    },
+    {
+      "id": "t1-2-l2-layout",
+      "titulo": "Distribución del plano o layout",
+      "paginas": [
+        48,
+        48
+      ],
+      "textoOficial": [
+        "El primer paso a dar en este sentido es hacer una distribución del plano o layout del almacén. Este diseño debe respetar las reglas citadas anteriormente, y además las siguientes:"
+      ],
+      "items": [
+        {
+          "titulo": "Ejemplo de layout",
+          "texto": [
+            "Un buen diseño de las instalaciones del almacén y su Layout aporta un buen y adecuado flujo de materiales, así como reducción de costes y óptimos servicios al cliente generando buenas condiciones de trabajo para los empleados."
+          ]
+        }
+      ],
+      "lista": [
+        "Evitar las zonas y puntos de congestión.",
+        "Reducción de tiempos de trabajo.",
+        "Facilitar tareas de mantenimiento.",
+        "Incremento de la velocidad de movimiento."
+      ],
+      "imagenes": []
+    },
+    {
+      "id": "t1-2-l2-almacenes-propios",
+      "titulo": "Almacenes propios",
+      "paginas": [
+        49,
+        49
+      ],
+      "textoOficial": [
+        "En este caso la inversión es mucho mayor por tener que adquirir los bienes inmuebles y dotarlos de equipamiento y personal."
+      ],
+      "ventajas": [
+        "Si la utilización y necesidades de almacenamiento son grandes, produce mayor rentabilidad para la empresa.",
+        "Mayor control sobre la operativa y el nivel de servicio.",
+        "Los espacios pueden ser reutilizados con otros fines (venta, fabricación, etc.).",
+        "Permite alojar en los almacenes otras tareas (administrativa, oficinas de ventas, departamentos de compras, etc.) permitiendo reducir necesidades de espacio en otras instalaciones."
+      ],
+      "desventajas": [
+        "Requiere una gran inversión.",
+        "El incremento de la actividad puede producir problemas de espacio que solo se salvarían adquiriendo otras instalaciones.",
+        "Problemas para deshacerse de las instalaciones en caso de ser necesario.",
+        "Es un sistema menos flexible y adaptable a cambios en el negocio."
+      ],
+      "imagenes": [
+        "material-curso/img/tema-1-2/p049-1.jpg",
+        "material-curso/img/tema-1-2/p049-2.jpg"
+      ]
+    },
+    {
+      "id": "t1-2-l2-almacenes-compartidos",
+      "titulo": "Almacenes compartidos (operador logístico)",
+      "paginas": [
+        50,
+        51
+      ],
+      "textoOficial": [
+        "Existen gran cantidad de operadores logísticos que dan servicio a todos los niveles de la cadena de suministro para ayudar con almacenamiento y otras tareas relacionadas.",
+        "Normalmente ofrecen desde el mero alquiler de instalaciones hasta un servicio completo de almacenamiento, manipulación, gestión de inventarios y en ocasiones hasta transporte hasta minoristas o mayoristas."
+      ],
+      "ventajas": [
+        "No requieren una inversión.",
+        "Solo se trata de costes variables para la empresa.",
+        "La ubicación es flexible."
+      ],
+      "desventajas": [
+        "No sirven como base para otras actividades complementarias y son más idóneos para producto terminado.",
+        "El control sobre los procesos operativos es menor.",
+        "El sistema es menos flexible ante los cambios en el mercado."
+      ],
+      "reconstruido": "Pág. 50 sale con el texto superpuesto; reconstruido con las frases completas que aparecen en la misma página.",
+      "imagenes": [
+        "material-curso/img/tema-1-2/p050-1.jpg",
+        "material-curso/img/tema-1-2/p051-1.jpg",
+        "material-curso/img/tema-1-2/p051-2.jpg"
+      ]
+    },
+    {
+      "id": "t1-2-l2-factores-tipo",
+      "titulo": "Factores a tener en cuenta para escoger el tipo de almacenamiento",
+      "paginas": [
+        51,
+        52
+      ],
+      "textoOficial": [],
+      "pendiente": [
+        "Vídeo de 02:47 (pág. 52): el PDF solo trae la duración. Captura de la transcripción si la tiene."
+      ],
+      "imagenes": [
+        "material-curso/img/tema-1-2/p051-1.jpg",
+        "material-curso/img/tema-1-2/p051-2.jpg",
+        "material-curso/img/tema-1-2/p052-1.jpg",
+        "material-curso/img/tema-1-2/p052-2.jpg",
+        "material-curso/img/tema-1-2/p052-3.jpg"
+      ]
+    },
+    {
+      "id": "t1-2-l2-numero-almacenes",
+      "titulo": "Número de almacenes",
+      "paginas": [
+        52,
+        54
+      ],
+      "textoOficial": [
+        "Establecer y gestionar una red de distribución es un trabajo tan importante como laborioso. Como parte de este proceso tendrás que definir cuántos almacenes necesitas en tu red y dónde debes ubicarlos, además de sus características internas como su tamaño, propiedad o equipamiento.",
+        "La cantidad y localización de los almacenes depende fundamentalmente del volumen de producto que manejes y del lead time."
+      ],
+      "items": [
+        {
+          "titulo": "¿Qué es el lead time?",
+          "texto": [
+            "El lead time es el tiempo que transcurre desde que la empresa recibe el pedido de un producto hasta que lo entrega a un cliente. Esto puede incluir más que la preparación y el transporte de la mercancía sino que además puede contar con la fabricación. Un mismo producto puede tener lead time diferentes dependiendo del momento."
+          ]
+        }
+      ],
+      "textoFinal": [
+        "Si el lead time es crítico (por ejemplo el de la industria farmacéutica) es posible que tengas que contar con muchos almacenes y muy cerca de los clientes para permitir unas entregas hiperrápidas.",
+        "Otro aspecto que tienes que tener en cuenta es el margen de beneficio del producto. Cuanto más reducido sea el margen menos capacidad de tener instalaciones cerca de los clientes, puesto que obviamente más instalaciones significa mayor coste de distribución.",
+        "No existe una respuesta única a la cantidad de almacenes que debe tener tu empresa, sino que esta respuesta se adapta a cada caso, teniendo en cuenta el lugar en el que se encuentran los clientes, volumen de productos, tamaño y peso del producto, variabilidad",
+        "de la demanda, expectativas de los clientes, lead time y otras cuestiones inherentes a cada empresa y sector."
+      ],
+      "pendiente": [
+        "Elemento multimedia en la cápsula (número «016» en el PDF, probablemente audio): no viene en el PDF (pág. 53)."
+      ],
+      "imagenes": [
+        "material-curso/img/tema-1-2/p052-1.jpg",
+        "material-curso/img/tema-1-2/p052-2.jpg",
+        "material-curso/img/tema-1-2/p052-3.jpg",
+        "material-curso/img/tema-1-2/p053-1.jpg",
+        "material-curso/img/tema-1-2/p053-2.jpg",
+        "material-curso/img/tema-1-2/p053-3.jpg",
+        "material-curso/img/tema-1-2/p053-4.jpg",
+        "material-curso/img/tema-1-2/p053-5.jpg",
+        "material-curso/img/tema-1-2/p053-6.jpg",
+        "material-curso/img/tema-1-2/p053-7.jpg",
+        "material-curso/img/tema-1-2/p054-1.jpg",
+        "material-curso/img/tema-1-2/p054-2.jpg",
+        "material-curso/img/tema-1-2/p054-3.jpg"
+      ]
+    },
+    {
+      "id": "t1-2-l2-reparticion-geografica",
+      "titulo": "Repartición geográfica · Red de distribución necesaria",
+      "paginas": [
+        54,
+        55
+      ],
+      "textoOficial": [
+        "Red de distribución necesaria La red necesaria para comercializar un artículo influye en la localización, número y tipo de almacenes. Analizamos dos factores fundamentalmente:"
+      ],
+      "items": [
+        {
+          "titulo": "Influencia de la composición",
+          "texto": [
+            "Contará con concesionarios autónomos (empresas independientes) o con agencias propias.",
+            "En el primer caso solo se almacena en función de la demanda de los concesionarios (la empresa actúa como mayorista)."
+          ],
+          "reconstruido": true
+        },
+        {
+          "titulo": "Influencia de la distribución en la red de comercialización",
+          "texto": [
+            "Hablamos en este sentido de la capilaridad de la red de distribución. Las opciones son iguales que en el punto anterior, que la red la compongan concesionarios autónomos o agencias propias.",
+            "En este sentido cabe puntualizar que en el caso de tratar con…"
+          ],
+          "reconstruido": true
+        }
+      ],
+      "pendiente": [
+        "Tarjetas con scroll cortadas en el PDF (pág. 55): falta el final de las dos. Captura de la cápsula."
+      ],
+      "imagenes": [
+        "material-curso/img/tema-1-2/p054-1.jpg",
+        "material-curso/img/tema-1-2/p054-2.jpg",
+        "material-curso/img/tema-1-2/p054-3.jpg"
+      ]
+    },
+    {
+      "id": "t1-2-l2-adaptacion-demanda",
+      "titulo": "Adaptación a la demanda · Capacidad de fabricación de la industria",
+      "paginas": [
+        56,
+        59
+      ],
+      "textoOficial": [
+        "Capacidad de fabricación de la industria La capacidad de fabricación de la industria a la que sirva el almacén define la cantidad de almacenamiento que se debe llevar a cabo y dónde tiene que tener lugar ese almacenamiento.",
+        "Este factor será más o menos importante dependiendo del grado de transformación del producto que realice la industria"
+      ],
+      "items": [
+        {
+          "titulo": "Nivel bajo",
+          "texto": [
+            "Industrias que solamente clasifican y envasan la materia prima. En este caso solamente se suele contar con un almacén central ubicado en la planta de producción"
+          ]
+        },
+        {
+          "titulo": "Nivel medio",
+          "texto": [
+            "La materia prima se recibe, se clasifica y se transforma en varios productos diferentes. Suele contarse en este caso con tres tipos de almacenes: uno de materias primas, uno de productos en curso y otro para productos terminados. Si las series de producción son pequeñas es posible tener los tres almacenes cerca de la fábrica, pero si la cantidad a almacenar es grande es posible que la empresa necesite almacenes fuera de la zona de fabricación, a nivel regional o de tránsito."
+          ]
+        },
+        {
+          "titulo": "Nivel alto",
+          "texto": [
+            "Similarmente a las industrias con nivel medio de transformación, también deberán contar con un distinto número de almacenes para sus productos, probablemente más que en el caso que en el nivel medio porque la mayor complejidad del producto hará necesario almacenar más productos intermedios."
+          ]
+        }
+      ],
+      "nota": "En el PDF salen trozos de otras pantallas superpuestos (págs. 57-58); se han quitado.",
+      "imagenes": [
+        "material-curso/img/tema-1-2/p058-1.jpg",
+        "material-curso/img/tema-1-2/p058-2.jpg"
+      ]
+    },
+    {
+      "id": "t1-2-l2-optimizacion-dimension",
+      "titulo": "Optimización de la dimensión",
+      "paginas": [
+        59,
+        64
+      ],
+      "textoOficial": [
+        "Antes de invertir en nuevas instalaciones o ampliar las existentes, debes tener en cuenta si estás aprovechando al máximo actualmente tus instalaciones. Además de ahorrarte muchos costes, también te va a dar una indicación del tamaño de instalaciones que vas a necesitar en un futuro.",
+        "Para calcular la capacidad de almacenaje de tus instalaciones, debes seguir los siguientes pasos:"
+      ],
+      "items": [
+        {
+          "titulo": "Calcular la superficie total del almacén en metros cuadrados",
+          "texto": [
+            "Este dato está disponible en los planos del propio almacén, pero debes restar todos los metros cuadrados no destinados al almacenaje de mercancías: baños, vestuarios, oficinas, etc."
+          ]
+        },
+        {
+          "titulo": "Determinar la altura máxima de almacenaje",
+          "texto": [],
+          "nota": "Sin texto en el curso (pág. 62)."
+        },
+        {
+          "titulo": "Multiplica ambos números para calcular tu espacio máximo de almacenaje",
+          "texto": []
+        },
+        {
+          "titulo": "Calcula el espacio de almacenaje utilizado",
+          "texto": [
+            "El espacio no utilizado se emplea en “almacenar aire” y es una pérdida de dinero para la empresa. Debes entenderlo como un ratio: Espacio de almacenaje utilizado = espacio efectivamente utilizado / espacio disponible. Cuanto mayor sea el ratio, mejor lo estás haciendo. Ten en cuenta la capacidad de almacenamiento real junto con la demanda tanto externa como interna prevista a la hora de dimensionar tu nuevo almacén."
+          ]
+        }
+      ],
+      "nota": "Son 4 pasos (#1-#4) en el curso. El ejemplo de «Frutas Martínez» que aparece en la pág. 59 es texto oculto del centro de gravedad; está en su sección.",
+      "imagenes": [
+        "material-curso/img/tema-1-2/p060-1.jpg",
+        "material-curso/img/tema-1-2/p060-2.jpg"
+      ]
+    },
+    {
+      "id": "t1-2-l2-otros-elementos",
+      "titulo": "Otros elementos que deben evaluarse",
+      "paginas": [
+        64,
+        65
+      ],
+      "textoOficial": [
+        "Ahora ya sabes cómo calcular la capacidad de tu almacén y evaluar si tu espacio se utiliza de forma eficaz. Sin embargo, para que estos datos sean lo más exactos posible, deberás tener en cuenta una serie de factores, a saber:"
+      ],
+      "lista": [
+        "El tipo de estanterías o sistemas utilizados: asegúrate de utilizar la solución de almacenaje correcta.",
+        "Los tipos de bienes almacenados: líquidos, productos sueltos, etc.",
+        "El número de referencias.",
+        "La forma en que se almacenan tus mercancías: sigue nuestros consejos para organizar tus productos.",
+        "El tipo de palets: madera, plástico, europeo, americano, etc.",
+        "Las normas de almacenamiento.",
+        "El diseño de tu almacén.",
+        "El proceso de preparación de pedidos: no siempre es rentable priorizar el espacio en detrimento de los procesos de preparación de pedidos."
+      ],
+      "imagenes": [
+        "material-curso/img/tema-1-2/p065-1.jpg",
+        "material-curso/img/tema-1-2/p065-2.jpg"
+      ]
+    },
+    {
+      "id": "t1-2-l2-recursos-producto",
+      "titulo": "Estimación de los recursos necesarios · Características del producto",
+      "paginas": [
+        66,
+        69
+      ],
+      "textoOficial": [],
+      "items": [
+        {
+          "titulo": "Durabilidad",
+          "texto": [
+            "La durabilidad o perecibilidad del producto determina lo próximos que deben estar los almacenes con respecto a los puntos de consumo.",
+            "Los productos perecederos deben almacenarse en puntos muy próximos al consumidor final y debe evitarse el uso de almacenes intermedios. Los de gran durabilidad, como los industriales, no necesitan almacenes próximos ya que el tiempo de entrega tiene poco impacto en su conservación. Además, se pueden emplear almacenes de tránsito para acelerar los tiempos pero no requieren de un periodo de transporte corto."
+          ]
+        },
+        {
+          "titulo": "Estabilidad intrínseca",
+          "texto": [
+            "La estabilidad del producto afecta al transporte y la seguridad.",
+            "Cuanto más inestable sea el producto más requisitos especiales deben cumplir las instalaciones ya que deben proteger su naturaleza y minimizar los riesgos asociados a su deterioro o variabilidad, que van desde la pérdida económica a catástrofes medioambientales y humanas."
+          ]
+        },
+        {
+          "titulo": "Manejabilidad",
+          "texto": [
+            "La facilidad con la que se puede manejar un producto supone una característica restrictiva para el número de",
+            "manipulaciones que se puedan hacer con el mismo.",
+            "Cuanto menos manejable sea el producto (como por ejemplo productos muy voluminosos, líquidos y áridos a granel) menos cambio de instalaciones deben sufrir a lo largo de la cadena de distribución"
+          ]
+        }
+      ],
+      "imagenes": []
+    },
+    {
+      "id": "t1-2-l2-localizacion",
+      "titulo": "Localización de las unidades de producción",
+      "paginas": [
+        69,
+        73
+      ],
+      "textoOficial": [
+        "Antes de proceder a la instalación y puesta en marcha de un almacén, la pregunta clave que debes hacerte es dónde vas a ubicar estas instalaciones.",
+        "Esta cuestión clave va a influir no solo en la construcción que vas a hacer sino que sobre todo influirá sobre la estrategia logística.",
+        "Cuanto mayor sea tu empresa, más largo y complejo va a ser el estudio que vas a hacer sobre la ubicación de tus almacenes.",
+        "La ubicación de los almacenes"
+      ],
+      "items": [
+        {
+          "titulo": "Producto",
+          "texto": [
+            "Debes evaluar el tipo de producto que tienes y la cantidad que necesitas almacenar"
+          ]
+        },
+        {
+          "titulo": "Costes",
+          "texto": [
+            "Asegúrate que tienes en cuenta los relativos a infraestructuras, mano de obra, transporte, manipulación y costes paralelos."
+          ]
+        },
+        {
+          "titulo": "Demanda",
+          "texto": [
+            "Estudia con cuidado dónde están los consumidores, la curva de la demanda a lo largo del año, la importancia de la proximidad y la necesidad de la velocidad de entrega."
+          ]
+        },
+        {
+          "titulo": "Competencia",
+          "texto": [
+            "¿Cómo actúan ellos? Analiza su cuota de mercado comparado con el nivel de servicio que dan para ayudarte a tomar una decisión sin incurrir en costes excesivos"
+          ]
+        }
+      ],
+      "textoAntesItems": [
+        "Habrá cuatro factores básicos que van a impactar sobre esta decisión:"
+      ],
+      "pendiente": [
+        "Vídeo de 03:08 (pág. 70, «La ubicación de los almacenes»): el PDF solo trae la duración. Captura de la transcripción si la tiene.",
+        "Elemento multimedia en la cápsula (número «031» en el PDF, probablemente audio): no viene en el PDF (pág. 71, «¡Importante!»)."
+      ],
+      "imagenes": [
+        "material-curso/img/tema-1-2/p070-1.jpg",
+        "material-curso/img/tema-1-2/p070-2.jpg",
+        "material-curso/img/tema-1-2/p070-3.jpg",
+        "material-curso/img/tema-1-2/p071-1.jpg",
+        "material-curso/img/tema-1-2/p071-2.jpg",
+        "material-curso/img/tema-1-2/p072-1.jpg",
+        "material-curso/img/tema-1-2/p073-1.jpg"
+      ]
+    },
+    {
+      "id": "t1-2-l2-niveles-distribucion",
+      "titulo": "Determinación de los niveles de distribución",
+      "paginas": [
+        73,
+        76
+      ],
+      "textoOficial": [
+        "Para determinar el nivel del canal de distribución empleado por la empresa, hablamos de dos tipos de canales"
+      ],
+      "items": [
+        {
+          "titulo": "Canal directo",
+          "texto": [
+            "Hace referencia a circuitos de comercialización cortos. En estos casos el productor o fabricante venden sin intermediarios el producto o servicio. Es más habitual que ocurra en ventas industriales pero también ocurre con bienes de consumo, como en el caso de Apple o Inditex. Con el auge del e-commerce ha surgido el fenómeno de la desintermediación y muchos fabricantes están aprovechando los canales digitales para vender directamente el producto sin perder margen a través de intermediarios. Pero existe otro fenómeno también curioso, en el que la empresa se vuelve productora de ciertos productos, bien con fábricas propias o encargando los productos a empresas especializadas en fabricar para marcas de distribuidor. Amazon, con su línea de Amazon Basics es un gran ejemplo en este sentido."
+          ]
+        },
+        {
+          "titulo": "Canal indirecto",
+          "texto": [
+            "En este caso sí existen intermediarios entre el proveedor y el consumidor final. Dentro del canal indirecto pueden distinguirse varias longitudes en función de la cantidad de agentes que pueden intervenir en el proceso:"
+          ],
+          "tabla": {
+            "columnas": [
+              "Canal",
+              "Descripción"
+            ],
+            "filas": [
+              [
+                "Canal detallista",
+                "Tiene dos etapas, con un único intermediario entre el fabricante y el consumidor, es decir el fabricante vende directamente a los detallistas."
+              ],
+              [
+                "Canal distribuidor",
+                "El fabricante vende el producto a distribuidores, quienes se encargan de revender a los detallistas para que a su vez coloquen el producto en sus establecimientos, es decir tiene tres etapas."
+              ],
+              [
+                "Canal bróker",
+                "Este canal es el más largo, y en él intervienen brokers o agentes previo a los mayoristas. Es típico de productos commodity y agrícolas, como los combustibles o el aceite de oliva."
+              ]
+            ]
+          }
+        }
+      ],
+      "imagenes": [
+        "material-curso/img/tema-1-2/p073-1.jpg"
+      ]
+    },
+    {
+      "id": "t1-2-l2-metodo-distancia-menor",
+      "titulo": "Método de la distancia menor",
+      "paginas": [
+        76,
+        81
+      ],
+      "textoOficial": [],
+      "dibujo": {
+        "tipo": "cadena (transcrito del dibujo, págs. 77-81)",
+        "canales": {
+          "Canal directo": [
+            "Productor",
+            "Consumidor"
+          ],
+          "Canal detallista": [
+            "Productor",
+            "Detallistas",
+            "Consumidor"
+          ],
+          "Canal distribuidor": [
+            "Productor",
+            "Distribuidores",
+            "Detallistas",
+            "Consumidor"
+          ],
+          "Canal broker": [
+            "Productor",
+            "Broker",
+            "Distribuidores",
+            "Detallistas",
+            "Consumidor"
+          ]
+        }
+      },
+      "nota": "El curso pone este título y debajo solo el dibujo de los canales; no hay más texto.",
+      "imagenes": [
+        "material-curso/img/tema-1-2/p077-1.jpg",
+        "material-curso/img/tema-1-2/p078-1.jpg",
+        "material-curso/img/tema-1-2/p078-2.jpg",
+        "material-curso/img/tema-1-2/p081-1.jpg",
+        "material-curso/img/tema-1-2/p081-2.jpg"
+      ]
+    },
+    {
+      "id": "t1-2-l2-ubicacion-almacenes",
+      "titulo": "Método de analogía mecánica · Ubicación de almacenes",
+      "paginas": [
+        81,
+        82
+      ],
+      "textoOficial": [
+        "Debemos enfocar la localización de almacenes desde dos puntos de vista diferentes:"
+      ],
+      "items": [
+        {
+          "titulo": "1",
+          "texto": [
+            "Una visión general del mercado, para tratar de abarcar el máximo posible."
+          ],
+          "reconstruido": true
+        },
+        {
+          "titulo": "2",
+          "texto": [
+            "Una visión local, que nos permitirá contemplar aspectos concretos de las áreas incluidas en la visión general."
+          ],
+          "reconstruido": true
+        }
+      ],
+      "textoFinal": [
+        "Siempre debemos gestionar dos conceptos: la optimización del aprovisionamiento de materiales y los productos y servicios de la empresa combinados con las singularidades de todas las áreas contempladas en la visión general."
+      ],
+      "subseccion": {
+        "titulo": "La optimización de la ubicación de las instalaciones",
+        "texto": [
+          "Cuando hablamos de distribución, siempre debemos tener en cuenta que la logística se ve condicionada por límites físicos y, lo que es más importante, por el tiempo.",
+          "Todo esto lleva costes asociados y, lo que es más importante, condiciona el nivel de satisfacción del cliente mediante los precios finales y los tiempos de entrega.",
+          "Esto hace necesario que la empresa se plantee dónde ubicar sus almacenes y centros de producción. Debe invertir tiempo de toma de decisiones en esta tarea. Además, también va a ser necesario utilizar herramientas que permitan respaldar con hechos este proceso."
+        ]
+      },
+      "pendiente": [
+        "«Supongamos...» con número «050» (pág. 82): elemento multimedia de la cápsula que no viene en el PDF."
+      ],
+      "reconstruido": "Pág. 82 sale con el texto superpuesto; frases tomadas de sus versiones limpias (págs. 82-83).",
+      "imagenes": [
+        "material-curso/img/tema-1-2/p081-1.jpg",
+        "material-curso/img/tema-1-2/p081-2.jpg"
+      ]
+    },
+    {
+      "id": "t1-2-l2-centro-gravedad",
+      "titulo": "Centro de gravedad",
+      "paginas": [
+        82,
+        84
+      ],
+      "textoOficial": [
+        "En este método se valora una localización geográfica basada en el punto medio entre los destinos que se quieren servir y usando como peso para la valoración la demanda/consumo de cada mercado/almacén.",
+        "Por ejemplo, se puede utilizar este método para hallar un punto donde localizar un centro de distribución equidistante de los principales mercados o la ubicación de una planta de fabricación de la misma manera con respecto de sus almacenes."
+      ],
+      "ejemplo": {
+        "titulo": "¡Veamos un ejemplo!",
+        "texto": [
+          "Frutas Martínez necesita ubicar una instalación de almacenamiento intermedia entre sus terrenos de Murcia y sus principales clientes. Las coordenadas y los consumos de los diferentes distribuidores y de la planta son las siguientes:",
+          "Conociendo estos datos, tenemos información suficiente para calcular, utilizando la fórmula del centro de gravedad, la ubicación de la nueva instalación en el cuadrante del mapa:"
+        ],
+        "tabla": {
+          "columnas": [
+            "Lugar",
+            "Coordenadas",
+            "Consumos (toneladas por mes)"
+          ],
+          "filas": [
+            [
+              "Barcelona",
+              "(325,325)",
+              "500"
+            ],
+            [
+              "Madrid",
+              "(150,100)",
+              "700"
+            ],
+            [
+              "Bilbao",
+              "(200,450)",
+              "300"
+            ]
+          ]
+        },
+        "formulas": [
+          "x = Σ x·v / Σ v",
+          "X = (325·500 + 150·700 + 200·300) / (500 + 700 + 300) = 218,33",
+          "y = Σ y·v / Σ v",
+          "Y = (325·500 + 100·700 + 450·300) / (500 + 700 + 300) = 245"
+        ],
+        "resultado": "Gráfica «Centro de Gravedad»: Barcelona (325, 325), Madrid (150, 100), Bilbao (200, 450) y el centro calculado (218,33; 245)."
+      },
+      "textoFinal": [
+        "En este método se combinan los puntos geográficos con el consumo para optimizar no solo la distancia entre los puntos sino además reducir la distancia media de los desplazamientos más frecuentes."
+      ],
+      "nota": "Fórmulas y gráfica transcritas de las imágenes de las págs. 83-84.",
+      "imagenes": [
+        "material-curso/img/tema-1-2/p083-1.jpg",
+        "material-curso/img/tema-1-2/p084-1.jpg",
+        "material-curso/img/tema-1-2/p084-2.jpg"
+      ]
+    },
+    {
+      "id": "t1-2-l2-media-ponderada",
+      "titulo": "Método numérico analítico · Media ponderada",
+      "paginas": [
+        85,
+        99
+      ],
+      "textoOficial": [
+        "Esta primera herramienta será una manera más subjetiva de valorar la preferencia de unas zonas sobre otras. Es decir, trataremos de dar una valoración total a cada ubicación teniendo en cuenta una puntuación dada a unos criterios seleccionados y un peso de importancia a cada uno de esos criterios.",
+        "Según la naturaleza de la empresa, de los materiales o del tipo de instalación que queramos utilizar, tendremos en cuenta unos u otros criterios de selección, así como también variará el peso que se les pueda dar a los mismos. Ponderar los factores es una manera de asignar valores cuantitativos a todos los factores relacionados",
+        "con cada alternativa de decisión y de derivar una calificación compuesta que puede ser usada con fines de comparación. Esto lleva al decisor a incluir sus propias preferencias al decidir la ubicación y puede conjugar ambos factores cuantitativos y cualitativos.",
+        "La metodología de aplicación se puede estructurar en los siguientes pasos:"
+      ],
+      "items": [
+        {
+          "titulo": "Proximidad a proveedores",
+          "texto": [
+            "Este factor es importante, puesto que atañe a varias de las características propias de la cadena de suministro Lean. Una mayor cercanía a los proveedores ayuda a usar un sistema Just in Time, reduciendo la necesidad de inventarios de seguridad y permitiendo una mayor integración del sistema pull. Si los productos que sirven estos proveedores tienen un ciclo muy corto de vida en estantería (por ejemplo, ciertos productos frescos) esta cercanía es todavía más crítica."
+          ]
+        },
+        {
+          "titulo": "Costes laborales",
+          "texto": [
+            "Si bien no es tan importante al hablar de almacenes o centros de distribución, sí que lo es en el caso de la decisión sobre las plantas de producción, una tarea más intensiva en cuanto a costes de mano de obra. Sin duda es un factor a tener en cuenta puesto que no todas las ciudades, incluso dentro de la misma provincia, tienen los mismos sueldos."
+          ]
+        },
+        {
+          "titulo": "Disponibilidad de terrenos",
+          "texto": [
+            "Obviamente, será importante conocer si los terrenos pueden estar disponibles y el precio de venta en cada lugar."
+          ]
+        },
+        {
+          "titulo": "Facilidad de acceso",
+          "texto": [
+            "Es conveniente valorar la cantidad de carreteras de acceso a la zona, lo curvas que puedan llegar a ser y la orografía del terreno. Por ejemplo, si la mercancía entrante y/o saliente es frágil podría no ser muy recomendable un almacén cuyo acceso tenga lugar solamente por una carretera accidentada o con excesivas curvas."
+          ]
+        },
+        {
+          "titulo": "Clima",
+          "texto": [
+            "Dependiendo si el clima es adecuado o no a la mercancía almacenada o producida, los costes de aclimatación podrían ser más o menos baratos, con lo que condicionará en cierto modo y dependiendo de la mercancía los costes y requisitos de las instalaciones."
+          ]
+        },
+        {
+          "titulo": "Costes de instalación",
+          "texto": [
+            "Por último, se recomienda tener en cuenta los costes de las instalaciones, los cuales se verán influidos a su vez por muchos otros factores como dónde se ubican, el tipo de instalación, las características específicas, etc. En cualquier caso, nos quedaremos con que la empresa debe valorar si tiene en cuenta en mayor o menor grado estos costes de instalación."
+          ]
+        }
+      ],
+      "pasos": [
+        "Identificar los factores relevantes para la decisión.",
+        "Asignar una ponderación a cada factor para indicar su importancia relativa.",
+        "Asignar una escala común a cada factor.",
+        "Calificar cada lugar potencial de acuerdo a la escala diseñada, y multiplicar las calificaciones por las ponderaciones.",
+        "Sumar los puntos de cada ubicación y escoger la ubicación que tenga más puntos."
+      ],
+      "textoAntesItems": [
+        "Siguen unos ejemplos de factores que se podrían considerar"
+      ],
+      "ejemplo": {
+        "texto": [
+          "Presentamos un ejemplo de lo que sería una tabla de media ponderada en la toma de decisiones con respecto a la ubicación del almacén:"
+        ],
+        "tabla": {
+          "columnas": [
+            "Factores",
+            "Peso relativo (%)",
+            "A",
+            "B",
+            "C"
+          ],
+          "filas": [
+            [
+              "Proximidad a proveedores",
+              "30",
+              "7",
+              "7",
+              "10"
+            ],
+            [
+              "Costes laborales",
+              "30",
+              "5",
+              "9",
+              "7"
+            ],
+            [
+              "Transportes",
+              "20",
+              "9",
+              "6",
+              "6"
+            ],
+            [
+              "Impuestos",
+              "15",
+              "6",
+              "6",
+              "7"
+            ],
+            [
+              "Costes instalación",
+              "5",
+              "7",
+              "8",
+              "2"
+            ],
+            [
+              "Puntuación total",
+              "100",
+              "6,65",
+              "7,3",
+              "7,45"
+            ]
+          ]
+        },
+        "conclusion": [
+          "La suma de las valoraciones multiplicadas por el peso relativo nos da la valoración total de la ubicación evaluada. En este caso, la mejor opción sería la C. Como vemos, de cara a la toma de decisiones la proximidad a proveedores es un factor de peso, tanto como los costes laborales."
+        ],
+        "nota": "En el PDF la cabecera dice «Pero relativo (%)» (errata de «Peso»). El orden de las filas se ha comprobado con la cuenta: da 6,65 · 7,3 · 7,45."
+      },
+      "imagenes": [
+        "material-curso/img/tema-1-2/p085-1.jpg",
+        "material-curso/img/tema-1-2/p085-2.jpg",
+        "material-curso/img/tema-1-2/p086-1.jpg",
+        "material-curso/img/tema-1-2/p086-2.jpg"
+      ]
+    }
+  ]
+}
