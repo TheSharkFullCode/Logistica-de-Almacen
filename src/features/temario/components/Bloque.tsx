@@ -1,4 +1,4 @@
-// Una sección (bloque): idea clave, concepto, explicación «En corto / Texto oficial», contenido según su tipo, ejemplo y ojo;
+// Una sección (bloque): idea clave, concepto, explicación «En corto / Teoría completa», contenido según su tipo, ejemplo y ojo;
 // y la capa del profesor: marca de examen, pausa con preguntas y puente a la siguiente sección.
 import { useState } from 'react';
 import type { To } from 'react-router';
@@ -73,7 +73,7 @@ export default function Bloque({ bloque, visto, nivel = 'h3', posicion, siguient
         {tieneOficial ? (
           <div className={estilos.modos} role="group" aria-label="Cómo leer esta sección">
             <button type="button" aria-pressed={modo === 'corto'} className={modo === 'corto' ? estilos.modoActivo : estilos.modo} onClick={() => setModo('corto')}>⚡ En corto</button>
-            <button type="button" aria-pressed={modo === 'oficial'} className={modo === 'oficial' ? estilos.modoActivo : estilos.modo} onClick={() => setModo('oficial')}>📜 Texto oficial</button>
+            <button type="button" aria-pressed={modo === 'oficial'} className={modo === 'oficial' ? estilos.modoActivo : estilos.modo} onClick={() => setModo('oficial')}>📖 Teoría completa</button>
           </div>
         ) : null}
         {bloque.tipo === 'desplegable' ? (
@@ -100,7 +100,7 @@ export default function Bloque({ bloque, visto, nivel = 'h3', posicion, siguient
           <EjemploConPasos ejemplo={bloque.ejemplo} ojo={bloque.ojo} nodos={nodosDesglose} />
           {bloque.textoOficial.length ? (
             <details className={estilos.saberMas}>
-              <summary>📜 Para saber más: el texto oficial del curso</summary>
+              <summary>📖 Para saber más: la teoría completa</summary>
               <Texto modo="oficial" textoOficial={bloque.textoOficial} enCorto={[]} />
             </details>
           ) : null}
