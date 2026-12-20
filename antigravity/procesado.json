@@ -99,5 +99,50 @@
     },
     "avisos": [],
     "fecha": "2026-12-20"
+  },
+  "ilu/almacen-edificio.png": {
+    "crudo": "nano-banana/almacen-edificio.png",
+    "antes": {
+      "ancho": 128,
+      "alto": 94,
+      "kb": 30
+    },
+    "despues": {
+      "ancho": 512,
+      "alto": 376,
+      "kb": 62
+    },
+    "avisos": [],
+    "fecha": "2026-12-20"
+  },
+  "mat/codigo-ean.jpg": {
+    "crudo": "nano-banana/codigo-ean.png",
+    "antes": {
+      "ancho": 336,
+      "alto": 273,
+      "kb": 20
+    },
+    "despues": {
+      "ancho": 672,
+      "alto": 546,
+      "kb": 20
+    },
+    "avisos": [],
+    "fecha": "2026-12-20"
+  },
+  "ilu/almacen-manipular.png": {
+    "crudo": "nano-banana/almacen-manipular.png",
+    "antes": {
+      "ancho": 84,
+      "alto": 84,
+      "kb": 23
+    },
+    "despues": {
+      "ancho": 336,
+      "alto": 336,
+      "kb": 33
+    },
+    "avisos": [],
+    "fecha": "2026-12-20"
   }
 }

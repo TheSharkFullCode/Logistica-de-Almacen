@@ -45,4 +45,9 @@
 - ✏️ `src/features/temario/components/FinApartado.tsx` — Pasos «1️⃣ Repasa la chuleta → 2️⃣ Haz el test» (`AG-05`).
 - ✏️ `antigravity/02_DEBERES.md` (`C5.1`–`C5.4`).
 
+## Commit 6 (parcial) · Imágenes `ilu/` y `mat/` (`N-24`..`N-28`)
+- ✏️ `public/fotos/ilu/almacen-edificio.png` (128×94 → 512×376 PNG), `public/fotos/ilu/almacen-manipular.png` (84×84 → 336×336 PNG), `public/fotos/mat/codigo-ean.jpg` (336×273 → 672×546 JPG).
+- 🆕 `antigravity/PEDIDO_IMAGENES.md` — Pedido completo de las 139 imágenes pendientes.
+- ✏️ `antigravity/procesado.json` y `antigravity/galeria.html` (`12/156` rehechas).
+
 <p align="center">Hecho por <b>Oscar Rodríguez</b></p>

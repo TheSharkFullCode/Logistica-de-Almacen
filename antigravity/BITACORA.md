@@ -102,4 +102,24 @@
 | **Galería** | `0/147` rehechas + `3/3` temas + `6/6` poses del profesor |
 | **Medida** | Se mide en Commit 9 y Commit 10 tras el rediseño de distribución |
 
+---
+
+## Commit 6 (parcial) · Imágenes `ilu/` y `mat/` (`2026-12-20`)
+| Campo | Detalle |
+|---|---|
+| **Commit** | `Antigravity C6 (parcial): 3 imágenes procesadas (ilu/ y mat/) y pedido de 139 pendientes (N-24..N-28)` |
+| **Tareas** | `C6` parcial (`N-24`–`N-28`) |
+| **Archivos nuevos** | `antigravity/PEDIDO_IMAGENES.md` |
+| **Archivos modificados** | `public/fotos/ilu/almacen-edificio.png`, `public/fotos/ilu/almacen-manipular.png`, `public/fotos/mat/codigo-ean.jpg`, `antigravity/procesado.json`, `antigravity/galeria.html`, `antigravity/INVENTARIO.md` |
+| **`npm run check`** | ✅ Verde: `tsc -b && eslint . && vitest run (19 archivos, 150 tests) && vite build` |
+| **Guardián** | ```text
+🛡️ Guardián NEXUS · todo · base nexus-base
+⚠️ [inventario] profesor/prof-piensa.png: no la encuentro usada en src/ (si no se usa, dilo en SUGERENCIAS)
+ℹ️ [imagenes] 3 rehechas · 139 pendientes de 151 que hay que rehacer
+
+✅ 0 errores.
+``` |
+| **Galería** | `12/156` rehechas (`3` de raíz/`ilu`/`mat` + `3` temas + `6` poses del profesor) |
+| **Medida** | Sin cambios de maquetación en C6 |
+
 <p align="center">Hecho por <b>Oscar Rodríguez</b></p>
