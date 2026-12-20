@@ -10,7 +10,7 @@ export default function ApartadosTema({ tema }: { tema: Tema }) {
   const acceso = useAcceso();
   return (
     <details className={estilos.apartados}>
-      <summary>📋 Ver sus {tema.apartados.length} apartados</summary>
+      <summary>📋 Ver sus {tema.apartados.length} {tema.apartados.length === 1 ? 'apartado' : 'apartados'}</summary>
       <ol>
         {tema.apartados.map((apartado) => {
           const permiso = acceso.apartado(tema, apartado.id);

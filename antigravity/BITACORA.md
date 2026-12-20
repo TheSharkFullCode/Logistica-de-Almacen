@@ -122,4 +122,25 @@
 | **Galería** | `12/156` rehechas (`3` de raíz/`ilu`/`mat` + `3` temas + `6` poses del profesor) |
 | **Medida** | Sin cambios de maquetación en C6 |
 
+---
+
+## Commit 9 · Distribución, «dónde estoy», «Tu camino», finales, inicio y móvil (`2026-12-20`)
+*(C7 y C8 saltados por indicación de Oscar al mantener las imágenes actuales)*
+| Campo | Detalle |
+|---|---|
+| **Commit** | `Antigravity C9: distribución, dónde estoy, Tu camino, finales, inicio, móvil y auditoría (N-22..N-38, S1, S2, S9, S11, AG-06..AG-10)` |
+| **Tareas** | `C9.1`–`C9.9` (`N-22`, `N-23`, `N-32`–`N-38`, `S1`, `S2`, `S9`, `S11`, `AG-06`–`AG-10`) |
+| **Archivos nuevos** | Ninguno |
+| **Archivos modificados** | `Layout.tsx`, `Layout.module.css`, `EjemploOjo.tsx`, `Seccion.module.css`, `Galeria.module.css`, `PortadaPage.tsx`, `MiCursoPage.tsx`, `TemarioPage.tsx`, `TemarioPage.module.css`, `PortadaTemaPage.tsx`, `ApartadosTema.tsx`, `comun.module.css`, `ApartadoPage.tsx`, `Tema.module.css`, `MapaMisiones.tsx`, `Misiones.module.css`, `FinApartado.tsx`, `CierreTemaPage.tsx`, `Leyenda.module.css`, `Bloque.module.css`, `tema-1-2/apartado-1.json`, `tema-1-2/tema.json`, `antigravity/02_DEBERES.md`, `antigravity/INVENTARIO.md` |
+| **`npm run check`** | ✅ Verde: `tsc -b && eslint . && vitest run (19 archivos, 150 tests) && vite build` |
+| **Guardián** | ```text
+🛡️ Guardián NEXUS · todo · base nexus-base
+⚠️ [inventario] profesor/prof-piensa.png: no la encuentro usada en src/ (si no se usa, dilo en SUGERENCIAS)
+ℹ️ [imagenes] 3 rehechas · 139 pendientes de 151 que hay que rehacer
+
+✅ 0 errores.
+``` |
+| **Galería** | `12/156` rehechas |
+| **Medida** | Medición completa de las 15 misiones en Commit 10 |
+
 <p align="center">Hecho por <b>Oscar Rodríguez</b></p>

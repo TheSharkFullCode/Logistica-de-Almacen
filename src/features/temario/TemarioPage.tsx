@@ -47,7 +47,7 @@ export default function TemarioPage() {
                   <Link to={rutaTema(tema.id)} className={estilos.enlaceTema}>
                     <span className={comun.insignia}>Tema {resumen.codigo}</span>
                     <h3>{tema.emoji} {resumen.titulo}</h3>
-                    <p className={comun.tenue}>{tema.apartados.length} apartados · ⏱️ {minutosTema(tema)} min</p>
+                    <p className={comun.tenue}>{tema.apartados.length} {tema.apartados.length === 1 ? 'apartado' : 'apartados'} · ⏱️ {minutosTema(tema)} min</p>
                     {tema.estado === 'parcial' ? <span className={estilos.enPreparacion}>🚧 Faltan apartados por llegar</span> : null}
                     <BarraProgreso valor={progresoTema(tema, vistos)} etiqueta="Visto" />
                     <span className={estilos.entrar}>Entrar →</span>

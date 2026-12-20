@@ -1,4 +1,51 @@
 /* Estilos de las páginas de un tema: portada del tema, apartado y cierre. */
+/* Barra fija «Dónde estoy» arriba del apartado (N-33, S11) */
+.dondeEstoy {
+  position: sticky;
+  top: 3.6rem;
+  z-index: 8;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espacio-3);
+  margin-top: var(--espacio-3);
+  padding: var(--espacio-2) var(--espacio-4);
+  background: var(--color-superficie);
+  border: var(--grosor-borde) solid var(--color-borde);
+  border-left: 4px solid var(--acento-apartado);
+  border-radius: var(--radio-md);
+  box-shadow: var(--sombra);
+  font-size: var(--texto-sm);
+}
+
+.dondeTexto {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.rapidoMovil {
+  display: none;
+  gap: var(--espacio-2);
+  flex-shrink: 0;
+}
+
+.enlaceRapido {
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-medio);
+  text-decoration: none;
+  padding: var(--espacio-1) var(--espacio-2);
+  border-radius: var(--radio-pildora);
+  background: var(--color-superficie-alta);
+  color: var(--color-texto);
+}
+
+@media (max-width: 60rem) {
+  .rapidoMovil {
+    display: inline-flex;
+  }
+}
+
 .conIndice {
   display: grid;
   grid-template-columns: var(--ancho-indice) minmax(0, 1fr);
@@ -126,7 +173,54 @@
 
 @media (max-width: 59.99rem) {
   /* minmax(0, 1fr): el índice no puede ensanchar la página en el móvil */
-  .conIndice {
+  /* Barra fija «Dónde estoy» arriba del apartado (N-33, S11) */
+.dondeEstoy {
+  position: sticky;
+  top: 3.6rem;
+  z-index: 8;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espacio-3);
+  margin-top: var(--espacio-3);
+  padding: var(--espacio-2) var(--espacio-4);
+  background: var(--color-superficie);
+  border: var(--grosor-borde) solid var(--color-borde);
+  border-left: 4px solid var(--acento-apartado);
+  border-radius: var(--radio-md);
+  box-shadow: var(--sombra);
+  font-size: var(--texto-sm);
+}
+
+.dondeTexto {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.rapidoMovil {
+  display: none;
+  gap: var(--espacio-2);
+  flex-shrink: 0;
+}
+
+.enlaceRapido {
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-medio);
+  text-decoration: none;
+  padding: var(--espacio-1) var(--espacio-2);
+  border-radius: var(--radio-pildora);
+  background: var(--color-superficie-alta);
+  color: var(--color-texto);
+}
+
+@media (max-width: 60rem) {
+  .rapidoMovil {
+    display: inline-flex;
+  }
+}
+
+.conIndice {
     grid-template-columns: minmax(0, 1fr);
   }
 

@@ -41,7 +41,7 @@ export default function PortadaTemaPage() {
         imagen={`/fotos/temas/tema-${tema.id}.png`}
         etiqueta={`Módulo ${moduloDeTema(fichaCurso, tema.id)?.numero ?? ''} · Tema ${tema.codigo}`}
         titulo={`${tema.emoji} ${tema.titulo}`}
-        subtitulo={`⏱️ ${minutosTema(tema)} min de estudio · ${tema.apartados.length} apartados · ${seccionesTema(tema)} secciones`}
+        subtitulo={`⏱️ ${minutosTema(tema)} min de estudio · ${tema.apartados.length} ${tema.apartados.length === 1 ? 'apartado' : 'apartados'} · ${seccionesTema(tema)} secciones`}
       >
         <BarraProgreso valor={progreso} etiqueta="Visto de este tema" sobreDegradado />
         <Link to={continuar ? rutaApartado(tema.id, continuar.id) : rutaCierre(tema.id)} className={comun.botonSobreDegradado}>
@@ -108,7 +108,7 @@ export default function PortadaTemaPage() {
               <Link to={rutaCierre(tema.id)} className={`${comun.tarjeta} ${estilos.apartado}`}>
                 <h3>🏁 Cierre del tema</h3>
                 <span className={comun.tenue}>Resumen, mapa, tarjetas de repaso y test del tema.</span>
-                <span className={estilos.entrar}>Entrar →</span>
+                <span className={estilos.entrar} style={{ marginTop: 'var(--espacio-2)' }}>Entrar →</span>
               </Link>
             ) : (
               <div className={`${comun.tarjeta} ${estilos.apartado} ${estilos.apartadoCerrado}`}>

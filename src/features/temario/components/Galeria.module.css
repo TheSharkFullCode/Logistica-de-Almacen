@@ -53,6 +53,12 @@
   background: var(--color-sobre-degradado);
 }
 
+:root[data-tema='oscuro'] .esquema,
+:root[data-tema='oscuro'] .foto {
+  background: var(--color-superficie-alta);
+  border: var(--grosor-borde) solid var(--color-borde);
+}
+
 .pie {
   margin-top: var(--espacio-1);
   font-size: var(--texto-xs);

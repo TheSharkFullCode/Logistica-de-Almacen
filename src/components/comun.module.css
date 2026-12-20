@@ -7,7 +7,8 @@
 
 .tarjeta {
   /* Nombres largos (archivos, siglas) se cortan en vez de salirse */
-  overflow-wrap: break-word;
+  overflow-wrap: anywhere;
+  hyphens: auto;
   background: var(--color-superficie);
   border: var(--grosor-borde) solid var(--color-borde);
   border-radius: var(--radio-lg);

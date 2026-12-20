@@ -161,6 +161,10 @@
 
 .pestana,
 .pestanaActiva {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--espacio-2);
+  min-height: 2.75rem;
   padding: var(--espacio-1) var(--espacio-3);
   border-radius: var(--radio-pildora);
   border: var(--grosor-borde) solid var(--color-borde-fuerte);
@@ -171,6 +175,20 @@
   font-weight: var(--peso-medio);
   cursor: pointer;
   transition: background var(--transicion), color var(--transicion), border-color var(--transicion);
+}
+
+.emojiTab {
+  display: inline-grid;
+  place-items: center;
+}
+
+.pestanaActiva .emojiTab {
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+  background: var(--color-sobre-degradado);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.18);
+  font-size: 0.85rem;
 }
 
 .pestana:hover {

@@ -107,7 +107,7 @@
 
 .pasos {
   display: grid;
-  gap: var(--espacio-5);
+  gap: var(--espacio-3);
   margin-top: var(--espacio-3);
 }
 
@@ -115,7 +115,7 @@
   background: var(--color-fondo);
   border: var(--grosor-borde) solid var(--color-borde);
   border-radius: var(--radio-md);
-  padding: var(--espacio-4);
+  padding: var(--espacio-3) var(--espacio-4);
 }
 
 .itemAncho {

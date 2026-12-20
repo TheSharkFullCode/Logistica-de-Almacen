@@ -8,6 +8,7 @@ import { buscarApartado, buscarTema, moduloDeTema, vecinosApartado } from '../..
 import { progresoApartado } from '../../lib/progreso';
 import { minutosApartado } from '../../lib/tiempoLectura';
 import { useProgreso } from '../../store/progresoStore';
+import { misionesAbiertas } from '../../lib/misiones';
 import { useSeccionActual } from './hooks/useSeccionActual';
 import { useMisiones } from './hooks/useMisiones';
 import { useAcceso } from './hooks/useAcceso';
@@ -24,7 +25,7 @@ import estilos from './Tema.module.css';
 
 export default function ApartadoPage() {
   const { temaId, apartadoId } = useParams();
-  const { vistos, notas } = useProgreso();
+  const { vistos, notas, modoProfesor } = useProgreso();
   const acceso = useAcceso();
   const tema = buscarTema(temas, temaId);
   const apartado = tema ? buscarApartado(tema, apartadoId) : undefined;
@@ -54,6 +55,18 @@ export default function ApartadoPage() {
         <BarraProgreso valor={progresoApartado(apartado, vistosSet)} etiqueta="Visto de este apartado" sobreDegradado />
       </Hero>
 
+      <div className={estilos.dondeEstoy} role="status" aria-label="Ubicación actual">
+        <span className={estilos.dondeTexto}>
+          📍 <strong>Tema {tema.codigo}</strong> · Ap. {apartado.numero} · <strong>Misión {misiones.visible + 1} de {misiones.lista.length}</strong>
+        </span>
+        <span className={estilos.rapidoMovil}>
+          {mision.bloques.some((b) => b.pausa) ? (
+            <a href={`#${mision.bloques.find((b) => b.pausa)?.id ?? ''}`} className={estilos.enlaceRapido}>☕ Pausa</a>
+          ) : null}
+          <a href="#top" onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); }} className={estilos.enlaceRapido}>⬆️ Arriba</a>
+        </span>
+      </div>
+
       <div className={estilos.conIndice}>
         <IndiceLateral
           key={apartado.id}
@@ -64,8 +77,17 @@ export default function ApartadoPage() {
           onElegirSeccion={elegir}
           bloqueadas={misiones.bloqueadas}
         />
-        <div>
-          {misiones.lista.length > 1 ? <MapaMisiones misiones={misiones.lista} abiertas={misiones.abiertas} visible={misiones.visible} ruta={ruta} /> : null}
+        <div className="animarAula">
+          {misiones.lista.length > 1 ? (
+            <MapaMisiones
+              misiones={misiones.lista}
+              abiertas={misiones.abiertas}
+              aprobadas={misionesAbiertas(misiones.lista, notas, fichaCurso.notaMinima)}
+              modoProfesor={modoProfesor}
+              visible={misiones.visible}
+              ruta={ruta}
+            />
+          ) : null}
           {apartado.guia && misiones.visible === 0 ? <GuiaEstudio guia={apartado.guia} /> : null}
 
           {/* Solo se ve la misión actual: la siguiente se abre al aprobar su pausa. */}

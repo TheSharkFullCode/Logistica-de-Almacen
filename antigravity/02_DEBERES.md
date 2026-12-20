@@ -93,15 +93,15 @@ Antes de cada commit: `npm run check` en verde + `verificar.mjs todo` → ✅ 0 
 - [ ] C8.4 · Galería al día: 147 de 147.
 
 ### Commit 9 · Distribución (N-23, N-32 a N-38)
-- [ ] C9.1 · Emojis en insignia blanca y tabla emoji → significado unificada.
-- [ ] C9.2 · Misiones de menos de 3.000 px en PC (lo que se pueda con diseño; el resto, a SUGERENCIAS).
-- [ ] C9.3 · Barra fija «Tema · Apartado · Misión N de M».
-- [ ] C9.4 · «Tu camino» sin «…» y con estados claros (✅ ▶️ 🔒 👁️).
-- [ ] C9.5 · Finales de apartado y de tema bien marcados.
-- [ ] C9.6 · Inicio con el profesor y «Seguir donde lo dejaste →».
-- [ ] C9.7 · Fallos de la auditoría: menú móvil, tarjetas del temario, «1 apartado», «Entrar →», PDF e índice lateral.
-- [ ] C9.8 · Móvil a 390 px: botones de 44 px, una columna.
-- [ ] C9.9 · Lo aprobado de SUGERENCIAS.
+- [x] C9.1 · Emojis en insignia blanca y tabla emoji → significado unificada.
+- [x] C9.2 · Misiones de menos de 3.000 px en PC (lo que se pueda con diseño; el resto, a SUGERENCIAS).
+- [x] C9.3 · Barra fija «Tema · Apartado · Misión N de M».
+- [x] C9.4 · «Tu camino» sin «…» y con estados claros (✅ ▶️ 🔒 👁️).
+- [x] C9.5 · Finales de apartado y de tema bien marcados.
+- [x] C9.6 · Inicio con el profesor y «Seguir donde lo dejaste →».
+- [x] C9.7 · Fallos de la auditoría: menú móvil, tarjetas del temario, «1 apartado», «Entrar →», PDF e índice lateral.
+- [x] C9.8 · Móvil a 390 px: botones de 44 px, una columna.
+- [x] C9.9 · Lo aprobado de SUGERENCIAS.
 
 ### Commit 10 · Cierre (N-39, N-40)
 - [ ] C10.0 · `verificar.mjs todo --final` → ✅ 0 errores (0 imágenes pendientes).

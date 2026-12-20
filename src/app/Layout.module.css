@@ -52,6 +52,20 @@
   color: var(--color-sobre-degradado);
 }
 
+.emojiNav {
+  display: inline-grid;
+  place-items: center;
+}
+
+.activo .emojiNav {
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+  background: var(--color-sobre-degradado);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.18);
+  font-size: 0.85rem;
+}
+
 .activo:hover {
   background: var(--degradado-principal);
   color: var(--color-sobre-degradado);
@@ -126,12 +140,22 @@
   .menu {
     order: 3;
     flex: 1 0 100%;
-    flex-wrap: nowrap;
-    overflow-x: auto;
+    flex-wrap: wrap;
+    gap: var(--espacio-1);
+    overflow-x: visible;
   }
 
   .enlace {
     white-space: nowrap;
+    min-height: 2.75rem;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--espacio-1);
+  }
+
+  .botonTema,
+  .botonProfesor {
+    min-height: 2.75rem;
   }
 
   .textoProfesor {

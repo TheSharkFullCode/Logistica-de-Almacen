@@ -1,7 +1,10 @@
 // Mi curso: cómo se aprueba, plan semanal con casillas y tus notas.
 import Hero from '../../components/Hero';
+import BarraProgreso from '../../components/BarraProgreso';
 import comun from '../../components/comun.module.css';
-import { evaluaciones, fichaCurso, planSemanal } from '../../data/indice';
+import { evaluaciones, fichaCurso, planSemanal, temas } from '../../data/indice';
+import { idsTemasCurso } from '../../lib/curso';
+import { progresoCurso } from '../../lib/progreso';
 import { acciones, useProgreso } from '../../store/progresoStore';
 import estilos from './MiCursoPage.module.css';
 import { aciertosDeNota } from '../../lib/corregir';
@@ -11,11 +14,15 @@ function formatearFecha(iso: string): string {
 }
 
 export default function MiCursoPage() {
-  const { tareas, notas } = useProgreso();
+  const { tareas, notas, vistos } = useProgreso();
+  const progreso = progresoCurso(idsTemasCurso(fichaCurso), temas, new Set(vistos));
+  const totalApartados = temas.reduce((acc, t) => acc + t.apartados.length, 0);
 
   return (
     <>
-      <Hero titulo="📊 Mi curso" subtitulo={`Tutor: ${fichaCurso.tutor} · Apruebas con ${fichaCurso.notaMinima} sobre 10`} />
+      <Hero titulo="📊 Mi curso" subtitulo={`Tutor: ${fichaCurso.tutor} · Apruebas con ${fichaCurso.notaMinima} sobre 10`}>
+        <BarraProgreso valor={progreso} etiqueta={`Avance global (${temas.length} temas disponibles · ${totalApartados} apartados)`} sobreDegradado />
+      </Hero>
 
       <section className={comun.seccion}>
         <h2>✅ Cómo se aprueba</h2>

@@ -1,6 +1,7 @@
 // Cierre de un tema: resumen de todos los apartados, mapa, tarjetas de repaso, test del tema y siguiente tema.
 import { Link, useParams } from 'react-router';
 import Hero from '../../components/Hero';
+import Profesor from '../../components/Profesor';
 import comun from '../../components/comun.module.css';
 import { fichaCurso, glosario, temas } from '../../data/indice';
 import { buscarTema, preguntasTema, siguienteTemaCurso, terminosTema } from '../../lib/curso';
@@ -41,8 +42,12 @@ export default function CierreTemaPage() {
       <div className={estilos.conIndice}>
         <IndiceLateral key="cierre" tema={tema} vistos={new Set(vistos)} />
         <div>
-          <section>
-            <h2>📝 Resumen del tema</h2>
+          <Profesor pose="celebra" tamano="grande">
+            <h2>🏁 ¡Has completado todos los apartados del tema {tema.codigo}!</h2>
+            <p className={comun.suave}>Sigue este orden: <strong>1️⃣ Repasa el resumen → 2️⃣ Practica las tarjetas → 3️⃣ Supera el test del tema</strong>.</p>
+          </Profesor>
+          <section className={comun.seccion}>
+            <h2>📝 1. Resumen del tema</h2>
             {tema.apartados.map((apartado) => (
               <Resumen key={apartado.id} titulo={`Apartado ${apartado.numero} · ${apartado.titulo}`} puntos={apartado.resumen} />
             ))}
@@ -57,7 +62,7 @@ export default function CierreTemaPage() {
 
           {terminos.length > 0 ? (
             <section className={comun.seccion}>
-              <h2>🃏 Tarjetas de repaso</h2>
+              <h2>🃏 2. Tarjetas de repaso</h2>
               <p className={comun.tenue}>Di la definición en voz alta y luego pulsa la tarjeta para comprobarla.</p>
               <TarjetasRepaso terminos={terminos} />
             </section>
@@ -65,7 +70,7 @@ export default function CierreTemaPage() {
 
           {preguntas.length > 0 ? (
             <section id="test" className={estilos.repaso}>
-              <h2>📝 Test del tema {tema.codigo}</h2>
+              <h2>📝 3. Test del tema {tema.codigo}</h2>
               <p className={comun.tenue}>{preguntas.length} preguntas de todos los apartados. Apruébalo para abrir el siguiente tema.</p>
               <Cuestionario key={tema.id} id={idTest} preguntas={preguntas} alAprobar="¡Tema superado! Ya puedes pasar al siguiente tema 👇" />
             </section>

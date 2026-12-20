@@ -29,7 +29,7 @@ export default function Layout() {
               end={item.ruta === '/'}
               className={({ isActive }) => (isActive ? `${estilos.enlace} ${estilos.activo}` : estilos.enlace)}
             >
-              <span aria-hidden="true">{item.emoji}</span> {item.texto}
+              <span className={estilos.emojiNav} aria-hidden="true">{item.emoji}</span> {item.texto}
             </NavLink>
           ))}
         </nav>

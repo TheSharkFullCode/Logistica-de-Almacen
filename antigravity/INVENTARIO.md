@@ -50,4 +50,17 @@
 - 🆕 `antigravity/PEDIDO_IMAGENES.md` — Pedido completo de las 139 imágenes pendientes.
 - ✏️ `antigravity/procesado.json` y `antigravity/galeria.html` (`12/156` rehechas).
 
+## Commit 9 · Distribución, «dónde estoy», «Tu camino», finales, inicio, móvil y auditoría (`N-22`, `N-23`, `N-32`–`N-38`, `S1`, `S2`, `S9`, `S11`, `AG-06`–`AG-10`)
+- ✏️ `src/app/Layout.tsx`, `Layout.module.css` — Menú móvil en filas sin barra horizontal, botones ≥ 44 px e insignia blanca en emojis activos (`N-23`, `N-36`, `N-38`).
+- ✏️ `src/features/temario/components/seccion/EjemploOjo.tsx`, `Seccion.module.css` — Insignia blanca redonda en pestañas activas (`N-23`).
+- ✏️ `src/features/temario/components/Galeria.module.css` — Marco `--color-superficie-alta` en modo oscuro para fotos/esquemas (`N-22`).
+- ✏️ `src/features/portada/PortadaPage.tsx` — Recepción con `prof-saluda`, bienvenida primer día (`S9`) y «Seguir donde lo dejaste →» (`N-37`).
+- ✏️ `src/features/mi-curso/MiCursoPage.tsx` — Barra de progreso global y resumen de temas/apartados (`AG-06`).
+- ✏️ `src/features/temario/TemarioPage.tsx`, `TemarioPage.module.css`, `PortadaTemaPage.tsx`, `ApartadosTema.tsx`, `comun.module.css` — `align-items: start`, `"1 apartado"`, espacio antes de `Entrar →` y `overflow-wrap: anywhere` (`N-36`).
+- ✏️ `src/features/temario/ApartadoPage.tsx`, `Tema.module.css`, `MapaMisiones.tsx`, `Misiones.module.css` — Barra fija «Dónde estoy» (`N-33`), acceso rápido móvil (`S11`), estados `✅ ▶️ 🔒 👁️` en `MapaMisiones` (`N-34`, `S2`).
+- ✏️ `src/features/temario/components/FinApartado.tsx`, `CierreTemaPage.tsx` — Celebración del profesor y orden numerado en cierre (`N-35`, `AG-10`).
+- ✏️ `src/features/temario/components/profesor/Leyenda.module.css`, `Bloque.module.css` — Compactación de bloques y leyenda (`N-32`, `AG-07`).
+- ✏️ `src/data/modulo-1/tema-1-2/apartado-1.json`, `tema.json` — S1 («lección 1» → «apartado 1»).
+- ✏️ `antigravity/02_DEBERES.md` (`C9.1`–`C9.9`).
+
 <p align="center">Hecho por <b>Oscar Rodríguez</b></p>

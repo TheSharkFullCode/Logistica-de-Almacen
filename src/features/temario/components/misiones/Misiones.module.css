@@ -88,6 +88,11 @@ a.enlace:hover .punto {
   border-color: var(--color-exito);
 }
 
+.abiertaProfesor .punto {
+  background: var(--color-aviso-fondo);
+  border-color: var(--color-aviso);
+}
+
 .abierta .punto {
   border-color: var(--color-acento);
   color: var(--color-acento);
