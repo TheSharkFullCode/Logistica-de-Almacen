@@ -12,6 +12,7 @@
   border: var(--grosor-borde) solid var(--color-borde);
   border-radius: var(--radio-lg);
   padding: var(--espacio-5);
+  transition: border-color var(--transicion), box-shadow var(--transicion), transform var(--transicion);
 }
 
 .tarjeta p:last-child,
@@ -80,11 +81,11 @@ a.tarjeta {
   display: block;
   color: inherit;
   text-decoration: none;
-  transition: border-color var(--transicion), transform var(--transicion);
 }
 
 a.tarjeta:hover {
   border-color: var(--color-acento);
+  box-shadow: var(--sombra);
   transform: var(--elevar);
 }
 
@@ -94,10 +95,12 @@ a.tarjeta:hover {
   font-size: var(--texto-sm);
   font-weight: var(--peso-fuerte);
   color: var(--color-acento);
+  transition: transform var(--transicion);
 }
 
 a.tarjeta:hover .entrar {
   text-decoration: underline;
+  transform: translateX(2px);
 }
 
 /* Botón blanco para poner encima de una cabecera con degradado. */

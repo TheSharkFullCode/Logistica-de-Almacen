@@ -33,11 +33,11 @@ h3,
 h4 {
   margin: 0 0 var(--espacio-3);
   line-height: var(--interlineado-titulo);
-  font-weight: var(--peso-fuerte);
+  font-weight: 700;
 }
 
 h1 {
-  font-size: clamp(var(--texto-xl), 6vw, var(--texto-xxl));
+  font-size: clamp(var(--texto-xl), 4vw, var(--texto-2xl));
 }
 
 h2 {
@@ -46,6 +46,7 @@ h2 {
 
 h3 {
   font-size: var(--texto-lg);
+  font-weight: var(--peso-medio);
 }
 
 p {
@@ -68,7 +69,11 @@ button {
   cursor: pointer;
 }
 
-:focus-visible {
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+summary:focus-visible,
+[tabindex]:focus-visible {
   outline: none;
   box-shadow: var(--sombra-brillo);
   border-radius: var(--radio-sm);
@@ -84,6 +89,23 @@ button {
   clip: rect(0, 0, 0, 0);
   white-space: nowrap;
   border: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes aparecerAula {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animarAula {
+    animation: aparecerAula 240ms ease-out both;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -47,11 +47,11 @@ Antes de cada commit: `npm run check` en verde + `verificar.mjs todo` → ✅ 0 
 - [x] C1.5 · `node antigravity/scripts/generar-galeria.mjs` → comprobar que `galeria.html` abre y enseña las 147.
 
 ### Commit 2 · Base de estilos (N-17 a N-21)
-- [ ] C2.1 · Escala tipográfica `--texto-*` y sustituir los `font-size` sueltos.
-- [ ] C2.2 · Escala de espacios `--esp-*` y radios iguales en todas las tarjetas.
-- [ ] C2.3 · `.tarjeta` común con borde, sombra y elevación.
-- [ ] C2.4 · `:focus-visible` en enlaces, botones y opciones del cuestionario.
-- [ ] C2.5 · Animaciones dentro de `prefers-reduced-motion: no-preference`.
+- [x] C2.1 · Escala tipográfica `--texto-*` y sustituir los `font-size` sueltos.
+- [x] C2.2 · Escala de espacios `--esp-*` y radios iguales en todas las tarjetas.
+- [x] C2.3 · `.tarjeta` común con borde, sombra y elevación.
+- [x] C2.4 · `:focus-visible` en enlaces, botones y opciones del cuestionario.
+- [x] C2.5 · Animaciones dentro de `prefers-reduced-motion: no-preference`.
 
 ### Commit 3 · Cada tema, su aula (N-12 a N-16)
 - [ ] C3.1 · Variables `--tema-*` en `[data-unidad='t1-1']`, `t1-2` y `t1-3`, en claro y en oscuro.

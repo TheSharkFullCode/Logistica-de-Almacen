@@ -65,8 +65,9 @@
   --texto-xs: 0.8125rem;
   --texto-sm: 0.9375rem;
   --texto-md: 1rem;
-  --texto-lg: 1.25rem;
-  --texto-xl: 1.75rem;
+  --texto-lg: 1.2rem;
+  --texto-xl: 1.5rem;
+  --texto-2xl: 2rem;
   --texto-xxl: 2.5rem;
   --interlineado: 1.65;
   --interlineado-titulo: 1.15;
@@ -81,6 +82,14 @@
   --espacio-6: 2rem;
   --espacio-7: 3rem;
   --espacio-8: 4rem;
+  --esp-1: var(--espacio-1);
+  --esp-2: var(--espacio-2);
+  --esp-3: var(--espacio-3);
+  --esp-4: var(--espacio-4);
+  --esp-5: var(--espacio-5);
+  --esp-6: var(--espacio-6);
+  --esp-7: var(--espacio-7);
+  --esp-8: var(--espacio-8);
   --ancho-contenido: 72rem;
   --ancho-lectura: 46rem;
   --ancho-indice: 17rem;

@@ -170,7 +170,7 @@
 }
 
 .pestanaActiva {
-  background: var(--color-acento);
-  border-color: var(--color-acento);
+  background: var(--degradado-principal);
+  border-color: transparent;
   color: var(--color-sobre-degradado);
 }
