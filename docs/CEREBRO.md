@@ -129,7 +129,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | 2026-12-19 | Modo profesor (T-71): campo `modoProfesor` en el progreso, sin subir de versión (un progreso sin el campo se lee como apagado). Solo abre accesos y misiones; no toca notas ni vistos. «Seguir» sigue llevando al primer apartado sin aprobar; con todo abierto, el apartado empieza en la misión 1 | Oscar: revisar la web entera y proponer cambios sin hacer los ejercicios, y que al apagarlo todo siga como estaba |
 
 ## 🎫 Tickets abiertos
-_(ninguno)_
+- **T-74** · Pasar a la web el test de práctica del módulo 1 que hizo Oscar en la plataforma (8/10): está en `src/data/evaluaciones/bruto/test-modulo1-practica.json`, sin conectar.
 
 ---- (a partir de aquí, solo si hace falta) ----
 
