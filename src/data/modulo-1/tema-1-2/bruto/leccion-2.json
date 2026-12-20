@@ -272,28 +272,26 @@
         55
       ],
       "textoOficial": [
-        "Red de distribución necesaria La red necesaria para comercializar un artículo influye en la localización, número y tipo de almacenes. Analizamos dos factores fundamentalmente:"
+        "La red necesaria para comercializar un artículo influye en la localización, número y tipo de almacenes. Analizamos dos factores fundamentalmente:"
       ],
       "items": [
         {
           "titulo": "Influencia de la composición",
           "texto": [
-            "Contará con concesionarios autónomos (empresas independientes) o con agencias propias.",
-            "En el primer caso solo se almacena en función de la demanda de los concesionarios (la empresa actúa como mayorista)."
+            "Contará con concesionarios autónomos (empresas independientes) o con agencias propias."
           ],
-          "reconstruido": true
+          "lista": [
+            "En el primer caso solo se almacena en función de la demanda de los concesionarios (la empresa actúa como mayorista).",
+            "En el segundo caso se sitúan almacenes cerca de los puntos de distribución (la empresa asume el rol de almacenamiento del comerciante minorista)."
+          ]
         },
         {
           "titulo": "Influencia de la distribución en la red de comercialización",
           "texto": [
             "Hablamos en este sentido de la capilaridad de la red de distribución. Las opciones son iguales que en el punto anterior, que la red la compongan concesionarios autónomos o agencias propias.",
-            "En este sentido cabe puntualizar que en el caso de tratar con…"
-          ],
-          "reconstruido": true
+            "En este sentido cabe puntualizar que en el caso de tratar con concesionarios autónomos se deben escoger una combinación de estos que asegure un reparto geográfico de la oferta adecuado, sin dejar zonas sin atender ni saturar otras."
+          ]
         }
-      ],
-      "pendiente": [
-        "Tarjetas con scroll cortadas en el PDF (pág. 55): falta el final de las dos. Captura de la cápsula."
       ],
       "imagenes": [
         "material-curso/img/tema-1-2/p054-1.jpg",

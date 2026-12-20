@@ -60,7 +60,6 @@ Datos sacados del PDF del curso, **sin conectar a la web**. Se montan otro día 
 - [ ] L1 · Muelles de salida: Elemento multimedia en la cápsula (número «031» en el PDF, probablemente audio): no viene en el PDF (junto a «¡Importante!»).
 - [ ] L2 · Factores a tener en cuenta para escoger el tipo de almacenamiento: Vídeo de 02:47 (pág. 52): el PDF solo trae la duración. Captura de la transcripción si la tiene.
 - [ ] L2 · Número de almacenes: Elemento multimedia en la cápsula (número «016» en el PDF, probablemente audio): no viene en el PDF (pág. 53).
-- [ ] L2 · Repartición geográfica · Red de distribución necesaria: Tarjetas con scroll cortadas en el PDF (pág. 55): falta el final de las dos. Captura de la cápsula.
 - [ ] L2 · Localización de las unidades de producción: Vídeo de 03:08 (pág. 70, «La ubicación de los almacenes»): el PDF solo trae la duración. Captura de la transcripción si la tiene.
 - [ ] L2 · Localización de las unidades de producción: Elemento multimedia en la cápsula (número «031» en el PDF, probablemente audio): no viene en el PDF (pág. 71, «¡Importante!»).
 - [ ] L2 · Método de analogía mecánica · Ubicación de almacenes: «Supongamos...» con número «050» (pág. 82): elemento multimedia de la cápsula que no viene en el PDF.
