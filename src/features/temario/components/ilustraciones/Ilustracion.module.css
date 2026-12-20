@@ -259,3 +259,26 @@
   color: var(--ilu);
 }
 
+/* Rueda con imágenes: centro claro con el color del tema y círculos blancos con sombra para que las ilustraciones luzcan */
+.rueda .centro {
+  background: var(--color-superficie);
+  color: var(--acento-apartado, var(--color-acento));
+  border: 3px solid color-mix(in srgb, var(--acento-apartado, var(--color-acento)) 55%, transparent);
+  box-shadow: 0 10px 24px rgba(17, 24, 39, 0.1);
+  padding: var(--espacio-3) var(--espacio-6);
+}
+
+.rueda .centroImagen {
+  height: 6.5rem;
+}
+
+.rueda .circuloImagen {
+  background: var(--color-superficie);
+  box-shadow: 0 6px 14px rgba(17, 24, 39, 0.1);
+}
+
+.rueda .circuloImagen img {
+  object-fit: contain;
+  padding: 0.4rem;
+}
+

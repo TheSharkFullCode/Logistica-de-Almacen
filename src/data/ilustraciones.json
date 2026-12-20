@@ -596,41 +596,48 @@
     "titulo": "Mapa del tema 1.1: todo lo que gira alrededor del almacén",
     "centro": {
       "emoji": "🏭",
+      "imagen": "/fotos/ilu/mapa-almacen.png",
       "texto": "Almacén"
     },
     "nodos": [
       {
         "emoji": "🎯",
+        "imagen": "/fotos/ilu/mapa-funciones.png",
         "texto": "4 funciones",
         "detalle": "Regular, consolidar, añadir valor, estrategia",
         "color": "azul"
       },
       {
         "emoji": "🗺️",
+        "imagen": "/fotos/ilu/mapa-zonas.png",
         "texto": "6 zonas",
         "detalle": "Del muelle de carga a la expedición",
         "color": "cian"
       },
       {
         "emoji": "🧰",
+        "imagen": "/fotos/ilu/mapa-elementos.png",
         "texto": "4 elementos",
         "detalle": "Guardar, mover, acceder, controlar",
         "color": "verde"
       },
       {
         "emoji": "📦",
+        "imagen": "/fotos/ilu/mapa-existencias.png",
         "texto": "6 existencias",
         "detalle": "De materia prima a subproducto",
         "color": "ambar"
       },
       {
         "emoji": "🏷️",
+        "imagen": "/fotos/iconos/ico-politica-inventarios.png",
         "texto": "6 criterios",
         "detalle": "Para clasificar almacenes",
         "color": "naranja"
       },
       {
         "emoji": "❓",
+        "imagen": "/fotos/iconos/ico-espera-almacen.png",
         "texto": "Por qué",
         "detalle": "No se consume al fabricar",
         "color": "morado"
