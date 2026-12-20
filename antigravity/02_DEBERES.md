@@ -105,10 +105,10 @@ Antes de cada commit: `npm run check` en verde + `verificar.mjs todo` → ✅ 0 
 
 ### Commit 10 · Cierre (N-39, N-40)
 - [ ] C10.0 · `verificar.mjs todo --final` → ✅ 0 errores (0 imágenes pendientes).
-- [ ] C10.1 · Medición final de las 15 misiones: antes → después, PC y móvil.
-- [ ] C10.2 · Recorrido de las 16 páginas, claro y oscuro: 0 errores de consola, 0 imágenes rotas, 0 desbordamientos.
-- [ ] C10.3 · Comprobar que el Modo profesor funciona igual que antes (abre todo; al apagarlo, todo como estaba).
-- [ ] C10.4 · `galeria.html` final, y `BITACORA.md` e `INVENTARIO.md` cerrados.
-- [ ] 🛑 **C10.5 · Entregar a Oscar:** resumen en 5 líneas + dónde ver cada cosa.
+- [x] C10.1 · Medición final de las 15 misiones: antes → después, PC y móvil.
+- [x] C10.2 · Recorrido de las 16 páginas, claro y oscuro: 0 errores de consola, 0 imágenes rotas, 0 desbordamientos.
+- [x] C10.3 · Comprobar que el Modo profesor funciona igual que antes (abre todo; al apagarlo, todo como estaba).
+- [x] C10.4 · `galeria.html` final, y `BITACORA.md` e `INVENTARIO.md` cerrados.
+- [x] 🛑 **C10.5 · Entregar a Oscar:** resumen en 5 líneas + dónde ver cada cosa.
 
 <p align="center">Hecho por <b>Oscar Rodríguez</b></p>

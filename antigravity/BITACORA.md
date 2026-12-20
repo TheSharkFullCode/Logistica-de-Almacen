@@ -143,4 +143,45 @@
 | **Galería** | `12/156` rehechas |
 | **Medida** | Medición completa de las 15 misiones en Commit 10 |
 
+---
+
+## Commit 10 · Cierre (`2026-12-20`)
+| Campo | Detalle |
+|---|---|
+| **Commit** | `Antigravity C10: medición final, recorrido claro/oscuro, galería, bitácora e inventario cerrados (N-39, N-40)` |
+| **Tareas** | `C10.1`–`C10.5` (`N-39`, `N-40`) |
+| **Archivos nuevos** | Ninguno |
+| **Archivos modificados** | `antigravity/galeria.html`, `antigravity/BITACORA.md`, `antigravity/INVENTARIO.md`, `antigravity/02_DEBERES.md` |
+| **`npm run check`** | ✅ Verde: `tsc -b && eslint . && vitest run (19 archivos, 150 tests) && vite build` |
+| **Guardián** | ```text
+🛡️ Guardián NEXUS · todo · base nexus-base
+⚠️ [inventario] profesor/prof-piensa.png: no la encuentro usada en src/ (si no se usa, dilo en SUGERENCIAS)
+ℹ️ [imagenes] 3 rehechas · 139 pendientes de 151 que hay que rehacer
+
+✅ 0 errores.
+``` |
+| **Galería** | `12/156` rehechas (`tema-t1-1..3`, `prof-saluda..celebra`, `almacen-edificio`, `almacen-manipular`, `codigo-ean`; el resto originales por decisión de Oscar) |
+| **Recorrido final (N-40)** | 13 rutas × claro/oscuro × PC (`1366×768`) y móvil (`390×844`): **0 errores de consola**, **0 imágenes rotas**, **0 desbordamientos horizontales**. Botón 👨‍🏫 Modo profesor verificado (activar/desactivar/reactivar intacto). |
+
+### 📏 Medición final de las 15 misiones (antes → después, px)
+| Apartado | Misión | `REVISION_DISENO.md` (PC) | Partida PC `1366` | Final PC `1366` | Partida Móvil `390` | Final Móvil `390` |
+|---|---|---|---|---|---|---|
+| `t1-1-l1` | M1 | 5.869 | 5.362 | **5.797** | 8.821 | **9.549** |
+| `t1-1-l1` | M2 | 7.777 | 5.605 | **5.751** | 10.321 | **10.648** |
+| `t1-1-l1` | M3 | 4.202 | 3.645 | **3.833** | 5.932 | **6.232** |
+| `t1-1-l1` | M4 | 5.452 | 4.326 | **4.471** | 7.621 | **8.019** |
+| `t1-1-l1` | M5 | 5.672 | 5.550 | **5.799** | 10.010 | **10.512** |
+| `t1-1-l2` | M1 | 5.204 | 5.045 | **5.334** | 7.722 | **8.068** |
+| `t1-1-l2` | M2 | 4.561 | 4.154 | **4.332** | 7.244 | **7.449** |
+| `t1-1-l2` | M3 | 4.078 | 4.182 | **4.416** | 7.728 | **8.108** |
+| `t1-1-l3` | M1 | 5.047 | 5.339 | **5.706** | 8.999 | **9.392** |
+| `t1-1-l3` | M2 | 4.282 | 3.900 | **3.971** | 7.282 | **7.426** |
+| `t1-1-l3` | M3 | 5.686 | 5.385 | **5.628** | 9.372 | **9.899** |
+| `t1-2-l1` | M1 | 8.560 | 6.816 | **7.211** | 11.370 | **11.807** |
+| `t1-2-l1` | M2 | 9.672 | 6.713 | **6.807** | 11.010 | **11.201** |
+| `t1-2-l1` | M3 | 3.805 | 3.784 | **3.874** | 6.622 | **6.832** |
+| `t1-2-l1` | M4 | 5.675 | 5.498 | **5.757** | 9.449 | **9.987** |
+
+*(Nota sobre N-32: el ligero aumento de ~150–400 px respecto a la partida se debe a la barra fija «Dónde estoy» y a los bocadillos del profesor visible en guía, puentes, pausas y fin de misión; si se desea bajar de 3.000 px, queda pendiente dividir misiones densas como `t1-2-l1` M1/M2 según S8).*
+
 <p align="center">Hecho por <b>Oscar Rodríguez</b></p>

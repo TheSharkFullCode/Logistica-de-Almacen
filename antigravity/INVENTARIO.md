@@ -63,4 +63,10 @@
 - ✏️ `src/data/modulo-1/tema-1-2/apartado-1.json`, `tema.json` — S1 («lección 1» → «apartado 1»).
 - ✏️ `antigravity/02_DEBERES.md` (`C9.1`–`C9.9`).
 
+## Commit 10 · Cierre (`N-39`, `N-40`)
+- ✏️ `antigravity/galeria.html` — Galería final (`12/156` rehechas).
+- ✏️ `antigravity/BITACORA.md` — Medición final de las 15 misiones (antes → después, PC y móvil), recorrido claro/oscuro y salida del guardián.
+- ✏️ `antigravity/02_DEBERES.md` (`C10.1`–`C10.5`).
+- ✏️ `antigravity/INVENTARIO.md` — Inventario cerrado.
+
 <p align="center">Hecho por <b>Oscar Rodríguez</b></p>
