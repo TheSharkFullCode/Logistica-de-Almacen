@@ -57,7 +57,6 @@ Datos sacados del PDF del curso, **sin conectar a la web**. Se montan otro día 
 - **Comodidad y seguridad de los profesionales** (págs. 111–113) · 5 img
 
 ## 📸 Pendiente de la cápsula (lo único que no trae el PDF)
-- [ ] L1 · Muelles de salida: Texto cortado en el PDF (tarjeta con scroll, pág. 25): falta el final de «…la ruta interna que seguirán las…». Captura de la cápsula.
 - [ ] L1 · Muelles de salida: Elemento multimedia en la cápsula (número «031» en el PDF, probablemente audio): no viene en el PDF (junto a «¡Importante!»).
 - [ ] L2 · Factores a tener en cuenta para escoger el tipo de almacenamiento: Vídeo de 02:47 (pág. 52): el PDF solo trae la duración. Captura de la transcripción si la tiene.
 - [ ] L2 · Número de almacenes: Elemento multimedia en la cápsula (número «016» en el PDF, probablemente audio): no viene en el PDF (pág. 53).
