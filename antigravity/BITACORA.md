@@ -39,4 +39,24 @@
 | **Galería** | `0/147` rehechas (`142` pendientes) |
 | **Medida** | Sin cambios de maquetación estructural en C2 |
 
+---
+
+## Commit 3 · Cada tema, su aula (`2026-12-20`)
+| Campo | Detalle |
+|---|---|
+| **Commit** | `Antigravity C3: colores por tema e ilustraciones de cabecera (N-12..N-16, S6)` |
+| **Tareas** | `C3.1`–`C3.5` (`N-12`–`N-16`, `S6`) |
+| **Archivos nuevos** | `public/fotos/temas/tema-t1-1.png` (138 KB), `tema-t1-2.png` (134 KB), `tema-t1-3.png` (132 KB) |
+| **Archivos modificados** | `src/styles/variables.css`, `src/components/Hero.tsx`, `src/components/Hero.module.css`, `src/features/temario/PortadaTemaPage.tsx`, `src/features/temario/ApartadoPage.tsx`, `src/features/temario/CierreTemaPage.tsx`, `antigravity/INVENTARIO_IMAGENES.md`, `antigravity/procesado.json`, `antigravity/02_DEBERES.md`, `antigravity/INVENTARIO.md` |
+| **Contrastes medidos** | Texto `#ffffff` sobre degradados: `t1-1` (`#1d4ed8` → `#4338ca`: **6,70:1** a **8,08:1** ✅) · `t1-2` (`#0f766e` → `#0e7490`: **5,48:1** a **5,36:1** ✅) · `t1-3` (`#4338ca` → `#6d28d9`: **8,08:1** a **8,33:1** ✅). Todos ≥ 4,5 (AA). |
+| **`npm run check`** | ✅ Verde: `tsc -b && eslint . && vitest run (18 archivos, 148 tests) && vite build` |
+| **Guardián** | ```text
+🛡️ Guardián NEXUS · todo · base nexus-base
+ℹ️ [imagenes] 0 rehechas · 142 pendientes de 145 que hay que rehacer
+
+✅ 0 errores.
+``` |
+| **Galería** | `0/147` rehechas + `3/3` cabeceras de tema nuevas (`tema-t1-1..3.png`) |
+| **Medida** | Sin cambios en altura de misiones en C3 |
+
 <p align="center">Hecho por <b>Oscar Rodríguez</b></p>

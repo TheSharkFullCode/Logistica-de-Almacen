@@ -47,6 +47,7 @@ export default function ApartadoPage() {
     <div data-unidad={tema.id} data-apartado={apartado.numero}>
       <Hero
         compacto
+        imagen={`/fotos/temas/tema-${tema.id}.png`}
         etiqueta={`Módulo ${modulo?.numero ?? ''} · Tema ${tema.codigo} · Apartado ${vecinos.posicion} de ${vecinos.total} · ⏱️ ${minutosApartado(apartado)} min`}
         titulo={`${apartado.emoji} ${apartado.titulo}`}
       >

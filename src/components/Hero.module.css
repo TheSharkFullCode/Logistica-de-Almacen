@@ -8,6 +8,38 @@
   gap: var(--espacio-3);
 }
 
+.conImagen {
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--espacio-5);
+}
+
+.contenido {
+  display: grid;
+  gap: var(--espacio-3);
+}
+
+.compacto .contenido {
+  gap: var(--espacio-2);
+}
+
+.ilustracion {
+  width: 9.5rem;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.18));
+}
+
+@media (max-width: 640px) {
+  .conImagen {
+    grid-template-columns: 1fr;
+  }
+
+  .ilustracion {
+    display: none;
+  }
+}
+
 .etiqueta {
   justify-self: start;
   background: var(--color-sobre-degradado);

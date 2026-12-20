@@ -54,11 +54,11 @@ Antes de cada commit: `npm run check` en verde + `verificar.mjs todo` → ✅ 0 
 - [x] C2.5 · Animaciones dentro de `prefers-reduced-motion: no-preference`.
 
 ### Commit 3 · Cada tema, su aula (N-12 a N-16)
-- [ ] C3.1 · Variables `--tema-*` en `[data-unidad='t1-1']`, `t1-2` y `t1-3`, en claro y en oscuro.
-- [ ] C3.2 · Medir el contraste del texto blanco sobre cada degradado (≥ 4,5) y apuntarlo.
-- [ ] C3.3 · Generar `tema-t1-1`, `tema-t1-2` y `tema-t1-3` (estilo D) y procesarlas.
-- [ ] C3.4 · Color del tema en cabecera, franja, índice y botones. Ilustración del tema en la cabecera.
-- [ ] C3.5 · Comprobar que los papeles de color (idea, concepto…) **no han cambiado**.
+- [x] C3.1 · Variables `--tema-*` en `[data-unidad='t1-1']`, `t1-2` y `t1-3`, en claro y en oscuro.
+- [x] C3.2 · Medir el contraste del texto blanco sobre cada degradado (≥ 4,5) y apuntarlo.
+- [x] C3.3 · Generar `tema-t1-1`, `tema-t1-2` y `tema-t1-3` (estilo D) y procesarlas.
+- [x] C3.4 · Color del tema en cabecera, franja, índice y botones. Ilustración del tema en la cabecera.
+- [x] C3.5 · Comprobar que los papeles de color (idea, concepto…) **no han cambiado**.
 
 ### Commit 4 · El profesor (N-01 a N-05, N-11)
 - [ ] C4.1 · Generar `prof-saluda` (estilo C) y las otras 5 poses **editándola**.

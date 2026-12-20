@@ -19,4 +19,12 @@
 - ✏️ `src/features/temario/components/seccion/Seccion.module.css` — `.pestanaActiva` con `--degradado-principal` para contraste AA en modo oscuro (`AG-01`).
 - ✏️ `antigravity/02_DEBERES.md` — Marcadas `C2.1` a `C2.5`.
 
+## Commit 3 · Cada tema, su aula (`N-12` a `N-16`)
+- 🆕 `public/fotos/temas/tema-t1-1.png`, `tema-t1-2.png`, `tema-t1-3.png` — Ilustraciones de cabecera por tema (800×600 PNG transparente).
+- ✏️ `src/styles/variables.css` — Variables `--tema-*` para `t1-1`, `t1-2`, `t1-3` en claro/oscuro y ajuste S6 (`[data-unidad='t1-2'] [data-apartado='3']`).
+- ✏️ `src/components/Hero.tsx` + `Hero.module.css` — Prop `imagen` a la derecha de la cabecera del tema.
+- ✏️ `src/features/temario/PortadaTemaPage.tsx`, `ApartadoPage.tsx`, `CierreTemaPage.tsx` — Paso de `imagen` del tema a `<Hero>`.
+- ✏️ `antigravity/procesado.json` — Registro de `tema-t1-1..3` procesadas.
+- ✏️ `antigravity/02_DEBERES.md` — Marcadas `C3.1` a `C3.5`.
+
 <p align="center">Hecho por <b>Oscar Rodríguez</b></p>

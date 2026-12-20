@@ -37,6 +37,7 @@ export default function PortadaTemaPage() {
     <div data-unidad={tema.id}>
       <Hero
         compacto
+        imagen={`/fotos/temas/tema-${tema.id}.png`}
         etiqueta={`Módulo ${moduloDeTema(fichaCurso, tema.id)?.numero ?? ''} · Tema ${tema.codigo}`}
         titulo={`${tema.emoji} ${tema.titulo}`}
         subtitulo={`⏱️ ${minutosTema(tema)} min de estudio · ${tema.apartados.length} apartados · ${seccionesTema(tema)} secciones`}
