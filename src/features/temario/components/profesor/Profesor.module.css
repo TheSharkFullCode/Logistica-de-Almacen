@@ -2,84 +2,11 @@
 
 /* 🧑‍🏫 Guía */
 .guia {
-  margin-bottom: var(--espacio-5);
-  padding: var(--espacio-5);
-  border-radius: var(--radio-lg);
-  background: linear-gradient(135deg, var(--acento-apartado-fondo), var(--color-fondo) 70%);
-  border: var(--grosor-borde) solid var(--color-borde);
-}
-
-.guiaTitulo {
-  margin: 0 0 var(--espacio-4);
-  font-size: var(--texto-lg);
-}
-
-.guiaColumnas {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
-  gap: var(--espacio-4);
-}
-
-.guiaFilas {
-  display: grid;
-  gap: var(--espacio-3);
+  margin-bottom: 2.75rem;
 }
 
 /* En filas: etiqueta a la izquierda y los puntos en dos columnas a la derecha */
-.guiaFilas .guiaCaja {
-  display: grid;
-  grid-template-columns: 11rem 1fr;
-  gap: var(--espacio-4);
-  align-items: start;
-}
 
-.guiaFilas .guiaCaja ul,
-.guiaFilas .guiaCaja ol {
-  display: block;
-  columns: 2 16rem;
-  column-gap: var(--espacio-5);
-}
-
-.guiaFilas .guiaCaja li {
-  break-inside: avoid;
-  margin-bottom: var(--espacio-2);
-}
-
-.guiaFilas .guiaEtiqueta {
-  margin: 0;
-}
-
-@media (max-width: 40rem) {
-  .guiaFilas .guiaCaja {
-    grid-template-columns: 1fr;
-    gap: var(--espacio-2);
-  }
-}
-
-.guiaCaja {
-  padding: var(--espacio-4);
-  border-radius: var(--radio-md);
-  background: var(--color-fondo);
-  border: var(--grosor-borde) solid var(--color-borde);
-  font-size: var(--texto-sm);
-}
-
-.guiaCaja ul,
-.guiaCaja ol {
-  margin: 0;
-  padding-left: var(--espacio-4);
-  display: grid;
-  gap: var(--espacio-2);
-}
-
-.guiaEtiqueta {
-  margin: 0 0 var(--espacio-3);
-  font-size: var(--texto-xs);
-  font-weight: var(--peso-fuerte);
-  text-transform: uppercase;
-  letter-spacing: var(--espaciado-etiqueta);
-  color: var(--acento-apartado);
-}
 
 .sinNumeros {
   list-style: none;
