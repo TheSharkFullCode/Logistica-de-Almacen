@@ -121,7 +121,19 @@ const PROTEGIDOS = [
   /^src\/store\//, /useAcceso\.ts$/, /useMisiones\.ts$/, /^src\/lib\/validar(Curso|Tema)\.ts$/, /^src\/lib\/parecido\.ts$/,
   /\.test\.tsx?$/, /^vite\.config\.ts$/, /^tsconfig.*\.json$/, /^eslint\.config\.js$/,
 ];
-const CLAVES_LIBRES = new Set(['ancho', 'alto']);
+// Oscar autoriza (20-12-2026) a Antigravity a decidir estos textos y campos de maquetación sin pedir permiso.
+// Siguen PROTEGIDOS: textoOficial, concepto (definición y claves), ideaClave, preguntas y respuestas, glosario y siglas.
+const CLAVES_LIBRES = new Set(['ancho', 'alto', 'pie', 'alt', 'esquema', 'pequena', 'enCorto', 'puente', 'foto', 'fotos', 'icono', 'iconos', 'imagen']);
+const libre = (ruta) => ruta.split('/').some((k) => CLAVES_LIBRES.has(k));
+// Las pausas se pueden MOVER de sección (S8), pero sus preguntas no se cambian.
+function sacarPausas(o, lista = []) {
+  if (Array.isArray(o)) o.forEach((x) => sacarPausas(x, lista));
+  else if (o && typeof o === 'object') {
+    if ('pausa' in o) { lista.push(JSON.stringify(o.pausa)); delete o.pausa; }
+    Object.values(o).forEach((x) => sacarPausas(x, lista));
+  }
+  return lista;
+}
 
 function aprobados() {
   const f = path.join(RAIZ, 'antigravity', 'cambios-aprobados.json');
@@ -130,7 +142,7 @@ function aprobados() {
 
 function compararJson(antes, despues, archivo, ruta, lista) {
   const Z = 'reglas';
-  const permitido = () => lista.some((a) => a.archivo === archivo && (a.ruta === ruta || ruta.startsWith(a.ruta + '/')));
+  const permitido = () => libre(ruta) || lista.some((a) => a.archivo === archivo && (a.ruta === ruta || ruta.startsWith(a.ruta + '/')));
   if (typeof antes !== typeof despues || Array.isArray(antes) !== Array.isArray(despues)) {
     if (!permitido()) err(Z, `${archivo} ${ruta || '/'}: cambia de tipo`);
     return;
@@ -139,15 +151,15 @@ function compararJson(antes, despues, archivo, ruta, lista) {
     const claves = new Set([...Object.keys(antes), ...Object.keys(despues)]);
     for (const k of claves) {
       const r = `${ruta}/${k}`;
-      if (!(k in despues)) { if (!permitido() && !lista.some((a) => a.archivo === archivo && a.ruta === r)) err(Z, `${archivo} ${r}: campo BORRADO`); continue; }
-      if (!(k in antes)) { if (!permitido() && !lista.some((a) => a.archivo === archivo && a.ruta === r)) err(Z, `${archivo} ${r}: campo NUEVO sin aprobar`); continue; }
+      if (!(k in despues)) { if (!permitido() && !libre(r) && !lista.some((a) => a.archivo === archivo && a.ruta === r)) err(Z, `${archivo} ${r}: campo BORRADO`); continue; }
+      if (!(k in antes)) { if (!permitido() && !libre(r) && !lista.some((a) => a.archivo === archivo && a.ruta === r)) err(Z, `${archivo} ${r}: campo NUEVO sin aprobar`); continue; }
       compararJson(antes[k], despues[k], archivo, r, lista);
     }
     return;
   }
   if (antes === despues) return;
   const clave = ruta.split('/').pop();
-  if (CLAVES_LIBRES.has(clave)) return;
+  if (CLAVES_LIBRES.has(clave) || libre(ruta)) return;
   if (typeof antes === 'string' && antes.replace(/lecci[oó]n/g, 'apartado').replace(/Lecci[oó]n/g, 'Apartado') === despues) return; // S1
   if (permitido()) return;
   err(Z, `${archivo} ${ruta}: valor cambiado sin aprobar («${String(antes).slice(0, 50)}» → «${String(despues).slice(0, 50)}»)`);
@@ -170,7 +182,11 @@ function verificarReglas() {
     }
     if (PROTEGIDOS.some((re) => re.test(archivo))) { err(Z, `${archivo}: archivo PROTEGIDO modificado`); continue; }
     if (/^src\/data\/.*\.json$/.test(archivo)) {
-      compararJson(JSON.parse(sh(`git show ${BASE}:${archivo}`)), JSON.parse(fs.readFileSync(path.join(RAIZ, archivo), 'utf8')), archivo, '', lista);
+      const viejo = JSON.parse(sh(`git show ${BASE}:${archivo}`));
+      const nuevo = JSON.parse(fs.readFileSync(path.join(RAIZ, archivo), 'utf8'));
+      const pv = sacarPausas(viejo).sort(), pn = sacarPausas(nuevo).sort();
+      if (JSON.stringify(pv) !== JSON.stringify(pn)) err(Z, `${archivo}: las preguntas de las pausas han cambiado (solo se pueden mover de sección, no editar, añadir ni quitar)`);
+      compararJson(viejo, nuevo, archivo, '', lista);
     }
     if (archivo === 'package.json') {
       const viejo = JSON.parse(sh(`git show ${BASE}:package.json`));
