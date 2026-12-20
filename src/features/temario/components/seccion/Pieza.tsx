@@ -9,12 +9,15 @@ interface Props {
   /** Sin emoji ni etiqueta, la pieza va sin rótulo (p. ej. dentro de una pestaña que ya lo dice). */
   emoji?: string;
   etiqueta?: string;
+  /** Mini-avatar opcional del profesor en la esquina (N-07). */
+  avatar?: string;
   children: ReactNode;
 }
 
-export default function Pieza({ variante, emoji, etiqueta, children }: Props) {
+export default function Pieza({ variante, emoji, etiqueta, avatar, children }: Props) {
   return (
     <div className={`${estilos.pieza} ${estilos[variante]}`}>
+      {avatar ? <img className={estilos.miniAvatar} src={avatar} alt="" aria-hidden="true" /> : null}
       {etiqueta ? (
         <p className={estilos.etiqueta}>
           <span aria-hidden="true">{emoji}</span> {etiqueta}

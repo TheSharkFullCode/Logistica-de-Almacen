@@ -161,6 +161,13 @@ a.enlace:hover .punto {
   font-size: var(--texto-lg);
 }
 
+.siguienteAvatar {
+  width: 2.75rem;
+  height: 2.75rem;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
 @media (max-width: 40rem) {
   .etiqueta {
     display: none;

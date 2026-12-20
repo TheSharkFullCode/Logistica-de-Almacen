@@ -82,4 +82,24 @@
 | **Galería** | `0/147` rehechas + `3/3` temas + `6/6` poses del profesor |
 | **Medida** | Pendiente de medir tras C5 (según parte 4) |
 
+---
+
+## Commit 5 · El profesor en todo el aula (`2026-12-20`)
+| Campo | Detalle |
+|---|---|
+| **Commit** | `Antigravity C5: profesor en pausas, ojo, examen, resultados, chuleta y evaluación (N-06..N-10, AG-04, AG-05, S5, S10)` |
+| **Tareas** | `C5.1`–`C5.4` (`N-06`–`N-10`, `AG-04`, `AG-05`, `S5`, `S10`) |
+| **Archivos nuevos** | Ninguno |
+| **Archivos modificados** | `Pausa.tsx`, `Pieza.tsx`, `Ojo.tsx`, `Seccion.module.css`, `Marcas.tsx`, `Chuleta.tsx`, `Profesor.module.css`, `FinMision.tsx`, `Misiones.module.css`, `ResultadoCuestionario.tsx`, `EvaluacionesPage.tsx`, `FinApartado.tsx`, `antigravity/02_DEBERES.md`, `antigravity/INVENTARIO.md` |
+| **`npm run check`** | ✅ Verde: `tsc -b && eslint . && vitest run (19 archivos, 150 tests) && vite build` |
+| **Guardián** | ```text
+🛡️ Guardián NEXUS · todo · base nexus-base
+⚠️ [inventario] profesor/prof-piensa.png: no la encuentro usada en src/ (si no se usa, dilo en SUGERENCIAS)
+ℹ️ [imagenes] 0 rehechas · 142 pendientes de 151 que hay que rehacer
+
+✅ 0 errores.
+``` |
+| **Galería** | `0/147` rehechas + `3/3` temas + `6/6` poses del profesor |
+| **Medida** | Se mide en Commit 9 y Commit 10 tras el rediseño de distribución |
+
 <p align="center">Hecho por <b>Oscar Rodríguez</b></p>

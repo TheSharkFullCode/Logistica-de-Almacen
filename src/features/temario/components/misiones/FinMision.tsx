@@ -24,7 +24,7 @@ export default function FinMision({ actual, siguiente, abierta, ruta }: Props) {
   }
   return (
     <Link to={{ pathname: ruta, hash: siguiente.bloques[0].id }} className={estilos.siguiente}>
-      <span className={estilos.siguienteIcono} aria-hidden="true">🎉</span>
+      <img className={estilos.siguienteAvatar} src="/fotos/profesor/prof-celebra.png" alt="" aria-hidden="true" />
       <span>
         <small>¡Misión {actual.numero} superada!</small>
         <strong>Misión {siguiente.numero}: {siguiente.bloques[0].titulo} →</strong>

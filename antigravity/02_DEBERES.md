@@ -68,10 +68,10 @@ Antes de cada commit: `npm run check` en verde + `verificar.mjs todo` → ✅ 0 
 - [x] C4.5 · Comprobar que solo hay un profesor grande por pantalla y que en el móvil se ve bien (390 px).
 
 ### Commit 5 · El profesor en todo el aula (N-06 a N-10)
-- [ ] C5.1 · Pausas (`piensa`), ojo (`avisa`), examen (`examen`).
-- [ ] C5.2 · Fin de misión y resultados (`celebra` si aprueba / `piensa` si suspende).
-- [ ] C5.3 · Chuleta con aspecto de ficha de profesor.
-- [ ] C5.4 · Aprobar y suspender una pausa para ver las dos caras.
+- [x] C5.1 · Pausas (`piensa`), ojo (`avisa`), examen (`examen`).
+- [x] C5.2 · Fin de misión y resultados (`celebra` si aprueba / `piensa` si suspende).
+- [x] C5.3 · Chuleta con aspecto de ficha de profesor.
+- [x] C5.4 · Aprobar y suspender una pausa para ver las dos caras.
 
 ### Commit 6 · Imágenes: raíz + `mat/` + `ilu/` (01 · ciclo)
 - [ ] C6.1 · Generar los crudos con el prompt del inventario y guardarlos en `nano-banana/` con el nombre exacto.

@@ -1,9 +1,18 @@
 /* Piezas de una sección: idea clave, concepto, explicación, ejemplo, ojo y resumen. */
 .pieza {
+  position: relative;
   margin: var(--espacio-4) 0 0;
   padding: var(--espacio-3) var(--espacio-4);
   border-left: var(--grosor-acento) solid var(--color-borde-fuerte);
   border-radius: 0 var(--radio-md) var(--radio-md) 0;
+}
+
+.miniAvatar {
+  float: right;
+  width: 2rem;
+  height: 2rem;
+  object-fit: contain;
+  margin-left: var(--espacio-2);
 }
 
 .pieza p:last-child,

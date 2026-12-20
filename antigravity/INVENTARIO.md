@@ -35,4 +35,14 @@
 - ✏️ `src/features/temario/PortadaTemaPage.tsx` — Profesor grande (`saluda`) presentando los objetivos del tema.
 - ✏️ `antigravity/procesado.json` y `antigravity/02_DEBERES.md` (`C4.1`–`C4.5`).
 
+## Commit 5 · El profesor en todo el aula (`N-06` a `N-10`, `AG-04`, `AG-05`, `S5`, `S10`)
+- ✏️ `src/features/temario/components/profesor/Pausa.tsx` — Cabecera con `prof-piensa.png` y frase aprobada S5.
+- ✏️ `src/features/temario/components/seccion/Pieza.tsx`, `Ojo.tsx`, `Seccion.module.css` — Mini-avatar `prof-avisa.png` (32 px) en cajas ⚠️.
+- ✏️ `src/features/temario/components/profesor/Marcas.tsx`, `Profesor.module.css` — Mini-avatar `prof-examen.png` en 🎯 y ficha de profesor cuadriculada en `Chuleta.tsx`.
+- ✏️ `src/features/temario/components/misiones/FinMision.tsx`, `Misiones.module.css` — Avatar `prof-celebra.png` al superar misión.
+- ✏️ `src/features/evaluacion/components/ResultadoCuestionario.tsx` — `prof-celebra` / `prof-piensa` según resultado.
+- ✏️ `src/features/evaluacion/EvaluacionesPage.tsx` — Mensaje tranquilizador con `prof-explica` (S10).
+- ✏️ `src/features/temario/components/FinApartado.tsx` — Pasos «1️⃣ Repasa la chuleta → 2️⃣ Haz el test» (`AG-05`).
+- ✏️ `antigravity/02_DEBERES.md` (`C5.1`–`C5.4`).
+
 <p align="center">Hecho por <b>Oscar Rodríguez</b></p>

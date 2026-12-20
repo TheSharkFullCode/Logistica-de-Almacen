@@ -27,6 +27,7 @@ export default function FinApartado({ tema, apartado, vecinos }: Props) {
 
       {apartado.repaso.length > 0 ? (
         <section id="repaso" className={estilos.repaso}>
+          <p className={comun.insignia}>1️⃣ Repasa la chuleta → 2️⃣ Haz el test</p>
           <h2>✅ Comprueba lo aprendido</h2>
           <p className={comun.tenue}>El test del apartado. Apruébalo para abrir el siguiente.</p>
           <Cuestionario key={apartado.id} id={idTest} preguntas={apartado.repaso} alAprobar="¡Apartado superado! Ya puedes pasar al siguiente 👇" />
