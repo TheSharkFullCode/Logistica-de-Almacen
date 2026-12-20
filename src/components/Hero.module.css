@@ -74,3 +74,34 @@
 .compacto .subtitulo {
   font-size: var(--texto-md);
 }
+
+/* 🎓 Cabecera de aula (tema, apartado, cierre): fondo claro con un toque del color del tema, franja lateral y texto oscuro.
+   El degradado fuerte se queda para las portadas; dentro del curso se lee mejor y casa con las ilustraciones pastel. */
+.compacto {
+  --color-sobre-degradado: var(--color-acento);
+  color: var(--color-texto);
+  background: linear-gradient(120deg, color-mix(in srgb, var(--color-acento) 12%, var(--color-superficie)) 0%, var(--color-superficie) 75%);
+  border: var(--grosor-borde) solid color-mix(in srgb, var(--color-acento) 25%, var(--color-borde));
+  border-left: 6px solid var(--color-acento);
+  box-shadow: none;
+  padding: var(--espacio-4) var(--espacio-5);
+}
+
+.compacto .etiqueta {
+  background: color-mix(in srgb, var(--color-acento) 14%, var(--color-superficie));
+  color: var(--color-acento);
+  border-radius: var(--radio-pildora);
+}
+
+.compacto .titulo {
+  color: var(--color-texto);
+}
+
+.compacto .subtitulo {
+  color: var(--color-texto-suave);
+}
+
+.compacto .ilustracion {
+  width: 7rem;
+  filter: drop-shadow(0 4px 8px rgba(17, 24, 39, 0.12));
+}

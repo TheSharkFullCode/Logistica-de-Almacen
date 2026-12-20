@@ -41,11 +41,13 @@ export default function Bloque({ bloque, visto, nivel = 'h3', posicion }: Props)
 
   return (
     <section ref={ref} id={bloque.id} className={clase} aria-label={bloque.titulo}>
-      {posicion ? <span className={estilos.posicion}>Sección {posicion.numero} de {posicion.total}</span> : null}
-      <div className={estilos.cabecera}>
-        <Titulo className={estilos.titulo}>{bloque.emoji} {bloque.titulo}</Titulo>
-        <Marcas examen={bloque.examen} visto={visto} />
-      </div>
+      <header className={posicion ? estilos.encabezado : undefined}>
+        {posicion ? <span className={estilos.posicion}>Sección {posicion.numero} de {posicion.total}</span> : null}
+        <div className={estilos.cabecera}>
+          <Titulo className={estilos.titulo}>{bloque.emoji} {bloque.titulo}</Titulo>
+          <Marcas examen={bloque.examen} visto={visto} />
+        </div>
+      </header>
       <div className={duo ? estilos.duo : undefined}>
         {bloque.ideaClave ? <IdeaClave texto={bloque.ideaClave} /> : null}
         {bloque.concepto ? <Concepto concepto={bloque.concepto} /> : null}

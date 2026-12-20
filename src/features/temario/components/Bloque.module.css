@@ -220,3 +220,54 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* 🎓 Encabezado de sección: banda de color suave a todo el ancho de la tarjeta, número en píldora y título grande.
+   Marca claramente dónde empieza un tema nuevo dentro del apartado. */
+.encabezado {
+  margin: calc(-1 * var(--espacio-5)) calc(-1 * var(--espacio-5)) var(--espacio-5);
+  padding: var(--espacio-4) var(--espacio-5) var(--espacio-3);
+  background: color-mix(in srgb, var(--acento-apartado, var(--color-acento)) 9%, var(--color-superficie));
+  border-bottom: var(--grosor-borde) solid color-mix(in srgb, var(--acento-apartado, var(--color-acento)) 25%, var(--color-borde));
+  border-radius: var(--radio-lg) var(--radio-lg) 0 0;
+}
+
+.encabezado .posicion {
+  display: inline-block;
+  margin-bottom: var(--espacio-2);
+  padding: 0.15rem var(--espacio-3);
+  border-radius: var(--radio-pildora);
+  background: var(--acento-apartado, var(--color-acento));
+  color: #fff;
+  letter-spacing: 0.04em;
+}
+
+.encabezado .titulo {
+  margin: 0;
+  font-size: 1.45rem;
+  line-height: 1.25;
+}
+
+/* Más aire: cada sección se separa de la siguiente y las piezas de dentro respiran */
+.bloque {
+  margin-bottom: 2.75rem;
+  box-shadow: 0 2px 10px rgba(17, 24, 39, 0.05);
+}
+
+.bloque > * + * {
+  margin-top: var(--espacio-4);
+}
+
+.duo {
+  gap: var(--espacio-4);
+}
+
+@media (max-width: 640px) {
+  .encabezado {
+    margin: calc(-1 * var(--espacio-4)) calc(-1 * var(--espacio-4)) var(--espacio-4);
+    padding: var(--espacio-3) var(--espacio-4);
+  }
+
+  .encabezado .titulo {
+    font-size: 1.2rem;
+  }
+}

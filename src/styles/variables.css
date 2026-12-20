@@ -87,7 +87,7 @@
   --ancho-indice: 17rem;
   --ancho-tarjeta-repaso: 13rem;
   --alto-tarjeta-repaso: 8rem;
-  --ancho-foto-pequena: 18rem;
+  --ancho-foto-pequena: 13rem;
   --alto-icono-tabla: 3rem;
   /* Los iconos de tabla vienen con fondo blanco: se mantiene en modo noche para que no se vean cuadrados. */
   --color-fondo-icono: #ffffff;

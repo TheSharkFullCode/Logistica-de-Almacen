@@ -18,7 +18,7 @@ interface Props {
 export default function Hero({ titulo, etiqueta, subtitulo, degradado = 'principal', compacto, imagen, children }: Props) {
   const clase = compacto ? `${estilos.hero} ${estilos.compacto}` : estilos.hero;
   return (
-    <header className={imagen ? `${clase} ${estilos.conImagen}` : clase} style={{ background: `var(--degradado-${degradado})` }}>
+    <header className={imagen ? `${clase} ${estilos.conImagen}` : clase} style={compacto ? undefined : { background: `var(--degradado-${degradado})` }}>
       <div className={estilos.contenido}>
         {etiqueta ? <span className={estilos.etiqueta}>{etiqueta}</span> : null}
         <h1 className={estilos.titulo}>{titulo}</h1>

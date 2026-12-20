@@ -26,7 +26,7 @@
 }
 
 .sobreDegradado .pista {
-  background: rgba(255, 255, 255, 0.25);
+  background: color-mix(in srgb, var(--color-sobre-degradado) 22%, transparent);
 }
 
 .sobreDegradado .relleno {
