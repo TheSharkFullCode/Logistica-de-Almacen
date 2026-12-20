@@ -9,7 +9,7 @@ import Items from './Items';
 import Tabla from './Tabla';
 import Ilustracion from './ilustraciones/Ilustracion';
 import Galeria from './Galeria';
-import IdeaClave from './seccion/IdeaClave';
+import IdeaClave, { type EstiloPar } from './seccion/IdeaClave';
 import Concepto from './seccion/Concepto';
 import ConceptoDesglosado from './seccion/ConceptoDesglosado';
 import EjemploConPasos from './seccion/EjemploConPasos';
@@ -45,6 +45,9 @@ export default function Bloque({ bloque, visto, nivel = 'h3', posicion, siguient
   const duo = Boolean(bloque.ideaClave && bloque.concepto && bloque.ideaClave.length <= CORTO_IDEA && bloque.concepto.definicion.length <= CORTO_DEFINICION);
   // Definición desglosada: la definición manda y sus palabras se convierten en las tarjetas de la ilustración.
   const nodosDesglose = bloque.desglose && bloque.concepto ? ilustraciones.find((i) => i.id === bloque.ilustracion)?.nodos : undefined;
+  // Un estilo distinto para «idea clave + concepto» en cada sección (se turnan 4): enseña sin repetir el mismo molde.
+  const ESTILOS: EstiloPar[] = ['tarjetas', 'pizarra', 'subrayador', 'postit'];
+  const estiloPar = ESTILOS[((posicion?.numero ?? 1) - 1) % ESTILOS.length];
   const clase = [estilos.bloque, visto ? estilos.visto : estilos.porVer, bloque.tipo === 'destacado' ? estilos.destacado : ''].join(' ');
 
   return (
@@ -62,9 +65,9 @@ export default function Bloque({ bloque, visto, nivel = 'h3', posicion, siguient
           {bloque.ideaClave ? <p className={estilos.ideaFina}><span aria-hidden="true">💡</span> <strong>En una frase:</strong> {bloque.ideaClave}</p> : null}
         </>
       ) : (
-        <div className={duo ? estilos.duo : undefined}>
-          {bloque.ideaClave ? <IdeaClave texto={bloque.ideaClave} /> : null}
-          {bloque.concepto ? <Concepto concepto={bloque.concepto} /> : null}
+        <div className={[duo ? estilos.duo : '', estilos[`par_${estiloPar}`]].filter(Boolean).join(' ')}>
+          {bloque.ideaClave ? <IdeaClave texto={bloque.ideaClave} estilo={estiloPar} /> : null}
+          {bloque.concepto ? <Concepto concepto={bloque.concepto} estilo={estiloPar} /> : null}
         </div>
       )}
 

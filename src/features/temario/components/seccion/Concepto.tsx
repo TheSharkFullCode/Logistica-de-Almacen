@@ -3,11 +3,12 @@
 import type { Concepto as ConceptoTipo } from '../../../../types/curso';
 import { partirPorClaves } from '../../../../lib/resaltar';
 import ConSiglas from '../ConSiglas';
+import type { EstiloPar } from './IdeaClave';
 import estilos from './Seccion.module.css';
 
-export default function Concepto({ concepto }: { concepto: ConceptoTipo }) {
+export default function Concepto({ concepto, estilo = 'tarjetas' }: { concepto: ConceptoTipo; estilo?: EstiloPar }) {
   return (
-    <div className={estilos.conceptoTarjeta}>
+    <div className={[estilos.conceptoTarjeta, estilos[`concepto_${estilo}`]].filter(Boolean).join(' ')}>
       <p className={estilos.etiqueta}><span aria-hidden="true">🔑</span> Esto se pregunta así</p>
       <p className={estilos.termino}>{concepto.termino}</p>
       <p className={estilos.definicion}>

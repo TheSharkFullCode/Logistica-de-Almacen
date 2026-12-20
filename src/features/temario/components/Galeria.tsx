@@ -7,7 +7,6 @@ function Imagen({ foto }: { foto: Foto }) {
   return foto.esquema ? (
     <a href={foto.src} target="_blank" rel="noreferrer" title="Abrir en grande" className={estilos.ampliable}>
       {img}
-      <span className={estilos.lupa} aria-hidden="true">🔍</span>
     </a>
   ) : img;
 }

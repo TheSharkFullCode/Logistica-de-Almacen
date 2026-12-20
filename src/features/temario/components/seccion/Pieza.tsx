@@ -9,12 +9,14 @@ interface Props {
   /** Sin emoji ni etiqueta, la pieza va sin rótulo (p. ej. dentro de una pestaña que ya lo dice). */
   emoji?: string;
   etiqueta?: string;
+  /** Clase extra (p. ej. el estilo de presentación de la sección). */
+  clase?: string;
   children: ReactNode;
 }
 
-export default function Pieza({ variante, emoji, etiqueta, children }: Props) {
+export default function Pieza({ variante, emoji, etiqueta, clase, children }: Props) {
   return (
-    <div className={`${estilos.pieza} ${estilos[variante]}`}>
+    <div className={[estilos.pieza, estilos[variante], clase].filter(Boolean).join(' ')}>
       {etiqueta ? (
         <p className={estilos.etiqueta}>
           <span aria-hidden="true">{emoji}</span> {etiqueta}

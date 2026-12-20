@@ -3,9 +3,12 @@ import Pieza from './Pieza';
 import estilos from './Seccion.module.css';
 import ConSiglas from '../ConSiglas';
 
-export default function IdeaClave({ texto }: { texto: string }) {
+/** Estilo de presentación: se turna entre secciones para que dos seguidas no se vean iguales. */
+export type EstiloPar = 'tarjetas' | 'pizarra' | 'subrayador' | 'postit';
+
+export default function IdeaClave({ texto, estilo = 'tarjetas' }: { texto: string; estilo?: EstiloPar }) {
   return (
-    <Pieza variante="idea" emoji="💡" etiqueta="Idea clave">
+    <Pieza variante="idea" emoji="💡" etiqueta="Idea clave" clase={estilos[`idea_${estilo}`]}>
       <p className={estilos.ideaTexto}><ConSiglas texto={texto} /></p>
     </Pieza>
   );

@@ -193,3 +193,103 @@
   border-color: transparent;
   color: var(--color-sobre-degradado);
 }
+
+/* ───────── Estilos de «idea clave + concepto» que se turnan entre secciones ───────── */
+
+/* B · Pizarra: la idea escrita en una pizarra; la definición, como una cita */
+.idea_pizarra {
+  border: 0;
+  border-radius: var(--radio-md);
+  background: #24423b;
+  box-shadow: inset 0 0 0 6px #3b2a1e, inset 0 0 0 8px #5b4330, 0 6px 16px rgba(17, 24, 39, 0.15);
+  padding: var(--espacio-5) var(--espacio-5) var(--espacio-4);
+}
+
+.idea_pizarra .etiqueta {
+  color: #fde68a;
+}
+
+.idea_pizarra .ideaTexto {
+  color: #f8fafc;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.concepto_pizarra {
+  position: relative;
+  background: var(--color-superficie);
+  border: 0;
+  border-left: 5px solid var(--ilu-morado);
+  border-radius: 0 var(--radio-md) var(--radio-md) 0;
+  padding-left: 3.5rem;
+}
+
+.concepto_pizarra::before {
+  content: '“';
+  position: absolute;
+  left: 0.8rem;
+  top: 0.2rem;
+  font-size: 4.5rem;
+  line-height: 1;
+  font-family: Georgia, serif;
+  color: color-mix(in srgb, var(--ilu-morado) 45%, transparent);
+}
+
+/* C · Subrayador: la idea sin caja, grande y pintada con rotulador; la definición en ficha discontinua */
+.idea_subrayador {
+  border: 0;
+  background: none;
+  padding: var(--espacio-2) 0;
+}
+
+.idea_subrayador .ideaTexto {
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.idea_subrayador .ideaTexto > * ,
+.idea_subrayador .ideaTexto {
+  background: linear-gradient(transparent 58%, color-mix(in srgb, #facc15 55%, transparent) 58%);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  display: inline;
+}
+
+.concepto_subrayador {
+  background: var(--color-superficie);
+  border: 2px dashed color-mix(in srgb, var(--ilu-morado) 55%, transparent);
+}
+
+/* D · Pósit y libreta: la idea en un pósit girado; la definición en una hoja con líneas y margen rojo */
+.idea_postit {
+  border: 0;
+  border-radius: 2px;
+  background: #fef08a;
+  transform: rotate(-1.2deg);
+  box-shadow: 0 10px 18px rgba(17, 24, 39, 0.14);
+  padding: var(--espacio-5) var(--espacio-4) var(--espacio-4);
+}
+
+.idea_postit .etiqueta {
+  color: #854d0e;
+}
+
+.idea_postit .ideaTexto {
+  color: #3f2d0b;
+}
+
+.concepto_postit {
+  border: var(--grosor-borde) solid var(--color-borde);
+  border-radius: var(--radio-md);
+  background-color: var(--color-superficie);
+  background-image:
+    linear-gradient(90deg, transparent 2.4rem, color-mix(in srgb, #ef4444 45%, transparent) 2.4rem, color-mix(in srgb, #ef4444 45%, transparent) calc(2.4rem + 2px), transparent calc(2.4rem + 2px)),
+    repeating-linear-gradient(transparent, transparent 1.85rem, color-mix(in srgb, var(--ilu-azul) 22%, transparent) 1.85rem, color-mix(in srgb, var(--ilu-azul) 22%, transparent) calc(1.85rem + 1px));
+  padding-left: 3.2rem;
+}
+
+.concepto_postit .definicion {
+  line-height: 1.85rem;
+}
+
