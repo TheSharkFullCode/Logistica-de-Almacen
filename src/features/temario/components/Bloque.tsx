@@ -10,6 +10,8 @@ import Ilustracion from './ilustraciones/Ilustracion';
 import Galeria from './Galeria';
 import IdeaClave from './seccion/IdeaClave';
 import Concepto from './seccion/Concepto';
+import ConceptoDesglosado from './seccion/ConceptoDesglosado';
+import { ilustraciones } from '../../../data/indice';
 import Explicacion from './seccion/Explicacion';
 import EjemploOjo from './seccion/EjemploOjo';
 import Puente from './profesor/Puente';
@@ -37,6 +39,8 @@ export default function Bloque({ bloque, visto, nivel = 'h3', posicion }: Props)
   const ref = useMarcarAlVer<HTMLElement>(bloque.id, visto);
   const tieneOficial = bloque.textoOficial.length > 0 || Boolean(bloque.items?.some((i) => i.textoOficial.length));
   const duo = Boolean(bloque.ideaClave && bloque.concepto && bloque.ideaClave.length <= CORTO_IDEA && bloque.concepto.definicion.length <= CORTO_DEFINICION);
+  // Definición desglosada: la definición manda y sus palabras se convierten en las tarjetas de la ilustración.
+  const nodosDesglose = bloque.desglose && bloque.concepto ? ilustraciones.find((i) => i.id === bloque.ilustracion)?.nodos : undefined;
   const clase = [estilos.bloque, visto ? estilos.visto : estilos.porVer, bloque.tipo === 'destacado' ? estilos.destacado : ''].join(' ');
 
   return (
@@ -48,10 +52,17 @@ export default function Bloque({ bloque, visto, nivel = 'h3', posicion }: Props)
           <Marcas examen={bloque.examen} visto={visto} />
         </div>
       </header>
-      <div className={duo ? estilos.duo : undefined}>
-        {bloque.ideaClave ? <IdeaClave texto={bloque.ideaClave} /> : null}
-        {bloque.concepto ? <Concepto concepto={bloque.concepto} /> : null}
-      </div>
+      {nodosDesglose && bloque.concepto && bloque.desglose ? (
+        <>
+          <ConceptoDesglosado concepto={bloque.concepto} desglose={bloque.desglose} nodos={nodosDesglose} />
+          {bloque.ideaClave ? <p className={estilos.ideaFina}><span aria-hidden="true">💡</span> <strong>En una frase:</strong> {bloque.ideaClave}</p> : null}
+        </>
+      ) : (
+        <div className={duo ? estilos.duo : undefined}>
+          {bloque.ideaClave ? <IdeaClave texto={bloque.ideaClave} /> : null}
+          {bloque.concepto ? <Concepto concepto={bloque.concepto} /> : null}
+        </div>
+      )}
 
       <Explicacion>
         {tieneOficial ? (
@@ -75,7 +86,7 @@ export default function Bloque({ bloque, visto, nivel = 'h3', posicion }: Props)
 
       {bloque.transcripcion ? <blockquote className={estilos.transcripcion}>🔊 {bloque.transcripcion}</blockquote> : null}
       {/* Primero el dibujo (el mapa) y después las tarjetas (los detalles). */}
-      {bloque.ilustracion ? <Ilustracion id={bloque.ilustracion} /> : null}
+      {bloque.ilustracion && !nodosDesglose ? <Ilustracion id={bloque.ilustracion} /> : null}
       {bloque.items ? <Items tipo={bloque.tipo} items={bloque.items} modo={modo} disposicion={bloque.disposicion} /> : null}
       {bloque.tabla ? <Tabla tabla={bloque.tabla} /> : null}
       <EjemploOjo ejemplo={bloque.ejemplo} ojo={bloque.ojo} />

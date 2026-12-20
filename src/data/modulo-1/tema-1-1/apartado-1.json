@@ -21,7 +21,7 @@
       "titulo": "Definición de almacén",
       "emoji": "📦",
       "estado": "completo",
-      "ideaClave": "Un almacén recibe, guarda, manipula y envía mercancía: no es un trastero, es una pieza clave de la cadena de suministro.",
+      "ideaClave": "No es un trastero ni un simple espacio físico: es una pieza estratégica de la cadena de suministro.",
       "concepto": {
         "termino": "Almacén",
         "definicion": "una instalación especialmente diseñada y equipada para la recepción, custodia, manipulación y expedición de mercancías y productos",
@@ -39,10 +39,15 @@
         "Sin embargo, esta definición técnica apenas rasca la superficie de lo que realmente representa un almacén en el contexto logístico moderno."
       ],
       "enCorto": [
-        "Almacén = instalación preparada para 4 cosas: 📥 recibir, 🔒 guardar (custodia), 🤲 manipular y 📤 enviar (expedir).",
-        "No es solo un sitio con estanterías: es una pieza clave de la cadena de suministro."
+        "Las 4 palabras de colores son lo que pregunta el examen: apréndelas en ese orden, de la llegada a la salida."
       ],
       "ilustracion": "ilu-almacen-4-funciones",
+      "desglose": [
+        "recepción",
+        "custodia",
+        "manipulación",
+        "expedición"
+      ],
       "ejemplo": "Cuando compras por internet, el almacén ha recibido el producto del fabricante, lo ha guardado en una estantería, lo ha empaquetado y te lo ha enviado: las 4 cosas en un solo pedido.",
       "ojo": "Custodia no es solo «guardar»: es guardar sin que la mercancía se estropee, se pierda o desaparezca.",
       "examen": true,

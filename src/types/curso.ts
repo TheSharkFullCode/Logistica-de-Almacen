@@ -80,6 +80,8 @@ export interface Bloque {
   enCorto: string[];
   ejemplo?: string;
   ilustracion?: string;
+  /** Palabras clave de la definición que se desglosan en tarjetas (una por nodo de la ilustración, en orden). */
+  desglose?: string[];
   fotos?: Foto[];
   items?: Item[];
   disposicion?: Disposicion;

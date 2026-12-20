@@ -28,6 +28,11 @@ export function validarSeccion(bloque: Bloque): string[] {
     }
     bloque.concepto.claves?.filter((c) => !definicion.includes(c)).forEach((c) => errores.push(`${donde}: la palabra clave «${c}» no está en la definición`));
   }
+  if (bloque.desglose) {
+    const claves = bloque.concepto?.claves ?? [];
+    bloque.desglose.filter((c) => !claves.includes(c)).forEach((c) => errores.push(`${donde}: «${c}» está en el desglose pero no es palabra clave del concepto`));
+    if (!bloque.ilustracion) errores.push(`${donde}: el desglose necesita la ilustración de la que salen las tarjetas`);
+  }
   if (bloque.ojo !== undefined && !bloque.ojo.trim()) errores.push(`${donde}: «ojo» vacío`);
   if (bloque.puente !== undefined && !bloque.puente.trim()) errores.push(`${donde}: «puente» vacío`);
   return errores;

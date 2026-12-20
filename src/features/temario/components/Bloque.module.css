@@ -271,3 +271,14 @@
     font-size: 1.2rem;
   }
 }
+
+/* 💡 Idea clave en franja fina (cuando la definición desglosada ya ocupa el protagonismo) */
+.ideaFina {
+  margin: var(--espacio-4) 0 0;
+  padding: var(--espacio-3) var(--espacio-4);
+  border-left: 4px solid var(--ilu-azul);
+  border-radius: var(--radio-md);
+  background: var(--ilu-azul-fondo);
+  font-size: var(--texto-md);
+}
+
