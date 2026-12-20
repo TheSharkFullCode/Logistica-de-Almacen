@@ -11,6 +11,7 @@ import Galeria from './Galeria';
 import IdeaClave from './seccion/IdeaClave';
 import Concepto from './seccion/Concepto';
 import ConceptoDesglosado from './seccion/ConceptoDesglosado';
+import EjemploConPasos from './seccion/EjemploConPasos';
 import { ilustraciones } from '../../../data/indice';
 import Explicacion from './seccion/Explicacion';
 import EjemploOjo from './seccion/EjemploOjo';
@@ -64,6 +65,7 @@ export default function Bloque({ bloque, visto, nivel = 'h3', posicion }: Props)
         </div>
       )}
 
+      {nodosDesglose ? null : (
       <Explicacion>
         {tieneOficial ? (
           <div className={estilos.modos} role="group" aria-label="Cómo leer esta sección">
@@ -80,6 +82,7 @@ export default function Bloque({ bloque, visto, nivel = 'h3', posicion }: Props)
           <Texto modo={modo} textoOficial={bloque.textoOficial} enCorto={bloque.enCorto} />
         )}
       </Explicacion>
+      )}
 
       {/* Las fotos de la sección van pegadas a su explicación, antes de las tarjetas, para que no queden sueltas. */}
       {bloque.fotos ? <Galeria fotos={bloque.fotos} /> : null}
@@ -89,7 +92,19 @@ export default function Bloque({ bloque, visto, nivel = 'h3', posicion }: Props)
       {bloque.ilustracion && !nodosDesglose ? <Ilustracion id={bloque.ilustracion} /> : null}
       {bloque.items ? <Items tipo={bloque.tipo} items={bloque.items} modo={modo} disposicion={bloque.disposicion} /> : null}
       {bloque.tabla ? <Tabla tabla={bloque.tabla} /> : null}
-      <EjemploOjo ejemplo={bloque.ejemplo} ojo={bloque.ojo} />
+      {nodosDesglose ? (
+        <>
+          <EjemploConPasos ejemplo={bloque.ejemplo} ojo={bloque.ojo} nodos={nodosDesglose} />
+          {bloque.textoOficial.length ? (
+            <details className={estilos.saberMas}>
+              <summary>📜 Para saber más: el texto oficial del curso</summary>
+              <Texto modo="oficial" textoOficial={bloque.textoOficial} enCorto={[]} />
+            </details>
+          ) : null}
+        </>
+      ) : (
+        <EjemploOjo ejemplo={bloque.ejemplo} ojo={bloque.ojo} />
+      )}
       {bloque.siglas ? <SiglasSeccion lista={bloque.siglas} /> : null}
       {bloque.nota ? <p className={estilos.nota}>ℹ️ {bloque.nota}</p> : null}
       {bloque.pausa?.length ? <Pausa bloqueId={bloque.id} preguntas={bloque.pausa} /> : null}

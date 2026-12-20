@@ -4,8 +4,9 @@ import estilos from './Profesor.module.css';
 
 export default function Puente({ texto }: { texto: string }) {
   return (
-    <p className={estilos.puente}>
-      <span aria-hidden="true">➡️</span> <ConSiglas texto={texto} />
-    </p>
+    <div className={estilos.puente}>
+      <span className={estilos.puenteIcono} aria-hidden="true">→</span>
+      <p className={estilos.puenteTexto}><strong className={estilos.puenteEtiqueta}>A continuación</strong> <ConSiglas texto={texto} /></p>
+    </div>
   );
 }

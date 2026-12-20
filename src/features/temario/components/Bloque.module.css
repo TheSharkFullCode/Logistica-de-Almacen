@@ -282,3 +282,22 @@
   font-size: var(--texto-md);
 }
 
+/* 📜 Texto oficial plegado: está ahí por si quieres ampliar, sin estorbar la lectura */
+.saberMas {
+  padding: var(--espacio-3) var(--espacio-4);
+  border: var(--grosor-borde) dashed var(--color-borde-fuerte);
+  border-radius: var(--radio-md);
+  background: var(--color-superficie-alta);
+}
+
+.saberMas summary {
+  cursor: pointer;
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-fuerte);
+  color: var(--color-texto-suave);
+}
+
+.saberMas[open] summary {
+  margin-bottom: var(--espacio-2);
+}
+

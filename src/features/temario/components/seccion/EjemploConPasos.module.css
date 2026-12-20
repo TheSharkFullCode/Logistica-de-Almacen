@@ -1,0 +1,88 @@
+/* Ejemplo real con pasos de colores + error típico al lado. */
+.pareja {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: var(--espacio-3);
+  align-items: stretch;
+}
+
+.ejemplo,
+.ojo {
+  padding: var(--espacio-4);
+  border-radius: var(--radio-md);
+}
+
+.ejemplo {
+  background: var(--ilu-verde-fondo);
+  border-left: 4px solid var(--ilu-verde);
+}
+
+.ojo {
+  background: var(--ilu-naranja-fondo);
+  border-left: 4px solid var(--ilu-naranja);
+}
+
+.etiqueta {
+  margin: 0 0 var(--espacio-2);
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-fuerte);
+  letter-spacing: var(--espaciado-etiqueta);
+  text-transform: uppercase;
+}
+
+.ejemplo .etiqueta {
+  color: var(--ilu-verde);
+}
+
+.ojo .etiqueta {
+  color: var(--ilu-naranja);
+}
+
+.texto {
+  margin: 0;
+}
+
+/* Los 4 pasos con flecha entre ellos, del mismo color que las tarjetas de arriba */
+.pasos {
+  list-style: none;
+  margin: var(--espacio-3) 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--espacio-1) 0.35rem;
+}
+
+.paso {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.2rem 0.65rem 0.2rem 0.25rem;
+  border-radius: var(--radio-pildora);
+  background: var(--color-superficie);
+  border: var(--grosor-borde) solid var(--color-clave);
+  color: var(--color-clave);
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-fuerte);
+}
+
+.flecha {
+  color: var(--color-texto-tenue);
+}
+
+.numero {
+  width: 1.3rem;
+  height: 1.3rem;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--color-clave);
+  color: var(--color-superficie);
+  font-size: 0.7rem;
+}
+
+@media (max-width: 720px) {
+  .pareja {
+    grid-template-columns: 1fr;
+  }
+}
