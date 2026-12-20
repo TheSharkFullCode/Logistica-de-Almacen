@@ -40,11 +40,11 @@
 Antes de cada commit: `npm run check` en verde + `verificar.mjs todo` → ✅ 0 errores → commit con el mensaje `Antigravity C<N>: …` → `BITACORA.md` (con la salida del guardián) e `INVENTARIO.md` al día. Oscar hace el `git push`.
 
 ### Commit 1 · Preparar
-- [ ] C1.1 · Añadir `nano-banana/` a `.gitignore` (01 · parte 2).
-- [ ] C1.2 · `npm install -D sharp` (01 · parte 5).
-- [ ] C1.3 · Copiar **las 147** imágenes de `public/fotos/` a `antigravity/originales/`, con la misma estructura de carpetas.
-- [ ] C1.4 · Crear `BITACORA.md` e `INVENTARIO.md`.
-- [ ] C1.5 · `node antigravity/scripts/generar-galeria.mjs` → comprobar que `galeria.html` abre y enseña las 147.
+- [x] C1.1 · Añadir `nano-banana/` a `.gitignore` (01 · parte 2).
+- [x] C1.2 · `npm install -D sharp` (01 · parte 5).
+- [x] C1.3 · Copiar **las 147** imágenes de `public/fotos/` a `antigravity/originales/`, con la misma estructura de carpetas.
+- [x] C1.4 · Crear `BITACORA.md` e `INVENTARIO.md`.
+- [x] C1.5 · `node antigravity/scripts/generar-galeria.mjs` → comprobar que `galeria.html` abre y enseña las 147.
 
 ### Commit 2 · Base de estilos (N-17 a N-21)
 - [ ] C2.1 · Escala tipográfica `--texto-*` y sustituir los `font-size` sueltos.

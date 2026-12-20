@@ -19,10 +19,9 @@
 
 ---
 
-### S5 · Frase nueva del profesor en la cabecera de las pausas (N-06) 🆕
+### S5 · Frase nueva del profesor en la cabecera de las pausas (N-06) ✅ OK (aprobado)
 - **Dónde:** `src/features/temario/components/profesor/Pausa.tsx`.
-- **Propuesta:** Añadir en la cabecera con el avatar `prof-piensa.png` la frase: **«¿Lo tienes? Vamos a comprobarlo.»** (mientras no haya OK, se usa solo el título que ya existe).
-- **Tu decisión:** `[ OK / NO ]`
+- **Propuesta:** Añadir en la cabecera con el avatar `prof-piensa.png` la frase: **«¿Lo tienes? Vamos a comprobarlo.»**.
 
 ### S6 · Acento de Apartado 3 (`cian`) dentro de Tema 1.2 (`teal`) (N-16) 🆕
 - **Dónde:** `src/styles/variables.css` (`[data-unidad='t1-2'] [data-apartado='3']`).
@@ -39,20 +38,17 @@
 - **Dónde:** Especialmente `t1-2-l1` Misión 1 (6.816 px) y Misión 2 (6.713 px), y `t1-1-l1` M1/M2/M5 (~5.360–5.605 px).
 - **Motivo:** En el Commit 9 se aplica primero todo el diseño compacto; si alguna misión sigue pasando de 3.000 px en PC, se propone aquí el punto exacto donde añadir una pausa antes de tocar ningún JSON.
 
-### S9 · Tarjeta de bienvenida del primer día en Inicio (`PortadaPage.tsx`, ex AG-03) 🆕
+### S9 · Tarjeta de bienvenida del primer día en Inicio (`PortadaPage.tsx`, ex AG-03) ✅ OK (aprobado)
 - **Dónde:** `src/features/portada/PortadaPage.tsx`.
 - **Propuesta:** Cuando el progreso del alumno sea 0 %, mostrar junto al profesor (`prof-saluda`) un texto corto de bienvenida («Qué aprenderás hoy · Paso 1») encima del botón «Seguir donde lo dejaste →».
-- **Tu decisión:** `[ OK / NO ]`
 
-### S10 · Mensaje tranquilizador del profesor antes de evaluar (`EvaluacionesPage.tsx`, ex AG-04) 🆕
+### S10 · Mensaje tranquilizador del profesor antes de evaluar (`EvaluacionesPage.tsx`, ex AG-04) ✅ OK (aprobado)
 - **Dónde:** `src/features/evaluacion/EvaluacionesPage.tsx`.
 - **Propuesta:** Añadir una frase breve con mini-avatar `prof-explica` recordando que la mejor nota se guarda y los tests se pueden repetir, para que la evaluación no asuste al alumno.
-- **Tu decisión:** `[ OK / NO ]`
 
-### S11 · Botón «Ir a la pausa / Volver arriba» en móvil (`ApartadoPage.tsx`, ex AG-08) 🆕
+### S11 · Botón «Ir a la pausa / Volver arriba» en móvil (`ApartadoPage.tsx`, ex AG-08) ✅ OK (aprobado)
 - **Dónde:** `src/features/temario/ApartadoPage.tsx`.
 - **Propuesta:** Añadir en móvil (390 px) un botón flotante o al pie de secciones largas para saltar rápido a la pausa de la misión o volver al índice sin tanto scroll.
-- **Tu decisión:** `[ OK / NO ]`
 
 ### S12 · Bug en Windows (`cmd.exe`) al comprobar `nexus-base^{commit}` en `antigravity/scripts/verificar.mjs` 🆕
 - **Dónde:** `antigravity/scripts/verificar.mjs`, línea 149 (`sh(\`git cat-file -e ${BASE}^{commit}\`)`).
