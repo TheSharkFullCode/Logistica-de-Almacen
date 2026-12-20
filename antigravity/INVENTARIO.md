@@ -27,4 +27,12 @@
 - ✏️ `antigravity/procesado.json` — Registro de `tema-t1-1..3` procesadas.
 - ✏️ `antigravity/02_DEBERES.md` — Marcadas `C3.1` a `C3.5`.
 
+## Commit 4 · El profesor visible (`N-01` a `N-05`, `N-11`)
+- 🆕 `public/fotos/profesor/prof-saluda.png`, `prof-explica.png`, `prof-piensa.png`, `prof-avisa.png`, `prof-examen.png`, `prof-celebra.png` (512×512 PNG transparente, 32–34 KB).
+- 🆕 `src/components/Profesor.tsx` + `Profesor.module.css` + `Profesor.spec.tsx` (test Vitest de props y render).
+- ✏️ `src/features/temario/components/profesor/GuiaEstudio.tsx` — Profesor grande (`saluda`) presentando la guía.
+- ✏️ `src/features/temario/components/profesor/Puente.tsx` — Profesor pequeño (`explica`, 40 px) en los puentes.
+- ✏️ `src/features/temario/PortadaTemaPage.tsx` — Profesor grande (`saluda`) presentando los objetivos del tema.
+- ✏️ `antigravity/procesado.json` y `antigravity/02_DEBERES.md` (`C4.1`–`C4.5`).
+
 <p align="center">Hecho por <b>Oscar Rodríguez</b></p>

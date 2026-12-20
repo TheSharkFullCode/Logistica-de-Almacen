@@ -1,0 +1,86 @@
+/* Estilos del profesor visible: avatar a la izquierda y bocadillo con piquito a la derecha. */
+.contenedor {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: var(--espacio-4);
+}
+
+.avatar {
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.grande .avatar {
+  width: 6rem;
+  height: 6rem;
+}
+
+.pequeno {
+  align-items: center;
+  gap: var(--espacio-3);
+}
+
+.pequeno .avatar {
+  width: 2.5rem;
+  height: 2.5rem;
+}
+
+.bocadillo {
+  position: relative;
+  background: var(--color-superficie);
+  border: var(--grosor-borde) solid var(--color-borde);
+  border-radius: var(--radio-lg);
+  padding: var(--espacio-4) var(--espacio-5);
+  box-shadow: var(--sombra);
+}
+
+.pequeno .bocadillo {
+  padding: var(--espacio-3) var(--espacio-4);
+  border-radius: var(--radio-md);
+  box-shadow: none;
+  background: var(--color-superficie-alta);
+}
+
+/* Piquito del bocadillo hacia el profesor */
+.bocadillo::before {
+  content: '';
+  position: absolute;
+  left: -7px;
+  top: var(--espacio-5);
+  width: 12px;
+  height: 12px;
+  background: inherit;
+  border-left: var(--grosor-borde) solid var(--color-borde);
+  border-bottom: var(--grosor-borde) solid var(--color-borde);
+  transform: rotate(45deg);
+}
+
+.pequeno .bocadillo::before {
+  top: 50%;
+  margin-top: -6px;
+}
+
+.bocadillo > :last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 640px) {
+  .grande {
+    grid-template-columns: 1fr;
+    gap: var(--espacio-2);
+  }
+
+  .grande .avatar {
+    width: 3.5rem;
+    height: 3.5rem;
+  }
+
+  .grande .bocadillo::before {
+    left: var(--espacio-5);
+    top: -7px;
+    border-left: var(--grosor-borde) solid var(--color-borde);
+    border-top: var(--grosor-borde) solid var(--color-borde);
+    border-bottom: none;
+  }
+}

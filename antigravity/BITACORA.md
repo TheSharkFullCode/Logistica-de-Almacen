@@ -59,4 +59,27 @@
 | **Galería** | `0/147` rehechas + `3/3` cabeceras de tema nuevas (`tema-t1-1..3.png`) |
 | **Medida** | Sin cambios en altura de misiones en C3 |
 
+---
+
+## Commit 4 · El profesor visible (`2026-12-20`)
+| Campo | Detalle |
+|---|---|
+| **Commit** | `Antigravity C4: profesor visible (6 poses), Profesor.tsx, guía, puentes y portada del tema (N-01..N-05, N-11)` |
+| **Tareas** | `C4.1`–`C4.5` (`N-01`–`N-05`, `N-11`) |
+| **Archivos nuevos** | `public/fotos/profesor/prof-saluda.png`, `prof-explica.png`, `prof-piensa.png`, `prof-avisa.png`, `prof-examen.png`, `prof-celebra.png` (512×512 PNG, 31–34 KB), `src/components/Profesor.tsx`, `src/components/Profesor.module.css`, `src/components/Profesor.spec.tsx` |
+| **Archivos modificados** | `src/features/temario/components/profesor/GuiaEstudio.tsx`, `src/features/temario/components/profesor/Puente.tsx`, `src/features/temario/PortadaTemaPage.tsx`, `antigravity/INVENTARIO_IMAGENES.md`, `antigravity/procesado.json`, `antigravity/02_DEBERES.md`, `antigravity/INVENTARIO.md` |
+| **`npm run check`** | ✅ Verde: `tsc -b && eslint . && vitest run (19 archivos, 150 tests) && vite build` |
+| **Guardián** | ```text
+🛡️ Guardián NEXUS · todo · base nexus-base
+⚠️ [inventario] profesor/prof-avisa.png: no la encuentro usada en src/ (si no se usa, dilo en SUGERENCIAS)
+⚠️ [inventario] profesor/prof-celebra.png: no la encuentro usada en src/ (si no se usa, dilo en SUGERENCIAS)
+⚠️ [inventario] profesor/prof-examen.png: no la encuentro usada en src/ (si no se usa, dilo en SUGERENCIAS)
+⚠️ [inventario] profesor/prof-piensa.png: no la encuentro usada en src/ (si no se usa, dilo en SUGERENCIAS)
+ℹ️ [imagenes] 0 rehechas · 142 pendientes de 151 que hay que rehacer
+
+✅ 0 errores.
+``` |
+| **Galería** | `0/147` rehechas + `3/3` temas + `6/6` poses del profesor |
+| **Medida** | Pendiente de medir tras C5 (según parte 4) |
+
 <p align="center">Hecho por <b>Oscar Rodríguez</b></p>

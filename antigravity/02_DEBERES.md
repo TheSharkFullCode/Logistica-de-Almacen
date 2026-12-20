@@ -61,11 +61,11 @@ Antes de cada commit: `npm run check` en verde + `verificar.mjs todo` → ✅ 0 
 - [x] C3.5 · Comprobar que los papeles de color (idea, concepto…) **no han cambiado**.
 
 ### Commit 4 · El profesor (N-01 a N-05, N-11)
-- [ ] C4.1 · Generar `prof-saluda` (estilo C) y las otras 5 poses **editándola**.
-- [ ] C4.2 · Procesarlas → `public/fotos/profesor/`.
-- [ ] C4.3 · Crear `src/components/Profesor.tsx` + `Profesor.module.css` + su test.
-- [ ] C4.4 · Profesor en la guía «Antes de empezar», en los puentes y en la portada del tema.
-- [ ] C4.5 · Comprobar que solo hay un profesor grande por pantalla y que en el móvil se ve bien (390 px).
+- [x] C4.1 · Generar `prof-saluda` (estilo C) y las otras 5 poses **editándola**.
+- [x] C4.2 · Procesarlas → `public/fotos/profesor/`.
+- [x] C4.3 · Crear `src/components/Profesor.tsx` + `Profesor.module.css` + su test.
+- [x] C4.4 · Profesor en la guía «Antes de empezar», en los puentes y en la portada del tema.
+- [x] C4.5 · Comprobar que solo hay un profesor grande por pantalla y que en el móvil se ve bien (390 px).
 
 ### Commit 5 · El profesor en todo el aula (N-06 a N-10)
 - [ ] C5.1 · Pausas (`piensa`), ojo (`avisa`), examen (`examen`).

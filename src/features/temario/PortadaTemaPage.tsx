@@ -2,6 +2,7 @@
 import { Link, useParams } from 'react-router';
 import Hero from '../../components/Hero';
 import BarraProgreso from '../../components/BarraProgreso';
+import Profesor from '../../components/Profesor';
 import comun from '../../components/comun.module.css';
 import { fichaCurso, temas } from '../../data/indice';
 import { ESTADOS_AVANCE } from '../../data/estados';
@@ -49,10 +50,12 @@ export default function PortadaTemaPage() {
       </Hero>
 
       <section className={comun.seccion}>
-        <h2>🎯 Qué vas a aprender</h2>
-        <ul className={estilos.objetivos}>
-          {tema.objetivos.map((objetivo) => <li key={objetivo}>{objetivo}</li>)}
-        </ul>
+        <Profesor pose="saluda" tamano="grande">
+          <h2>🎯 Qué vas a aprender</h2>
+          <ul className={estilos.objetivos}>
+            {tema.objetivos.map((objetivo) => <li key={objetivo}>{objetivo}</li>)}
+          </ul>
+        </Profesor>
       </section>
 
       <section className={comun.seccion}>

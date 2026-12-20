@@ -33,5 +33,71 @@
     },
     "avisos": [],
     "fecha": "2026-12-20"
+  },
+  "profesor/prof-avisa.png": {
+    "crudo": "nano-banana/prof-avisa.png",
+    "antes": null,
+    "despues": {
+      "ancho": 512,
+      "alto": 512,
+      "kb": 34
+    },
+    "avisos": [],
+    "fecha": "2026-12-20"
+  },
+  "profesor/prof-celebra.png": {
+    "crudo": "nano-banana/prof-celebra.png",
+    "antes": null,
+    "despues": {
+      "ancho": 512,
+      "alto": 512,
+      "kb": 34
+    },
+    "avisos": [],
+    "fecha": "2026-12-20"
+  },
+  "profesor/prof-examen.png": {
+    "crudo": "nano-banana/prof-examen.png",
+    "antes": null,
+    "despues": {
+      "ancho": 512,
+      "alto": 512,
+      "kb": 34
+    },
+    "avisos": [],
+    "fecha": "2026-12-20"
+  },
+  "profesor/prof-explica.png": {
+    "crudo": "nano-banana/prof-explica.png",
+    "antes": null,
+    "despues": {
+      "ancho": 512,
+      "alto": 512,
+      "kb": 33
+    },
+    "avisos": [],
+    "fecha": "2026-12-20"
+  },
+  "profesor/prof-piensa.png": {
+    "crudo": "nano-banana/prof-piensa.png",
+    "antes": null,
+    "despues": {
+      "ancho": 512,
+      "alto": 512,
+      "kb": 31
+    },
+    "avisos": [],
+    "fecha": "2026-12-20"
+  },
+  "profesor/prof-saluda.png": {
+    "crudo": "nano-banana/prof-saluda.png",
+    "antes": null,
+    "despues": {
+      "ancho": 512,
+      "alto": 512,
+      "kb": 33
+    },
+    "avisos": [],
+    "fecha": "2026-12-20"
   }
 }
