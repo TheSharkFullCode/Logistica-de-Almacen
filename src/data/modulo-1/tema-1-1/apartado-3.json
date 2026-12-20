@@ -5,21 +5,13 @@
   "emoji": "🏗️",
   "guia": {
     "aprenderas": [
-      "Los 6 criterios para clasificar un almacén.",
-      "Los tipos de cada criterio: estructura, mercancía, localización, función, automatización y titularidad.",
-      "Conceptos clave: almacén de tránsito, cross-docking, leasing y buffer o pulmón."
+      "Los 6 criterios para clasificar un almacén y los tipos de cada uno, además del tránsito, el cross-docking, el leasing y el almacén pulmón."
     ],
     "orden": [
-      "1️⃣ Los 6 criterios de un vistazo: son el mapa del apartado.",
-      "2️⃣ Cómo es por fuera y qué guarda: estructura y mercancía.",
-      "3️⃣ Dónde está y para qué sirve: localización y función.",
-      "4️⃣ Cómo funciona y de quién es: automatización, titularidad y escalonamiento."
+      "Los 6 criterios → estructura y mercancía → localización y función → automatización y titularidad."
     ],
     "comoEstudiar": [
-      "Aprende primero los 6 criterios: cada sección es uno de ellos.",
-      "Memoriza cuántos tipos tiene cada criterio: 2, 6, 3, 4, 3 y 3.",
-      "Un mismo almacén entra en los 6 criterios a la vez: practica describiendo uno real con todos.",
-      "Haz cada pausa ☕ y, al final, repasa la chuleta y aprueba el test: abre el cierre del tema."
+      "Memoriza cuántos tipos tiene cada criterio (2, 6, 3, 4, 3 y 3) y practica describiendo un almacén real con los 6. Haz cada pausa ☕ y, al final, la chuleta y el test."
     ]
   },
   "bloques": [

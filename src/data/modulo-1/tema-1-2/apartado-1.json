@@ -5,22 +5,13 @@
   "emoji": "🚛",
   "guia": {
     "aprenderas": [
-      "Los 2 factores que decide la infraestructura: productividad y seguridad.",
-      "Las 6 claves de los accesos y los 5 factores para colocar los muelles.",
-      "Las 3 áreas de la zona de recepción y las 2 formas de almacenar.",
-      "La zonificación por rotación y los 2 tipos de picking."
+      "Qué decide la infraestructura, los accesos y los muelles, las 3 áreas de recepción, cómo se almacena y la zonificación con el picking."
     ],
     "orden": [
-      "1️⃣ Fuera del almacén: qué decide la infraestructura y cómo se entra (accesos).",
-      "2️⃣ El borde: los muelles, cuántos hacen falta y sus rampas.",
-      "3️⃣ Dentro: la recepción (3 áreas) y el almacenamiento (suelo o estanterías).",
-      "4️⃣ Hacia la salida: zonificación por rotación y picking."
+      "Fuera (accesos) → el borde (muelles y rampas) → dentro (recepción y almacén) → la salida (zonificación y picking)."
     ],
     "comoEstudiar": [
-      "Sigue el recorrido de un camión: entra, descarga, se revisa, se guarda y se prepara. Es el orden del apartado.",
-      "Memoriza las listas por número: 2 factores, 6 claves de acceso, 5 factores de muelles, 3 áreas y 2 tipos de picking.",
-      "Mira cada esquema parte por parte: 👀 lo que se ve y 📚 la teoría.",
-      "Haz cada pausa ☕ y, al final, repasa la chuleta y aprueba el test del apartado."
+      "Sigue el recorrido de un camión y aprende las listas por su número; en cada esquema mira 👀 lo que se ve y 📚 la teoría. Haz cada pausa ☕ y, al final, la chuleta y el test."
     ]
   },
   "bloques": [

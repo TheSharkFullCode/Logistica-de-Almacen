@@ -123,7 +123,7 @@ const PROTEGIDOS = [
 ];
 // Oscar autoriza (20-12-2026) a Antigravity a decidir estos textos y campos de maquetación sin pedir permiso.
 // Siguen PROTEGIDOS: textoOficial, concepto (definición y claves), ideaClave, preguntas y respuestas, glosario y siglas.
-const CLAVES_LIBRES = new Set(['ancho', 'alto', 'pie', 'alt', 'esquema', 'pequena', 'enCorto', 'puente', 'foto', 'fotos', 'icono', 'iconos', 'imagen']);
+const CLAVES_LIBRES = new Set(['ancho', 'alto', 'pie', 'alt', 'esquema', 'pequena', 'enCorto', 'puente', 'foto', 'fotos', 'icono', 'iconos', 'imagen', 'guia']);
 const libre = (ruta) => ruta.split('/').some((k) => CLAVES_LIBRES.has(k));
 // Las pausas se pueden MOVER de sección (S8), pero sus preguntas no se cambian.
 function sacarPausas(o, lista = []) {

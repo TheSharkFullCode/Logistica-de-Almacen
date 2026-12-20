@@ -16,6 +16,13 @@ const LEYENDA = [
   ['rojo', '🎯 Cae en el examen'],
 ];
 
+// Una sola frase → párrafo; varias → lista.
+function Lista({ textos, ordenada }: { textos: string[]; ordenada?: boolean }) {
+  if (textos.length === 1) return <p className={estilos.guiaFrase}><ConSiglas texto={textos[0]} /></p>;
+  const items = textos.map((t) => <li key={t}><ConSiglas texto={t} /></li>);
+  return ordenada ? <ol className={estilos.sinNumeros}>{items}</ol> : <ul>{items}</ul>;
+}
+
 export default function GuiaEstudio({ guia }: { guia: Guia }) {
   return (
     <section className={estilos.guia} aria-labelledby="guia-titulo">
@@ -25,9 +32,9 @@ export default function GuiaEstudio({ guia }: { guia: Guia }) {
         resto="este apartado"
         imagen="/fotos/profesor/prof-saluda.png"
         puntos={[
-          { etiqueta: '🎯 Vas a aprender', contenido: <ul>{guia.aprenderas.map((t) => <li key={t}><ConSiglas texto={t} /></li>)}</ul> },
-          { etiqueta: '🧭 En este orden', contenido: <ol className={estilos.sinNumeros}>{guia.orden.map((t) => <li key={t}><ConSiglas texto={t} /></li>)}</ol> },
-          { etiqueta: '📚 Cómo estudiarlo', contenido: <ul>{guia.comoEstudiar.map((t) => <li key={t}><ConSiglas texto={t} /></li>)}</ul> },
+          { etiqueta: '🎯 Vas a aprender', contenido: <Lista textos={guia.aprenderas} /> },
+          { etiqueta: '🧭 En este orden', contenido: <Lista textos={guia.orden} ordenada /> },
+          { etiqueta: '📚 Cómo estudiarlo', contenido: <Lista textos={guia.comoEstudiar} /> },
         ]}
       >
         <ul className={leyenda.leyenda} aria-label="Qué significa cada color">

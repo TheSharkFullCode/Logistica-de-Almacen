@@ -8,6 +8,10 @@
 /* En filas: etiqueta a la izquierda y los puntos en dos columnas a la derecha */
 
 
+.guiaFrase {
+  margin: 0;
+}
+
 .sinNumeros {
   list-style: none;
   padding-left: 0 !important;

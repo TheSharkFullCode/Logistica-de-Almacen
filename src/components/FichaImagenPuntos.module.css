@@ -54,7 +54,7 @@
 
 .imagen {
   width: 100%;
-  height: 26rem;
+  height: 19rem;
   /* La ilustración llena la tarjeta: se recorta el aire de los lados, nunca la figura */
   object-fit: cover;
 }

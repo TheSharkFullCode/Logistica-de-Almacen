@@ -5,22 +5,13 @@
   "emoji": "🏷️",
   "guia": {
     "aprenderas": [
-      "Por qué hay que clasificar bien las existencias.",
-      "Las 5 consecuencias de clasificar mal.",
-      "Los 6 factores que deciden cuánta materia prima guardar.",
-      "Los 6 tipos de existencias: materias primas, en curso, terminado, mercaderías, otros aprovisionamientos y subproductos."
+      "Por qué clasificar bien, las 5 consecuencias de hacerlo mal, los 6 factores de la materia prima y los 6 tipos de existencias."
     ],
     "orden": [
-      "1️⃣ Para qué sirve clasificar: así entiendes por qué importa todo lo demás.",
-      "2️⃣ Qué pasa si se clasifica mal: las 5 consecuencias.",
-      "3️⃣ El primer tipo de existencia, la materia prima, y cuánta guardar.",
-      "4️⃣ Los otros 5 tipos de existencias."
+      "Para qué clasificar → qué pasa si se hace mal → la materia prima → los otros 5 tipos."
     ],
     "comoEstudiar": [
-      "Las 5 consecuencias, los 6 factores y los 6 tipos son listas: apréndelas por su número.",
-      "Para cada tipo de existencia piensa en la panadería del ejemplo: así no se mezclan.",
-      "Fíjate en la diferencia materia prima ↔ mercadería: es la trampa más típica.",
-      "Haz cada pausa ☕ y, al final, repasa la chuleta y aprueba el test del apartado."
+      "Aprende las listas por su número y piensa en la panadería del ejemplo. Ojo a la trampa: materia prima ≠ mercadería. Haz cada pausa ☕ y, al final, la chuleta y el test."
     ]
   },
   "bloques": [
