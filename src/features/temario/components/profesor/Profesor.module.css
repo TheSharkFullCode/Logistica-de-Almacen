@@ -29,6 +29,30 @@
   border: var(--grosor-borde) solid color-mix(in srgb, var(--acento-apartado, var(--color-acento)) 25%, var(--color-borde));
 }
 
+.puenteEnlace {
+  text-decoration: none;
+  color: inherit;
+  transition: transform var(--transicion), box-shadow var(--transicion), border-color var(--transicion);
+}
+
+.puenteEnlace:hover {
+  transform: translateY(-2px);
+  border-color: var(--acento-apartado, var(--color-acento));
+  box-shadow: 0 8px 20px rgba(17, 24, 39, 0.08);
+}
+
+.puenteBoton {
+  flex-shrink: 0;
+  margin-left: auto;
+  padding: var(--espacio-2) var(--espacio-4);
+  border-radius: var(--radio-pildora);
+  background: var(--acento-apartado, var(--color-acento));
+  color: #fff;
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-fuerte);
+  white-space: nowrap;
+}
+
 .puenteIcono {
   flex-shrink: 0;
   width: 2.1rem;
@@ -163,3 +187,20 @@
   font-weight: var(--peso-medio);
   white-space: nowrap;
 }
+
+@media (max-width: 640px) {
+  .puente {
+    flex-wrap: wrap;
+  }
+
+  .puenteTexto {
+    flex: 1 1 calc(100% - 3rem);
+  }
+
+  .puenteBoton {
+    width: 100%;
+    margin-left: 0;
+    text-align: center;
+  }
+}
+

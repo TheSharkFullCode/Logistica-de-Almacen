@@ -94,7 +94,8 @@
 
   /* 🔲 Formas, sombras y movimiento */
   /* Hueco al saltar a una sección (#id): la barra del menú + los 16 px que sube una sección al marcarse vista */
-  --margen-salto: calc(var(--espacio-8) + var(--espacio-5));
+  /* Cabecera + barra fija «dónde estoy»: al saltar a una sección, su título queda a la vista */
+  --margen-salto: 8.5rem;
   --radio-sm: 0.5rem;
   --radio-md: 0.875rem;
   --radio-lg: 1.375rem;
@@ -226,4 +227,10 @@
 [data-apartado='4'] {
   --acento-apartado: var(--ilu-verde);
   --acento-apartado-fondo: var(--ilu-verde-fondo);
+}
+
+@media (max-width: 640px) {
+  :root {
+    --margen-salto: 4.5rem;
+  }
 }

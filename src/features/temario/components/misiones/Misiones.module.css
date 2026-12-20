@@ -178,3 +178,78 @@ a.enlace:hover .punto {
     transition: none;
   }
 }
+
+/* 🔵 Progreso desplegado de la misión (una sección por pantalla) */
+.navSecciones {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espacio-3);
+  margin: var(--espacio-4) 0 var(--espacio-6);
+}
+
+.anterior {
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-fuerte);
+  color: var(--color-texto-suave);
+  text-decoration: none;
+  padding: var(--espacio-2) var(--espacio-3);
+  border-radius: var(--radio-pildora);
+  border: var(--grosor-borde) solid var(--color-borde);
+}
+
+.anterior:hover {
+  border-color: var(--acento-apartado, var(--color-acento));
+  color: var(--acento-apartado, var(--color-acento));
+}
+
+.pasosSecciones {
+  display: flex;
+  align-items: center;
+  gap: var(--espacio-3);
+  margin-left: auto;
+}
+
+.pasosTexto {
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-fuerte);
+  color: var(--color-texto-suave);
+}
+
+.puntos {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 0.4rem;
+}
+
+.puntoActual,
+.puntoVisto,
+.puntoPendiente {
+  width: 1.35rem;
+  height: 1.35rem;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.puntoActual {
+  background: var(--acento-apartado, var(--color-acento));
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--acento-apartado, var(--color-acento)) 25%, transparent);
+}
+
+.puntoVisto {
+  background: var(--color-exito-fondo);
+  border: 2px solid var(--color-exito);
+  color: var(--color-exito);
+}
+
+.puntoPendiente {
+  border: 2px solid var(--color-borde-fuerte);
+  background: var(--color-superficie);
+}

@@ -1,6 +1,7 @@
 // Una sección (bloque): idea clave, concepto, explicación «En corto / Texto oficial», contenido según su tipo, ejemplo y ojo;
 // y la capa del profesor: marca de examen, pausa con preguntas y puente a la siguiente sección.
 import { useState } from 'react';
+import type { To } from 'react-router';
 import type { Bloque as BloqueTipo } from '../../../types/curso';
 import { useMarcarAlVer } from '../hooks/useMarcarAlVer';
 import Texto, { type Modo } from './Texto';
@@ -28,13 +29,15 @@ interface Props {
   nivel?: 'h2' | 'h3';
   /** «Sección N de M» encima del título, para saber en qué punto del apartado estás. */
   posicion?: { numero: number; total: number };
+  /** Sección siguiente (una sección por pantalla): la tarjeta «A continuación» se convierte en el botón para ir. */
+  siguiente?: { titulo: string; to: To };
 }
 
 // Idea clave y concepto van lado a lado si los dos son cortos (se leen de un vistazo).
 const CORTO_IDEA = 170;
 const CORTO_DEFINICION = 230;
 
-export default function Bloque({ bloque, visto, nivel = 'h3', posicion }: Props) {
+export default function Bloque({ bloque, visto, nivel = 'h3', posicion, siguiente }: Props) {
   const Titulo = nivel;
   const [modo, setModo] = useState<Modo>('corto');
   const ref = useMarcarAlVer<HTMLElement>(bloque.id, visto);
@@ -108,7 +111,7 @@ export default function Bloque({ bloque, visto, nivel = 'h3', posicion }: Props)
       {bloque.siglas ? <SiglasSeccion lista={bloque.siglas} /> : null}
       {bloque.nota ? <p className={estilos.nota}>ℹ️ {bloque.nota}</p> : null}
       {bloque.pausa?.length ? <Pausa bloqueId={bloque.id} preguntas={bloque.pausa} /> : null}
-      {bloque.puente ? <Puente texto={bloque.puente} /> : null}
+      {bloque.puente || siguiente ? <Puente texto={bloque.puente} siguiente={siguiente} /> : null}
     </section>
   );
 }

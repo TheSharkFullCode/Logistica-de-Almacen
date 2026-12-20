@@ -162,3 +162,11 @@
     display: none;
   }
 }
+
+/* 📱 En el móvil la cabecera ocupa 3 filas: se va con el scroll para no tapar un cuarto de pantalla.
+   La barra «dónde estoy» del apartado queda pegada arriba. */
+@media (max-width: 640px) {
+  .cabecera {
+    position: static;
+  }
+}
