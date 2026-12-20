@@ -81,30 +81,35 @@
     "nodos": [
       {
         "emoji": "🚚",
+        "imagen": "/fotos/iconos/ico-equipos-acceso.png",
         "texto": "Carga y descarga",
         "detalle": "Llega",
         "color": "azul"
       },
       {
         "emoji": "🔍",
+        "imagen": "/fotos/iconos/ico-sistemas-informacion.png",
         "texto": "Recepción y control",
         "detalle": "Se revisa",
         "color": "cian"
       },
       {
         "emoji": "🏬",
+        "imagen": "/fotos/iconos/ico-sistemas-almacenaje.png",
         "texto": "Almacenaje",
         "detalle": "Se guarda",
         "color": "verde"
       },
       {
         "emoji": "🧺",
+        "imagen": "/fotos/iconos/ico-actividades-logisticas.png",
         "texto": "Picking",
         "detalle": "Se prepara",
         "color": "ambar"
       },
       {
         "emoji": "📤",
+        "imagen": "/fotos/iconos/ico-almacen-logistico.png",
         "texto": "Expedición",
         "detalle": "Sale",
         "color": "naranja"

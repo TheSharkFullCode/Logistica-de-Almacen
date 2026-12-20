@@ -3,8 +3,14 @@
   margin: var(--espacio-4) 0;
   padding: var(--espacio-5);
   border-radius: var(--radio-lg);
-  background: var(--color-superficie-alta);
-  border: var(--grosor-borde) dashed var(--color-borde-fuerte);
+  /* Fondo de «mesa de trabajo»: degradado suave con una rejilla de puntos */
+  background-color: var(--color-superficie);
+  background-image:
+    radial-gradient(color-mix(in srgb, var(--acento-apartado, var(--color-acento)) 18%, transparent) 1px, transparent 1.4px),
+    linear-gradient(160deg, color-mix(in srgb, var(--acento-apartado, var(--color-acento)) 9%, var(--color-superficie)), var(--color-superficie) 70%);
+  background-size: 18px 18px, 100% 100%;
+  border: var(--grosor-borde) solid color-mix(in srgb, var(--acento-apartado, var(--color-acento)) 22%, var(--color-borde));
+  box-shadow: 0 6px 18px rgba(17, 24, 39, 0.05);
 }
 
 .titulo {
@@ -63,7 +69,36 @@
 
 .paso {
   position: relative;
-  flex: 0 1 9rem;
+  z-index: 1;
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: 11rem;
+}
+
+/* Flujo en una sola fila con una «cinta» discontinua que une los pasos */
+.flujo {
+  position: relative;
+  flex-wrap: nowrap;
+}
+
+.flujo::before {
+  content: '';
+  position: absolute;
+  z-index: 0;
+  top: 2.75rem;
+  left: 8%;
+  right: 8%;
+  border-top: 3px dashed color-mix(in srgb, var(--acento-apartado, var(--color-acento)) 35%, var(--color-borde-fuerte));
+}
+
+.flujo .circuloImagen {
+  background: var(--color-superficie);
+  box-shadow: 0 6px 14px rgba(17, 24, 39, 0.1);
+}
+
+.flujo .circuloImagen img {
+  object-fit: contain;
+  padding: 0.35rem;
 }
 
 .numero {
@@ -83,10 +118,14 @@
 }
 
 .flecha {
-  align-self: center;
-  margin-top: calc(var(--espacio-6) * -1);
-  font-size: var(--texto-xl);
-  color: var(--color-texto-tenue);
+  position: relative;
+  z-index: 1;
+  align-self: flex-start;
+  margin-top: 2.05rem;
+  padding: 0 0.15rem;
+  font-size: var(--texto-lg);
+  color: var(--acento-apartado, var(--color-texto-tenue));
+  background: transparent;
 }
 
 /* Rueda: idea central y sus partes */
@@ -197,7 +236,16 @@
     align-items: center;
   }
 
+  .flujo::before {
+    display: none;
+  }
+
+  .paso {
+    max-width: none;
+  }
+
   .flecha {
+    align-self: center;
     margin-top: 0;
     transform: rotate(90deg);
   }
