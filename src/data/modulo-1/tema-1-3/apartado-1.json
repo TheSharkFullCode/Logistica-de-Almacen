@@ -1,0 +1,499 @@
+{
+  "id": "t1-3-l1",
+  "numero": 1,
+  "titulo": "Clasificación de los equipos mecánicos: horizontal, vertical y mixto",
+  "emoji": "🤖",
+  "guia": {
+    "aprenderas": [
+      "Cómo funcionan los equipos automáticos de transporte horizontal (carrusel horizontal con Pick-to-Light) y vertical (VML o lanzadera).",
+      "Qué aportan los sistemas mixtos AS/RS (hasta +60 % de densidad) y el miniload con transelevadores robotizados."
+    ],
+    "orden": [
+      "1️⃣ Movimiento en un eje: horizontal (carrusel) y vertical (VML o lanzadera) → pausa ☕.",
+      "2️⃣ Movimiento mixto en dos ejes: AS/RS para pallets/cajas/cubetas y miniload para cargas ligeras."
+    ],
+    "comoEstudiar": [
+      "Asocia cada máquina a su movimiento y a su unidad de carga (cajas estándar en carrusel, bandejas en VML, pallets o cajas ligeras en AS/RS y miniload)."
+    ]
+  },
+  "bloques": [
+    {
+      "id": "t1-3-l1-transporte-horizontal",
+      "tipo": "lista",
+      "titulo": "Transporte horizontal · Carrusel horizontal con extracción automática",
+      "emoji": "🔄",
+      "estado": "completo",
+      "examen": true,
+      "siglas": [
+        "ROI"
+      ],
+      "ideaClave": "El carrusel horizontal gira cajas estándar hacia un puesto frontal protegido con valla y guiado por Pick-to-Light, logrando gran precisión y rápido ROI.",
+      "enCorto": [
+        "Es modular, de escasa altura y fácil de instalar en casi cualquier nave.",
+        "Compacta las cajas, reduce esperas y protege al operario con una valla perimetral de seguridad."
+      ],
+      "textoOficial": [
+        "Los carruseles horizontales con extracción automática son sistemas rotatorios específicos para cajas. Utilizan el carrusel como sistema de almacenaje de cajas estándar y dispone de un sistema frontal para la manipulación.",
+        "Es válido para cualquier entorno, gracias a su escasa altura y a su estructura completamente modular, se transporta con facilidad y puede instalarse sin problemas en el lugar requerido.",
+        "Los tiempos de transporte y almacenamiento optimizados así como las preparaciones de pedidos asistidas por ordenador garantizan un excelente Return-on-Investment (ROI).",
+        "Acceso permanente a las mercancías de los artículos se almacenan de manera compacta en el espacio más reducido posible, produciendo tiempos de espera mínimos.",
+        "Precisión más alta en la recogida mediante el sistema asistido por ordenador Pick-to-Light.",
+        "Aumento de la satisfacción del cliente mediante la mejora de procesos.",
+        "Flexibilidad para realizar diferentes tareas de forma rápida y sencilla.",
+        "Seguridad en el almacén: el dispositivo está completamente protegido por una valla de protección que evita accidentes laborales y un acceso no autorizado."
+      ],
+      "concepto": {
+        "termino": "Carrusel horizontal con extracción automática",
+        "definicion": "Los carruseles horizontales con extracción automática son sistemas rotatorios específicos para cajas.",
+        "claves": [
+          "sistemas rotatorios",
+          "cajas"
+        ]
+      },
+      "items": [
+        {
+          "id": "car-1",
+          "emoji": "⏱️",
+          "titulo": "Acceso compacto y rápido",
+          "textoOficial": [
+            "Acceso permanente a las mercancías de los artículos se almacenan de manera compacta en el espacio más reducido posible, produciendo tiempos de espera mínimos."
+          ],
+          "enCorto": [
+            "Acceso permanente en espacio mínimo con tiempos de espera muy bajos."
+          ]
+        },
+        {
+          "id": "car-2",
+          "emoji": "💡",
+          "titulo": "Precisión Pick-to-Light",
+          "textoOficial": [
+            "Precisión más alta en la recogida mediante el sistema asistido por ordenador Pick-to-Light."
+          ],
+          "enCorto": [
+            "El sistema asistido por ordenador guía la recogida con la máxima precisión."
+          ]
+        },
+        {
+          "id": "car-3",
+          "emoji": "😊",
+          "titulo": "Satisfacción y flexibilidad",
+          "textoOficial": [
+            "Aumento de la satisfacción del cliente mediante la mejora de procesos.",
+            "Flexibilidad para realizar diferentes tareas de forma rápida y sencilla."
+          ],
+          "enCorto": [
+            "Mejora procesos, eleva la satisfacción del cliente y cambia de tarea con facilidad."
+          ]
+        },
+        {
+          "id": "car-4",
+          "emoji": "🛡️",
+          "titulo": "Seguridad con valla",
+          "textoOficial": [
+            "Seguridad en el almacén: el dispositivo está completamente protegido por una valla de protección que evita accidentes laborales y un acceso no autorizado."
+          ],
+          "enCorto": [
+            "Valla de protección perimetral que evita accidentes y accesos no autorizados."
+          ]
+        }
+      ],
+      "ejemplo": "Un almacén de recambios electrónicos instala carruseles horizontales en una nave de techo bajo: el operario no camina pasillos y las luces Pick-to-Light le indican la caja exacta.",
+      "ojo": "Recuerda dos señas de identidad del carrusel horizontal: es específico para cajas estándar y va rodeado de una valla de protección.",
+      "puente": "Si en lugar de girar en horizontal quieres aprovechar la altura de la nave, pasas al transporte vertical: el VML."
+    },
+    {
+      "id": "t1-3-l1-transporte-vertical",
+      "tipo": "lista",
+      "titulo": "Transporte vertical · VML o lanzadera",
+      "emoji": "⬆️",
+      "estado": "completo",
+      "examen": true,
+      "siglas": [
+        "VML"
+      ],
+      "ideaClave": "El VML es un armario automático vertical con una lanzadera que sube o baja al nivel pedido, extrae la bandeja y la entrega al operario en su mesa.",
+      "enCorto": [
+        "El operario elige el artículo en la pantalla y la mercancía viene hacia él a una altura ergonómica.",
+        "Aprovecha al máximo el espacio útil en vertical, protege el producto y permite gestión informatizada."
+      ],
+      "textoOficial": [
+        "El VML o lanzadera es un sistema de almacenaje automático vertical que permite optimizar el trabajo y aprovechar al máximo el espacio disponible. Está formado por una estructura portante en la que la entrada y la salida de las mercancías están automatizadas gracias a una lanzadera o mecanismo extractor y elevador.",
+        "El operario selecciona en la pantalla el producto deseado y la lanzadera se desplaza en vertical hasta el nivel en el que está ubicado, extrae la bandeja correspondiente y la lleva hasta el puesto de picking o mesa de salida.",
+        "Máxima utilización del espacio útil.",
+        "Acceso rápido a los productos.",
+        "Protección de los productos.",
+        "Puesto de trabajo ergonómico y eficiente.",
+        "Posibilidad de gestión informatizada"
+      ],
+      "concepto": {
+        "termino": "VML o lanzadera",
+        "definicion": "El VML o lanzadera es un sistema de almacenaje automático vertical que permite optimizar el trabajo y aprovechar al máximo el espacio disponible.",
+        "claves": [
+          "almacenaje automático vertical",
+          "aprovechar al máximo el espacio"
+        ]
+      },
+      "items": [
+        {
+          "id": "vml-1",
+          "emoji": "📏",
+          "titulo": "Espacio y acceso rápido",
+          "textoOficial": [
+            "Máxima utilización del espacio útil.",
+            "Acceso rápido a los productos."
+          ],
+          "enCorto": [
+            "Máxima utilización del espacio útil y acceso rápido a cada referencia."
+          ]
+        },
+        {
+          "id": "vml-2",
+          "emoji": "🔒",
+          "titulo": "Protección del producto",
+          "textoOficial": [
+            "Protección de los productos."
+          ],
+          "enCorto": [
+            "La mercancía queda resguardada dentro de la estructura cerrada."
+          ]
+        },
+        {
+          "id": "vml-3",
+          "emoji": "🦺",
+          "titulo": "Ergonomía e informática",
+          "textoOficial": [
+            "Puesto de trabajo ergonómico y eficiente.",
+            "Posibilidad de gestión informatizada"
+          ],
+          "enCorto": [
+            "Puesto de trabajo ergonómico y eficiente con gestión informatizada."
+          ]
+        }
+      ],
+      "ejemplo": "En un almacén de herramientas de precisión, el operario teclea la referencia en la pantalla y la lanzadera baja la bandeja exacta a la altura de sus manos en segundos.",
+      "ojo": "No confundas carrusel horizontal (gira cajas en plano) con VML (armario vertical con lanzadera extractora y elevadora de bandejas).",
+      "puente": "Superada esta pausa, pasamos a los sistemas de transporte mixto que combinan desplazamiento horizontal y vertical: AS/RS y miniload.",
+      "pausa": [
+        {
+          "id": "pz-t13-1-1-1",
+          "tipo": "test",
+          "enunciado": "¿Para qué tipo de unidad de carga son específicos los carruseles horizontales con extracción automática?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Para contenedores marítimos de 40 pies."
+            },
+            {
+              "id": "b",
+              "texto": "Para cajas estándar."
+            },
+            {
+              "id": "c",
+              "texto": "Para áridos y líquidos a granel."
+            }
+          ],
+          "correcta": "b",
+          "explicacion": "Los carruseles horizontales con extracción automática son sistemas rotatorios específicos para cajas estándar."
+        },
+        {
+          "id": "pz-t13-1-1-2",
+          "tipo": "test",
+          "enunciado": "En un sistema VML o lanzadera, ¿cómo llega el producto al operario?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El operario sube por una escalera hasta la bandeja superior."
+            },
+            {
+              "id": "b",
+              "texto": "El operario lo selecciona en pantalla y la lanzadera extrae la bandeja y la lleva al puesto de picking."
+            },
+            {
+              "id": "c",
+              "texto": "La caja cae por gravedad por una rampa con rodillos."
+            }
+          ],
+          "correcta": "b",
+          "explicacion": "La lanzadera se desplaza en vertical hasta el nivel, extrae la bandeja y la lleva al puesto de picking o mesa de salida."
+        }
+      ]
+    },
+    {
+      "id": "t1-3-l1-transporte-mixto",
+      "tipo": "tarjetas",
+      "titulo": "Transporte mixto · AS/RS y miniload",
+      "emoji": "🏗️",
+      "estado": "completo",
+      "examen": true,
+      "siglas": [
+        "AS/RS"
+      ],
+      "ideaClave": "Los sistemas AS/RS almacenan y recuperan pallets, cajas o cubetas con hasta un 60 % más de densidad; su versión para cargas ligeras es el miniload.",
+      "enCorto": [
+        "Un AS/RS aporta valor en almacenaje a granel, preparación/reposición y consolidación de pedidos.",
+        "El miniload (mini-carga) usa transelevadores robotizados para cargas ligeras y alta rotación, en hueco simple o múltiple."
+      ],
+      "textoOficial": [
+        "Los sistemas automáticos de almacenaje y recuperación (AS/RS) permiten almacenar y recuperar automáticamente pallets, cajas o cubetas. Es posible aumentar la densidad de almacenaje hasta en un 60%.",
+        "Un sistema AS/RS puede resultar ventajoso en numerosas fases del proceso logístico del almacén:",
+        "La selección del sistema automático de almacenaje y recuperación (AS/RS) adecuado para su situación específica dependerá de la capacidad de almacenaje y de la producción que se requieran.",
+        "Os recomendamos el siguiente post del blog de Honeywell: https://sps.honeywell.com/mx/es/products/automation/solutions-by-technology/asrs-systems",
+        "El sistema miniload (en castellano mini-carga) es un sistema AS/RS para el almacenaje de unidades de carga ligeras y de pequeñas dimensiones con alta rotación de referencias. Este sistema utiliza equipos robotizados para la manipulación de las cargas; los transelevadores varían en su tipología y funcionamiento en función de la unidad de carga a manipular.",
+        "Se trata de un sistema de alta densidad debido a la reducción de los pasillos de trabajo y el aprovechamiento del área en superficie y altura; rápido pues posibilita la reducción de los tiempos de respuesta e incremento de la productividad gracias al uso de transelevadores automáticos; y fiable, ya que permite el inventariado diario de los productos almacenados y minimiza los errores en la manipulación de las unidades de carga. Este sistema de almacenaje puede ser de hueco simple o múltiple.",
+        "Almacenaje a granel.",
+        "Preparación de pedidos y reposición.",
+        "Consolidación de pedidos."
+      ],
+      "concepto": {
+        "termino": "Sistema miniload (mini-carga)",
+        "definicion": "El sistema miniload (en castellano mini-carga) es un sistema AS/RS para el almacenaje de unidades de carga ligeras y de pequeñas dimensiones con alta rotación de referencias.",
+        "claves": [
+          "sistema AS/RS",
+          "unidades de carga ligeras",
+          "alta rotación"
+        ]
+      },
+      "items": [
+        {
+          "id": "mix-asrs",
+          "emoji": "🏭",
+          "titulo": "AS/RS (almacenaje y recuperación)",
+          "textoOficial": [
+            "Los sistemas automáticos de almacenaje y recuperación (AS/RS) permiten almacenar y recuperar automáticamente pallets, cajas o cubetas. Es posible aumentar la densidad de almacenaje hasta en un 60%.",
+            "Almacenaje a granel.",
+            "Preparación de pedidos y reposición.",
+            "Consolidación de pedidos."
+          ],
+          "enCorto": [
+            "Aumenta la densidad de almacenaje hasta en un 60 % para pallets, cajas o cubetas.",
+            "Ventajoso en almacenaje a granel, preparación/reposición y consolidación de pedidos."
+          ],
+          "pareja": true
+        },
+        {
+          "id": "mix-miniload",
+          "emoji": "🤖",
+          "titulo": "Miniload (mini-carga)",
+          "textoOficial": [
+            "El sistema miniload (en castellano mini-carga) es un sistema AS/RS para el almacenaje de unidades de carga ligeras y de pequeñas dimensiones con alta rotación de referencias. Este sistema utiliza equipos robotizados para la manipulación de las cargas; los transelevadores varían en su tipología y funcionamiento en función de la unidad de carga a manipular.",
+            "Se trata de un sistema de alta densidad debido a la reducción de los pasillos de trabajo y el aprovechamiento del área en superficie y altura; rápido pues posibilita la reducción de los tiempos de respuesta e incremento de la productividad gracias al uso de transelevadores automáticos; y fiable, ya que permite el inventariado diario de los productos almacenados y minimiza los errores en la manipulación de las unidades de carga. Este sistema de almacenaje puede ser de hueco simple o múltiple."
+          ],
+          "enCorto": [
+            "Transelevadores robotizados para cargas ligeras, pequeñas y de alta rotación (hueco simple o múltiple).",
+            "Alta densidad, rapidez, inventariado diario y mínimos errores de manipulación."
+          ]
+        }
+      ],
+      "ejemplo": "Una farmacéutica guarda palés completos en un AS/RS de gran altura y miles de cajas pequeñas de medicamentos de alta rotación en un miniload con transelevadores.",
+      "ojo": "Dato clásico de examen: un AS/RS permite aumentar la densidad de almacenaje hasta en un 60 %, y el miniload puede ser de hueco simple o múltiple.",
+      "puente": "Vistos los equipos automáticos, en el apartado 2 estudiamos el handling y todos los sistemas de estanterías operario a producto."
+    }
+  ],
+  "resumen": [
+    "El carrusel horizontal con extracción automática es un sistema rotatorio modular para cajas estándar, con Pick-to-Light, valla de seguridad y excelente ROI.",
+    "El VML o lanzadera automatiza el almacenaje vertical extrayendo bandejas hasta el puesto ergonómico de picking tras seleccionar el producto en pantalla.",
+    "Los sistemas mixtos AS/RS elevan la densidad hasta un 60 %; el miniload es un AS/RS robotizado con transelevadores para cargas ligeras de alta rotación."
+  ],
+  "chuleta": [
+    {
+      "emoji": "🔄",
+      "concepto": "Carrusel horizontal",
+      "clave": "Rotatorio específico para cajas estándar; baja altura, modular, Pick-to-Light, valla de seguridad y gran ROI."
+    },
+    {
+      "emoji": "⬆️",
+      "concepto": "VML o lanzadera",
+      "clave": "Almacenaje automático vertical; el operario pide en pantalla y la lanzadera trae la bandeja al puesto ergonómico."
+    },
+    {
+      "emoji": "🏗️",
+      "concepto": "AS/RS",
+      "clave": "Almacena y recupera pallets, cajas o cubetas; aumenta la densidad de almacenaje hasta un 60 %."
+    },
+    {
+      "emoji": "📋",
+      "concepto": "3 fases del AS/RS",
+      "clave": "Ventajoso en almacenaje a granel, preparación y reposición, y consolidación de pedidos."
+    },
+    {
+      "emoji": "🤖",
+      "concepto": "Miniload (mini-carga)",
+      "clave": "AS/RS con transelevadores para cargas ligeras y pequeñas de alta rotación; hueco simple o múltiple."
+    },
+    {
+      "emoji": "✅",
+      "concepto": "3 ventajas del miniload",
+      "clave": "Alta densidad (pasillos estrechos + altura), rapidez (menos tiempos) y fiabilidad (inventariado diario, menos errores)."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "t13-1-r1",
+      "tipo": "test",
+      "enunciado": "¿Qué característica física facilita instalar un carrusel horizontal con extracción automática casi en cualquier entorno?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Requiere edificios de más de 30 metros de altura."
+        },
+        {
+          "id": "b",
+          "texto": "Su escasa altura y su estructura completamente modular."
+        },
+        {
+          "id": "c",
+          "texto": "Que funciona únicamente al aire libre sin electricidad."
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Gracias a su escasa altura y estructura modular, se transporta e instala con facilidad."
+    },
+    {
+      "id": "t13-1-r2",
+      "tipo": "test",
+      "enunciado": "¿Qué sistema asistido por ordenador aporta la precisión más alta en la recogida del carrusel horizontal?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Pick-to-Light."
+        },
+        {
+          "id": "b",
+          "texto": "Método del centro de gravedad."
+        },
+        {
+          "id": "c",
+          "texto": "Carretilla retráctil manual."
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "El temario destaca la precisión más alta mediante el sistema asistido por ordenador Pick-to-Light."
+    },
+    {
+      "id": "t13-1-r3",
+      "tipo": "test",
+      "enunciado": "¿Cómo protege el carrusel horizontal frente a accidentes laborales y accesos no autorizados?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Colocándolo a 15 metros del suelo."
+        },
+        {
+          "id": "b",
+          "texto": "Mediante una valla de protección que rodea completamente el dispositivo."
+        },
+        {
+          "id": "c",
+          "texto": "Eliminando toda iluminación en la sala."
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "El dispositivo está completamente protegido por una valla de protección."
+    },
+    {
+      "id": "t13-1-r4",
+      "tipo": "test",
+      "enunciado": "¿Qué función realiza la lanzadera dentro de un sistema VML?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Cargar contenedores en barcos portuarios."
+        },
+        {
+          "id": "b",
+          "texto": "Desplazarse en vertical, extraer la bandeja correspondiente y llevarla al puesto de picking."
+        },
+        {
+          "id": "c",
+          "texto": "Empujar palés por carriles inclinados por gravedad."
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "La lanzadera es el mecanismo extractor y elevador que lleva la bandeja al puesto de picking o mesa de salida."
+    },
+    {
+      "id": "t13-1-r5",
+      "tipo": "test",
+      "enunciado": "¿Hasta qué porcentaje puede aumentar la densidad de almacenaje un sistema AS/RS?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Hasta un 10 %."
+        },
+        {
+          "id": "b",
+          "texto": "Hasta un 60 %."
+        },
+        {
+          "id": "c",
+          "texto": "Hasta un 5 %."
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Los sistemas AS/RS permiten aumentar la densidad de almacenaje hasta en un 60 %."
+    },
+    {
+      "id": "t13-1-r6",
+      "tipo": "test",
+      "enunciado": "¿En cuál de estas fases resulta ventajoso un sistema AS/RS según el temario?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Almacenaje a granel, preparación/reposición y consolidación de pedidos."
+        },
+        {
+          "id": "b",
+          "texto": "Únicamente en la facturación contable."
+        },
+        {
+          "id": "c",
+          "texto": "Solo en el transporte marítimo de exportación."
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "El temario enumera esas tres fases: almacenaje a granel, preparación y reposición, y consolidación de pedidos."
+    },
+    {
+      "id": "t13-1-r7",
+      "tipo": "test",
+      "enunciado": "¿Para qué tipo de mercancía está diseñado el sistema miniload (mini-carga)?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Para palés pesados de baja rotación."
+        },
+        {
+          "id": "b",
+          "texto": "Para unidades de carga ligeras y de pequeñas dimensiones con alta rotación de referencias."
+        },
+        {
+          "id": "c",
+          "texto": "Para bobinas de acero de 10 toneladas."
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "El miniload es un AS/RS específico para cargas ligeras y pequeñas de alta rotación."
+    },
+    {
+      "id": "t13-1-r8",
+      "tipo": "test",
+      "enunciado": "¿Por qué se considera fiable el sistema miniload?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque permite el inventariado diario de los productos almacenados y minimiza los errores en la manipulación."
+        },
+        {
+          "id": "b",
+          "texto": "Porque no utiliza ningún sistema informático."
+        },
+        {
+          "id": "c",
+          "texto": "Porque obliga a mover manualmente cada estantería."
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Los transelevadores automáticos permiten inventariado diario y minimizan los errores de manipulación."
+    }
+  ]
+}

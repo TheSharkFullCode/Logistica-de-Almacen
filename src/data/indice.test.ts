@@ -10,6 +10,8 @@ import { validarTema } from '../lib/validarTema';
 const PALABRAS_EN_MAYUSCULAS = new Set([
   'ABC', 'ENTRA', 'GUARDA', 'MUEVE', 'SALE', 'OTRAS', 'OTROS', 'NO', 'REVISA', 'TAL', 'CUAL', 'SOBRA', 'TODO', 'YA', 'ANTES',
   'DENTRO', 'VALOR', 'POCO', 'PARA', 'DE', 'PREPARA', 'GESTIONA', 'RECOGEN', 'CONTROLA',
+  // Secuencias y rótulos en mayúsculas del tema 1.3 (no son siglas).
+  'ABCD', 'DCBA', 'ABCD/DCBA', 'ABCD/ABCD', 'DRIVE', 'IN', 'THROUGH', 'OPERARIO', 'PRODUCTO', 'SOLO',
   // Nombres de empresas (marcas), no siglas que haya que estudiar.
   'SEUR', 'DHL',
 ]);

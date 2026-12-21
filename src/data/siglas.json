@@ -130,5 +130,11 @@
     "original": "Equipo de Protección Individual",
     "traduccion": "(ya está en español)",
     "queEs": "Equipamiento que lleva cada operario para protegerse de riesgos (casco, calzado de seguridad, chaleco reflectante, guantes...)."
+  },
+  {
+    "sigla": "ROI",
+    "original": "Return-on-Investment",
+    "traduccion": "retorno de la inversión",
+    "queEs": "Indicador que mide si el beneficio o ahorro que produce una inversión (como automatizar un equipo) compensa lo que ha costado."
   }
 ]

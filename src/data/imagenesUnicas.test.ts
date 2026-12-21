@@ -97,7 +97,7 @@ const EXCEPCIONES: Record<string, ExcepcionImagen> = {
   },
 };
 
-describe('imágenes únicas por concepto (tema 1.2, ilustraciones y actividades)', () => {
+describe('imágenes únicas por concepto (temas 1.2 y 1.3, ilustraciones y actividades)', () => {
   it('ninguna imagen se repite en dos items o nodos con distinto título fuera de EXCEPCIONES', () => {
     const usos = new Map<string, Set<string>>();
     const registrar = (img: string | undefined, titulo: string) => {
@@ -107,16 +107,18 @@ describe('imágenes únicas por concepto (tema 1.2, ilustraciones y actividades)
       usos.set(img, set);
     };
 
-    const t12 = temas.find((t) => t.id === 't1-2');
-    expect(t12).toBeDefined();
-    t12?.apartados.forEach((ap) =>
-      ap.bloques.forEach((b) =>
-        b.items?.forEach((it) => {
-          registrar(it.icono, it.titulo);
-          registrar(it.foto?.src, it.titulo);
-        }),
-      ),
-    );
+    ['t1-2', 't1-3'].forEach((temaId) => {
+      const tema = temas.find((t) => t.id === temaId);
+      expect(tema).toBeDefined();
+      tema?.apartados.forEach((ap) =>
+        ap.bloques.forEach((b) =>
+          b.items?.forEach((it) => {
+            registrar(it.icono, it.titulo);
+            registrar(it.foto?.src, it.titulo);
+          }),
+        ),
+      );
+    });
 
     ilustraciones.forEach((il) => {
       if (il.centro?.imagen) registrar(il.centro.imagen, il.centro.texto);

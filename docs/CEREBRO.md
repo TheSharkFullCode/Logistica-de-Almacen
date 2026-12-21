@@ -2,7 +2,7 @@
 <p align="center">🚀   🎓   🐸👑   🪝   🏆   ✨</p>
 
 ## 📍 Estado
-**Academia completa según `docs/ESTANDAR_ACADEMIA.md`** (léelo antes de tocar contenido): **Tema 1.1 completo** (3 apartados) y **Tema 1.2 completo** (apartados 1.2-1, 1.2-2 y 1.2-3 con guía, misiones, pausas, puentes, 🎯 examen, conceptos con claves, chuleta, mapa conceptual, cierre, 17 términos de glosario y 28 preguntas de test); cuestionario único (una pregunta cada vez) en pausas, tests y evaluaciones; cadena de desbloqueo misión → apartado → cierre → tema; botón 👨‍🏫 Modo profesor (T-71); **sección «✍️ Actividades» (`/actividades`)** siempre desbloqueada con las 4 actividades del módulo 1 y marca `🎯 Clave · Actividad X` en chuletas (T-75). **Rediseño tipo ficha Docker (T-72/T-73):** 71 imágenes de Nano Banana (62 iconos + 9 escenas). 151 tests en verde. Siguiente: T-74 (test de práctica módulo 1), PDF del tema 1.3 y Fase 9 (Vercel).
+**Academia completa según `docs/ESTANDAR_ACADEMIA.md`** (léelo antes de tocar contenido): **Módulo 1 completo (Temas 1.1, 1.2 y 1.3 cerrados al estándar academia)** con guía, misiones, pausas, puentes, 🎯 examen, conceptos con claves, chuleta, mapa conceptual, cierre, glosario y tests; cuestionario único (una pregunta cada vez); cadena de desbloqueo misión → apartado → cierre → tema; botón 👨‍🏫 Modo profesor (T-71); **sección «✍️ Actividades» (`/actividades`)** siempre desbloqueada con las 4 actividades del módulo 1 y marca `🎯 Clave · Actividad X` en chuletas (T-75/T-76). Test anti-repetidos `imagenesUnicas.test.ts` cubriendo temas 1.2 y 1.3. 153 tests en verde. Siguiente: imágenes Nano Banana del tema 1.3 (pendientes por cuota), T-74 (test de práctica módulo 1), módulo 2 y Fase 9 (Vercel).
 
 ## ✨ Qué es
 Web-curso de «Organización del almacén» (COML0045): portada + interior estilo Moodle, temario explicado fácil, repasos y evaluaciones, y progreso real.
@@ -176,7 +176,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 Ninguna por ahora.
 
 ## 🧩 Contenido pendiente de recibir
-Tema 1.2: **ya montado y cerrado en la web** (apartados 1, 2 y 3; vídeos, audios y enlace descartados por Oscar). Después: tema 1.3, módulos 2 y 3, tests parciales y examen final. Del menú del curso también faltan el «Glosario» oficial y «Módulo 1. Texto para el módulo».
+Módulo 1 (temas 1.1, 1.2 y 1.3): **montado y cerrado en la web** (vídeos, audios y enlaces descartados por Oscar; imágenes Nano Banana del tema 1.3 con prompts listos en `docs/INFORME_GEMINI_TEMA_1_3.md` por agotamiento temporal de cuota). Después: T-74, módulos 2 y 3, tests parciales y examen final. Del menú del curso también faltan el «Glosario» oficial y «Módulo 1. Texto para el módulo».
 Lo que no se ha pasado del tema 1.1 y de manutención no se incluye por ahora.
 
 ## 🔔 Recordar a Oscar cuando haga el repaso (opcional)

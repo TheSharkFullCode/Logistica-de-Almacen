@@ -24,9 +24,18 @@
         "tipo": "test",
         "enunciado": "En la actividad 1.1, ¿qué función cumple el almacén cuando recibe camiones completos de 6 fabricantes y manda un solo camión a cada tienda?",
         "opciones": [
-          { "id": "a", "texto": "Consolidación y desconsolidación de cargas para ahorrar en transporte." },
-          { "id": "b", "texto": "Eliminación total de la zona de expedición." },
-          { "id": "c", "texto": "Fabricación directa de electrodomésticos." }
+          {
+            "id": "a",
+            "texto": "Consolidación y desconsolidación de cargas para ahorrar en transporte."
+          },
+          {
+            "id": "b",
+            "texto": "Eliminación total de la zona de expedición."
+          },
+          {
+            "id": "c",
+            "texto": "Fabricación directa de electrodomésticos."
+          }
         ],
         "correcta": "a",
         "explicacion": "Al agrupar mercancía de varios fabricantes en un único envío por tienda se ahorra transporte (1 camión en vez de 6)."
@@ -36,9 +45,18 @@
         "tipo": "test",
         "enunciado": "¿Cuál de estas tareas realizadas en el almacén del caso añade valor al producto antes de salir?",
         "opciones": [
-          { "id": "a", "texto": "Dejar las cajas sin revisar en el muelle." },
-          { "id": "b", "texto": "Poner etiquetas de precio, montar packs, embalar pedidos online y revisar la calidad." },
-          { "id": "c", "texto": "Esperar a que el proveedor se retrase." }
+          {
+            "id": "a",
+            "texto": "Dejar las cajas sin revisar en el muelle."
+          },
+          {
+            "id": "b",
+            "texto": "Poner etiquetas de precio, montar packs, embalar pedidos online y revisar la calidad."
+          },
+          {
+            "id": "c",
+            "texto": "Esperar a que el proveedor se retrase."
+          }
         ],
         "correcta": "b",
         "explicacion": "Etiquetar, montar packs, embalar y controlar calidad son operaciones de valor añadido dentro del almacén."
@@ -48,9 +66,18 @@
         "tipo": "test",
         "enunciado": "Guardar calefactores durante el año para venderlos en invierno y freidoras para Black Friday demuestra que el almacén...",
         "opciones": [
-          { "id": "a", "texto": "Regula el desfase entre el ritmo de llegada/fabricación y los picos de demanda estacional." },
-          { "id": "b", "texto": "Solo sirve para productos perecederos." },
-          { "id": "c", "texto": "Impide aprovechar ofertas de los fabricantes." }
+          {
+            "id": "a",
+            "texto": "Regula el desfase entre el ritmo de llegada/fabricación y los picos de demanda estacional."
+          },
+          {
+            "id": "b",
+            "texto": "Solo sirve para productos perecederos."
+          },
+          {
+            "id": "c",
+            "texto": "Impide aprovechar ofertas de los fabricantes."
+          }
         ],
         "correcta": "a",
         "explicacion": "El almacén actúa como regulador estacional para que las tiendas no se queden sin producto en los picos de venta."
@@ -81,9 +108,18 @@
         "tipo": "test",
         "enunciado": "Según el criterio de automatización en la actividad 1.2, ¿por qué se clasifica como almacén convencional?",
         "opciones": [
-          { "id": "a", "texto": "Porque funciona sin operarios con transelevadores de 30 metros." },
-          { "id": "b", "texto": "Porque trabaja con estanterías, carretillas elevadoras y a mano, y no supera los 10 metros de altura." },
-          { "id": "c", "texto": "Porque está al aire libre sin techo." }
+          {
+            "id": "a",
+            "texto": "Porque funciona sin operarios con transelevadores de 30 metros."
+          },
+          {
+            "id": "b",
+            "texto": "Porque trabaja con estanterías, carretillas elevadoras y a mano, y no supera los 10 metros de altura."
+          },
+          {
+            "id": "c",
+            "texto": "Porque está al aire libre sin techo."
+          }
         ],
         "correcta": "b",
         "explicacion": "Un almacén convencional emplea estanterías, carretillas y trabajo manual, con alturas que normalmente no pasan de 10 metros."
@@ -93,9 +129,18 @@
         "tipo": "test",
         "enunciado": "Si un almacén está cerca de las tiendas de una zona para servir en rutas cortas, ¿qué tipo es según su localización?",
         "opciones": [
-          { "id": "a", "texto": "Almacén regional." },
-          { "id": "b", "texto": "Almacén de materias primas." },
-          { "id": "c", "texto": "Almacén al aire libre." }
+          {
+            "id": "a",
+            "texto": "Almacén regional."
+          },
+          {
+            "id": "b",
+            "texto": "Almacén de materias primas."
+          },
+          {
+            "id": "c",
+            "texto": "Almacén al aire libre."
+          }
         ],
         "correcta": "a",
         "explicacion": "Los almacenes regionales se sitúan cerca de los puntos de consumo para repartir en rutas cortas."
@@ -105,9 +150,18 @@
         "tipo": "test",
         "enunciado": "¿Cuántos criterios se utilizan en esta actividad para clasificar completamente un almacén?",
         "opciones": [
-          { "id": "a", "texto": "3 criterios." },
-          { "id": "b", "texto": "6 criterios (estructura, mercancía, localización, función, automatización y titularidad)." },
-          { "id": "c", "texto": "2 criterios (tamaño y color)." }
+          {
+            "id": "a",
+            "texto": "3 criterios."
+          },
+          {
+            "id": "b",
+            "texto": "6 criterios (estructura, mercancía, localización, función, automatización y titularidad)."
+          },
+          {
+            "id": "c",
+            "texto": "2 criterios (tamaño y color)."
+          }
         ],
         "correcta": "b",
         "explicacion": "La clasificación del tema 1.1 usa exactamente 6 criterios: estructura, mercancía, localización, función, automatización y titularidad."
@@ -138,9 +192,18 @@
         "tipo": "test",
         "enunciado": "¿Qué tres operaciones se realizan en la zona de recepción según la actividad 1.3 y el tema 1.2?",
         "opciones": [
-          { "id": "a", "texto": "Consolidación, embalaje y control de salidas." },
-          { "id": "b", "texto": "Control de calidad, clasificación (etiquetado/ubicación) y adaptación de unidades de carga." },
-          { "id": "c", "texto": "Picking de alta rotación, carga de buques y facturación." }
+          {
+            "id": "a",
+            "texto": "Consolidación, embalaje y control de salidas."
+          },
+          {
+            "id": "b",
+            "texto": "Control de calidad, clasificación (etiquetado/ubicación) y adaptación de unidades de carga."
+          },
+          {
+            "id": "c",
+            "texto": "Picking de alta rotación, carga de buques y facturación."
+          }
         ],
         "correcta": "b",
         "explicacion": "La zona de recepción se divide en 3 áreas: control de calidad, clasificación y adaptación (por ejemplo, cambio de palés)."
@@ -150,9 +213,18 @@
         "tipo": "test",
         "enunciado": "Cuando el picking se hace en los niveles bajos de las mismas estanterías donde se almacena, ¿cómo se llama ese tipo de picking?",
         "opciones": [
-          { "id": "a", "texto": "Picking integrado." },
-          { "id": "b", "texto": "Picking independiente." },
-          { "id": "c", "texto": "Cross docking aéreo." }
+          {
+            "id": "a",
+            "texto": "Picking integrado."
+          },
+          {
+            "id": "b",
+            "texto": "Picking independiente."
+          },
+          {
+            "id": "c",
+            "texto": "Cross docking aéreo."
+          }
         ],
         "correcta": "a",
         "explicacion": "En el picking integrado la preparación se realiza en las mismas estanterías de almacenaje (niveles bajos accesibles a mano)."
@@ -162,9 +234,18 @@
         "tipo": "test",
         "enunciado": "¿Qué tres áreas componen la zona de expedición antes de pasar a los muelles de salida?",
         "opciones": [
-          { "id": "a", "texto": "Consolidación, embalaje y control de salidas." },
-          { "id": "b", "texto": "Maniobra, báscula y vestuarios." },
-          { "id": "c", "texto": "Descarga, adaptación y cuarentena." }
+          {
+            "id": "a",
+            "texto": "Consolidación, embalaje y control de salidas."
+          },
+          {
+            "id": "b",
+            "texto": "Maniobra, báscula y vestuarios."
+          },
+          {
+            "id": "c",
+            "texto": "Descarga, adaptación y cuarentena."
+          }
         ],
         "correcta": "a",
         "explicacion": "En expedición se consolidan los pedidos, se embalan/etiquetan y se hace el control de salidas con su documentación."
@@ -176,8 +257,8 @@
     "codigo": "1.4",
     "titulo": "¿Drive In o Drive Through?",
     "emoji": "🚜",
-    "temaId": "t1-2",
-    "apartadoId": "t1-2-l1",
+    "temaId": "t1-3",
+    "apartadoId": "t1-3-l2",
     "resumen": "Comparativa práctica entre estanterías compactas Drive In (LIFO, 1 pasillo) y Drive Through (FIFO, 2 pasillos) y elección justificada para el almacén de electrodomésticos.",
     "respuesta": [
       "Las dos son estanterías compactas: los palés se guardan uno detrás de otro y la carretilla entra por dentro de la estantería, así se aprovecha mucho el espacio. La diferencia es por dónde se carga y se descarga:",
@@ -196,9 +277,18 @@
         "tipo": "test",
         "enunciado": "¿Cuál es la diferencia clave entre Drive In y Drive Through?",
         "opciones": [
-          { "id": "a", "texto": "Drive In usa un solo pasillo (LIFO) y Drive Through usa dos pasillos, uno para cargar y otro para descargar (FIFO)." },
-          { "id": "b", "texto": "Drive In es FIFO y Drive Through es LIFO." },
-          { "id": "c", "texto": "En Drive Through la carretilla no puede entrar en la estantería." }
+          {
+            "id": "a",
+            "texto": "Drive In usa un solo pasillo (LIFO) y Drive Through usa dos pasillos, uno para cargar y otro para descargar (FIFO)."
+          },
+          {
+            "id": "b",
+            "texto": "Drive In es FIFO y Drive Through es LIFO."
+          },
+          {
+            "id": "c",
+            "texto": "En Drive Through la carretilla no puede entrar en la estantería."
+          }
         ],
         "correcta": "a",
         "explicacion": "Drive In carga y descarga por el mismo lado (LIFO); Drive Through carga por un lado y descarga por el opuesto (FIFO)."
@@ -208,9 +298,18 @@
         "tipo": "test",
         "enunciado": "¿Por qué encaja mejor Drive Through en un almacén con muelles de entrada y salida en lados opuestos?",
         "opciones": [
-          { "id": "a", "texto": "Porque permite cargar por el lado de recepción y descargar por el lado de expedición sin cruzar carretillas." },
-          { "id": "b", "texto": "Porque no necesita ningún pasillo." },
-          { "id": "c", "texto": "Porque obliga a sacar siempre el último palé que entró." }
+          {
+            "id": "a",
+            "texto": "Porque permite cargar por el lado de recepción y descargar por el lado de expedición sin cruzar carretillas."
+          },
+          {
+            "id": "b",
+            "texto": "Porque no necesita ningún pasillo."
+          },
+          {
+            "id": "c",
+            "texto": "Porque obliga a sacar siempre el último palé que entró."
+          }
         ],
         "correcta": "a",
         "explicacion": "Con dos pasillos en extremos opuestos el flujo va de recepción a expedición sin cruces y respetando FIFO."
@@ -220,9 +319,18 @@
         "tipo": "test",
         "enunciado": "¿Cuál es el principal inconveniente de Drive Through frente a Drive In?",
         "opciones": [
-          { "id": "a", "texto": "No permite sacar primero los palés más antiguos." },
-          { "id": "b", "texto": "Necesita dos pasillos (uno a cada lado), por lo que ocupa algo más de espacio que Drive In." },
-          { "id": "c", "texto": "Solo sirve para cajas sueltas y no para palés." }
+          {
+            "id": "a",
+            "texto": "No permite sacar primero los palés más antiguos."
+          },
+          {
+            "id": "b",
+            "texto": "Necesita dos pasillos (uno a cada lado), por lo que ocupa algo más de espacio que Drive In."
+          },
+          {
+            "id": "c",
+            "texto": "Solo sirve para cajas sueltas y no para palés."
+          }
         ],
         "correcta": "b",
         "explicacion": "Al requerir un pasillo de entrada y otro de salida, Drive Through sacrifica algo de espacio frente a Drive In a cambio de trabajar en FIFO."

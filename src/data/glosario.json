@@ -1,48 +1,326 @@
 [
-  {"id": "almacen", "termino": "Almacén", "definicion": "Instalación diseñada y equipada para la recepción, custodia, manipulación y expedición de mercancías y productos.", "apareceEn": "t1-1"},
-  {"id": "existencias", "termino": "Existencias (stock, inventario)", "definicion": "Todo lo que la empresa tiene guardado en el almacén.", "apareceEn": "t1-1"},
-  {"id": "consolidacion", "termino": "Consolidación", "definicion": "Juntar varios envíos pequeños de distintos orígenes en una sola carga.", "apareceEn": "t1-1"},
-  {"id": "desconsolidacion", "termino": "Desconsolidación", "definicion": "Separar una carga grande en envíos más pequeños.", "apareceEn": "t1-1"},
-  {"id": "picking", "termino": "Picking", "definicion": "Preparación de pedidos: seleccionar, agrupar y preparar los productos que pide el cliente.", "apareceEn": "t1-1"},
-  {"id": "expedicion", "termino": "Expedición", "definicion": "Salida de los pedidos ya preparados: verificación final, paletizado, documentación y carga.", "apareceEn": "t1-1"},
-  {"id": "trazabilidad", "termino": "Trazabilidad", "definicion": "Poder seguir cada unidad desde que entra en el almacén hasta que sale.", "apareceEn": "t1-1"},
-  {"id": "manutencion", "termino": "Manutención", "definicion": "Manipulación y movimiento interno de mercancías (carretillas, transpaletas, cintas, AGV…).", "apareceEn": "t1-1"},
-  {"id": "agv", "termino": "AGV", "definicion": "Automated Guided Vehicle (vehículo de guiado automático): carro o carretilla que mueve la mercancía solo, sin conductor.", "apareceEn": "t1-1"},
-  {"id": "wms", "termino": "WMS / SGA", "definicion": "Warehouse Management System = Sistema de Gestión de Almacenes (SGA en español). El programa que controla la ubicación de cada producto, el stock, el picking y la trazabilidad.", "apareceEn": "t1-1"},
-  {"id": "rtls", "termino": "RTLS", "definicion": "Real-Time Location System (sistema de localización en tiempo real): dice en cada momento dónde está un producto, una carretilla o una persona dentro del almacén.", "apareceEn": "t1-1"},
-  {"id": "rfid", "termino": "RFID", "definicion": "Identificación por radiofrecuencia (Radio Frequency Identification): etiqueta con un chip y una antena que un lector lee por ondas de radio, sin tocarla ni verla; se pueden leer muchas a la vez y a distancia.", "apareceEn": "t1-1"},
-  {"id": "rampa-niveladora", "termino": "Rampa niveladora", "definicion": "Equipo de acceso del muelle que iguala la altura del camión con la del suelo del almacén.", "apareceEn": "t1-1"},
-  {"id": "metodo-abc", "termino": "Método ABC", "definicion": "Clasifica las existencias según su valor y nivel de demanda para dar los mejores sitios a las más importantes.", "apareceEn": "t1-1"},
-  {"id": "rotacion", "termino": "Rotación", "definicion": "Frecuencia con la que un producto entra y sale del almacén.", "apareceEn": "t1-1"},
-  {"id": "just-in-time", "termino": "Just in time", "definicion": "Recibir el material justo cuando se necesita, sin acumular stock.", "apareceEn": "t1-1"},
-  {"id": "tiempo-reposicion", "termino": "Tiempo de reposición", "definicion": "Tiempo que se tarda en recibir un stock desde que se detecta la necesidad y se pide.", "apareceEn": "t1-1"},
-  {"id": "commodities", "termino": "Commodities", "definicion": "Materias primas que se compran a granel en mercados específicos, con poca diferenciación.", "apareceEn": "t1-1"},
-  {"id": "obsolescencia", "termino": "Obsolescencia", "definicion": "Cuando un producto ya no se puede vender: caducado o pasado de moda.", "apareceEn": "t1-1"},
-  {"id": "mercaderias", "termino": "Mercaderías", "definicion": "Productos terminados por otra empresa que se compran para revenderlos tal cual.", "apareceEn": "t1-1"},
-  {"id": "otros-aprovisionamientos", "termino": "Otros aprovisionamientos", "definicion": "Necesarios para fabricar y vender, pero no forman parte del producto: combustibles, repuestos, embalajes…", "apareceEn": "t1-1"},
-  {"id": "subproductos", "termino": "Subproductos", "definicion": "Lo que sobra del proceso productivo y se reutiliza, se vende o se desecha.", "apareceEn": "t1-1"},
-  {"id": "cross-docking", "termino": "Cross-docking", "definicion": "La mercancía se reenvía igual que se recibe, o con pocos cambios, casi sin almacenarse.", "apareceEn": "t1-1"},
-  {"id": "multimodal", "termino": "Transporte multimodal", "definicion": "Cambiar de un medio de transporte a otro (por ejemplo, de barco a camión).", "apareceEn": "t1-1"},
-  {"id": "leasing", "termino": "Leasing", "definicion": "Alquiler a largo plazo con derecho a compra.", "apareceEn": "t1-1"},
-  {"id": "carga-unitaria", "termino": "Carga unitaria", "definicion": "Mercancía agrupada en una sola unidad (normalmente un palé) para moverla de una vez.", "apareceEn": "t1-3"},
-  {"id": "europale", "termino": "Europalé", "definicion": "Palé de medida europea: 800 × 1200 × 144 mm.", "apareceEn": "t1-3"},
-  {"id": "fifo", "termino": "FIFO", "definicion": "First In, First Out (primero en entrar, primero en salir): lo primero que entra es lo primero que sale (estanterías dinámicas).", "apareceEn": "eval-inicial"},
-  {"id": "lifo", "termino": "LIFO", "definicion": "Last In, First Out (último en entrar, primero en salir): lo último que entra es lo primero que sale (estanterías push-back).", "apareceEn": "eval-inicial"},
-  {"id": "muelle", "termino": "Muelle", "definicion": "Plataforma de hormigón adosada al almacén que deja el suelo a la altura de la caja del camión.", "apareceEn": "t1-2"},
-  {"id": "acceso-y", "termino": "Acceso en «Y»", "definicion": "Entrada al almacén que permite salir de la carretera y volver a ella sin bloquear el tráfico.", "apareceEn": "t1-2"},
-  {"id": "zona-recepcion", "termino": "Zona de recepción (de protección)", "definicion": "Donde espera la mercancía recién descargada; tiene 3 áreas: control de calidad, clasificación y adaptación.", "apareceEn": "t1-2"},
-  {"id": "area-adaptacion", "termino": "Área de adaptación", "definicion": "Donde se cambia la mercancía a unidades de carga que el almacén pueda guardar.", "apareceEn": "t1-2"},
-  {"id": "alta-rotacion", "termino": "Alta rotación", "definicion": "Producto que se pide muchas veces en cantidades pequeñas; se coloca cerca del picking.", "apareceEn": "t1-2"},
-  {"id": "picking-integrado", "termino": "Picking integrado", "definicion": "Preparar pedidos en las mismas estanterías donde se almacena.", "apareceEn": "t1-2"},
-  {"id": "picking-independiente", "termino": "Picking independiente", "definicion": "Preparar pedidos en una zona separada del almacenaje.", "apareceEn": "t1-2"},
-  {"id": "zona-expedicion", "termino": "Zona de expedición", "definicion": "Espacio destinado a embalar, preparar y controlar los pedidos antes de cargarlos en los vehículos; incluye áreas de consolidación, embalaje y control de salidas.", "apareceEn": "t1-2"},
-  {"id": "layout-u", "termino": "Almacén en forma de U", "definicion": "Layout más típico: el flujo entra por recepción, pasa al almacenamiento al fondo y sale por despacho adyacente a recepción, compartiendo muelles y con un solo acceso.", "apareceEn": "t1-2"},
-  {"id": "flujo-directo", "termino": "Almacén de flujo directo", "definicion": "Distribución en línea recta ideal solo para operaciones de cross docking, pero que dificulta organizar los materiales en sistemas ABC según rotaciones.", "apareceEn": "t1-2"},
-  {"id": "lead-time", "termino": "Lead time", "definicion": "Tiempo que transcurre desde que la empresa recibe el pedido de un producto hasta que lo entrega al cliente (puede incluir fabricación, preparación y transporte).", "apareceEn": "t1-2"},
-  {"id": "centro-gravedad", "termino": "Método del centro de gravedad", "definicion": "Herramienta para elegir ubicación calculando el punto medio geográfico ponderado por la demanda/consumo de cada destino: X = Σ(x·v)/Σv, Y = Σ(y·v)/Σv.", "apareceEn": "t1-2"},
-  {"id": "media-ponderada", "termino": "Media ponderada", "definicion": "Método numérico analítico que puntúa cada ubicación en varios criterios, multiplica cada nota por su peso relativo y elige la alternativa con mayor total.", "apareceEn": "t1-2"},
-  {"id": "canal-aproximacion", "termino": "Canal de aproximación", "definicion": "Recorrido desde la extracción de materias primas hasta el consumo final; suma canal de aprovisionamiento y canal de distribución (directo, corto o largo).", "apareceEn": "t1-2"},
-  {"id": "nivel-servicio", "termino": "Nivel de servicio", "definicion": "Capacidad práctica de una empresa para atender la demanda de sus productos y servicios (el 100 % sería atender todos los pedidos de todos los clientes).", "apareceEn": "t1-2"},
-  {"id": "gastos-semivariables", "termino": "Gastos semivariables", "definicion": "Costes que permanecen fijos en un tramo de actividad x pero dan un salto al pasar a x+1, necesitando otro tramo para rentabilizarse.", "apareceEn": "t1-2"},
-  {"id": "criterios-5s", "termino": "Criterios 5S", "definicion": "Metodología para organizar espacios de trabajo ordenados, limpios y despejados, reduciendo estrés y riesgos derivados del desorden.", "apareceEn": "t1-2"}
+  {
+    "id": "almacen",
+    "termino": "Almacén",
+    "definicion": "Instalación diseñada y equipada para la recepción, custodia, manipulación y expedición de mercancías y productos.",
+    "apareceEn": "t1-1"
+  },
+  {
+    "id": "existencias",
+    "termino": "Existencias (stock, inventario)",
+    "definicion": "Todo lo que la empresa tiene guardado en el almacén.",
+    "apareceEn": "t1-1"
+  },
+  {
+    "id": "consolidacion",
+    "termino": "Consolidación",
+    "definicion": "Juntar varios envíos pequeños de distintos orígenes en una sola carga.",
+    "apareceEn": "t1-1"
+  },
+  {
+    "id": "desconsolidacion",
+    "termino": "Desconsolidación",
+    "definicion": "Separar una carga grande en envíos más pequeños.",
+    "apareceEn": "t1-1"
+  },
+  {
+    "id": "picking",
+    "termino": "Picking",
+    "definicion": "Preparación de pedidos: seleccionar, agrupar y preparar los productos que pide el cliente.",
+    "apareceEn": "t1-1"
+  },
+  {
+    "id": "expedicion",
+    "termino": "Expedición",
+    "definicion": "Salida de los pedidos ya preparados: verificación final, paletizado, documentación y carga.",
+    "apareceEn": "t1-1"
+  },
+  {
+    "id": "trazabilidad",
+    "termino": "Trazabilidad",
+    "definicion": "Poder seguir cada unidad desde que entra en el almacén hasta que sale.",
+    "apareceEn": "t1-1"
+  },
+  {
+    "id": "manutencion",
+    "termino": "Manutención",
+    "definicion": "Manipulación y movimiento interno de mercancías (carretillas, transpaletas, cintas, AGV…).",
+    "apareceEn": "t1-1"
+  },
+  {
+    "id": "agv",
+    "termino": "AGV",
+    "definicion": "Automated Guided Vehicle (vehículo de guiado automático): carro o carretilla que mueve la mercancía solo, sin conductor.",
+    "apareceEn": "t1-1"
+  },
+  {
+    "id": "wms",
+    "termino": "WMS / SGA",
+    "definicion": "Warehouse Management System = Sistema de Gestión de Almacenes (SGA en español). El programa que controla la ubicación de cada producto, el stock, el picking y la trazabilidad.",
+    "apareceEn": "t1-1"
+  },
+  {
+    "id": "rtls",
+    "termino": "RTLS",
+    "definicion": "Real-Time Location System (sistema de localización en tiempo real): dice en cada momento dónde está un producto, una carretilla o una persona dentro del almacén.",
+    "apareceEn": "t1-1"
+  },
+  {
+    "id": "rfid",
+    "termino": "RFID",
+    "definicion": "Identificación por radiofrecuencia (Radio Frequency Identification): etiqueta con un chip y una antena que un lector lee por ondas de radio, sin tocarla ni verla; se pueden leer muchas a la vez y a distancia.",
+    "apareceEn": "t1-1"
+  },
+  {
+    "id": "rampa-niveladora",
+    "termino": "Rampa niveladora",
+    "definicion": "Equipo de acceso del muelle que iguala la altura del camión con la del suelo del almacén.",
+    "apareceEn": "t1-1"
+  },
+  {
+    "id": "metodo-abc",
+    "termino": "Método ABC",
+    "definicion": "Clasifica las existencias según su valor y nivel de demanda para dar los mejores sitios a las más importantes.",
+    "apareceEn": "t1-1"
+  },
+  {
+    "id": "rotacion",
+    "termino": "Rotación",
+    "definicion": "Frecuencia con la que un producto entra y sale del almacén.",
+    "apareceEn": "t1-1"
+  },
+  {
+    "id": "just-in-time",
+    "termino": "Just in time",
+    "definicion": "Recibir el material justo cuando se necesita, sin acumular stock.",
+    "apareceEn": "t1-1"
+  },
+  {
+    "id": "tiempo-reposicion",
+    "termino": "Tiempo de reposición",
+    "definicion": "Tiempo que se tarda en recibir un stock desde que se detecta la necesidad y se pide.",
+    "apareceEn": "t1-1"
+  },
+  {
+    "id": "commodities",
+    "termino": "Commodities",
+    "definicion": "Materias primas que se compran a granel en mercados específicos, con poca diferenciación.",
+    "apareceEn": "t1-1"
+  },
+  {
+    "id": "obsolescencia",
+    "termino": "Obsolescencia",
+    "definicion": "Cuando un producto ya no se puede vender: caducado o pasado de moda.",
+    "apareceEn": "t1-1"
+  },
+  {
+    "id": "mercaderias",
+    "termino": "Mercaderías",
+    "definicion": "Productos terminados por otra empresa que se compran para revenderlos tal cual.",
+    "apareceEn": "t1-1"
+  },
+  {
+    "id": "otros-aprovisionamientos",
+    "termino": "Otros aprovisionamientos",
+    "definicion": "Necesarios para fabricar y vender, pero no forman parte del producto: combustibles, repuestos, embalajes…",
+    "apareceEn": "t1-1"
+  },
+  {
+    "id": "subproductos",
+    "termino": "Subproductos",
+    "definicion": "Lo que sobra del proceso productivo y se reutiliza, se vende o se desecha.",
+    "apareceEn": "t1-1"
+  },
+  {
+    "id": "cross-docking",
+    "termino": "Cross-docking",
+    "definicion": "La mercancía se reenvía igual que se recibe, o con pocos cambios, casi sin almacenarse.",
+    "apareceEn": "t1-1"
+  },
+  {
+    "id": "multimodal",
+    "termino": "Transporte multimodal",
+    "definicion": "Cambiar de un medio de transporte a otro (por ejemplo, de barco a camión).",
+    "apareceEn": "t1-1"
+  },
+  {
+    "id": "leasing",
+    "termino": "Leasing",
+    "definicion": "Alquiler a largo plazo con derecho a compra.",
+    "apareceEn": "t1-1"
+  },
+  {
+    "id": "carga-unitaria",
+    "termino": "Carga unitaria",
+    "definicion": "Mercancía agrupada en una sola unidad (normalmente un palé) para moverla de una vez.",
+    "apareceEn": "t1-3"
+  },
+  {
+    "id": "europale",
+    "termino": "Europalé",
+    "definicion": "Palé de medida europea: 800 × 1200 × 144 mm.",
+    "apareceEn": "t1-3"
+  },
+  {
+    "id": "fifo",
+    "termino": "FIFO",
+    "definicion": "First In, First Out (primero en entrar, primero en salir): lo primero que entra es lo primero que sale (estanterías dinámicas).",
+    "apareceEn": "eval-inicial"
+  },
+  {
+    "id": "lifo",
+    "termino": "LIFO",
+    "definicion": "Last In, First Out (último en entrar, primero en salir): lo último que entra es lo primero que sale (estanterías push-back).",
+    "apareceEn": "eval-inicial"
+  },
+  {
+    "id": "muelle",
+    "termino": "Muelle",
+    "definicion": "Plataforma de hormigón adosada al almacén que deja el suelo a la altura de la caja del camión.",
+    "apareceEn": "t1-2"
+  },
+  {
+    "id": "acceso-y",
+    "termino": "Acceso en «Y»",
+    "definicion": "Entrada al almacén que permite salir de la carretera y volver a ella sin bloquear el tráfico.",
+    "apareceEn": "t1-2"
+  },
+  {
+    "id": "zona-recepcion",
+    "termino": "Zona de recepción (de protección)",
+    "definicion": "Donde espera la mercancía recién descargada; tiene 3 áreas: control de calidad, clasificación y adaptación.",
+    "apareceEn": "t1-2"
+  },
+  {
+    "id": "area-adaptacion",
+    "termino": "Área de adaptación",
+    "definicion": "Donde se cambia la mercancía a unidades de carga que el almacén pueda guardar.",
+    "apareceEn": "t1-2"
+  },
+  {
+    "id": "alta-rotacion",
+    "termino": "Alta rotación",
+    "definicion": "Producto que se pide muchas veces en cantidades pequeñas; se coloca cerca del picking.",
+    "apareceEn": "t1-2"
+  },
+  {
+    "id": "picking-integrado",
+    "termino": "Picking integrado",
+    "definicion": "Preparar pedidos en las mismas estanterías donde se almacena.",
+    "apareceEn": "t1-2"
+  },
+  {
+    "id": "picking-independiente",
+    "termino": "Picking independiente",
+    "definicion": "Preparar pedidos en una zona separada del almacenaje.",
+    "apareceEn": "t1-2"
+  },
+  {
+    "id": "zona-expedicion",
+    "termino": "Zona de expedición",
+    "definicion": "Espacio destinado a embalar, preparar y controlar los pedidos antes de cargarlos en los vehículos; incluye áreas de consolidación, embalaje y control de salidas.",
+    "apareceEn": "t1-2"
+  },
+  {
+    "id": "layout-u",
+    "termino": "Almacén en forma de U",
+    "definicion": "Layout más típico: el flujo entra por recepción, pasa al almacenamiento al fondo y sale por despacho adyacente a recepción, compartiendo muelles y con un solo acceso.",
+    "apareceEn": "t1-2"
+  },
+  {
+    "id": "flujo-directo",
+    "termino": "Almacén de flujo directo",
+    "definicion": "Distribución en línea recta ideal solo para operaciones de cross docking, pero que dificulta organizar los materiales en sistemas ABC según rotaciones.",
+    "apareceEn": "t1-2"
+  },
+  {
+    "id": "lead-time",
+    "termino": "Lead time",
+    "definicion": "Tiempo que transcurre desde que la empresa recibe el pedido de un producto hasta que lo entrega al cliente (puede incluir fabricación, preparación y transporte).",
+    "apareceEn": "t1-2"
+  },
+  {
+    "id": "centro-gravedad",
+    "termino": "Método del centro de gravedad",
+    "definicion": "Herramienta para elegir ubicación calculando el punto medio geográfico ponderado por la demanda/consumo de cada destino: X = Σ(x·v)/Σv, Y = Σ(y·v)/Σv.",
+    "apareceEn": "t1-2"
+  },
+  {
+    "id": "media-ponderada",
+    "termino": "Media ponderada",
+    "definicion": "Método numérico analítico que puntúa cada ubicación en varios criterios, multiplica cada nota por su peso relativo y elige la alternativa con mayor total.",
+    "apareceEn": "t1-2"
+  },
+  {
+    "id": "canal-aproximacion",
+    "termino": "Canal de aproximación",
+    "definicion": "Recorrido desde la extracción de materias primas hasta el consumo final; suma canal de aprovisionamiento y canal de distribución (directo, corto o largo).",
+    "apareceEn": "t1-2"
+  },
+  {
+    "id": "nivel-servicio",
+    "termino": "Nivel de servicio",
+    "definicion": "Capacidad práctica de una empresa para atender la demanda de sus productos y servicios (el 100 % sería atender todos los pedidos de todos los clientes).",
+    "apareceEn": "t1-2"
+  },
+  {
+    "id": "gastos-semivariables",
+    "termino": "Gastos semivariables",
+    "definicion": "Costes que permanecen fijos en un tramo de actividad x pero dan un salto al pasar a x+1, necesitando otro tramo para rentabilizarse.",
+    "apareceEn": "t1-2"
+  },
+  {
+    "id": "criterios-5s",
+    "termino": "Criterios 5S",
+    "definicion": "Metodología para organizar espacios de trabajo ordenados, limpios y despejados, reduciendo estrés y riesgos derivados del desorden.",
+    "apareceEn": "t1-2"
+  },
+  {
+    "id": "carrusel-horizontal",
+    "termino": "Carrusel horizontal",
+    "definicion": "Sistema rotatorio modular específico para cajas estándar con extracción automática frontal, Pick-to-Light y valla de seguridad.",
+    "apareceEn": "t1-3"
+  },
+  {
+    "id": "vml-lanzadera",
+    "termino": "VML o lanzadera",
+    "definicion": "Sistema de almacenaje automático vertical donde una lanzadera extrae la bandeja solicitada en pantalla y la lleva al puesto ergonómico de picking.",
+    "apareceEn": "t1-3"
+  },
+  {
+    "id": "miniload",
+    "termino": "Miniload (mini-carga)",
+    "definicion": "Sistema AS/RS con transelevadores robotizados para unidades de carga ligeras y pequeñas con alta rotación (hueco simple o múltiple).",
+    "apareceEn": "t1-3"
+  },
+  {
+    "id": "estanterias-convencionales",
+    "termino": "Estanterías convencionales",
+    "definicion": "Estanterías y pasillos que permiten acceso directo a cada pallet con carretilla; pueden ser de fondo simple o de fondo doble (horquillas telescópicas).",
+    "apareceEn": "t1-3"
+  },
+  {
+    "id": "estanterias-compactas",
+    "termino": "Estanterías compactas",
+    "definicion": "Sistema con calles interiores de carga por donde entra la carretilla: casi duplica la capacidad frente a las convencionales, pero pierde el acceso directo a cada pallet.",
+    "apareceEn": "t1-3"
+  },
+  {
+    "id": "drive-in-drive-through",
+    "termino": "Drive In / Drive Through",
+    "definicion": "Drive In usa un único pasillo (LIFO: carga ABCD, descarga DCBA); Drive Through usa dos pasillos de carga y descarga (FIFO: carga y descarga ABCD).",
+    "apareceEn": "t1-3"
+  },
+  {
+    "id": "estanterias-push-back",
+    "termino": "Estanterías push-back",
+    "definicion": "Sistema por acumulación de hasta cuatro pallets en fondo sobre carros desplazados por empuje; permite una referencia por nivel, pero solo LIFO.",
+    "apareceEn": "t1-3"
+  },
+  {
+    "id": "estanterias-dinamicas",
+    "termino": "Estanterías dinámicas",
+    "definicion": "Estanterías compactas inclinadas un 3–4 % con rodillos por gravedad que garantizan el flujo FIFO estricto.",
+    "apareceEn": "t1-3"
+  }
 ]

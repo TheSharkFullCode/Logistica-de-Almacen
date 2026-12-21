@@ -1138,5 +1138,24 @@
         "color": "morado"
       }
     ]
+  },
+  {
+    "id": "ilu-mapa-t1-3",
+    "tipo": "flujo",
+    "titulo": "Mapa del tema 1.3 · Equipos automáticos y sistemas de estanterías",
+    "nodos": [
+      {
+        "emoji": "🤖",
+        "texto": "1. Equipos automáticos",
+        "detalle": "Carrusel horizontal, VML, AS/RS y miniload",
+        "color": "azul"
+      },
+      {
+        "emoji": "📦",
+        "texto": "2. Estanterías y handling",
+        "detalle": "Convencionales, compactas, push-back y dinámicas",
+        "color": "verde"
+      }
+    ]
   }
 ]

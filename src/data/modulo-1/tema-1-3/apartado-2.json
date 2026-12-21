@@ -1,0 +1,811 @@
+{
+  "id": "t1-3-l2",
+  "numero": 2,
+  "titulo": "La carga, descarga y posicionamiento de mercancías (el handling)",
+  "emoji": "📦",
+  "guia": {
+    "aprenderas": [
+      "Cómo funcionan las estanterías convencionales (fondo simple y doble) y las estanterías compactas.",
+      "La diferencia clave entre Drive In (LIFO, ABCD/DCBA) y Drive Through (FIFO, ABCD/ABCD) — ligada a la Actividad 1.4 — y cómo trabajan las push-back.",
+      "Cómo operan las estanterías dinámicas por gravedad (3–4 % de pendiente, FIFO estricto), cuándo conviene no automatizar y la tabla comparativa de los 8 sistemas."
+    ],
+    "orden": [
+      "1️⃣ Base de almacenaje: convencionales y compactas → pausa ☕.",
+      "2️⃣ Acumulación: drive in / drive through y push-back → pausa ☕.",
+      "3️⃣ Flujo por gravedad y decisión final: dinámicas, almacén convencional de éxito y tabla resumen Operario a producto."
+    ],
+    "comoEstudiar": [
+      "Fíjate en dos preguntas para cada estantería: ¿tengo acceso directo a cada palé? y ¿trabaja en FIFO o en LIFO? Repasa la tabla final de 8 sistemas antes del test."
+    ]
+  },
+  "bloques": [
+    {
+      "id": "t1-3-l2-convencionales",
+      "tipo": "tarjetas",
+      "titulo": "Estanterías convencionales (fondo simple y fondo doble)",
+      "emoji": "🗄️",
+      "estado": "completo",
+      "examen": true,
+      "ideaClave": "Las estanterías convencionales dan acceso directo a cada pallet con una carretilla; pueden ser de fondo simple o de fondo doble (horquillas telescópicas).",
+      "enCorto": [
+        "El tipo de carretilla define la altura de la estantería y el ancho mínimo del pasillo.",
+        "Son ideales cuando hay muchas referencias distintas, pocos pallets por referencia o picking directo en estantería."
+      ],
+      "textoOficial": [
+        "Las estanterías convencionales son un conjunto de estanterías y pasillos de almacenaje dispuestos estratégicamente de modo que permitan almacenar de forma segura y organizada el máximo número de unidades de carga aprovechando el espacio disponible.",
+        "Uno de los grandes beneficios de las estanterías convencionales es que permiten el acceso directo a cada pallet con la única ayuda de una carretilla.",
+        "Dependiendo del tipo de carretilla o equipo de manutención utilizado, se definirá la altura de las estanterías y el ancho mínimo de los pasillos.",
+        "Hablaremos de sistemas convencionales:",
+        "De fondo simple: Con estanterías sencillas de un solo pallet de fondo, con un único bastidor de fondo y un acceso.",
+        "De fondo doble: Dos estanterías sencillas unidas entre sí, aumentando así la capacidad de almacenaje al eliminar pasillos y poder almacenar dos pallets de fondo por cada lado del pasillo. En este caso, será necesario contar con una máquina elevadora con horquillas telescópicas.",
+        "Almacenes en los que es necesario gestionar productos paletizados con gran variedad de referencias.",
+        "Almacenes multicliente con productos heterogéneos, diversificados y con alta rotación.",
+        "Almacenes con pocos pallets por referencia.",
+        "Almacenes con pallets de tamaños muy variados o con productos voluminosos.",
+        "Almacenes con productos no paletizados (contenedores, retractilados…).",
+        "Almacenes en los que el acceso a cada pallet sea un factor determinante.",
+        "Almacenes donde se requiere llevar a cabo operaciones de picking directamente en las estanterías."
+      ],
+      "concepto": {
+        "termino": "Gran beneficio de las estanterías convencionales",
+        "definicion": "Uno de los grandes beneficios de las estanterías convencionales es que permiten el acceso directo a cada pallet con la única ayuda de una carretilla.",
+        "claves": [
+          "acceso directo a cada pallet",
+          "carretilla"
+        ]
+      },
+      "items": [
+        {
+          "id": "conv-simple",
+          "emoji": "1️⃣",
+          "titulo": "Fondo simple",
+          "textoOficial": [
+            "De fondo simple: Con estanterías sencillas de un solo pallet de fondo, con un único bastidor de fondo y un acceso."
+          ],
+          "enCorto": [
+            "Un solo pallet de fondo con un único bastidor y acceso directo inmediato."
+          ],
+          "pareja": true
+        },
+        {
+          "id": "conv-doble",
+          "emoji": "2️⃣",
+          "titulo": "Fondo doble",
+          "textoOficial": [
+            "De fondo doble: Dos estanterías sencillas unidas entre sí, aumentando así la capacidad de almacenaje al eliminar pasillos y poder almacenar dos pallets de fondo por cada lado del pasillo. En este caso, será necesario contar con una máquina elevadora con horquillas telescópicas."
+          ],
+          "enCorto": [
+            "Dos estanterías unidas (2 pallets de fondo por lado); elimina pasillos pero exige horquillas telescópicas."
+          ]
+        }
+      ],
+      "ejemplo": "Un almacén multicliente con 3.000 referencias distintas y solo 2 o 3 pallets por artículo monta estanterías convencionales para coger cualquier pallet sin mover otros.",
+      "ojo": "Recuerda el requisito técnico del fondo doble: necesita una máquina elevadora con horquillas telescópicas.",
+      "puente": "Cuando tienes pocas referencias pero muchísimos pallets de cada una, toca compactar pasillos con estanterías compactas."
+    },
+    {
+      "id": "t1-3-l2-compactas",
+      "tipo": "lista",
+      "titulo": "Estanterías compactas",
+      "emoji": "🧱",
+      "estado": "completo",
+      "examen": true,
+      "siglas": [
+        "FIFO",
+        "LIFO"
+      ],
+      "ideaClave": "Las estanterías compactas crean calles interiores por donde entra la carretilla: casi duplican la capacidad, pero pierden el acceso directo a cada pallet.",
+      "enCorto": [
+        "Son ideales para productos homogéneos de baja rotación con muchos pallets por referencia, cámaras frigoríficas o suelo caro.",
+        "Admiten tanto LIFO (si la caducidad no manda) como FIFO (si la caducidad importa)."
+      ],
+      "textoOficial": [
+        "Las estanterías compactas son la solución que aparece compactando el espacio ocupado por las estanterías convencionales.",
+        "Al igual que en una ciudad, se crean calles interiores de carga dispuestas en paralelo. Cada una de las calles tiene carriles de apoyo a ambos lados y dispuestos en distintos niveles, donde se ubican los pallets. Para depositarlos o extraerlos, las carretillas deben circular por el interior de las calles, con la carga",
+        "Aprovechando el espacio de esta manera, se duplica prácticamente la capacidad del almacén con respecto a la paletización convencional. Eso sí, se pierde el acceso directo a cada pallet. Es por lo tanto una solución más adecuada para productos homogéneos con gran cantidad de pallets por referencia.",
+        "Será la cantidad de referencias, la cantidad que haya de cada una de ellas, las carretillas y el espacio disponibles y el tiempo que la carga permanezca almacenada lo que determine el número de calles y la profundidad y la altura de éstas.",
+        "Almacenes con productos homogéneos de baja rotación y con gran cantidad de pallets.",
+        "Almacenes que funcionan como pulmón de expediciones o fabricación.",
+        "Almacenes en los que el acceso a cada pallet no es determinante.",
+        "Almacenes en los que el precio del suelo es elevado.",
+        "Sistema idóneo para cámaras frigoríficas, tanto de refrigeración como de congelación.",
+        "Solución apta tanto para productos que requieran un sistema LIFO (cuando la fecha de caducidad no es lo primordial), como para productos que requieran un sistema FIFO (cuando la fecha de caducidad es importante).",
+        "Almacenes con diferentes formatos de unidades de carga, ya que las estanterías compactas son fácilmente adaptables a cualquier espacio, peso o tamaño de la mercancía a almacenar."
+      ],
+      "concepto": {
+        "termino": "Capacidad de las estanterías compactas",
+        "definicion": "Aprovechando el espacio de esta manera, se duplica prácticamente la capacidad del almacén con respecto a la paletización convencional.",
+        "claves": [
+          "duplica prácticamente la capacidad",
+          "paletización convencional"
+        ]
+      },
+      "items": [
+        {
+          "id": "comp-1",
+          "emoji": "❄️",
+          "titulo": "Cámaras frigoríficas y suelo caro",
+          "textoOficial": [
+            "Almacenes en los que el precio del suelo es elevado.",
+            "Sistema idóneo para cámaras frigoríficas, tanto de refrigeración como de congelación."
+          ],
+          "enCorto": [
+            "Aprovechan cada metro cúbico cuando el suelo o mantener el frío cuesta mucho."
+          ]
+        },
+        {
+          "id": "comp-2",
+          "emoji": "📦",
+          "titulo": "Homogéneos y pulmón",
+          "textoOficial": [
+            "Almacenes con productos homogéneos de baja rotación y con gran cantidad de pallets.",
+            "Almacenes que funcionan como pulmón de expediciones o fabricación.",
+            "Almacenes en los que el acceso a cada pallet no es determinante."
+          ],
+          "enCorto": [
+            "Productos homogéneos, baja rotación, muchos pallets y función de pulmón sin acceso directo."
+          ]
+        },
+        {
+          "id": "comp-3",
+          "emoji": "🔄",
+          "titulo": "Compatibles con LIFO y FIFO",
+          "textoOficial": [
+            "Solución apta tanto para productos que requieran un sistema LIFO (cuando la fecha de caducidad no es lo primordial), como para productos que requieran un sistema FIFO (cuando la fecha de caducidad es importante).",
+            "Almacenes con diferentes formatos de unidades de carga, ya que las estanterías compactas son fácilmente adaptables a cualquier espacio, peso o tamaño de la mercancía a almacenar."
+          ],
+          "enCorto": [
+            "Válidas para LIFO o FIFO y adaptables a distintos formatos de carga."
+          ]
+        }
+      ],
+      "ejemplo": "Una cámara de congelación de verduras a −20 °C usa estanterías compactas para almacenar casi el doble de pallets en el mismo volumen refrigerado.",
+      "ojo": "La gran contrapartida de las compactas: casi duplican capacidad frente a las convencionales, pero pierdes el acceso directo a cada pallet.",
+      "puente": "Tras esta pausa, vemos los dos modos de trabajar dentro de las estanterías compactas: Drive In y Drive Through.",
+      "pausa": [
+        {
+          "id": "pz-t13-2-1-1",
+          "tipo": "test",
+          "enunciado": "¿Qué equipamiento adicional exige una estantería convencional de fondo doble?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Una valla perimetral con Pick-to-Light."
+            },
+            {
+              "id": "b",
+              "texto": "Una máquina elevadora con horquillas telescópicas."
+            },
+            {
+              "id": "c",
+              "texto": "Rodillos inclinados al 4 %."
+            }
+          ],
+          "correcta": "b",
+          "explicacion": "Al almacenar dos pallets de fondo por cada lado del pasillo, el fondo doble requiere horquillas telescópicas."
+        },
+        {
+          "id": "pz-t13-2-1-2",
+          "tipo": "test",
+          "enunciado": "¿Qué se gana y qué se pierde con las estanterías compactas frente a las convencionales?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Se duplica prácticamente la capacidad del almacén, pero se pierde el acceso directo a cada pallet."
+            },
+            {
+              "id": "b",
+              "texto": "Se gana acceso directo a cada pallet, pero se reduce a la mitad la capacidad."
+            },
+            {
+              "id": "c",
+              "texto": "Solo sirven para cajas pequeñas de menos de 2 kg."
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Compactar los pasillos casi duplica la capacidad a cambio de perder el acceso directo a cada pallet individual."
+        }
+      ]
+    },
+    {
+      "id": "t1-3-l2-drive-in-through",
+      "tipo": "tarjetas",
+      "titulo": "Estanterías drive in y drive through",
+      "emoji": "🚜",
+      "estado": "completo",
+      "examen": true,
+      "siglas": [
+        "FIFO",
+        "LIFO"
+      ],
+      "ideaClave": "Drive In usa 1 pasillo (LIFO: carga ABCD y descarga DCBA); Drive Through usa 2 pasillos (FIFO: carga ABCD y descarga ABCD). Clave en la Actividad 1.4.",
+      "enCorto": [
+        "Drive In es lo más usado en compactas porque solo exige una entrada, pero saca primero lo último que entró.",
+        "Drive Through necesita dos pasillos (entrada y salida), garantizando salida FIFO. Puedes repasar el caso práctico en la Actividad 1.4 (/actividades#act-1-4)."
+      ],
+      "textoOficial": [
+        "DRIVE IN: Debido a que requieren una sola entrada, es lo más usado en estanterías compactas. Con un único pasillo de acceso, la carga y la descarga en el mismo lado se realizan en un orden inverso (último en entrar, primero en salir). La carga sigue un orden ABCD mientras que la descarga sigue un orden DCBA.",
+        "DRIVE THROUGH: En este caso, se cuenta con dos pasillos: uno de carga y otro de descarga. La carga y la descarga se realizan en orden FIFO (primero en entrar, primero en salir). Tanto la carga como la descarga siguen la secuencia ABCD."
+      ],
+      "concepto": {
+        "termino": "Drive In frente a Drive Through",
+        "definicion": "La carga sigue un orden ABCD mientras que la descarga sigue un orden DCBA.",
+        "claves": [
+          "ABCD",
+          "DCBA"
+        ]
+      },
+      "items": [
+        {
+          "id": "dit-in",
+          "emoji": "↩️",
+          "titulo": "DRIVE IN (1 pasillo · LIFO)",
+          "textoOficial": [
+            "DRIVE IN: Debido a que requieren una sola entrada, es lo más usado en estanterías compactas. Con un único pasillo de acceso, la carga y la descarga en el mismo lado se realizan en un orden inverso (último en entrar, primero en salir). La carga sigue un orden ABCD mientras que la descarga sigue un orden DCBA."
+          ],
+          "enCorto": [
+            "Único pasillo de acceso: lo más usado en compactas. Carga ABCD → descarga DCBA (LIFO)."
+          ],
+          "pareja": true
+        },
+        {
+          "id": "dit-through",
+          "emoji": "➡️",
+          "titulo": "DRIVE THROUGH (2 pasillos · FIFO)",
+          "textoOficial": [
+            "DRIVE THROUGH: En este caso, se cuenta con dos pasillos: uno de carga y otro de descarga. La carga y la descarga se realizan en orden FIFO (primero en entrar, primero en salir). Tanto la carga como la descarga siguen la secuencia ABCD."
+          ],
+          "enCorto": [
+            "Un pasillo de carga y otro de descarga: orden FIFO. Carga ABCD → descarga ABCD."
+          ]
+        }
+      ],
+      "ejemplo": "En la Actividad 1.4 del almacén de electrodomésticos se elige Drive Through porque los muelles de entrada y salida están en lados opuestos y evita dejar mercancía de temporada antigua al fondo.",
+      "ojo": "Regla mnemotécnica infalible: Drive IN = 1 entrada = LIFO (ABCD / DCBA). Drive THROUGH = atraviesa de lado a lado = 2 pasillos = FIFO (ABCD / ABCD).",
+      "puente": "Si buscas acumulación con una sola calle pero sin que la carretilla tenga que entrar dentro de la estantería, llegan las push-back."
+    },
+    {
+      "id": "t1-3-l2-push-back",
+      "tipo": "texto",
+      "titulo": "Estanterías push-back",
+      "emoji": "⏪",
+      "estado": "completo",
+      "examen": true,
+      "siglas": [
+        "LIFO"
+      ],
+      "ideaClave": "Las estanterías push-back acumulan hasta 4 pallets en fondo sobre carros que se desplazan por empuje: admiten una referencia por nivel, pero solo en LIFO.",
+      "enCorto": [
+        "Todas las paletas de un nivel salvo la última reposan sobre carros que se empujan sobre carriles.",
+        "Ideales para media rotación (2 o más pallets por referencia), aprovechando altura y superficie; su desventaja es que solo admiten LIFO."
+      ],
+      "textoOficial": [
+        "Las estanterías push-back son un sistema de almacenaje por acumulación que permite almacenar hasta cuatro pallets en fondo por cada nivel.",
+        "Todas las paletas de un mismo nivel, a excepción de la última, se asientan sobre un conjunto de carros que se desplazan, por empuje, sobre los carriles de rodadura.",
+        "Son ideales para el almacenaje de productos de media rotación, con dos o más pallets por referencia (sistema LIFO, el último pallet que entra es el primero que sale).",
+        "Las ventajas del sistema push-back están relacionadas con un óptimo aprovechamiento del espacio, mínima pérdida de espacio en altura y la posibilidad de que cada nivel almacene una referencia distinta.",
+        "Las desventajas se asocian a que solamente permite el sistema de inventarios LIFO."
+      ],
+      "concepto": {
+        "termino": "Estanterías push-back",
+        "definicion": "Las estanterías push-back son un sistema de almacenaje por acumulación que permite almacenar hasta cuatro pallets en fondo por cada nivel.",
+        "claves": [
+          "acumulación",
+          "cuatro pallets en fondo"
+        ]
+      },
+      "ejemplo": "Un distribuidor de bebidas con 4 pallets de cada refresco guarda una referencia distinta en cada altura de la estantería push-back sin desperdiciar pasillos.",
+      "ojo": "Fíjate en la diferencia clave con las compactas clásicas: en push-back cada nivel puede almacenar una referencia distinta (hasta 4 en fondo), pero SOLO permite LIFO.",
+      "puente": "Tras esta segunda pausa, vemos el sistema por gravedad que garantiza el flujo FIFO perfecto: las estanterías dinámicas.",
+      "pausa": [
+        {
+          "id": "pz-t13-2-2-1",
+          "tipo": "test",
+          "enunciado": "En una estantería Drive In, si cargas los pallets en orden A, B, C, D, ¿en qué orden salen al descargar?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "A, B, C, D (FIFO)."
+            },
+            {
+              "id": "b",
+              "texto": "D, C, B, A (LIFO)."
+            },
+            {
+              "id": "c",
+              "texto": "En orden aleatorio."
+            }
+          ],
+          "correcta": "b",
+          "explicacion": "Drive In tiene un único pasillo (LIFO): carga ABCD y descarga en orden inverso DCBA."
+        },
+        {
+          "id": "pz-t13-2-2-2",
+          "tipo": "test",
+          "enunciado": "¿Cuál es la principal desventaja de las estanterías push-back según el temario?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "No permiten guardar más de un pallet por nivel."
+            },
+            {
+              "id": "b",
+              "texto": "Solamente permiten el sistema de inventarios LIFO."
+            },
+            {
+              "id": "c",
+              "texto": "Obligan a tener dos pasillos de acceso."
+            }
+          ],
+          "correcta": "b",
+          "explicacion": "Push-back admite hasta 4 pallets en fondo y una referencia distinta por nivel, pero solamente trabaja en LIFO."
+        }
+      ]
+    },
+    {
+      "id": "t1-3-l2-dinamicas",
+      "tipo": "pasos",
+      "titulo": "Estanterías dinámicas (flujo FIFO por gravedad)",
+      "emoji": "📐",
+      "estado": "completo",
+      "examen": true,
+      "siglas": [
+        "FIFO"
+      ],
+      "ideaClave": "Las estanterías dinámicas llevan rodillos con una inclinación del 3 al 4 %: el pallet entra arriba y baja por gravedad hasta el tope, garantizando FIFO estricto.",
+      "enCorto": [
+        "Se cargan por el extremo alto introduciendo el pallet por su lado más estrecho (patines perpendiculares a los rodillos) y se retiran por el extremo bajo.",
+        "Ideales para perecederos, alta rotación, expediciones y almacenes intermedios, con bajo mantenimiento y pocos desplazamientos."
+      ],
+      "textoOficial": [
+        "Las estanterías dinámicas son un tipo de estantería compacta que se caracterizan porque estas sí que permiten la existencia de FIFO.",
+        "Funcionan apoyándose en la inclinación de las estanterías (un 3 o un 4%), con rodillos para facilitar el movimiento de las cajas o pallets.",
+        "La carga se realiza en la parte más alta de la estantería, de manera que se desplacen por inercia y a velocidad controlada hasta el extremo inferior.",
+        "Una vez se retira el primer pallet almacenado, el siguiente se desplaza hacia el lugar de éste.",
+        "De este modo y, como se apuntaba, las estanterías dinámicas son el único sistema de almacenaje que responde a las exigencias del flujo FIFO, ya que como se ha descrito el primer pallet en entrar es también el primero en salir.",
+        "Se podría decir que las aplicaciones de este sistema dinámico son sobre todo aplicables al sector de la distribución y muy recomendables para productos que tengan una gran rotación:",
+        "Cada nivel de estantería, ligeramente inclinado, incorpora un número determinado de rodillos que, a modo de largueros, soportan y hacen rodar los pallets y unidades de carga a lo largo del mismo.",
+        "La carretilla deposita el pallet en la entrada del nivel que es su punto más elevado. El pallet se desliza por la pendiente y así sucesivamente hasta llenar la calle. Los pallets deben introducirse por su lado más estrecho, de modo que los patines queden perpendiculares a los rodillos, para facilitar su rodadura.",
+        "El pallet, por efecto de la gravedad, se desliza por el nivel hasta encontrar el tope, que puede ser un retenedor o bien el siguiente pallet almacenado.",
+        "En el otro extremo, el elemento de elevación recogerá, consecutivamente, los pallets que van siendo depositados y compactados. Así el primero en entrar será el primero en salir, asegurando una rotación perfecta del stock.",
+        "Productos perecederos o con fechas de caducidad reducidas.",
+        "Almacenes intermedios, entre dos zonas de trabajo.",
+        "Zonas de expediciones, donde los pallets tengan que extraerse con gran agilidad.",
+        "Almacenes de espera.",
+        "Realización de pedidos.",
+        "Gran aprovechamiento de la superficie.",
+        "Flujo continuo del producto.",
+        "Reducción de movimientos dado que el operario apenas necesita desplazarse.",
+        "Se pueden adaptar a cualquier tipo de unidad de carga.",
+        "Requieren niveles bajos de mantenimiento."
+      ],
+      "concepto": {
+        "termino": "Estanterías dinámicas",
+        "definicion": "Funcionan apoyándose en la inclinación de las estanterías (un 3 o un 4%), con rodillos para facilitar el movimiento de las cajas o pallets.",
+        "claves": [
+          "3 o un 4%",
+          "rodillos"
+        ]
+      },
+      "items": [
+        {
+          "id": "din-1",
+          "emoji": "1️⃣",
+          "titulo": "Rodillos inclinados (3–4 %)",
+          "textoOficial": [
+            "Cada nivel de estantería, ligeramente inclinado, incorpora un número determinado de rodillos que, a modo de largueros, soportan y hacen rodar los pallets y unidades de carga a lo largo del mismo."
+          ],
+          "enCorto": [
+            "Cada nivel inclinado incorpora rodillos que soportan y hacen rodar pallets o cajas."
+          ]
+        },
+        {
+          "id": "din-2",
+          "emoji": "2️⃣",
+          "titulo": "Entrada por el punto alto",
+          "textoOficial": [
+            "La carretilla deposita el pallet en la entrada del nivel que es su punto más elevado. El pallet se desliza por la pendiente y así sucesivamente hasta llenar la calle. Los pallets deben introducirse por su lado más estrecho, de modo que los patines queden perpendiculares a los rodillos, para facilitar su rodadura."
+          ],
+          "enCorto": [
+            "La carretilla carga arriba por el lado más estrecho (patines perpendiculares a los rodillos)."
+          ]
+        },
+        {
+          "id": "din-3",
+          "emoji": "3️⃣",
+          "titulo": "Deslizamiento por gravedad",
+          "textoOficial": [
+            "El pallet, por efecto de la gravedad, se desliza por el nivel hasta encontrar el tope, que puede ser un retenedor o bien el siguiente pallet almacenado."
+          ],
+          "enCorto": [
+            "Baja a velocidad controlada hasta el retenedor o hasta el pallet anterior."
+          ]
+        },
+        {
+          "id": "din-4",
+          "emoji": "4️⃣",
+          "titulo": "Extracción FIFO en el extremo bajo",
+          "textoOficial": [
+            "En el otro extremo, el elemento de elevación recogerá, consecutivamente, los pallets que van siendo depositados y compactados. Así el primero en entrar será el primero en salir, asegurando una rotación perfecta del stock."
+          ],
+          "enCorto": [
+            "Al sacar el primero, el siguiente avanza solo: rotación FIFO perfecta."
+          ]
+        }
+      ],
+      "ejemplo": "Una central láctea carga yogures por el pasillo trasero de la estantería dinámica; en el pasillo delantero siempre sale primero el lote con fecha de caducidad más próxima.",
+      "ojo": "Apunta dos datos exactos de examen: la pendiente es del 3 al 4 % y los pallets se meten por su lado más estrecho para que los patines queden perpendiculares a los rodillos.",
+      "puente": "Después de ver tantos sistemas automáticos y dinámicos, conviene parar un segundo: ¿siempre hace falta automatizar?"
+    },
+    {
+      "id": "t1-3-l2-convencional-exito",
+      "tipo": "texto",
+      "titulo": "¿Automatizar o no? Un almacén convencional de éxito",
+      "emoji": "💡",
+      "estado": "completo",
+      "ideaClave": "Automatizar no es siempre la única receta: un almacén convencional bien diseñado también puede ser un caso de éxito incluso con productos de alta rotación.",
+      "enCorto": [
+        "No te dejes llevar por la idea de que solo lo automático funciona bien.",
+        "Elegir un sistema convencional bien dimensionado ahorra inversión y mantiene flexibilidad cuando el negocio cambia."
+      ],
+      "textoOficial": [
+        "Podríamos pensar, después de lo visto, que el almacén automatizado es el camino lógico para el éxito. Sin embargo, el almacenamiento convencional puede ser una receta para un gran sistema de almacenamiento.",
+        "En el siguiente artículo de Mecalux, llamado un almacén convencional para productos de alta rotación, se expone un caso de éxito de almacén convencional."
+      ],
+      "concepto": {
+        "termino": "Éxito del almacenamiento convencional",
+        "definicion": "Sin embargo, el almacenamiento convencional puede ser una receta para un gran sistema de almacenamiento.",
+        "claves": [
+          "almacenamiento convencional",
+          "gran sistema de almacenamiento"
+        ]
+      },
+      "ejemplo": "Un mayorista con referencias que cambian cada temporada mantiene estanterías convencionales con gestión ágil y logra entregas rápidas sin atarse a una instalación rígida.",
+      "ojo": "Automatizar da densidad y velocidad, pero es caro y difícil de modificar: la mejor solución siempre depende del producto, la rotación y el presupuesto.",
+      "puente": "Para decidir de un vistazo entre las 8 soluciones del tema, cerramos con la tabla resumen «Operario a producto»."
+    },
+    {
+      "id": "t1-3-l2-tabla-operario-producto",
+      "tipo": "tabla",
+      "titulo": "Tabla resumen · Operario a producto",
+      "emoji": "📊",
+      "estado": "completo",
+      "examen": true,
+      "siglas": [
+        "AS/RS",
+        "VML",
+        "FIFO"
+      ],
+      "ideaClave": "La tabla compara los 8 sistemas del tema (convencional, compactas, push-back, dinámicas, AS/RS, miniload, VML y carrusel) por unidad de carga, ventajas y desventajas.",
+      "enCorto": [
+        "Convencional destaca por facilidad de implantación y cambio; compactas, push-back y dinámicas optimizan superficie.",
+        "Los 4 sistemas automáticos (AS/RS, miniload, VML y carrusel) ganan en control y capacidad pero comparten alto coste de adquisición y dificultad para modificarlos."
+      ],
+      "textoOficial": [
+        "OPERARIO A PRODUCTO: comparativa de sistemas por unidad de carga, ventajas y desventajas (Convencional, Compactas, Push-back, Dinámicas, AS/RS, Miniload, VML y Carrusel)."
+      ],
+      "tabla": {
+        "columnas": [
+          "Sistema",
+          "Ud. Carga",
+          "Ventajas",
+          "Desventajas"
+        ],
+        "filas": [
+          [
+            "Convencional",
+            "Pallets/cajas/unidades",
+            "Fácil implantación y modificación",
+            "Bajo aprovechamiento del espacio"
+          ],
+          [
+            "Compactas",
+            "Pallets/cajas",
+            "Grandes cantidades en poco espacio",
+            "Una referencia por pasillo. Para pocas referencias y mucho stock"
+          ],
+          [
+            "Push-back",
+            "Pallet",
+            "Más de un pallet en el mismo hueco. Buen rendimiento superficial",
+            "Necesidad de pallets en óptimo estado. Alto mantenimiento"
+          ],
+          [
+            "Dinámicas",
+            "Pallets/cajas",
+            "Permite FIFO. Buen rendimiento superficial",
+            "Necesidad de pallets o cajas con embalajes en óptimo estado. Alto coste de adquisición"
+          ],
+          [
+            "AS/RS",
+            "Pallets",
+            "Gran capacidad de almacenaje. Altos niveles de productividad",
+            "Difícil de modificar. Alto coste de adquisición"
+          ],
+          [
+            "Miniload",
+            "Cajas",
+            "Muchas referencias en poco espacio. Control de existencias integrado. Aprovechamiento en altura",
+            "Difícil de modificar. Alto coste de adquisición. Inversión en bandejas y cajas"
+          ],
+          [
+            "VML",
+            "Cajas",
+            "Muchas referencias en poco espacio. Control de existencias integrado. Flexibilidad en la configuración.",
+            "Difícil de modificar. Alto coste de adquisición"
+          ],
+          [
+            "Carrusel",
+            "Cajas",
+            "Muchas referencias en poco espacio. Control de existencias integrado",
+            "Difícil de modificar. Alto coste de adquisición"
+          ]
+        ]
+      },
+      "ejemplo": "Si necesitas muchas cajas de referencias distintas con control de existencias integrado, la tabla te apunta a Miniload, VML o Carrusel; si buscas modificar la nave fácil, te señala Convencional.",
+      "ojo": "Fíjate en el patrón de la columna Desventajas: Push-back y Dinámicas exigen pallets/embalajes en óptimo estado; los 4 automáticos son caros y difíciles de modificar.",
+      "puente": "Has terminado el apartado 2. Repasa la chuleta, haz el test de repaso y ve al cierre del tema 1.3 para el test final del tema."
+    }
+  ],
+  "resumen": [
+    "Las estanterías convencionales dan acceso directo a cada pallet (fondo simple o doble con horquillas telescópicas); las compactas casi duplican capacidad perdiendo ese acceso directo.",
+    "En compactas, Drive In usa 1 pasillo (LIFO: ABCD/DCBA) y Drive Through usa 2 pasillos (FIFO: ABCD/ABCD); push-back acumula hasta 4 pallets en fondo sobre carros solo en LIFO.",
+    "Las estanterías dinámicas usan rodillos inclinados al 3–4 % por gravedad para garantizar FIFO estricto.",
+    "No siempre conviene automatizar: la tabla «Operario a producto» resume unidad de carga, ventajas y desventajas de los 8 sistemas del tema."
+  ],
+  "chuleta": [
+    {
+      "emoji": "🗄️",
+      "concepto": "Estanterías convencionales",
+      "clave": "Acceso directo a cada pallet. Fondo simple (1) o fondo doble (2, requiere horquillas telescópicas)."
+    },
+    {
+      "emoji": "🧱",
+      "concepto": "Estanterías compactas",
+      "clave": "Calles interiores: casi duplican capacidad, pierden acceso directo; ideales en cámaras frigoríficas y suelo caro."
+    },
+    {
+      "emoji": "🚜",
+      "concepto": "Drive In vs. Drive Through",
+      "clave": "Drive In: 1 pasillo, LIFO (ABCD → DCBA). Drive Through: 2 pasillos, FIFO (ABCD → ABCD).",
+      "actividad": "1.4"
+    },
+    {
+      "emoji": "⏪",
+      "concepto": "Estanterías push-back",
+      "clave": "Acumulación hasta 4 pallets en fondo sobre carros por empuje; 1 referencia por nivel, solo LIFO."
+    },
+    {
+      "emoji": "📐",
+      "concepto": "Estanterías dinámicas",
+      "clave": "Pendiente 3–4 % con rodillos por gravedad; pallets por el lado estrecho; rotación FIFO perfecta."
+    },
+    {
+      "emoji": "💡",
+      "concepto": "¿Automatizar siempre?",
+      "clave": "No: un almacén convencional bien gestionado también puede ser un caso de éxito con menos rigidez."
+    },
+    {
+      "emoji": "📊",
+      "concepto": "Tabla: 4 sistemas manuales",
+      "clave": "Convencional (fácil cambio), Compactas (mucho stock/pocas ref.), Push-back y Dinámicas (pallets en óptimo estado)."
+    },
+    {
+      "emoji": "🤖",
+      "concepto": "Tabla: 4 automáticos",
+      "clave": "AS/RS (pallets), Miniload, VML y Carrusel (cajas): alto control/capacidad, pero caros y difíciles de modificar."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "t13-2-r1",
+      "tipo": "test",
+      "enunciado": "¿Cuál es uno de los grandes beneficios de las estanterías convencionales?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Permiten el acceso directo a cada pallet con la única ayuda de una carretilla."
+        },
+        {
+          "id": "b",
+          "texto": "Eliminan por completo todos los pasillos del almacén."
+        },
+        {
+          "id": "c",
+          "texto": "Obligan a usar siempre el flujo LIFO."
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Su principal ventaja es el acceso directo a cada pallet individual con una carretilla."
+    },
+    {
+      "id": "t13-2-r2",
+      "tipo": "test",
+      "enunciado": "¿Para qué tipo de almacén son especialmente idóneas las estanterías compactas?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Almacenes con miles de referencias distintas y un solo pallet por referencia."
+        },
+        {
+          "id": "b",
+          "texto": "Cámaras frigoríficas y almacenes con productos homogéneos de baja rotación y gran cantidad de pallets."
+        },
+        {
+          "id": "c",
+          "texto": "Tiendas pequeñas sin carretillas."
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Las compactas brillan en cámaras frigoríficas, suelo caro y productos homogéneos con muchos pallets por referencia."
+    },
+    {
+      "id": "t13-2-r3",
+      "tipo": "test",
+      "enunciado": "¿Cuántos pasillos utiliza una estantería Drive Through y qué flujo de salida aplica?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Un solo pasillo y flujo LIFO (ABCD / DCBA)."
+        },
+        {
+          "id": "b",
+          "texto": "Dos pasillos (carga y descarga) y flujo FIFO (ABCD / ABCD)."
+        },
+        {
+          "id": "c",
+          "texto": "Ningún pasillo porque usa lanzadera vertical."
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Drive Through dispone de un pasillo de carga y otro de descarga, garantizando FIFO (ABCD → ABCD)."
+    },
+    {
+      "id": "t13-2-r4",
+      "tipo": "test",
+      "enunciado": "¿Hasta cuántos pallets en fondo por nivel permite almacenar una estantería push-back?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Hasta dos pallets."
+        },
+        {
+          "id": "b",
+          "texto": "Hasta cuatro pallets."
+        },
+        {
+          "id": "c",
+          "texto": "Hasta doce pallets."
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "El temario indica que push-back permite almacenar hasta cuatro pallets en fondo por cada nivel."
+    },
+    {
+      "id": "t13-2-r5",
+      "tipo": "test",
+      "enunciado": "¿Qué ventaja clave ofrece el sistema push-back en cuanto a referencias?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Cada nivel puede almacenar una referencia distinta."
+        },
+        {
+          "id": "b",
+          "texto": "Garantiza siempre el flujo FIFO estricto."
+        },
+        {
+          "id": "c",
+          "texto": "No requiere mantenimiento."
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Push-back aprovecha muy bien el espacio y permite una referencia distinta en cada nivel (aunque solo en LIFO)."
+    },
+    {
+      "id": "t13-2-r6",
+      "tipo": "test",
+      "enunciado": "¿Qué inclinación aproximada tienen los niveles de rodillos en las estanterías dinámicas?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Entre un 3 % y un 4 %."
+        },
+        {
+          "id": "b",
+          "texto": "Entre un 25 % y un 30 %."
+        },
+        {
+          "id": "c",
+          "texto": "Completamente horizontales (0 %)."
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Las estanterías dinámicas funcionan con una inclinación del 3 al 4 % y rodillos."
+    },
+    {
+      "id": "t13-2-r7",
+      "tipo": "test",
+      "enunciado": "¿Cómo deben introducirse los pallets en una estantería dinámica para facilitar su rodadura?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Por su lado más estrecho, dejando los patines perpendiculares a los rodillos."
+        },
+        {
+          "id": "b",
+          "texto": "De lado, con los patines paralelos a los rodillos."
+        },
+        {
+          "id": "c",
+          "texto": "Por el extremo inferior empujando hacia arriba."
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Deben introducirse por su lado más estrecho para que los patines queden perpendiculares a los rodillos."
+    },
+    {
+      "id": "t13-2-r8",
+      "tipo": "test",
+      "enunciado": "Según la tabla «Operario a producto», ¿qué desventaja comparten Push-back y Dinámicas?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Solo sirven para cajas pequeñas."
+        },
+        {
+          "id": "b",
+          "texto": "Necesitan pallets (o cajas/embalajes) en óptimo estado."
+        },
+        {
+          "id": "c",
+          "texto": "Tienen bajo aprovechamiento superficial."
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Tanto Push-back como Dinámicas requieren pallets o embalajes en óptimo estado para rodar sin atascos."
+    },
+    {
+      "id": "t13-2-r9",
+      "tipo": "test",
+      "enunciado": "Según la tabla «Operario a producto», ¿qué dos desventajas comparten AS/RS, Miniload, VML y Carrusel?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Son difíciles de modificar y tienen un alto coste de adquisición."
+        },
+        {
+          "id": "b",
+          "texto": "No permiten control de existencias y ocupan demasiados pasillos."
+        },
+        {
+          "id": "c",
+          "texto": "Solo admiten productos perecederos."
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Los cuatro sistemas automáticos coinciden en ser difíciles de modificar y tener un alto coste de adquisición."
+    },
+    {
+      "id": "t13-2-r10",
+      "tipo": "test",
+      "enunciado": "Según la tabla «Operario a producto», ¿cuál es la unidad de carga principal de un sistema AS/RS frente a un Miniload?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "AS/RS trabaja con pallets y Miniload con cajas."
+        },
+        {
+          "id": "b",
+          "texto": "AS/RS trabaja solo con unidades sueltas y Miniload con camiones."
+        },
+        {
+          "id": "c",
+          "texto": "Ambos trabajan únicamente con líquidos a granel."
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "En la tabla resumen, AS/RS figura con Pallets y Miniload (igual que VML y Carrusel) con Cajas."
+    }
+  ]
+}
