@@ -1,0 +1,96 @@
+{
+  "tema": "t1-3",
+  "leccion": 1,
+  "titulo": "Clasificación de los equipos mecánicos que se utilizan en el almacén",
+  "paginas": [
+    2,
+    8
+  ],
+  "estado": "bruto",
+  "fuente": "1.3. Clasificación de los equipos mecánicos que se utilizan en el almacén.pdf",
+  "secciones": [
+    {
+      "id": "t1-3-l1-transporte-horizontal",
+      "titulo": "Transporte horizontal · Carrusel horizontal con extracción automática",
+      "paginas": [
+        2,
+        3
+      ],
+      "textoOficial": [
+        "Los carruseles horizontales con extracción automática son sistemas rotatorios específicos para cajas. Utilizan el carrusel como sistema de almacenaje de cajas estándar y dispone de un sistema frontal para la manipulación.",
+        "Es válido para cualquier entorno, gracias a su escasa altura y a su estructura completamente modular, se transporta con facilidad y puede instalarse sin problemas en el lugar requerido.",
+        "Los tiempos de transporte y almacenamiento optimizados así como las preparaciones de pedidos asistidas por ordenador garantizan un excelente Return-on-Investment (ROI)."
+      ],
+      "listas": [
+        {
+          "titulo": "Ventajas del carrusel horizontal con extracción automática",
+          "items": [
+            "Acceso permanente a las mercancías de los artículos se almacenan de manera compacta en el espacio más reducido posible, produciendo tiempos de espera mínimos.",
+            "Precisión más alta en la recogida mediante el sistema asistido por ordenador Pick-to-Light.",
+            "Aumento de la satisfacción del cliente mediante la mejora de procesos.",
+            "Flexibilidad para realizar diferentes tareas de forma rápida y sencilla.",
+            "Seguridad en el almacén: el dispositivo está completamente protegido por una valla de protección que evita accidentes laborales y un acceso no autorizado."
+          ]
+        }
+      ],
+      "pendiente": [],
+      "enWeb": null
+    },
+    {
+      "id": "t1-3-l1-transporte-vertical",
+      "titulo": "Transporte vertical · VML o lanzadera",
+      "paginas": [
+        4,
+        5
+      ],
+      "textoOficial": [
+        "El VML o lanzadera es un sistema de almacenaje automático vertical que permite optimizar el trabajo y aprovechar al máximo el espacio disponible. Está formado por una estructura portante en la que la entrada y la salida de las mercancías están automatizadas gracias a una lanzadera o mecanismo extractor y elevador.",
+        "El operario selecciona en la pantalla el producto deseado y la lanzadera se desplaza en vertical hasta el nivel en el que está ubicado, extrae la bandeja correspondiente y la lleva hasta el puesto de picking o mesa de salida."
+      ],
+      "listas": [
+        {
+          "titulo": "Ventajas de la utilización del VML",
+          "items": [
+            "Máxima utilización del espacio útil.",
+            "Acceso rápido a los productos.",
+            "Protección de los productos.",
+            "Puesto de trabajo ergonómico y eficiente.",
+            "Posibilidad de gestión informatizada"
+          ]
+        }
+      ],
+      "pendiente": [],
+      "enWeb": null
+    },
+    {
+      "id": "t1-3-l1-transporte-mixto",
+      "titulo": "Transporte mixto · AS/RS y miniload",
+      "paginas": [
+        6,
+        8
+      ],
+      "textoOficial": [
+        "Los sistemas automáticos de almacenaje y recuperación (AS/RS) permiten almacenar y recuperar automáticamente pallets, cajas o cubetas. Es posible aumentar la densidad de almacenaje hasta en un 60%.",
+        "Un sistema AS/RS puede resultar ventajoso en numerosas fases del proceso logístico del almacén:",
+        "La selección del sistema automático de almacenaje y recuperación (AS/RS) adecuado para su situación específica dependerá de la capacidad de almacenaje y de la producción que se requieran.",
+        "Os recomendamos el siguiente post del blog de Honeywell: https://sps.honeywell.com/mx/es/products/automation/solutions-by-technology/asrs-systems",
+        "El sistema miniload (en castellano mini-carga) es un sistema AS/RS para el almacenaje de unidades de carga ligeras y de pequeñas dimensiones con alta rotación de referencias. Este sistema utiliza equipos robotizados para la manipulación de las cargas; los transelevadores varían en su tipología y funcionamiento en función de la unidad de carga a manipular.",
+        "Se trata de un sistema de alta densidad debido a la reducción de los pasillos de trabajo y el aprovechamiento del área en superficie y altura; rápido pues posibilita la reducción de los tiempos de respuesta e incremento de la productividad gracias al uso de transelevadores automáticos; y fiable, ya que permite el inventariado diario de los productos almacenados y minimiza los errores en la manipulación de las unidades de carga. Este sistema de almacenaje puede ser de hueco simple o múltiple."
+      ],
+      "listas": [
+        {
+          "titulo": "Fases en las que un AS/RS resulta ventajoso",
+          "items": [
+            "Almacenaje a granel.",
+            "Preparación de pedidos y reposición.",
+            "Consolidación de pedidos."
+          ]
+        }
+      ],
+      "pendiente": [
+        "En el PDF la frase «La selección del sistema… AS/RS…» aparece dos veces seguidas: se deja una."
+      ],
+      "enWeb": null
+    }
+  ]
+}
