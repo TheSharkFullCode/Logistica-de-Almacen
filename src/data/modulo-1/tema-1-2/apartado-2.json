@@ -63,7 +63,8 @@
           ],
           "enCorto": [
             "Arrancar desde cero eligiendo zonas según la carga y el espacio."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-plano-planta.png"
         },
         {
           "id": "sit-2",
@@ -74,7 +75,8 @@
           ],
           "enCorto": [
             "Sumar nueva superficie o zonas a una nave ya operativa."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-crit-estructura.png"
         },
         {
           "id": "sit-3",
@@ -85,7 +87,8 @@
           ],
           "enCorto": [
             "Redistribuir lo que ya tienes para ganar rotación, acceso y control."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-crit-funcion.png"
         }
       ],
       "ejemplo": "Una tienda online que duplica pedidos en Navidad reorganiza su nave actual: acerca los productos más vendidos a salida para reducir recorridos y facilitar el control.",
@@ -139,7 +142,8 @@
             "Comparte muelles, facilita el cross docking y combina recorridos de entrada y picking.",
             "Ampliable en 3 direcciones y muy seguro al tener un solo acceso."
           ],
-          "pareja": true
+          "pareja": true,
+          "icono": "/fotos/iconos/ico-layout-u.png"
         },
         {
           "id": "flujo-directo",
@@ -151,7 +155,8 @@
           "enCorto": [
             "Ideal cuando solamente se hacen operaciones de cross docking.",
             "Principal desventaja: complica organizar el stock en sistemas ABC."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-flujo-directo.png"
         }
       ],
       "ejemplo": "Una plataforma de paquetería que solo clasifica y reenvía paquetes el mismo día usa flujo directo; un almacén general de repuestos prefiere forma en U para combinar stock ABC y seguridad.",
@@ -198,7 +203,8 @@
           ],
           "enCorto": [
             "Vista en planta; lo ideal son almacenes de una sola planta."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-plano-planta.png"
         },
         {
           "id": "dis-2",
@@ -209,7 +215,8 @@
           ],
           "enCorto": [
             "Columnado, electricidad, ventilación, antiincendios, seguridad, medio ambiente y accesibilidad."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-seguridad.png"
         },
         {
           "id": "dis-3",
@@ -220,7 +227,8 @@
           ],
           "enCorto": [
             "Suelos resistentes al paso de equipos de manutención, higiénicos y seguros."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-suelo-antideslizante.png"
         },
         {
           "id": "dis-4",
@@ -234,7 +242,8 @@
           ],
           "enCorto": [
             "Sin congestiones, menos tiempos, mantenimiento fácil y mayor velocidad de movimiento."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-productividad.png"
         }
       ],
       "ejemplo": "Un almacén de alimentación elige pavimento epoxi antideslizante en una sola planta y pasillos despejados: las carretillas no se cruzan y la limpieza diaria es rápida.",
@@ -332,7 +341,8 @@
             "Pros: gran rentabilidad si hay mucho volumen, control total, reutilizable y admite oficinas/compras.",
             "Contras: gran inversión, cuesta ampliar o vender y menos flexible."
           ],
-          "pareja": true
+          "pareja": true,
+          "icono": "/fotos/iconos/ico-propiedad.png"
         },
         {
           "id": "compartido",
@@ -349,7 +359,8 @@
           "enCorto": [
             "Pros: sin inversión inicial, solo costes variables y ubicación flexible.",
             "Contras: menor control, menos flexible ante cambios del mercado e idóneo solo para producto terminado."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-operador-logistico.png"
         }
       ],
       "ejemplo": "Una marca de juguetes con picos enormes solo en noviembre y diciembre contrata un operador logístico para pagar solo por los palés que ocupa cada mes.",
@@ -426,7 +437,8 @@
           "enCorto": [
             "Empresas independientes: la empresa actúa como mayorista y almacena según su demanda."
           ],
-          "pareja": true
+          "pareja": true,
+          "icono": "/fotos/iconos/ico-almacen-regional.png"
         },
         {
           "id": "rep-agen",
@@ -437,7 +449,8 @@
           ],
           "enCorto": [
             "Puntos de venta propios: almacenes cerca de la distribución con rol minorista."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-se-consume.png"
         }
       ],
       "ejemplo": "Una marca de coches que trabaja con concesionarios independientes abastece según los pedidos de cada concesionario, cuidando que no haya dos en la misma calle ni una provincia vacía.",
@@ -522,7 +535,8 @@
           ],
           "enCorto": [
             "Solo clasifican y envasan: suele bastar un almacén central en la planta."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-almacen-central.png"
         },
         {
           "id": "transf-medio",
@@ -533,7 +547,8 @@
           ],
           "enCorto": [
             "3 almacenes (materias primas, en curso y terminados); con gran volumen, regionales o de tránsito."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-producto-en-curso.png"
         },
         {
           "id": "transf-alto",
@@ -544,7 +559,8 @@
           ],
           "enCorto": [
             "Productos muy complejos: hacen falta aún más almacenes para productos intermedios."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-sector-industrial.png"
         }
       ],
       "ejemplo": "Una cooperativa que solo lava y embolsa naranjas tiene un almacén junto a la envasadora (nivel bajo); una fábrica de automóviles necesita almacenes de chapa, piezas en curso, componentes intermedios y coches terminados (nivel alto).",
@@ -595,7 +611,8 @@
           ],
           "enCorto": [
             "Resta baños, vestuarios, oficinas y todo lo que no guarde mercancía."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-plano-planta.png"
         },
         {
           "id": "cap-2",
@@ -606,7 +623,8 @@
           ],
           "enCorto": [
             "Mide hasta qué altura real puedes apilar o colocar estanterías."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-altura-almacenaje.png"
         },
         {
           "id": "cap-3",
@@ -617,7 +635,8 @@
           ],
           "enCorto": [
             "Superficie útil × altura máxima = volumen total disponible."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-sistemas-almacenaje.png"
         },
         {
           "id": "cap-4",
@@ -628,7 +647,8 @@
           ],
           "enCorto": [
             "Divide lo usado entre lo disponible: cuanto más alto el ratio, menos «aire» almacenas."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-mantenimiento-inventario.png"
         }
       ],
       "ejemplo": "Una nave de 1.000 m² con 100 m² de oficinas y vestuarios deja 900 m² útiles; con 8 m de altura ofrece 7.200 m³ máximos. Si solo ocupa 5.400 m³, su ratio es 5.400 / 7.200 = 75 %.",
@@ -670,7 +690,8 @@
           ],
           "enCorto": [
             "Perecederos muy cerca y sin intermedios; duraderos admiten almacenes lejanos o de tránsito."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-obsolescencia.png"
         },
         {
           "id": "prod-est",
@@ -682,7 +703,8 @@
           ],
           "enCorto": [
             "Más inestabilidad = más requisitos de seguridad para evitar pérdidas o catástrofes."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-estabilidad-producto.png"
         },
         {
           "id": "prod-man",
@@ -695,7 +717,8 @@
           ],
           "enCorto": [
             "Voluminosos, líquidos o áridos a granel deben sufrir los mínimos cambios de almacén."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-medios-manipulacion.png"
         }
       ],
       "ejemplo": "El pescado fresco evita almacenes intermedios (baja durabilidad), los productos químicos exigen cubetos y ventilación (inestabilidad) y la grava a granel se descarga una sola vez (baja manejabilidad).",
@@ -781,7 +804,8 @@
           ],
           "enCorto": [
             "Tipo de producto y cantidad que necesitas almacenar."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-crit-mercancia.png"
         },
         {
           "id": "loc-2",
@@ -792,7 +816,8 @@
           ],
           "enCorto": [
             "Infraestructuras, mano de obra, transporte, manipulación y costes paralelos."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-mas-costes.png"
         },
         {
           "id": "loc-3",
@@ -803,7 +828,8 @@
           ],
           "enCorto": [
             "Dónde están los consumidores, curva anual, proximidad y velocidad de entrega."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-estacionalidad.png"
         },
         {
           "id": "loc-4",
@@ -814,7 +840,8 @@
           ],
           "enCorto": [
             "Cuota de mercado frente al nivel de servicio que ofrecen para decidir sin pasarte en costes."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-activo-estrategico.png"
         }
       ],
       "ejemplo": "Una empresa de bebidas estudia abrir en un polígono barato pero a 120 km de su principal ciudad: el ahorro en suelo se pierde en combustible y en no igualar las entregas en 24 h de la competencia.",
@@ -855,7 +882,8 @@
           "enCorto": [
             "Sin intermediarios (Productor → Consumidor). Ejemplos: Apple, Inditex o marcas propias como Amazon Basics."
           ],
-          "pareja": true
+          "pareja": true,
+          "icono": "/fotos/iconos/ico-almacen-logistico.png"
         },
         {
           "id": "can-ind",
@@ -866,7 +894,8 @@
           ],
           "enCorto": [
             "Con intermediarios: detallista (2 etapas), distribuidor (3 etapas) o bróker (el más largo)."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-canal-broker.png"
         }
       ],
       "tabla": {
@@ -1036,7 +1065,8 @@
           ],
           "enCorto": [
             "Denominador común para X e Y."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-volumen-entregas.png"
         },
         {
           "id": "cg-2",
@@ -1048,7 +1078,8 @@
           ],
           "enCorto": [
             "327.500 / 1.500 = 218,33."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-crit-localizacion.png"
         },
         {
           "id": "cg-3",
@@ -1060,7 +1091,8 @@
           ],
           "enCorto": [
             "367.500 / 1.500 = 245."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-activo-estrategico.png"
         }
       ],
       "ejemplo": "En el caso de Frutas Martínez, aunque Bilbao está muy al norte (Y = 450), como solo pide 300 t frente a las 700 t de Madrid, el centro de gravedad (218,33; 245) tira hacia el centro-este.",
@@ -1166,7 +1198,8 @@
           ],
           "enCorto": [
             "Clave para Lean, Just in Time y productos frescos."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-almacen-servicio.png"
         },
         {
           "id": "mp-f2",
@@ -1177,7 +1210,8 @@
           ],
           "enCorto": [
             "Más decisivo en plantas de producción que en almacenes."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-medios-manipulacion.png"
         },
         {
           "id": "mp-f3",
@@ -1188,7 +1222,8 @@
           ],
           "enCorto": [
             "Comprobar si hay suelo disponible y su precio."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-crit-localizacion.png"
         },
         {
           "id": "mp-f4",
@@ -1199,7 +1234,8 @@
           ],
           "enCorto": [
             "Carreteras, curvas y orografía, sobre todo con carga frágil."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-superficie-rodadura.png"
         },
         {
           "id": "mp-f5",
@@ -1210,7 +1246,8 @@
           ],
           "enCorto": [
             "Influye en el coste de climatizar y proteger la mercancía."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-estacionalidad.png"
         },
         {
           "id": "mp-f6",
@@ -1221,7 +1258,8 @@
           ],
           "enCorto": [
             "Varían según ubicación, tipo y características de la nave."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-mas-costes.png"
         }
       ],
       "ejemplo": "Aunque la ubicación C saca solo un 2 en costes de instalación (peso 5 %), arrasa con un 10 en proximidad a proveedores (peso 30 %) y gana con 7,45 puntos.",

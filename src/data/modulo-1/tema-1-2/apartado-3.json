@@ -57,7 +57,8 @@
           ],
           "enCorto": [
             "Acelera el resto de procesos logísticos y reduce tiempos de proceso."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-productividad.png"
         },
         {
           "id": "ben-2",
@@ -69,7 +70,8 @@
           ],
           "enCorto": [
             "Mejora la calidad del producto y la satisfacción del cliente."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-producto-terminado.png"
         },
         {
           "id": "ben-3",
@@ -82,7 +84,8 @@
           ],
           "enCorto": [
             "Optimiza costes, la inversión en activo circulante y reduce tareas administrativas."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-precios-mercado.png"
         }
       ],
       "ejemplo": "Un almacén que ordena sus ubicaciones y digitaliza entradas reduce el tiempo de preparar cada pedido a la mitad y evita comprar stock de más que inmoviliza dinero.",
@@ -127,7 +130,8 @@
           "enCorto": [
             "Materias primas, empresas especializadas y consumidores no están en el mismo lugar."
           ],
-          "pareja": true
+          "pareja": true,
+          "icono": "/fotos/iconos/ico-crit-localizacion.png"
         },
         {
           "id": "apr-enlace",
@@ -139,7 +143,8 @@
           ],
           "enCorto": [
             "Transformación y transporte mueven el producto; el almacenaje lo mantiene en reposo y sirve de enlace."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-espera-almacen.png"
         }
       ],
       "ejemplo": "El cacao se cultiva en otro continente, se transforma en chocolate en una fábrica europea y se compra en tu barrio: los almacenes enlazan cada transporte sin romper el suministro.",
@@ -185,7 +190,8 @@
           ],
           "enCorto": [
             "Sin intermediarios; típico de productos de muy alto valor unitario (maquinaria, aviación...)."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-almacen-logistico.png"
         },
         {
           "id": "can-corto",
@@ -196,7 +202,8 @@
           ],
           "enCorto": [
             "Un único intermediario (mayorista o minorista) antes del consumidor."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-se-consume.png"
         },
         {
           "id": "can-largo",
@@ -207,7 +214,8 @@
           ],
           "enCorto": [
             "Al menos dos intermediarios (mayorista y minorista), y a veces distribuidores o agentes."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-canal-broker.png"
         }
       ],
       "ejemplo": "Un avión comercial se vende en canal directo; un mueble vendido a una tienda local usa canal corto; un refresco que pasa por mayorista y supermercado sigue un canal largo.",
@@ -377,7 +385,8 @@
           ],
           "enCorto": [
             "Prevenir atropellos/caídas, cumplir PRL (protecciones, EPI, emergencias) y asegurar estabilidad de cargas."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-seguridad.png"
         },
         {
           "id": "seg-2",
@@ -390,7 +399,8 @@
           ],
           "enCorto": [
             "Manipulación habitual entre 60 y 180 cm, ayudas mecánicas y recorridos que eviten giros repetitivos."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-equipos-manutencion.png"
         },
         {
           "id": "seg-3",
@@ -403,7 +413,8 @@
           ],
           "enCorto": [
             "Iluminación, ventilación, temperatura y ruido adecuados, espacios ordenados con 5S y zonas de descanso."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-confort-5s.png"
         },
         {
           "id": "seg-4",
@@ -416,7 +427,8 @@
           ],
           "enCorto": [
             "Procedimientos seguros estandarizados, formación continua y uso de WMS para bajar presión y errores."
-          ]
+          ],
+          "icono": "/fotos/iconos/ico-sistemas-informacion.png"
         }
       ],
       "ejemplo": "Colocar las referencias de alta rotación en baldas entre la cintura y los hombros (60–180 cm), con suelo señalizado para peatones y tareas guiadas por WMS, reduce bajas y errores de picking.",

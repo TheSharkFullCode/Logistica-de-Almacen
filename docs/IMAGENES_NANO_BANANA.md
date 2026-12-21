@@ -132,6 +132,24 @@ Asunto:
 | 70 | `ico-alta-rotacion.png` | «Zonificación» → Alta rotación | A · una ubicación de estantería pegada a la zona de picking con muchas flechas rápidas entrando y saliendo |
 | 71 | `ico-rotacion-media.png` | ídem → Rotación media | A · palés completos apilados en bloque con una flecha lenta y un calendario |
 
+## 🟣 Tanda 6 · Tema 1.2 completo (apartados 1, 2 y 3 · iconos nuevos V1)
+| # | Archivo | Dónde va | Asunto (tras estilo A) |
+|---|---|---|---|
+| 72 | `ico-embalaje.png` | Ap. 1 · «Zona de expedición» → Área de embalaje e `ilu-expedicion-3-areas` | A · una caja de cartón recibiendo film transparente protector, un rollo de cinta precintadora y plástico de burbujas al lado |
+| 73 | `ico-control-salidas.png` | Ap. 1 · «Zona de expedición» → Control de salidas e `ilu-expedicion-3-areas` | A · un portapapeles con casillas marcadas en verde delante de un palé de cajas precintado listo para salir |
+| 74 | `ico-carga-camion.png` | Ap. 1 · «Carga para camiones» e `ilu-medios-carga` | A · un camión tráiler de mercancías con remolque blanco y cabina azul aparcado junto a una rampa de carga |
+| 75 | `ico-carga-ferrocarril.png` | Ap. 1 · «Carga para ferrocarril» e `ilu-medios-carga` | A · un vagón de tren de mercancías sobre raíles con la puerta lateral abierta mostrando palés dentro |
+| 76 | `ico-carga-buque.png` | Ap. 1 · «Carga para buques» e `ilu-medios-carga` | A · un barco portacontenedores de colores pastel con una pequeña grúa portuaria cargando un contenedor |
+| 77 | `ico-carga-avion.png` | Ap. 1 · «Carga para aviones» e `ilu-medios-carga` | A · un avión de carga blanco y azul con un contenedor aéreo entrando por su bodega en una plataforma elevadora |
+| 78 | `ico-layout-u.png` | Ap. 2 · «Layout en U frente a flujo directo» e `ilu-layout-u-vs-directo` | A · pequeña planta abierta de un almacén con estanterías al fondo y una gran flecha azul curvada en forma de U conectando dos muelles contiguos en el mismo costado |
+| 79 | `ico-flujo-directo.png` | Ap. 2 · «Layout en U frente a flujo directo», `ilu-muelles-salida-recta` e `ilu-layout-u-vs-directo` | A · pequeña planta abierta de un almacén con una gran flecha naranja recta que entra por un muelle a la izquierda y sale en línea recta por otro muelle en el lado opuesto a la derecha |
+| 80 | `ico-plano-planta.png` | Ap. 2 · diseño, capacidad, `ilu-diseno-6-necesidades`, `ilu-capacidad-4-pasos` e `ilu-mapa-t1-2` | A · un plano arquitectónico azul claro desplegado con líneas de estanterías dibujadas y una escuadra y regla naranja encima |
+| 81 | `ico-operador-logistico.png` | Ap. 2 · «Almacenes propios frente a compartidos» e `ilu-propio-vs-compartido` | A · un almacén pequeño compartido con palés de distintos colores y dos manos estrechándose delante representando un operador logístico |
+| 82 | `ico-altura-almacenaje.png` | Ap. 2 · «Cómo calcular la capacidad real», `ilu-capacidad-4-pasos` e `ilu-media-ponderada-5-pasos` | A · una estantería metálica de almacén de cuatro niveles con una gran flecha vertical azul de doble punta al lado midiendo su altura máxima |
+| 83 | `ico-estabilidad-producto.png` | Ap. 2 · «Tres características del producto» → Estabilidad intrínseca | A · un bidón industrial y una caja frágil sobre un palé con un triángulo amarillo de precaución delante, sin texto |
+| 84 | `ico-canal-broker.png` | Ap. 2 y Ap. 3 · canales indirectos/largos, `ilu-canales-distribucion` e `ilu-canal-aproximacion` | A · una cadena de tres eslabones grandes de colores azul, naranja y verde conectando una fábrica pequeña con una tienda pequeña |
+| 85 | `ico-confort-5s.png` | Ap. 3 · «Comodidad y seguridad» → Confort y bienestar e `ilu-comodidad-seguridad-4` | A · una mesa de trabajo de almacén impecable y ordenada con herramientas colgadas en su sitio, una lámpara encendida y una pequeña planta verde |
+
 > En «Zonas de acceso», la tarjeta **Accesos en forma de «Y»** usará el recorte que ya existe (`acc-parte-1-acceso-y.jpg`): no hace falta crearla.
 
 ## ✅ Lo que se queda como está
@@ -148,6 +166,7 @@ Asunto:
 | 3 | Tema 1.1 · Ap. 2 | 17 | 0 |
 | 4 | Tema 1.1 · Ap. 3 | 20 | 5 |
 | 5 | Tema 1.2 · Ap. 1 | 3 | 3 |
-| | **Total: 71** | **62** | **9** |
+| 6 | Tema 1.2 · Ap. 1–3 (V1) | 14 | 0 |
+| | **Total: 85** | **76** | **9** |
 
 <p align="center">Hecho por <b>Oscar Rodríguez</b></p>
