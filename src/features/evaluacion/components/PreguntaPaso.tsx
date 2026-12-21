@@ -30,7 +30,7 @@ export default function PreguntaPaso({ numero, total, pregunta, orden, elegida, 
           const opcion = pregunta.opciones.find((o) => o.id === opcionId);
           return opcion ? (
             <button key={opcion.id} type="button" className={clase(opcion.id)} disabled={Boolean(elegida)} aria-pressed={opcion.id === elegida} onClick={() => onElegir(opcion.id)}>
-              <ConSiglas texto={opcion.texto} />
+              {opcion.texto}
             </button>
           ) : null;
         })}

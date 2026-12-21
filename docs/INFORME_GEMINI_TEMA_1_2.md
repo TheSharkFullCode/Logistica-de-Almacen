@@ -9,8 +9,8 @@
 | F3 · Apartado 1.2-3 (objetivos diseño) | ✅ | `0934114` | 150 / 150 |
 | F4 · Cerrar tema 1.2 | ✅ | `281e857` | 150 / 150 |
 | F5 · Sección Actividades + 🎯 Clave | ✅ | `b89beab` | 151 / 151 |
-| F6 · Documentación | ✅ | *(commit F6)* | 151 / 151 |
-| F7 · Revisión y prueba en navegador | ⏳ | — | — |
+| F6 · Documentación | ✅ | `3bcd7d5` | 151 / 151 |
+| F7 · Revisión y prueba en navegador | ✅ | *(commit F7)* | 151 / 151 |
 
 ## 🧭 Línea base (antes de tocar nada)
 - **Rama:** `gemini/tema-1-2` (commit base `86fc896`).
@@ -58,6 +58,15 @@
 - **Decisiones:** Dejé T-74 intacto en `docs/CEREBRO.md` tal como indica el encargo.
 - **Lo que NO hice:** Ningún cambio en código fuente en esta fase (solo documentación).
 
+## F7 · Revisión y prueba en navegador
+- **Qué hice:** Recorrido completo en navegador (`http://localhost:5178`) sobre las 14 rutas principales en escritorio (1280×800), móvil (390×844), modo claro y modo oscuro, con y sin Modo profesor. Se verificó la cadena de desbloqueo sin modo profesor (`/tema/t1-2/t1-2-l2` bloqueada con 🔒 y `/actividades` siempre abierta), el funcionamiento de `<details>` y `<Cuestionario>` en `/actividades`, las insignias `🎯 Clave · Actividad X` en chuletas, las tablas de cálculo de `1.2-2` y `1.2-3`, el cierre de `t1-2` (mapa, 17 tarjetas y test de 28 preguntas) y los términos/siglas nuevos en `/glosario`.
+- **Arreglos aplicados tras el recorrido:**
+  1. `src/features/evaluacion/components/PreguntaPaso.tsx`: eliminado `<ConSiglas>` dentro del `<button>` de cada opción de respuesta (se mantiene en enunciado y explicación) para evitar el error React `<button> cannot be a descendant of <button>` cuando una opción contiene una sigla (`LIFO`/`FIFO`). Verificado de nuevo: **0 errores de consola**.
+  2. `src/app/Layout.module.css`: ajustado ligeramente el `gap` y `padding` horizontal del menú de cabecera para que los 7 enlaces (`Inicio` a `Materiales`) quepan en una sola fila a 1280 px (`singleRow: true`).
+- **Archivos creados / modificados:** `src/features/evaluacion/components/PreguntaPaso.tsx`, `src/app/Layout.module.css`, `docs/INFORME_GEMINI_TEMA_1_2.md`.
+- **Decisiones:** Dejar intacto todo el código del Modo profesor y no tocar archivos fuera del alcance de T-75.
+- **Lo que NO hice:** No se tocó `MaterialesPage.tsx` (hallazgo preexistente menor en tarjeta 4 `mat-codificacion`).
+
 ## 🔗 Trazabilidad bruto → web
 | Sección del bruto (id) | Bloque en la web (id) | Apartado · misión |
 |---|---|---|
@@ -101,12 +110,28 @@
   - **Opción C:** `10·0,30 + 7·0,30 + 6·0,20 + 7·0,15 + 2·0,05 = 3,00 + 2,10 + 1,20 + 1,05 + 0,10 = 7,45` ✅ (Mejor opción: **C**).
 
 ## 🧪 Recorrido en el navegador
-| Página | Escritorio | Móvil 390 | Claro/oscuro | Consola | Notas |
+| Página | Escritorio (1280×800) | Móvil 390×844 | Claro/oscuro | Consola | Notas |
 |---|---|---|---|---|---|
-| *(se rellena en F7)* | | | | | |
+| `/` | ✅ `1579 px` | ✅ `2995 px` | ✅ Claro | 0 errores | 7 enlaces del menú en 1 fila a 1280 px tras ajuste en `Layout.module.css` |
+| `/mi-curso` | ✅ `1750 px` | — | ✅ Claro | 0 errores | Progreso y tarjetas OK |
+| `/temario` | ✅ `1445 px` | ✅ `2424 px` | ✅ Claro | 0 errores | Módulos y tema 1.2 completo |
+| `/tema/t1-1` | ✅ `2361 px` | — | ✅ Claro | 0 errores | 8 imágenes OK, sin rotas |
+| `/tema/t1-1/t1-1-l1` | ✅ `2452–3193 px` | — | ✅ Claro | 0 errores | 3 insignias `🎯 Clave · Actividad 1.1` en chuleta |
+| `/tema/t1-2` | ✅ `2087 px` | — | ✅ Claro | 0 errores | Mapa `ilu-mapa-t1-2` y 3 apartados |
+| `/tema/t1-2/t1-2-l1` | ✅ `2712–3428 px` | — | ✅ Claro | 0 errores | Insignias `🎯 Clave · Actividad 1.3` (×4) y `1.4` (×1) en chuleta |
+| `/tema/t1-2/t1-2-l2` | ✅ `2485–4396 px` | ✅ `5742 px` | ✅ Claro + Oscuro | 0 errores | 🔒 sin modo profesor; tablas centro de gravedad y media ponderada OK; 0 overflow |
+| `/tema/t1-2/t1-2-l3` | ✅ `2260–4021 px` | ✅ `5536 px` | ✅ Claro | 0 errores | Tabla nivel de servicio y siglas `WMS`/`5S` OK; 0 overflow |
+| `/tema/t1-2/fin` | ✅ `3712 px` | — | ✅ Claro + Oscuro | 0 errores | Mapa, 17 tarjetas de glosario y test de 28 preguntas OK |
+| `/evaluacion` | ✅ `1647 px` | — | ✅ Claro | 0 errores | Evaluación inicial y tests de tema (15 y 28 preg.) |
+| `/actividades` | ✅ `2807 px` | ✅ `4184 px` | ✅ Claro + Oscuro | 0 errores | Siempre desbloqueada, 4 actividades, `<details>` y test OK (tras fix en `PreguntaPaso.tsx`) |
+| `/glosario` | ✅ `6010 px` | — | ✅ Claro | 0 errores | 46 términos (incluye nuevos de T1.2) y siglas `ABC`, `5S`, `PRL`, `EPI` |
+| `/materiales` | ✅ `800 px` | — | ✅ Claro | 0 errores | 4 materiales accesibles |
 
 ## 📏 Alturas de los apartados nuevos
-*(Se rellena en F7.)*
+Medidas en escritorio (1280×800, con Modo profesor, navegando por misiones):
+- **`/tema/t1-2/t1-2-l1` (Apartado 1.2-1):** `2.712 px` (Misión 1) · `3.428 px` (Misión 6 con chuleta final). ✅ Todas < 6.000 px.
+- **`/tema/t1-2/t1-2-l2` (Apartado 1.2-2):** `3.466 px` (Misión 1) · `2.485 px` (Centro de gravedad) · `4.396 px` (Media ponderada). ✅ Todas < 6.000 px.
+- **`/tema/t1-2/t1-2-l3` (Apartado 1.2-3):** `3.378 px` (Misión 1) · `2.260 px` (Nivel de servicio) · `4.021 px` (Comodidad y seguridad). ✅ Todas < 6.000 px.
 
 ## ⚠️ Dudas y cosas que debe revisar NEXUS
 - **Errata aritmética del PDF original en `t1-2-l3-metas-nivel-servicio`:** el texto oficial del curso dice `1.000-500-100-100 = 200€, es decir un 20%` (aritméticamente sería `300€`), mientras que el segundo cálculo (`1.050 - 500 - 500 - 105 - 105 = -160€`) sí es exacto. Se ha mantenido el texto oficial **tal cual** por rigor y en la tabla resumen se indica «Positivo (margen)» frente a «−160 € (pérdida)».
