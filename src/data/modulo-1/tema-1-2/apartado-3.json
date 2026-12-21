@@ -433,31 +433,38 @@
   "chuleta": [
     {
       "concepto": "7 beneficios del almacén",
-      "clave": "Agilidad, calidad, costes, satisfacción cliente, activo circulante, menos administración y menos tiempos."
+      "clave": "Agilidad, calidad, costes, satisfacción cliente, activo circulante, menos administración y menos tiempos.",
+      "emoji": "⭐"
     },
     {
       "concepto": "Movimiento vs. reposo",
-      "clave": "Transformación y transporte = movimiento físico. Almacenaje = reposo y enlace entre ambos."
+      "clave": "Transformación y transporte = movimiento físico. Almacenaje = reposo y enlace entre ambos.",
+      "emoji": "🌍"
     },
     {
       "concepto": "Canal de aproximación",
-      "clave": "2 etapas: aprovisionamiento (extracción → fábrica) + distribución (fábrica → consumidor)."
+      "clave": "2 etapas: aprovisionamiento (extracción → fábrica) + distribución (fábrica → consumidor).",
+      "emoji": "🛤️"
     },
     {
       "concepto": "3 longitudes de canal",
-      "clave": "Directo (0 intermediarios) · Corto (1: mayorista o minorista) · Largo (≥2 intermediarios). E-commerce desintermedia."
+      "clave": "Directo (0 intermediarios) · Corto (1: mayorista o minorista) · Largo (≥2 intermediarios). E-commerce desintermedia.",
+      "emoji": "🔀"
     },
     {
       "concepto": "Nivel de servicio y semivariables",
-      "clave": "Capacidad de atender la demanda. Llegar al 100 % puede dar pérdidas al saltar un gasto semivariable (ej. 2.ª máquina)."
+      "clave": "Capacidad de atender la demanda. Llegar al 100 % puede dar pérdidas al saltar un gasto semivariable (ej. 2.ª máquina).",
+      "emoji": "🎯"
     },
     {
       "concepto": "Franja ergonómica",
-      "clave": "Mantener las zonas de manipulación habitual entre 60 y 180 cm y usar ayudas mecánicas."
+      "clave": "Mantener las zonas de manipulación habitual entre 60 y 180 cm y usar ayudas mecánicas.",
+      "emoji": "🧍"
     },
     {
       "concepto": "4 pilares de seguridad y confort",
-      "clave": "Seguridad general (PRL/estructuras), ergonomía física, confort/bienestar (5S) y organización/formación (WMS)."
+      "clave": "Seguridad general (PRL/estructuras), ergonomía física, confort/bienestar (5S) y organización/formación (WMS).",
+      "emoji": "🦺"
     }
   ],
   "repaso": [

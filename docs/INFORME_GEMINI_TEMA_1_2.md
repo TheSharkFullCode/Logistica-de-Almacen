@@ -7,8 +7,8 @@
 | F1 · Apartado 1.2-1 completo | ✅ | `aafa181` | 150 / 150 |
 | F2 · Apartado 1.2-2 (diseño planta) | ✅ | `1009231` | 150 / 150 |
 | F3 · Apartado 1.2-3 (objetivos diseño) | ✅ | `0934114` | 150 / 150 |
-| F4 · Cerrar tema 1.2 | ✅ | *(commit F4)* | 150 / 150 |
-| F5 · Sección Actividades + 🎯 Clave | ⏳ | — | — |
+| F4 · Cerrar tema 1.2 | ✅ | `281e857` | 150 / 150 |
+| F5 · Sección Actividades + 🎯 Clave | ✅ | *(commit F5)* | 151 / 151 |
 | F6 · Documentación | ⏳ | — | — |
 | F7 · Revisión y prueba en navegador | ⏳ | — | — |
 
@@ -45,6 +45,12 @@
 - **Archivos creados / modificados:** `src/data/modulo-1/tema-1-2/tema.json`, `src/data/ilustraciones.json`, `src/data/curso.json`, `src/data/glosario.json`, `docs/INFORME_GEMINI_TEMA_1_2.md`.
 - **Decisiones:** Añadí 10 términos clave del tema 1.2 (cubriendo los 3 apartados) al glosario para que las tarjetas de repaso del cierre del tema cubran toda la unidad sin duplicar términos que ya existían en `t1-1`.
 - **Lo que NO hice:** Ningún cambio en `src/lib/curso.ts` ni en `CierreTemaPage.tsx` (ya componían automáticamente `preguntasTema` y `terminosTema`).
+
+## F5 · Sección «Actividades» y marca 🎯 Clave en chuletas
+- **Qué hice:** Copiados `Actividad-zonas-del-almacen.pdf` y `Actividad-drive-in-o-drive-through.pdf` a `material-curso/`; creado `src/data/actividades.json` con las 4 actividades del módulo 1 (`act-1-1` a `act-1-4`, respuesta literal de Oscar en `<details>`, enlace a la teoría y 3 preguntas prácticas cada una); añadidos tipo `Actividad` (`src/types/plataforma.ts`), `actividad?: string` en `FilaChuleta` (`src/types/curso.ts`), validador `validarActividades` (`src/lib/validarCurso.ts`) y test en `src/data/indice.test.ts`; creada la página `/actividades` (`src/features/actividades/ActividadesPage.tsx` + `ActividadesPage.module.css`, siempre desbloqueada), añadida al menú (`src/data/menu.ts`) y rutas (`src/app/App.tsx`); añadida la insignia `🎯 Clave · Actividad X` en `Chuleta.tsx` + `ChuletaBadge.module.css` y etiquetadas las filas correspondientes de temas 1.1 y 1.2.
+- **Archivos creados / modificados:** `material-curso/Actividad-zonas-del-almacen.pdf`, `material-curso/Actividad-drive-in-o-drive-through.pdf`, `src/data/actividades.json`, `src/features/actividades/ActividadesPage.tsx`, `src/features/actividades/ActividadesPage.module.css`, `src/features/temario/components/profesor/ChuletaBadge.module.css`, `src/features/temario/components/profesor/Chuleta.tsx`, `src/types/curso.ts`, `src/types/plataforma.ts`, `src/data/indice.ts`, `src/data/menu.ts`, `src/app/App.tsx`, `src/lib/validarCurso.ts`, `src/data/indice.test.ts`, `src/data/modulo-1/tema-1-1/apartado-1.json`, `src/data/modulo-1/tema-1-1/apartado-3.json`, `src/data/modulo-1/tema-1-2/apartado-1.json`, `src/data/modulo-1/tema-1-2/apartado-2.json`, `src/data/modulo-1/tema-1-2/apartado-3.json`, `docs/INFORME_GEMINI_TEMA_1_2.md`.
+- **Decisiones:** Puse los estilos de la insignia `🎯 Clave` en `ChuletaBadge.module.css` para no superar las 200 líneas en `Profesor.module.css`. Aproveché para añadir `emoji` a las filas de `chuleta` de `t1-2/apartado-2.json` y `apartado-3.json`.
+- **Lo que NO hice:** No se modificó ningún texto ni bloque de los apartados del tema 1.1 (solo el campo opcional `actividad` en sus chuletas) ni nada del modo profesor.
 
 ## 🔗 Trazabilidad bruto → web
 | Sección del bruto (id) | Bloque en la web (id) | Apartado · misión |

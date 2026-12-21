@@ -1,0 +1,232 @@
+[
+  {
+    "id": "act-1-1",
+    "codigo": "1.1",
+    "titulo": "Almacén y estrategia logística",
+    "emoji": "🏭",
+    "temaId": "t1-1",
+    "apartadoId": "t1-1-l1",
+    "resumen": "Caso práctico sobre un almacén de pequeños electrodomésticos en Almería: cómo regula temporadas, ahorra transporte, añade valor y funciona como activo estratégico.",
+    "respuesta": [
+      "No trabajo en un almacén, así que hablaré del almacén de Almería donde trabaja mi primo.",
+      "Trabajo en el almacén de una empresa de Almería que vende pequeños electrodomésticos y artículos para el hogar. Nos llega mercancía de varios fabricantes y desde aquí abastecemos a las tiendas de la empresa y a los pedidos que se hacen por internet.",
+      "Para mí, este almacén no es solo un sitio donde guardar cajas. Es una pieza indispensable para que la empresa funcione bien, y eso se nota cada día.",
+      "Donde más lo veo es en las temporadas. Los calefactores, por ejemplo, llegan durante todo el año, pero se venden casi todos en invierno, y en Black Friday y Navidad las freidoras de aire vuelan. Si no las tuviéramos guardadas aquí, las tiendas se quedarían sin producto justo cuando más se vende.",
+      "También ahorramos mucho en transporte. Los fabricantes nos mandan camiones completos; aquí los descargamos, separamos la mercancía y preparamos un solo envío por tienda con productos de todos ellos. Así a cada tienda le llega un camión en vez de seis.",
+      "Además, aquí no solo se guarda: también se trabaja el producto. Ponemos las etiquetas de precio de cada tienda, montamos packs, preparamos el embalaje de los pedidos online y revisamos la calidad de lo que llega. Todo eso le añade valor al producto antes de que salga.",
+      "Y es un activo muy potente para la empresa. Cuando un fabricante hace una buena oferta, podemos comprar en cantidad porque tenemos dónde guardarlo; si un proveedor se retrasa, tiramos del stock que tenemos; y podemos servir a las tiendas en 24 horas.",
+      "Todo esto funciona porque cada producto sigue siempre el mismo camino: llega a los muelles de carga y descarga, se revisa en recepción (que coincida con el albarán y que no venga dañado), se coloca en su ubicación, se prepara cuando alguien lo pide y sale ya embalado por la zona de expedición. Desde la oficina se controla todo con el programa de gestión del almacén.",
+      "Por eso le doy tanta importancia: el almacén es lo que une lo que se fabrica con lo que se vende. Si fallara, las tiendas se quedarían vacías y los costes se dispararían."
+    ],
+    "preguntas": [
+      {
+        "id": "act-1-1-p1",
+        "tipo": "test",
+        "enunciado": "En la actividad 1.1, ¿qué función cumple el almacén cuando recibe camiones completos de 6 fabricantes y manda un solo camión a cada tienda?",
+        "opciones": [
+          { "id": "a", "texto": "Consolidación y desconsolidación de cargas para ahorrar en transporte." },
+          { "id": "b", "texto": "Eliminación total de la zona de expedición." },
+          { "id": "c", "texto": "Fabricación directa de electrodomésticos." }
+        ],
+        "correcta": "a",
+        "explicacion": "Al agrupar mercancía de varios fabricantes en un único envío por tienda se ahorra transporte (1 camión en vez de 6)."
+      },
+      {
+        "id": "act-1-1-p2",
+        "tipo": "test",
+        "enunciado": "¿Cuál de estas tareas realizadas en el almacén del caso añade valor al producto antes de salir?",
+        "opciones": [
+          { "id": "a", "texto": "Dejar las cajas sin revisar en el muelle." },
+          { "id": "b", "texto": "Poner etiquetas de precio, montar packs, embalar pedidos online y revisar la calidad." },
+          { "id": "c", "texto": "Esperar a que el proveedor se retrase." }
+        ],
+        "correcta": "b",
+        "explicacion": "Etiquetar, montar packs, embalar y controlar calidad son operaciones de valor añadido dentro del almacén."
+      },
+      {
+        "id": "act-1-1-p3",
+        "tipo": "test",
+        "enunciado": "Guardar calefactores durante el año para venderlos en invierno y freidoras para Black Friday demuestra que el almacén...",
+        "opciones": [
+          { "id": "a", "texto": "Regula el desfase entre el ritmo de llegada/fabricación y los picos de demanda estacional." },
+          { "id": "b", "texto": "Solo sirve para productos perecederos." },
+          { "id": "c", "texto": "Impide aprovechar ofertas de los fabricantes." }
+        ],
+        "correcta": "a",
+        "explicacion": "El almacén actúa como regulador estacional para que las tiendas no se queden sin producto en los picos de venta."
+      }
+    ]
+  },
+  {
+    "id": "act-1-2",
+    "codigo": "1.2",
+    "titulo": "Tipos de almacenes",
+    "emoji": "🏗️",
+    "temaId": "t1-1",
+    "apartadoId": "t1-1-l3",
+    "resumen": "Clasificación completa del almacén de electrodomésticos según los 6 criterios del temario: estructura, mercancía, localización, función, automatización y titularidad.",
+    "respuesta": [
+      "Yo no trabajo en un almacén, así que he buscado información en internet sobre el almacén de una empresa que vende pequeños electrodomésticos y cosas para el hogar a sus tiendas y por internet. Con lo que he leído y lo que viene en el texto del curso, lo he clasificado así:",
+      "Estructura → Cubierto: Tiene techo, porque los electrodomésticos van en caja y no se pueden mojar ni estar al sol.",
+      "Mercancía → De producto terminado: Los productos ya vienen fabricados y listos para vender, ahí no se fabrica nada.",
+      "Localización → Regional: Está cerca de las tiendas de la zona y les lleva la mercancía en rutas cortas.",
+      "Función → De distribución: Le llega mercancía de varios fabricantes, la juntan y preparan un envío para cada tienda y los pedidos de internet.",
+      "Automatización → Convencional: Trabajan con estanterías, carretillas elevadoras y a mano, y no pasa de 10 metros de alto.",
+      "Titularidad → En propiedad: Es de la propia empresa porque lo usa todo el año.",
+      "Conclusión: es un almacén cubierto de producto terminado y regional, que sirve sobre todo para distribuir la mercancía a las tiendas de la zona y a los pedidos online."
+    ],
+    "preguntas": [
+      {
+        "id": "act-1-2-p1",
+        "tipo": "test",
+        "enunciado": "Según el criterio de automatización en la actividad 1.2, ¿por qué se clasifica como almacén convencional?",
+        "opciones": [
+          { "id": "a", "texto": "Porque funciona sin operarios con transelevadores de 30 metros." },
+          { "id": "b", "texto": "Porque trabaja con estanterías, carretillas elevadoras y a mano, y no supera los 10 metros de altura." },
+          { "id": "c", "texto": "Porque está al aire libre sin techo." }
+        ],
+        "correcta": "b",
+        "explicacion": "Un almacén convencional emplea estanterías, carretillas y trabajo manual, con alturas que normalmente no pasan de 10 metros."
+      },
+      {
+        "id": "act-1-2-p2",
+        "tipo": "test",
+        "enunciado": "Si un almacén está cerca de las tiendas de una zona para servir en rutas cortas, ¿qué tipo es según su localización?",
+        "opciones": [
+          { "id": "a", "texto": "Almacén regional." },
+          { "id": "b", "texto": "Almacén de materias primas." },
+          { "id": "c", "texto": "Almacén al aire libre." }
+        ],
+        "correcta": "a",
+        "explicacion": "Los almacenes regionales se sitúan cerca de los puntos de consumo para repartir en rutas cortas."
+      },
+      {
+        "id": "act-1-2-p3",
+        "tipo": "test",
+        "enunciado": "¿Cuántos criterios se utilizan en esta actividad para clasificar completamente un almacén?",
+        "opciones": [
+          { "id": "a", "texto": "3 criterios." },
+          { "id": "b", "texto": "6 criterios (estructura, mercancía, localización, función, automatización y titularidad)." },
+          { "id": "c", "texto": "2 criterios (tamaño y color)." }
+        ],
+        "correcta": "b",
+        "explicacion": "La clasificación del tema 1.1 usa exactamente 6 criterios: estructura, mercancía, localización, función, automatización y titularidad."
+      }
+    ]
+  },
+  {
+    "id": "act-1-3",
+    "codigo": "1.3",
+    "titulo": "Zonas del almacén",
+    "emoji": "🗺️",
+    "temaId": "t1-2",
+    "apartadoId": "t1-2-l1",
+    "resumen": "Recorrido ordenado por las 6 zonas del almacén de electrodomésticos: muelles de entrada, recepción, almacenamiento, picking, expedición y muelles de salida.",
+    "respuesta": [
+      "El almacén es de una empresa que vende pequeños electrodomésticos y cosas para el hogar a sus tiendas y por internet. Estas son sus zonas, en el orden que sigue la mercancía:",
+      "1. Muelles de entrada: Es por donde llegan los camiones de los fabricantes. Son plataformas de hormigón a la altura de la caja del camión para que las carretillas entren directamente. Tienen una zona delante para que los camiones maniobren y aparquen marcha atrás, y la puerta de los camiones es distinta de la de las personas.",
+      "2. Zona de recepción: Está justo al lado de los muelles de entrada pero separada del resto del almacén. Aquí se deja la mercancía un momento y se hacen tres cosas: se comprueba que lo que llega coincide con el pedido y el albarán y que no viene dañado (control de calidad), se le pone el código o la etiqueta de ubicación (clasificación) y, si los palés no sirven para las estanterías, se cambian (adaptación).",
+      "3. Zona de almacenamiento: Es la parte más grande. Casi todo va en estanterías porque las cajas no se pueden apilar mucho. Los productos que más se piden, como las freidoras de aire, están más cerca de la zona de picking, y los que se mueven menos van al fondo.",
+      "4. Zona de picking: Aquí se preparan los pedidos de las tiendas y de internet, cogiendo unidades sueltas de las cajas. El picking se hace en las mismas estanterías, en los niveles de abajo, que es donde se cogen los productos a mano.",
+      "5. Zona de expedición: Está cerca de los muelles de carga. Aquí se juntan los pedidos de cada tienda (consolidación), se embalan y etiquetan los pedidos de internet (embalaje) y antes de salir se revisa que todo esté bien y que lleven sus papeles (control de salidas). Está bien señalizada para que no se confunda con la de recepción.",
+      "6. Muelles de salida: Por aquí salen los camiones hacia las tiendas y las empresas de reparto. Están en el lado contrario a los de entrada, así la mercancía va casi en línea recta por el almacén y se tarda menos.",
+      "Conclusión: todas las zonas están puestas una detrás de otra para que la mercancía no tenga que dar vueltas: entra por un lado, se revisa, se guarda, se prepara y sale por el otro."
+    ],
+    "preguntas": [
+      {
+        "id": "act-1-3-p1",
+        "tipo": "test",
+        "enunciado": "¿Qué tres operaciones se realizan en la zona de recepción según la actividad 1.3 y el tema 1.2?",
+        "opciones": [
+          { "id": "a", "texto": "Consolidación, embalaje y control de salidas." },
+          { "id": "b", "texto": "Control de calidad, clasificación (etiquetado/ubicación) y adaptación de unidades de carga." },
+          { "id": "c", "texto": "Picking de alta rotación, carga de buques y facturación." }
+        ],
+        "correcta": "b",
+        "explicacion": "La zona de recepción se divide en 3 áreas: control de calidad, clasificación y adaptación (por ejemplo, cambio de palés)."
+      },
+      {
+        "id": "act-1-3-p2",
+        "tipo": "test",
+        "enunciado": "Cuando el picking se hace en los niveles bajos de las mismas estanterías donde se almacena, ¿cómo se llama ese tipo de picking?",
+        "opciones": [
+          { "id": "a", "texto": "Picking integrado." },
+          { "id": "b", "texto": "Picking independiente." },
+          { "id": "c", "texto": "Cross docking aéreo." }
+        ],
+        "correcta": "a",
+        "explicacion": "En el picking integrado la preparación se realiza en las mismas estanterías de almacenaje (niveles bajos accesibles a mano)."
+      },
+      {
+        "id": "act-1-3-p3",
+        "tipo": "test",
+        "enunciado": "¿Qué tres áreas componen la zona de expedición antes de pasar a los muelles de salida?",
+        "opciones": [
+          { "id": "a", "texto": "Consolidación, embalaje y control de salidas." },
+          { "id": "b", "texto": "Maniobra, báscula y vestuarios." },
+          { "id": "c", "texto": "Descarga, adaptación y cuarentena." }
+        ],
+        "correcta": "a",
+        "explicacion": "En expedición se consolidan los pedidos, se embalan/etiquetan y se hace el control de salidas con su documentación."
+      }
+    ]
+  },
+  {
+    "id": "act-1-4",
+    "codigo": "1.4",
+    "titulo": "¿Drive In o Drive Through?",
+    "emoji": "🚜",
+    "temaId": "t1-2",
+    "apartadoId": "t1-2-l1",
+    "resumen": "Comparativa práctica entre estanterías compactas Drive In (LIFO, 1 pasillo) y Drive Through (FIFO, 2 pasillos) y elección justificada para el almacén de electrodomésticos.",
+    "respuesta": [
+      "Las dos son estanterías compactas: los palés se guardan uno detrás de otro y la carretilla entra por dentro de la estantería, así se aprovecha mucho el espacio. La diferencia es por dónde se carga y se descarga:",
+      "• Drive In: tiene un solo pasillo, se carga y se descarga por el mismo lado. El último palé que entra es el primero que sale (LIFO).",
+      "• Drive Through: tiene un pasillo delante y otro detrás. Se carga por un lado y se descarga por el otro, así el primer palé que entra es el primero que sale (FIFO).",
+      "Mi elección: Drive Through.",
+      "En el almacén de electrodomésticos de las actividades anteriores escogería Drive Through, por estas razones:",
+      "1. Se guardan muchos palés del mismo producto en temporada, como calefactores o freidoras de aire, y así sale primero la mercancía que lleva más tiempo y no se queda mercancía vieja al fondo.",
+      "2. Encaja con cómo está montado el almacén: los muelles de entrada y de salida están en lados opuestos, así que la carretilla carga por el lado de recepción y se descarga por el lado de expedición, sin cruzarse.",
+      "3. Con Drive In, para sacar un palé del fondo habría que mover primero los de delante, y eso es perder tiempo.",
+      "Lo malo es que Drive Through necesita dos pasillos, uno a cada lado, y por eso ocupa algo más de sitio que Drive In. Aun así, me compensa por el orden de salida de la mercancía."
+    ],
+    "preguntas": [
+      {
+        "id": "act-1-4-p1",
+        "tipo": "test",
+        "enunciado": "¿Cuál es la diferencia clave entre Drive In y Drive Through?",
+        "opciones": [
+          { "id": "a", "texto": "Drive In usa un solo pasillo (LIFO) y Drive Through usa dos pasillos, uno para cargar y otro para descargar (FIFO)." },
+          { "id": "b", "texto": "Drive In es FIFO y Drive Through es LIFO." },
+          { "id": "c", "texto": "En Drive Through la carretilla no puede entrar en la estantería." }
+        ],
+        "correcta": "a",
+        "explicacion": "Drive In carga y descarga por el mismo lado (LIFO); Drive Through carga por un lado y descarga por el opuesto (FIFO)."
+      },
+      {
+        "id": "act-1-4-p2",
+        "tipo": "test",
+        "enunciado": "¿Por qué encaja mejor Drive Through en un almacén con muelles de entrada y salida en lados opuestos?",
+        "opciones": [
+          { "id": "a", "texto": "Porque permite cargar por el lado de recepción y descargar por el lado de expedición sin cruzar carretillas." },
+          { "id": "b", "texto": "Porque no necesita ningún pasillo." },
+          { "id": "c", "texto": "Porque obliga a sacar siempre el último palé que entró." }
+        ],
+        "correcta": "a",
+        "explicacion": "Con dos pasillos en extremos opuestos el flujo va de recepción a expedición sin cruces y respetando FIFO."
+      },
+      {
+        "id": "act-1-4-p3",
+        "tipo": "test",
+        "enunciado": "¿Cuál es el principal inconveniente de Drive Through frente a Drive In?",
+        "opciones": [
+          { "id": "a", "texto": "No permite sacar primero los palés más antiguos." },
+          { "id": "b", "texto": "Necesita dos pasillos (uno a cada lado), por lo que ocupa algo más de espacio que Drive In." },
+          { "id": "c", "texto": "Solo sirve para cajas sueltas y no para palés." }
+        ],
+        "correcta": "b",
+        "explicacion": "Al requerir un pasillo de entrada y otro de salida, Drive Through sacrifica algo de espacio frente a Drive In a cambio de trabajar en FIFO."
+      }
+    ]
+  }
+]

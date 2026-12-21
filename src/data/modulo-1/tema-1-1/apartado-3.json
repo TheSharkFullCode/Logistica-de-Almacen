@@ -675,37 +675,44 @@
     {
       "emoji": "🗂️",
       "concepto": "6 criterios",
-      "clave": "Estructura · mercancía · localización · función · automatización · titularidad."
+      "clave": "Estructura · mercancía · localización · función · automatización · titularidad.",
+      "actividad": "1.2"
     },
     {
       "emoji": "☂️",
       "concepto": "Estructura (2)",
-      "clave": "Al aire libre (sin techo, con vallas, líneas o postes) o cubierto (con techo)."
+      "clave": "Al aire libre (sin techo, con vallas, líneas o postes) o cubierto (con techo).",
+      "actividad": "1.2"
     },
     {
       "emoji": "📦",
       "concepto": "Mercancía (6)",
-      "clave": "Materias primas · materias auxiliares · producto en curso · productos intermedios · producto terminado · materiales diversos."
+      "clave": "Materias primas · materias auxiliares · producto en curso · productos intermedios · producto terminado · materiales diversos.",
+      "actividad": "1.2"
     },
     {
       "emoji": "🧭",
       "concepto": "Localización (3)",
-      "clave": "Central o de planta (junto a la fábrica) → regional (cerca de las tiendas) → de tránsito (entra y sale palé completo)."
+      "clave": "Central o de planta (junto a la fábrica) → regional (cerca de las tiendas) → de tránsito (entra y sale palé completo).",
+      "actividad": "1.2"
     },
     {
       "emoji": "🏢",
       "concepto": "Función (4)",
-      "clave": "De servicio (abastece a producción) · regulador y distribución · general de depósito (mercancía de otros, cobra) · logístico (cross-docking, consolidación)."
+      "clave": "De servicio (abastece a producción) · regulador y distribución · general de depósito (mercancía de otros, cobra) · logístico (cross-docking, consolidación).",
+      "actividad": "1.2"
     },
     {
       "emoji": "🤖",
       "concepto": "Automatización (3)",
-      "clave": "Convencional (hasta 10 m, pasillos anchos) · automatizado (de 15 a más de 40 m) · automático o de alta densidad."
+      "clave": "Convencional (hasta 10 m, pasillos anchos) · automatizado (de 15 a más de 40 m) · automático o de alta densidad.",
+      "actividad": "1.2"
     },
     {
       "emoji": "🔑",
       "concepto": "Titularidad (3)",
-      "clave": "En propiedad · en alquiler · en leasing (alquiler largo con derecho a compra)."
+      "clave": "En propiedad · en alquiler · en leasing (alquiler largo con derecho a compra).",
+      "actividad": "1.2"
     },
     {
       "emoji": "🫁",

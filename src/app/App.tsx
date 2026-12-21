@@ -12,6 +12,7 @@ import CuestionarioPage from '../features/evaluacion/CuestionarioPage';
 import GlosarioPage from '../features/glosario/GlosarioPage';
 import MaterialesPage from '../features/materiales/MaterialesPage';
 import MaterialPage from '../features/materiales/MaterialPage';
+import ActividadesPage from '../features/actividades/ActividadesPage';
 import NoEncontradaPage from './NoEncontradaPage';
 
 export default function App() {
@@ -27,6 +28,7 @@ export default function App() {
           <Route path="tema/:temaId/:apartadoId" element={<ApartadoPage />} />
           <Route path="evaluacion" element={<EvaluacionesPage />} />
           <Route path="evaluacion/:cuestionarioId" element={<CuestionarioPage />} />
+          <Route path="actividades" element={<ActividadesPage />} />
           <Route path="glosario" element={<GlosarioPage />} />
           <Route path="materiales" element={<MaterialesPage />} />
           <Route path="materiales/:materialId" element={<MaterialPage />} />

@@ -1238,43 +1238,53 @@
   "chuleta": [
     {
       "concepto": "3 situaciones de diseño",
-      "clave": "Nuevo almacén, ampliación de uno existente o reorganización de uno actual."
+      "clave": "Nuevo almacén, ampliación de uno existente o reorganización de uno actual.",
+      "emoji": "📐"
     },
     {
       "concepto": "Layout en U vs. flujo directo",
-      "clave": "En U: comparte muelles, amplía en 3 direcciones y 1 acceso seguro. Flujo directo: solo cross docking, complica el ABC."
+      "clave": "En U: comparte muelles, amplía en 3 direcciones y 1 acceso seguro. Flujo directo: solo cross docking, complica el ABC.",
+      "emoji": "🔄"
     },
     {
       "concepto": "Edificio y 4 reglas del plano",
-      "clave": "Ideal 1 planta y suelos resistentes; evitar congestión, bajar tiempos, facilitar mantenimiento y subir velocidad."
+      "clave": "Ideal 1 planta y suelos resistentes; evitar congestión, bajar tiempos, facilitar mantenimiento y subir velocidad.",
+      "emoji": "🏗️"
     },
     {
       "concepto": "Propio vs. compartido",
-      "clave": "Propio = gran inversión y máximo control. Compartido = costes variables, ubicación flexible, ideal para producto terminado."
+      "clave": "Propio = gran inversión y máximo control. Compartido = costes variables, ubicación flexible, ideal para producto terminado.",
+      "emoji": "🏢"
     },
     {
       "concepto": "Lead time",
-      "clave": "Tiempo desde que llega el pedido hasta que se entrega al cliente; si es crítico exige más almacenes cerca."
+      "clave": "Tiempo desde que llega el pedido hasta que se entrega al cliente; si es crítico exige más almacenes cerca.",
+      "emoji": "⏱️"
     },
     {
       "concepto": "Concesionarios vs. agencias",
-      "clave": "Concesionarios autónomos → rol mayorista. Agencias propias → almacenes cerca del punto de venta (rol minorista)."
+      "clave": "Concesionarios autónomos → rol mayorista. Agencias propias → almacenes cerca del punto de venta (rol minorista).",
+      "emoji": "🗺️"
     },
     {
       "concepto": "Capacidad real (4 pasos)",
-      "clave": "Superficie útil (sin baños/oficinas) × altura máxima = espacio máximo; ratio = usado / disponible."
+      "clave": "Superficie útil (sin baños/oficinas) × altura máxima = espacio máximo; ratio = usado / disponible.",
+      "emoji": "📏"
     },
     {
       "concepto": "3 rasgos del producto",
-      "clave": "Durabilidad (cercanía), estabilidad intrínseca (seguridad/requisitos) y manejabilidad (pocas manipulaciones)."
+      "clave": "Durabilidad (cercanía), estabilidad intrínseca (seguridad/requisitos) y manejabilidad (pocas manipulaciones).",
+      "emoji": "📦"
     },
     {
       "concepto": "Canales de distribución",
-      "clave": "Directo (0 intermediarios) · Indirecto: detallista (1), distribuidor (2) y bróker (el más largo, commodities)."
+      "clave": "Directo (0 intermediarios) · Indirecto: detallista (1), distribuidor (2) y bróker (el más largo, commodities).",
+      "emoji": "🔗"
     },
     {
       "concepto": "Centro de gravedad y media ponderada",
-      "clave": "Centro de gravedad: X = Σ(x·v)/Σv, Y = Σ(y·v)/Σv. Media ponderada: Σ(nota × peso) y gana el mayor total."
+      "clave": "Centro de gravedad: X = Σ(x·v)/Σv, Y = Σ(y·v)/Σv. Media ponderada: Σ(nota × peso) y gana el mayor total.",
+      "emoji": "🎯"
     }
   ],
   "repaso": [

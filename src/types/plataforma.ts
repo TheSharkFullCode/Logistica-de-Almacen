@@ -74,3 +74,15 @@ export interface MaterialExtra {
   nota?: string;
   bloques: Bloque[];
 }
+
+export interface Actividad {
+  id: string;
+  codigo: string;
+  titulo: string;
+  emoji: string;
+  temaId: string;
+  apartadoId?: string;
+  resumen: string;
+  respuesta: string[];
+  preguntas: Pregunta[];
+}

@@ -4,6 +4,7 @@ export const MENU = [
   { ruta: '/mi-curso', emoji: '📊', texto: 'Mi curso' },
   { ruta: '/temario', emoji: '📚', texto: 'Temario' },
   { ruta: '/evaluacion', emoji: '📝', texto: 'Evaluación' },
+  { ruta: '/actividades', emoji: '✍️', texto: 'Actividades' },
   { ruta: '/glosario', emoji: '📖', texto: 'Glosario' },
   { ruta: '/materiales', emoji: '📎', texto: 'Materiales' },
 ] as const;

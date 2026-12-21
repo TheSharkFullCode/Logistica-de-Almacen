@@ -1,8 +1,10 @@
 // 🎯 Chuleta para el examen al terminar un apartado: lo que hay que dominar, en una pantalla y tipo infografía.
+import { Link } from 'react-router';
 import type { FilaChuleta } from '../../../../types/curso';
 import { estiloColor } from '../ilustraciones/estiloColor';
 import ConSiglas from '../ConSiglas';
 import estilos from './Profesor.module.css';
+import insignia from './ChuletaBadge.module.css';
 
 const COLORES = ['azul', 'verde', 'naranja', 'morado', 'cian', 'rosa', 'ambar', 'rojo'];
 
@@ -18,6 +20,11 @@ export default function Chuleta({ titulo, filas }: { titulo: string; filas: Fila
             <div>
               <strong className={estilos.chuletaConcepto}>{fila.concepto}</strong>
               <p className={estilos.chuletaClave}><ConSiglas texto={fila.clave} /></p>
+              {fila.actividad ? (
+                <Link to={`/actividades#act-${fila.actividad.replace('.', '-')}`} className={insignia.insignia}>
+                  🎯 Clave · Actividad {fila.actividad}
+                </Link>
+              ) : null}
             </div>
           </li>
         ))}

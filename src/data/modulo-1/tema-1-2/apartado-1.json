@@ -1623,12 +1623,14 @@
     {
       "emoji": "🔍",
       "concepto": "Recepción (3 áreas)",
-      "clave": "Control de calidad → clasificación → adaptación. Pegada a la entrada y separada del resto."
+      "clave": "Control de calidad → clasificación → adaptación. Pegada a la entrada y separada del resto.",
+      "actividad": "1.3"
     },
     {
       "emoji": "🏬",
       "concepto": "Almacenamiento",
-      "clave": "En el suelo (mercancía resistente: áridos, hormigón) o en estanterías (en altura, lo que no se apila)."
+      "clave": "En el suelo (mercancía resistente: áridos, hormigón) o en estanterías (en altura, lo que no se apila).",
+      "actividad": "1.4"
     },
     {
       "emoji": "🔄",
@@ -1638,17 +1640,20 @@
     {
       "emoji": "🧺",
       "concepto": "Picking",
-      "clave": "Integrado (en las mismas estanterías) o independiente (zona aparte). No es obligatorio en todos los almacenes."
+      "clave": "Integrado (en las mismas estanterías) o independiente (zona aparte). No es obligatorio en todos los almacenes.",
+      "actividad": "1.3"
     },
     {
       "emoji": "📤",
       "concepto": "Expedición (3 áreas)",
-      "clave": "Consolidación (agrupar destino) · Embalaje (fuera de picking) · Control de salidas (cotejar pedido y documentos)."
+      "clave": "Consolidación (agrupar destino) · Embalaje (fuera de picking) · Control de salidas (cotejar pedido y documentos).",
+      "actividad": "1.3"
     },
     {
       "emoji": "🚪",
       "concepto": "Muelles de salida",
-      "clave": "Ideal: carga y descarga en lados opuestos → ruta interna recta y menor tiempo."
+      "clave": "Ideal: carga y descarga en lados opuestos → ruta interna recta y menor tiempo.",
+      "actividad": "1.3"
     },
     {
       "emoji": "🚢",

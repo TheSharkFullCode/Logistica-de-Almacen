@@ -147,6 +147,8 @@ export interface FilaChuleta {
   emoji: string;
   concepto: string;
   clave: string;
+  /** Código de la actividad del curso que trabaja este punto (p. ej. "1.1"), si aplica. */
+  actividad?: string;
 }
 
 /** Texto de la pantalla de fin de tema. */

@@ -1,7 +1,7 @@
 // Índice de datos: carga todos los JSON del curso y los expone con su tipo.
 // La forma de cada JSON la garantiza el test indice.test.ts (validarCurso), por eso aquí se tipan con "as".
 import type { Apartado, Tema } from '../types/curso';
-import type { Evaluacion, FichaCurso, MaterialExtra, Semana, Termino } from '../types/plataforma';
+import type { Actividad, Evaluacion, FichaCurso, MaterialExtra, Semana, Termino } from '../types/plataforma';
 import type { Ilustracion } from '../types/ilustracion';
 import type { Sigla } from '../types/sigla';
 
@@ -23,6 +23,7 @@ import manutencionJson from './materiales/equipos-manutencion.json';
 import codificacionJson from './materiales/codificacion-trazabilidad.json';
 import ilustracionesJson from './ilustraciones.json';
 import siglasJson from './siglas.json';
+import actividadesJson from './actividades.json';
 
 export const fichaCurso = cursoJson as FichaCurso;
 export const planSemanal = planJson as Semana[];
@@ -40,3 +41,5 @@ export const materiales = [operacionesJson, sgaJson, manutencionJson, codificaci
 export const ilustraciones = ilustracionesJson as Ilustracion[];
 
 export const siglas = siglasJson as Sigla[];
+
+export const actividades = actividadesJson as Actividad[];

@@ -1,7 +1,7 @@
 // Validación de los datos del curso: devuelve la lista de errores encontrados (vacía = datos correctos).
 import { DISPOSICIONES, ESTADOS_CONTENIDO, TIPOS_BLOQUE } from '../types/curso';
 import type { Bloque, Foto, Pregunta, Tema, TipoBloque } from '../types/curso';
-import type { Evaluacion, FichaCurso, MaterialExtra, Termino } from '../types/plataforma';
+import type { Actividad, Evaluacion, FichaCurso, MaterialExtra, Termino } from '../types/plataforma';
 import { corregir, NOTA_MAXIMA } from './corregir';
 import { COLORES_ILUSTRACION, DIBUJOS, TIPOS_ILUSTRACION, type Ilustracion } from '../types/ilustracion';
 
@@ -138,4 +138,36 @@ export function validarIlustraciones(ilustraciones: Ilustracion[], idsPedidos: s
         .map((src) => `ilustración ${i.id}: la imagen ${src} debe estar en public/fotos`),
     ]),
   ];
+}
+
+/** Cada actividad tiene id/código únicos, apunta a un tema/apartado válido, trae respuesta y preguntas válidas, y las chuletas solo citan actividades existentes. */
+export function validarActividades(actividades: Actividad[], temas: Tema[]): string[] {
+  const errores: string[] = [
+    ...validarIdsUnicos(actividades.map((a) => a.id)),
+    ...validarIdsUnicos(actividades.map((a) => a.codigo)),
+  ];
+  const codigos = new Set(actividades.map((a) => a.codigo));
+  actividades.forEach((a) => {
+    if (!a.titulo.trim()) errores.push(`actividad ${a.id}: sin título`);
+    if (!a.resumen.trim()) errores.push(`actividad ${a.id}: sin resumen`);
+    if (a.respuesta.length === 0) errores.push(`actividad ${a.id}: sin respuesta`);
+    if (a.preguntas.length === 0) errores.push(`actividad ${a.id}: sin preguntas`);
+    const tema = temas.find((t) => t.id === a.temaId);
+    if (!tema) errores.push(`actividad ${a.id}: tema «${a.temaId}» no existe`);
+    else if (a.apartadoId && !tema.apartados.some((ap) => ap.id === a.apartadoId)) {
+      errores.push(`actividad ${a.id}: apartado «${a.apartadoId}» no existe en ${a.temaId}`);
+    }
+    errores.push(...validarIdsUnicos(a.preguntas.map((p) => p.id)));
+    errores.push(...a.preguntas.flatMap(validarPregunta));
+  });
+  temas.forEach((t) =>
+    t.apartados.forEach((ap) =>
+      ap.chuleta?.forEach((fila) => {
+        if (fila.actividad && !codigos.has(fila.actividad)) {
+          errores.push(`chuleta ${ap.id} (${fila.concepto}): actividad «${fila.actividad}» no existe`);
+        }
+      }),
+    ),
+  );
+  return errores;
 }

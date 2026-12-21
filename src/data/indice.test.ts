@@ -1,9 +1,9 @@
 // Comprueba que TODOS los datos reales del curso son correctos y coherentes.
 /// <reference types="node" />
 import { describe, expect, it } from 'vitest';
-import { evaluaciones, fichaCurso, glosario, ilustraciones, materiales, planSemanal, siglas, temas } from './indice';
+import { actividades, evaluaciones, fichaCurso, glosario, ilustraciones, materiales, planSemanal, siglas, temas } from './indice';
 import { candidatasASigla } from '../lib/siglas';
-import { validarEvaluacion, validarFicha, validarGlosario, validarIdsUnicos, validarIlustraciones, validarMaterial } from '../lib/validarCurso';
+import { validarActividades, validarEvaluacion, validarFicha, validarGlosario, validarIdsUnicos, validarIlustraciones, validarMaterial } from '../lib/validarCurso';
 import { validarTema } from '../lib/validarTema';
 
 /** Palabras normales escritas en mayúsculas para remarcar (no son siglas). Añadir aquí las nuevas. */
@@ -19,6 +19,7 @@ describe('datos del curso', () => {
   temas.forEach((tema) => it(`tema ${tema.codigo} válido`, () => expect(validarTema(tema)).toEqual([])));
   evaluaciones.forEach((ev) => it(`evaluación ${ev.id} válida y su nota cuadra`, () => expect(validarEvaluacion(ev)).toEqual([])));
   materiales.forEach((m) => it(`material ${m.id} válido`, () => expect(validarMaterial(m)).toEqual([])));
+  it('actividades válidas y referencias de chuleta coherentes', () => expect(validarActividades(actividades, temas)).toEqual([]));
 
   it('ningún id de bloque se repite en todo el curso', () => {
     const ids = [...temas.flatMap((t) => t.apartados.flatMap((a) => a.bloques.map((b) => b.id))), ...materiales.flatMap((m) => m.bloques.map((b) => b.id))];
@@ -52,7 +53,7 @@ describe('datos del curso', () => {
   });
 
   it('toda sigla que aparece en el contenido está explicada en siglas.json', () => {
-    const texto = JSON.stringify([temas, materiales, glosario, evaluaciones, ilustraciones]);
+    const texto = JSON.stringify([temas, materiales, glosario, evaluaciones, ilustraciones, actividades]);
     const explicadas = new Set(siglas.map((s) => s.sigla));
     const sinExplicar = candidatasASigla(texto).filter((c) => !explicadas.has(c) && !PALABRAS_EN_MAYUSCULAS.has(c));
     expect(sinExplicar).toEqual([]);

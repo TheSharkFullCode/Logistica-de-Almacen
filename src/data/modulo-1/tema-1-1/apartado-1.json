@@ -1140,12 +1140,14 @@
     {
       "emoji": "⚙️",
       "concepto": "4 funciones",
-      "clave": "Regulador entre producción y demanda · consolidación y desconsolidación de cargas · punto de valor añadido · activo estratégico."
+      "clave": "Regulador entre producción y demanda · consolidación y desconsolidación de cargas · punto de valor añadido · activo estratégico.",
+      "actividad": "1.1"
     },
     {
       "emoji": "🗺️",
       "concepto": "6 zonas físicas",
-      "clave": "Carga y descarga → recepción y control → almacenaje → picking → expedición. Las oficinas y servicios dan soporte a todas."
+      "clave": "Carga y descarga → recepción y control → almacenaje → picking → expedición. Las oficinas y servicios dan soporte a todas.",
+      "actividad": "1.1"
     },
     {
       "emoji": "🧰",
@@ -1170,7 +1172,8 @@
     {
       "emoji": "⏳",
       "concepto": "Por qué almacenamos",
-      "clave": "Es imposible reducir a cero el tiempo entre que algo está preparado para su consumo y el consumo. A veces la razón es solo financiera."
+      "clave": "Es imposible reducir a cero el tiempo entre que algo está preparado para su consumo y el consumo. A veces la razón es solo financiera.",
+      "actividad": "1.1"
     },
     {
       "emoji": "⚠️",
