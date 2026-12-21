@@ -34,5 +34,15 @@
   {"id": "area-adaptacion", "termino": "Área de adaptación", "definicion": "Donde se cambia la mercancía a unidades de carga que el almacén pueda guardar.", "apareceEn": "t1-2"},
   {"id": "alta-rotacion", "termino": "Alta rotación", "definicion": "Producto que se pide muchas veces en cantidades pequeñas; se coloca cerca del picking.", "apareceEn": "t1-2"},
   {"id": "picking-integrado", "termino": "Picking integrado", "definicion": "Preparar pedidos en las mismas estanterías donde se almacena.", "apareceEn": "t1-2"},
-  {"id": "picking-independiente", "termino": "Picking independiente", "definicion": "Preparar pedidos en una zona separada del almacenaje.", "apareceEn": "t1-2"}
+  {"id": "picking-independiente", "termino": "Picking independiente", "definicion": "Preparar pedidos en una zona separada del almacenaje.", "apareceEn": "t1-2"},
+  {"id": "zona-expedicion", "termino": "Zona de expedición", "definicion": "Espacio destinado a embalar, preparar y controlar los pedidos antes de cargarlos en los vehículos; incluye áreas de consolidación, embalaje y control de salidas.", "apareceEn": "t1-2"},
+  {"id": "layout-u", "termino": "Almacén en forma de U", "definicion": "Layout más típico: el flujo entra por recepción, pasa al almacenamiento al fondo y sale por despacho adyacente a recepción, compartiendo muelles y con un solo acceso.", "apareceEn": "t1-2"},
+  {"id": "flujo-directo", "termino": "Almacén de flujo directo", "definicion": "Distribución en línea recta ideal solo para operaciones de cross docking, pero que dificulta organizar los materiales en sistemas ABC según rotaciones.", "apareceEn": "t1-2"},
+  {"id": "lead-time", "termino": "Lead time", "definicion": "Tiempo que transcurre desde que la empresa recibe el pedido de un producto hasta que lo entrega al cliente (puede incluir fabricación, preparación y transporte).", "apareceEn": "t1-2"},
+  {"id": "centro-gravedad", "termino": "Método del centro de gravedad", "definicion": "Herramienta para elegir ubicación calculando el punto medio geográfico ponderado por la demanda/consumo de cada destino: X = Σ(x·v)/Σv, Y = Σ(y·v)/Σv.", "apareceEn": "t1-2"},
+  {"id": "media-ponderada", "termino": "Media ponderada", "definicion": "Método numérico analítico que puntúa cada ubicación en varios criterios, multiplica cada nota por su peso relativo y elige la alternativa con mayor total.", "apareceEn": "t1-2"},
+  {"id": "canal-aproximacion", "termino": "Canal de aproximación", "definicion": "Recorrido desde la extracción de materias primas hasta el consumo final; suma canal de aprovisionamiento y canal de distribución (directo, corto o largo).", "apareceEn": "t1-2"},
+  {"id": "nivel-servicio", "termino": "Nivel de servicio", "definicion": "Capacidad práctica de una empresa para atender la demanda de sus productos y servicios (el 100 % sería atender todos los pedidos de todos los clientes).", "apareceEn": "t1-2"},
+  {"id": "gastos-semivariables", "termino": "Gastos semivariables", "definicion": "Costes que permanecen fijos en un tramo de actividad x pero dan un salto al pasar a x+1, necesitando otro tramo para rentabilizarse.", "apareceEn": "t1-2"},
+  {"id": "criterios-5s", "termino": "Criterios 5S", "definicion": "Metodología para organizar espacios de trabajo ordenados, limpios y despejados, reduciendo estrés y riesgos derivados del desorden.", "apareceEn": "t1-2"}
 ]

@@ -6,8 +6,8 @@
 | F0 · Preparación | ✅ | `5a669e7` | 150 / 150 |
 | F1 · Apartado 1.2-1 completo | ✅ | `aafa181` | 150 / 150 |
 | F2 · Apartado 1.2-2 (diseño planta) | ✅ | `1009231` | 150 / 150 |
-| F3 · Apartado 1.2-3 (objetivos diseño) | ✅ | *(commit F3)* | 150 / 150 |
-| F4 · Cerrar tema 1.2 | ⏳ | — | — |
+| F3 · Apartado 1.2-3 (objetivos diseño) | ✅ | `0934114` | 150 / 150 |
+| F4 · Cerrar tema 1.2 | ✅ | *(commit F4)* | 150 / 150 |
 | F5 · Sección Actividades + 🎯 Clave | ⏳ | — | — |
 | F6 · Documentación | ⏳ | — | — |
 | F7 · Revisión y prueba en navegador | ⏳ | — | — |
@@ -39,6 +39,12 @@
 - **Archivos creados / modificados:** `src/data/modulo-1/tema-1-2/apartado-3.json` (creado), `src/data/ilustraciones.json`, `src/data/siglas.json`, `src/data/indice.ts`, `docs/INFORME_GEMINI_TEMA_1_2.md`.
 - **Decisiones:** Agrupé `t1-2-l3-aproximando-producto` y `t1-2-l3-aproximacion-producto` (ambas de 2 párrafos) en `t1-2-l3-aproximacion` manteniendo el 100 % del texto oficial literal. Limpié el carácter residual del reloj de audio del PDF (`008`) al final de una frase en `t1-2-l3-metas-nivel-servicio`.
 - **Lo que NO hice:** Los audios «015» y «008» y el enlace de cápsula «desintermediación» están descartados por Oscar en `bruto/INDICE.md`.
+
+## F4 · Cerrar tema 1.2
+- **Qué hice:** Actualizado `src/data/modulo-1/tema-1-2/tema.json` a `estado: "completo"` con 4 objetivos globales, `mapa: "ilu-mapa-t1-2"`, `cierre.textoOficial` literal de `bruto/leccion-4-fin.json` y resumen final sin aviso de construcción; añadida `ilu-mapa-t1-2` a `src/data/ilustraciones.json`; marcado `t1-2` como `completo` en `src/data/curso.json`; añadidos 10 términos nuevos de los 3 apartados a `src/data/glosario.json` (`apareceEn: "t1-2"`, total 17 tarjetas de repaso para `t1-2`) y verificadas las 28 preguntas del test del tema (`preguntasTema`: 10 + 10 + 8).
+- **Archivos creados / modificados:** `src/data/modulo-1/tema-1-2/tema.json`, `src/data/ilustraciones.json`, `src/data/curso.json`, `src/data/glosario.json`, `docs/INFORME_GEMINI_TEMA_1_2.md`.
+- **Decisiones:** Añadí 10 términos clave del tema 1.2 (cubriendo los 3 apartados) al glosario para que las tarjetas de repaso del cierre del tema cubran toda la unidad sin duplicar términos que ya existían en `t1-1`.
+- **Lo que NO hice:** Ningún cambio en `src/lib/curso.ts` ni en `CierreTemaPage.tsx` (ya componían automáticamente `preguntasTema` y `terminosTema`).
 
 ## 🔗 Trazabilidad bruto → web
 | Sección del bruto (id) | Bloque en la web (id) | Apartado · misión |

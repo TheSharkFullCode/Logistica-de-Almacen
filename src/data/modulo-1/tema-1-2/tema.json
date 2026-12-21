@@ -3,16 +3,22 @@
   "codigo": "1.2",
   "titulo": "Caracterización de las zonas comunes de un almacén y el diseño de la distribución de la planta",
   "emoji": "🗺️",
-  "estado": "parcial",
+  "estado": "completo",
+  "mapa": "ilu-mapa-t1-2",
   "objetivos": [
-    "Saber qué infraestructura exterior necesita un almacén y por qué.",
-    "Conocer las claves de los accesos y de los muelles.",
-    "Distinguir las zonas de recepción, almacenamiento y picking."
+    "Conocer la infraestructura exterior, los accesos, los muelles y todas las zonas del almacén desde la recepción hasta la expedición y los 4 medios de carga.",
+    "Elegir entre layout en U y flujo directo, almacén propio o compartido, y dimensionar la red según el lead time, el margen y el grado de transformación.",
+    "Calcular la capacidad real del almacén en 4 pasos y respaldar la localización con los métodos del centro de gravedad y la media ponderada.",
+    "Comprender el canal de aproximación, el equilibrio entre nivel de servicio y gastos semivariables, y los 4 pilares de comodidad y seguridad laboral (60–180 cm, 5S, WMS)."
   ],
   "cierre": {
-    "textoOficial": [],
+    "textoOficial": [
+      "¡ENHORABUENA!",
+      "Has terminado la unidad."
+    ],
     "enCorto": [
-      "🚧 Tema en construcción: de momento está el apartado 1 (zonas comunes). Los apartados 2 a 4 llegarán conforme avances en el curso."
+      "Has recorrido todo el tema 1.2: 1️⃣ las zonas comunes (accesos, muelles, recepción, almacenamiento, picking, expedición y 4 medios de carga), 2️⃣ el diseño de la planta, la red, la capacidad y los cálculos de ubicación (centro de gravedad y media ponderada), y 3️⃣ los objetivos de diseño (beneficios, canal de aproximación, nivel de servicio y comodidad y seguridad de las personas).",
+      "Repasa con las tarjetas del glosario y haz el test completo del tema (28 preguntas) para fijarlo todo antes de pasar al tema 1.3."
     ]
   }
 }

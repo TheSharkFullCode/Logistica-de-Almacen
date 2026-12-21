@@ -1079,5 +1079,30 @@
         "color": "morado"
       }
     ]
+  },
+  {
+    "id": "ilu-mapa-t1-2",
+    "tipo": "flujo",
+    "titulo": "Mapa del tema 1.2 · De las zonas comunes a la seguridad",
+    "nodos": [
+      {
+        "emoji": "🚛",
+        "texto": "1. Zonas comunes",
+        "detalle": "Accesos, muelles, recepción, picking y expedición",
+        "color": "azul"
+      },
+      {
+        "emoji": "📐",
+        "texto": "2. Diseño de planta",
+        "detalle": "Layout, propiedad, capacidad y cálculos",
+        "color": "verde"
+      },
+      {
+        "emoji": "🦺",
+        "texto": "3. Objetivos",
+        "detalle": "Canal, nivel de servicio y seguridad 5S",
+        "color": "morado"
+      }
+    ]
   }
 ]
