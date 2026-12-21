@@ -106,5 +106,11 @@
     "original": "Just in Time",
     "traduccion": "justo a tiempo",
     "queEs": "Recibir la mercancía justo cuando se necesita, sin guardar casi stock."
+  },
+  {
+    "sigla": "ABC",
+    "original": "Clasificación ABC (A, B, C)",
+    "traduccion": "(por categorías de rotación)",
+    "queEs": "Sistema que clasifica los productos del almacén en tres grupos según su rotación o importancia: A (los que más salen), B (rotación media) y C (los que menos se mueven)."
   }
 ]

@@ -728,5 +728,224 @@
         "color": "naranja"
       }
     ]
+  },
+  {
+    "id": "ilu-diseno-6-necesidades",
+    "tipo": "rueda",
+    "titulo": "Las 6 necesidades que debe cubrir el diseño del almacén",
+    "centro": {
+      "emoji": "📐",
+      "texto": "Diseño"
+    },
+    "nodos": [
+      {
+        "emoji": "📦",
+        "texto": "Espacio",
+        "detalle": "Alta eficiencia",
+        "color": "azul"
+      },
+      {
+        "emoji": "🔄",
+        "texto": "Rotación",
+        "detalle": "Máximo índice",
+        "color": "cian"
+      },
+      {
+        "emoji": "🧩",
+        "texto": "Flexibilidad",
+        "detalle": "Al colocar productos",
+        "color": "verde"
+      },
+      {
+        "emoji": "🤲",
+        "texto": "Manipulación",
+        "detalle": "Reducir al mínimo",
+        "color": "naranja"
+      },
+      {
+        "emoji": "🚪",
+        "texto": "Acceso",
+        "detalle": "Fácil al producto",
+        "color": "morado"
+      },
+      {
+        "emoji": "📋",
+        "texto": "Control",
+        "detalle": "Cantidades claras",
+        "color": "ambar"
+      }
+    ]
+  },
+  {
+    "id": "ilu-layout-u-vs-directo",
+    "tipo": "comparar",
+    "titulo": "Layout en forma de U frente a flujo directo",
+    "nodos": [
+      {
+        "emoji": "↪️",
+        "texto": "Forma de U (típico)",
+        "detalle": "Comparte muelles · 1 acceso · amplía en 3 lados",
+        "color": "azul"
+      },
+      {
+        "emoji": "➡️",
+        "texto": "Flujo directo",
+        "detalle": "Solo cross docking · complica el sistema ABC",
+        "color": "naranja"
+      }
+    ]
+  },
+  {
+    "id": "ilu-propio-vs-compartido",
+    "tipo": "comparar",
+    "titulo": "Almacén propio frente a operador logístico",
+    "nodos": [
+      {
+        "emoji": "🔑",
+        "texto": "Almacén propio",
+        "detalle": "Gran inversión · máximo control · reutilizable",
+        "color": "morado"
+      },
+      {
+        "emoji": "🤝",
+        "texto": "Compartido (operador)",
+        "detalle": "Sin inversión · costes variables · ubicación flexible",
+        "color": "verde"
+      }
+    ]
+  },
+  {
+    "id": "ilu-capacidad-4-pasos",
+    "tipo": "flujo",
+    "titulo": "4 pasos para calcular la capacidad real del almacén",
+    "nodos": [
+      {
+        "emoji": "📐",
+        "texto": "1. m² útiles",
+        "detalle": "Total − oficinas/baños",
+        "color": "azul"
+      },
+      {
+        "emoji": "📏",
+        "texto": "2. Altura máx.",
+        "detalle": "Altura útil de carga",
+        "color": "cian"
+      },
+      {
+        "emoji": "✖️",
+        "texto": "3. Volumen máx.",
+        "detalle": "Superficie × altura",
+        "color": "verde"
+      },
+      {
+        "emoji": "📊",
+        "texto": "4. Ratio uso",
+        "detalle": "Usado / disponible",
+        "color": "naranja"
+      }
+    ]
+  },
+  {
+    "id": "ilu-canales-distribucion",
+    "tipo": "flujo",
+    "titulo": "Longitud de los canales de distribución",
+    "nodos": [
+      {
+        "emoji": "⚡",
+        "texto": "Directo",
+        "detalle": "Productor → Consumidor",
+        "color": "verde"
+      },
+      {
+        "emoji": "🏪",
+        "texto": "Detallista",
+        "detalle": "+ Detallistas (2 etapas)",
+        "color": "azul"
+      },
+      {
+        "emoji": "🚚",
+        "texto": "Distribuidor",
+        "detalle": "+ Distribuidores (3 etapas)",
+        "color": "naranja"
+      },
+      {
+        "emoji": "🤝",
+        "texto": "Bróker",
+        "detalle": "+ Bróker (el más largo)",
+        "color": "morado"
+      }
+    ]
+  },
+  {
+    "id": "ilu-centro-gravedad",
+    "tipo": "rueda",
+    "titulo": "Centro de gravedad · Caso Frutas Martínez",
+    "centro": {
+      "emoji": "🎯",
+      "texto": "(218,33; 245)"
+    },
+    "nodos": [
+      {
+        "emoji": "🌊",
+        "texto": "Barcelona",
+        "detalle": "(325, 325) · 500 t",
+        "color": "azul"
+      },
+      {
+        "emoji": "🏛️",
+        "texto": "Madrid",
+        "detalle": "(150, 100) · 700 t",
+        "color": "naranja"
+      },
+      {
+        "emoji": "⚓",
+        "texto": "Bilbao",
+        "detalle": "(200, 450) · 300 t",
+        "color": "verde"
+      },
+      {
+        "emoji": "⚖️",
+        "texto": "Total Σv",
+        "detalle": "1.500 t / mes",
+        "color": "morado"
+      }
+    ]
+  },
+  {
+    "id": "ilu-media-ponderada-5-pasos",
+    "tipo": "flujo",
+    "titulo": "Media ponderada en 5 pasos",
+    "nodos": [
+      {
+        "emoji": "📋",
+        "texto": "1. Factores",
+        "detalle": "Elegir criterios",
+        "color": "azul"
+      },
+      {
+        "emoji": "⚖️",
+        "texto": "2. Pesos %",
+        "detalle": "Importancia relativa",
+        "color": "cian"
+      },
+      {
+        "emoji": "📏",
+        "texto": "3. Escala",
+        "detalle": "Común (ej. 1–10)",
+        "color": "verde"
+      },
+      {
+        "emoji": "✖️",
+        "texto": "4. Multiplicar",
+        "detalle": "Nota × peso",
+        "color": "naranja"
+      },
+      {
+        "emoji": "🏆",
+        "texto": "5. Sumar",
+        "detalle": "Elegir el mayor",
+        "color": "morado"
+      }
+    ]
   }
 ]

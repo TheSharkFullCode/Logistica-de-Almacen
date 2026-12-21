@@ -4,8 +4,8 @@
 | Fase | Estado ✅/❌ | Commit (hash corto) | npm run check (tests ok / total) |
 |---|---|---|---|
 | F0 · Preparación | ✅ | `5a669e7` | 150 / 150 |
-| F1 · Apartado 1.2-1 completo | ✅ | *(commit F1)* | 150 / 150 |
-| F2 · Apartado 1.2-2 (diseño planta) | ⏳ | — | — |
+| F1 · Apartado 1.2-1 completo | ✅ | `aafa181` | 150 / 150 |
+| F2 · Apartado 1.2-2 (diseño planta) | ✅ | *(commit F2)* | 150 / 150 |
 | F3 · Apartado 1.2-3 (objetivos diseño) | ⏳ | — | — |
 | F4 · Cerrar tema 1.2 | ⏳ | — | — |
 | F5 · Sección Actividades + 🎯 Clave | ⏳ | — | — |
@@ -28,6 +28,12 @@
 - **Decisiones:** Dividí los 6 bloques nuevos en 2 misiones (M5: expedición, muelles de salida y camiones; M6: ferrocarril, buques y aviones) para mantener cada misión equilibrada y por debajo de ~6.000 px. Los 4 medios de transporte van en 4 secciones propias respetando los ids del bruto para máxima claridad didáctica.
 - **Lo que NO hice:** El audio «031» de muelles de salida está descartado por Oscar en `bruto/INDICE.md`.
 
+## F2 · Apartado 1.2-2 (diseño de la distribución de la planta)
+- **Qué hice:** Creado `src/data/modulo-1/tema-1-2/apartado-2.json` (`t1-2-l2`, 14 bloques al estándar completo repartidos en 5 misiones, 4 pausas ☕, guía, resumen, chuleta de 10 filas y 10 preguntas de repaso), añadidas 7 ilustraciones propias a `src/data/ilustraciones.json` (al menos una por misión), añadida la sigla `ABC` a `src/data/siglas.json` y registrado `t12a2` en `src/data/indice.ts`.
+- **Archivos creados / modificados:** `src/data/modulo-1/tema-1-2/apartado-2.json` (creado), `src/data/ilustraciones.json`, `src/data/siglas.json`, `src/data/indice.ts`, `docs/INFORME_GEMINI_TEMA_1_2.md`.
+- **Decisiones:** Agrupé secciones contiguas muy breves del bruto en bloques comparativos o de pasos sin perder ni una línea de texto oficial (`forma-u` + `flujo-directo`, `diseno` + `layout`, `almacenes-propios` + `almacenes-compartidos`, `optimizacion-dimension` + `otros-elementos`, `niveles-distribucion` + dibujo de `metodo-distancia-menor`) para lograr 5 misiones equilibradas y legibles.
+- **Lo que NO hice:** `t1-2-l2-factores-tipo` (vídeo 02:47 sin texto), vídeo 03:08 de localización y audios «016», «031» y «050» están descartados por Oscar en `bruto/INDICE.md`.
+
 ## 🔗 Trazabilidad bruto → web
 | Sección del bruto (id) | Bloque en la web (id) | Apartado · misión |
 |---|---|---|
@@ -37,9 +43,33 @@
 | `t1-2-l1-carga-ferrocarril` | `t1-2-l1-carga-ferrocarril` | Ap. 1 · Misión 6 |
 | `t1-2-l1-carga-buques` | `t1-2-l1-carga-buques` | Ap. 1 · Misión 6 |
 | `t1-2-l1-carga-aviones` | `t1-2-l1-carga-aviones` | Ap. 1 · Misión 6 |
+| `t1-2-l2-introduccion` | `t1-2-l2-introduccion` | Ap. 2 · Misión 1 |
+| `t1-2-l2-forma-u` + `t1-2-l2-flujo-directo` | `t1-2-l2-forma-u-flujo` | Ap. 2 · Misión 1 |
+| `t1-2-l2-diseno` + `t1-2-l2-layout` | `t1-2-l2-diseno-layout` | Ap. 2 · Misión 1 |
+| `t1-2-l2-almacenes-propios` + `t1-2-l2-almacenes-compartidos` | `t1-2-l2-propio-compartido` | Ap. 2 · Misión 2 |
+| `t1-2-l2-factores-tipo` | *(descartado: vídeo 02:47 sin texto)* | Ap. 2 · — |
+| `t1-2-l2-numero-almacenes` | `t1-2-l2-numero-almacenes` | Ap. 2 · Misión 2 |
+| `t1-2-l2-reparticion-geografica` | `t1-2-l2-reparticion-geografica` | Ap. 2 · Misión 2 |
+| `t1-2-l2-adaptacion-demanda` | `t1-2-l2-adaptacion-demanda` | Ap. 2 · Misión 3 |
+| `t1-2-l2-optimizacion-dimension` + `t1-2-l2-otros-elementos` | `t1-2-l2-optimizacion-dimension` | Ap. 2 · Misión 3 |
+| `t1-2-l2-recursos-producto` | `t1-2-l2-recursos-producto` | Ap. 2 · Misión 3 |
+| `t1-2-l2-localizacion` | `t1-2-l2-localizacion` | Ap. 2 · Misión 4 |
+| `t1-2-l2-niveles-distribucion` + `t1-2-l2-metodo-distancia-menor` | `t1-2-l2-niveles-distribucion` | Ap. 2 · Misión 4 |
+| `t1-2-l2-ubicacion-almacenes` | `t1-2-l2-ubicacion-almacenes` | Ap. 2 · Misión 4 |
+| `t1-2-l2-centro-gravedad` | `t1-2-l2-centro-gravedad` | Ap. 2 · Misión 5 |
+| `t1-2-l2-media-ponderada` | `t1-2-l2-media-ponderada` | Ap. 2 · Misión 5 |
 
 ## 🧮 Comprobación de los cálculos de los métodos (distancia menor, centro de gravedad, media ponderada)
-*(Se rellena en F2.)*
+- **Método de la distancia menor (`t1-2-l2-metodo-distancia-menor`):** en el curso solo incluye el esquema de longitudes de los 4 canales (Directo: 2 nodos · Detallista: 3 · Distribuidor: 4 · Bróker: 5), sin operación numérica. Integrado en `t1-2-l2-niveles-distribucion` e `ilu-canales-distribucion`.
+- **Centro de gravedad (`t1-2-l2-centro-gravedad` · Frutas Martínez):**
+  - Datos: Barcelona `(325, 325)` vol `500` t · Madrid `(150, 100)` vol `700` t · Bilbao `(200, 450)` vol `300` t.
+  - `Σv = 500 + 700 + 300 = 1.500` t/mes.
+  - `X = (325·500 + 150·700 + 200·300) / 1.500 = (162.500 + 105.000 + 60.000) / 1.500 = 327.500 / 1.500 = 218,33` ✅
+  - `Y = (325·500 + 100·700 + 450·300) / 1.500 = (162.500 + 70.000 + 135.000) / 1.500 = 367.500 / 1.500 = 245` ✅
+- **Media ponderada (`t1-2-l2-media-ponderada`):** pesos `30 %, 30 %, 20 %, 15 %, 5 %` (suma `100 %`).
+  - **Opción A:** `7·0,30 + 5·0,30 + 9·0,20 + 6·0,15 + 7·0,05 = 2,10 + 1,50 + 1,80 + 0,90 + 0,35 = 6,65` ✅
+  - **Opción B:** `7·0,30 + 9·0,30 + 6·0,20 + 6·0,15 + 8·0,05 = 2,10 + 2,70 + 1,20 + 0,90 + 0,40 = 7,30` ✅
+  - **Opción C:** `10·0,30 + 7·0,30 + 6·0,20 + 7·0,15 + 2·0,05 = 3,00 + 2,10 + 1,20 + 1,05 + 0,10 = 7,45` ✅ (Mejor opción: **C**).
 
 ## 🧪 Recorrido en el navegador
 | Página | Escritorio | Móvil 390 | Claro/oscuro | Consola | Notas |
