@@ -5,10 +5,12 @@
   "emoji": "🚛",
   "guia": {
     "aprenderas": [
-      "Qué decide la infraestructura, los accesos y los muelles, las 3 áreas de recepción, cómo se almacena y la zonificación con el picking."
+      "Qué decide la infraestructura, los accesos y los muelles, las 3 áreas de recepción, cómo se almacena y la zonificación con el picking.",
+      "Cómo funcionan la zona de expedición, los muelles de salida y las zonas de carga para camiones, tren, buques y aviones."
     ],
     "orden": [
-      "Fuera (accesos) → el borde (muelles y rampas) → dentro (recepción y almacén) → la salida (zonificación y picking)."
+      "Fuera (accesos) → el borde (muelles y rampas) → dentro (recepción y almacén) → la salida (zonificación y picking).",
+      "5️⃣ Salida y transporte: expedición, muelles de salida y zonas de carga según el medio."
     ],
     "comoEstudiar": [
       "Sigue el recorrido de un camión y aprende las listas por su número; en cada esquema mira 👀 lo que se ve y 📚 la teoría. Haz cada pausa ☕ y, al final, la chuleta y el test."
@@ -1180,7 +1182,405 @@
         ]
       },
       "examen": true,
-      "puente": "Fin de la teoría del apartado 1. Repasa la chuleta y aprueba el test del apartado."
+      "puente": "Una vez preparado el pedido en picking, toca llevarlo a la zona de expedición para consolidarlo, embalarlo y controlar su salida.",
+      "pausa": [
+        {
+          "id": "pz-t12-1-4-1",
+          "tipo": "test",
+          "enunciado": "Si una referencia se pide muchas veces al día en cantidades pequeñas, ¿dónde conviene ubicarla?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "En la zona de alta rotación, lo más cerca posible del picking"
+            },
+            {
+              "id": "b",
+              "texto": "En la zona de rotación media, almacenada en bloque al fondo"
+            },
+            {
+              "id": "c",
+              "texto": "Directamente en el muelle de entrada"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Al solicitarse muchas veces en cantidades pequeñas, ubicarla junto al picking reduce al máximo los recorridos.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t12-1-4-2",
+          "tipo": "test",
+          "enunciado": "¿Cuál es la principal diferencia entre picking integrado y picking independiente?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "En el integrado se prepara en las mismas estanterías de almacenaje; en el independiente hay dos zonas separadas"
+            },
+            {
+              "id": "b",
+              "texto": "El integrado solo existe en almacenes automáticos y el independiente solo en manuales"
+            },
+            {
+              "id": "c",
+              "texto": "El independiente se hace siempre en el muelle exterior"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "El picking integrado usa las mismas estanterías de almacenaje, mientras que el independiente separa físicamente almacenaje y preparación.",
+          "origen": "nexus"
+        }
+      ]
+    },
+    {
+      "id": "t1-2-l1-expedicion",
+      "tipo": "tarjetas",
+      "titulo": "Zona de expedición: consolidación, embalaje y control",
+      "emoji": "📤",
+      "estado": "completo",
+      "textoOficial": [
+        "Es la zona en la que se ubican de manera temporal las mercancías que saldrán del almacén. Esta zona se debe situar próxima a los accesos de carga, para minimizar el tiempo de tránsito de la mercancía hasta los medios de transporte. Cuando los muelles de carga y descarga están situados en el edificio del almacén, las zonas de recepción y expedición deben estar claramente identificadas para evitar errores y confusiones de los transportistas.",
+        "En la zona de expedición se realizan las actividades de embalaje, etiquetado de destino y comprobación de los productos seleccionados, además de consolidación de pedidos y agrupación de mercancías.",
+        "Dependiendo de la cantidad de pedidos, la zona de expedición puede dividirse en varias secciones:"
+      ],
+      "ideaClave": "La zona de expedición aloja temporalmente los pedidos listos junto a los accesos de carga y se divide en consolidación, embalaje y control de salidas.",
+      "concepto": {
+        "termino": "Zona de expedición",
+        "definicion": "Es la zona en la que se ubican de manera temporal las mercancías que saldrán del almacén.",
+        "claves": [
+          "manera temporal",
+          "mercancías",
+          "saldrán del almacén"
+        ]
+      },
+      "enCorto": [
+        "📍 Va pegada a los accesos de carga para acortar el camino al camión.",
+        "🏷️ Si recepción y expedición comparten edificio, deben estar muy bien señalizadas para que los transportistas no se confundan.",
+        "📦 Aquí se embala, se etiqueta el destino, se consolidan cargas y se revisa todo antes de salir."
+      ],
+      "ilustracion": "ilu-expedicion-3-areas",
+      "items": [
+        {
+          "id": "exp-consolidacion",
+          "emoji": "📦",
+          "titulo": "Área de consolidación",
+          "textoOficial": [
+            "En ella se agrupan y preparan las cargas de un mismo destino, si los productos se expiden en cantidades diferentes a la unidad de carga original."
+          ],
+          "enCorto": [
+            "Junta en un mismo envío todos los bultos que van al mismo destino cuando salen en cantidades distintas a la unidad original."
+          ]
+        },
+        {
+          "id": "exp-embalaje",
+          "emoji": "🎁",
+          "titulo": "Área de embalaje",
+          "textoOficial": [
+            "En ella se preparan las mercancías que, por las características propias del embalaje o el volumen del pedido, no se pueden consolidar en el área de picking."
+          ],
+          "enCorto": [
+            "Prepara pedidos que por su volumen o tipo de embalaje no se pueden cerrar ni consolidar dentro de picking."
+          ]
+        },
+        {
+          "id": "exp-control",
+          "emoji": "✅",
+          "titulo": "Área de control de salidas",
+          "textoOficial": [
+            "En esta área se hace la comprobación de las mercancías preparadas, para cotejarlas con los pedidos de clientes y comprobar que el embalaje es el adecuado, así como los documentos que acompañan al pedido."
+          ],
+          "enCorto": [
+            "Coteja la mercancía con el pedido del cliente y verifica que el embalaje y los documentos de transporte están correctos."
+          ]
+        }
+      ],
+      "ejemplo": "En un almacén de ferretería, varios paquetes de un mismo cliente se agrupan en un palé (consolidación), se retractilan con film (embalaje) y el encargado comprueba el albarán antes de cargar el camión (control de salidas).",
+      "ojo": "No confundas picking con expedición: en picking se recogen los productos; en expedición se consolidan, embalan y verifican los documentos antes de subir al vehículo.",
+      "examen": true,
+      "puente": "Con los pedidos revisados y listos para salir, pasamos a los muelles de salida y a cómo se diseñan según el transporte."
+    },
+    {
+      "id": "t1-2-l1-muelles-salida",
+      "tipo": "texto",
+      "titulo": "Muelles de salida: flujo recto y medios de transporte",
+      "emoji": "🚪",
+      "estado": "completo",
+      "textoOficial": [
+        "Entendemos los muelles de salida como sinónimo de zona de carga y descarga para los casos de almacenes en los que el flujo es circular. Las zonas de carga y descarga son aquellas a las que tienen acceso los camiones o vehículos de transporte y reparto de mercancías.",
+        "Las zonas de carga y descarga pueden ser de varios tipos dependiendo del medio de transporte utilizado.",
+        "Tenemos, por lo tanto, zonas de carga y descarga para camiones, ferrocarril, buques y aviones.",
+        "Lo ideal es que la zona de carga y la zona de descarga estén en lados opuestos si se dispone de espacio suficiente, ya que en un almacén organizado es conveniente que ambas zonas estén debidamente separadas y diferenciadas. La razón tras esto es que de esta manera la ruta interna que seguirán las mercancías será prácticamente recta, reduciéndose al mínimo el tiempo empleado."
+      ],
+      "ideaClave": "Colocar la zona de descarga y la de carga en lados opuestos crea una ruta interna recta y reduce al mínimo el tiempo de recorrido.",
+      "concepto": {
+        "termino": "Zonas de carga y descarga",
+        "definicion": "Las zonas de carga y descarga son aquellas a las que tienen acceso los camiones o vehículos de transporte y reparto de mercancías.",
+        "claves": [
+          "tienen acceso",
+          "camiones o vehículos",
+          "transporte y reparto"
+        ]
+      },
+      "enCorto": [
+        "🔁 En almacenes de flujo circular, los muelles de salida coinciden con la zona de carga y descarga.",
+        "📏 Si hay espacio, separar carga y descarga en lados opuestos evita cruces y deja un recorrido recto.",
+        "🚚 El diseño cambia según el medio de transporte: camiones, ferrocarril, buques o aviones."
+      ],
+      "ilustracion": "ilu-muelles-salida-recta",
+      "ejemplo": "Una plataforma de paquetería descarga camiones en la fachada norte y carga las furgonetas de reparto en la fachada sur: las cintas cruzan en línea recta sin entorpecerse.",
+      "ojo": "Aunque en flujo circular compartan zona, siempre que haya espacio conviene diferenciar y separar carga y descarga.",
+      "examen": true,
+      "puente": "Empezamos viendo el medio más habitual en logística terrestre: las zonas de carga y descarga para camiones."
+    },
+    {
+      "id": "t1-2-l1-carga-camiones",
+      "tipo": "tarjetas",
+      "disposicion": "horizontal",
+      "titulo": "Zona de carga y descarga para camiones",
+      "emoji": "🚚",
+      "estado": "completo",
+      "textoOficial": [
+        "Distinguiremos en este caso entre dos tipos de zonas:"
+      ],
+      "ideaClave": "Para camiones hay dos modelos: zonas integradas en el edificio (con puerta directa o andén) y zonas independientes fuera de la nave (con rampas o deslizaderas).",
+      "enCorto": [
+        "🏭 Integradas: el camión atraca en el lateral del edificio y la carga entra directa sin rodeos.",
+        "🅿️ Independientes: operan fuera de la nave sin interferir en el ciclo interno del almacén.",
+        "🔧 En zonas independientes se carga con rampas (modulares o de obra) o con deslizaderas mecánicas por carriles."
+      ],
+      "items": [
+        {
+          "id": "cam-integradas",
+          "emoji": "🏢",
+          "titulo": "Zonas integradas en el almacén",
+          "textoOficial": [
+            "Son aquellas zonas construidas directamente en los laterales del almacén. De esta forma, la descarga de mercancías es un proceso que se efectúa directamente desde la salida del camión a la zona de recepción y la carga desde la zona de expedición. Así, ni la carga ni los operarios necesitan efectuar ningún tipo de rodeo ni exponer la carga a factores de riesgo adicionales.",
+            "Este tipo de zonas de carga y descarga pueden estar unidos al almacén con puerta de acceso o estar separados del almacén por un andén.",
+            "La diferencia entre ambos radica en que los muelles separados son necesarios en aquellos casos en los que una puerta que se abre para la carga de camiones pueda comprometer las condiciones de almacenamiento de las cargas. Dentro de los muelles adosados al almacén podemos encontrar puertas con cierre metálico o seccional y puertas con fuelle de abrigo (imágenes de la izquierda y derecha, respectivamente)."
+          ],
+          "enCorto": [
+            "Construidas en los laterales: descarga directa a recepción y carga desde expedición, sin rodeos.",
+            "Unidas con puerta (cierre metálico/seccional o fuelle de abrigo) o separadas por un andén si abrir la puerta compromete las condiciones del almacén."
+          ]
+        },
+        {
+          "id": "cam-independientes",
+          "emoji": "🅿️",
+          "titulo": "Zonas de carga y descarga independientes",
+          "textoOficial": [
+            "Son aquellas que están ubicadas fuera del almacén, aunque no obstante siempre se hallan en su entorno. Se denominan así porque su funcionamiento es independiente al almacén propiamente dicho. Una de las ventajas de este tipo de sistemas es que no se emplea tanto tiempo en adosar el camión al",
+            "almacén y además la carga y descarga de los camiones se puede llevar a cabo de manera independiente al ciclo de trabajo del almacén, es decir, no interfieren en otras actividades que se estén desarrollando dentro del mismo.",
+            "La carga o descarga del camión en esta modalidad se puede realizar de dos maneras diferentes:"
+          ],
+          "enCorto": [
+            "Situadas fuera de la nave, en su entorno, con funcionamiento independiente al ciclo interno.",
+            "Ventaja: se pierde menos tiempo adosando el camión y no interfiere con las tareas interiores."
+          ]
+        },
+        {
+          "id": "cam-rampas",
+          "emoji": "📐",
+          "titulo": "Por medio de rampas",
+          "textoOficial": [
+            "Se realiza el acceso al camión con carretillas elevadoras mediante rampas normalmente metálicas, que se adosan al camión de forma manual o mecánica. Asimismo, dentro del tipo de rampas disponibles hoy en día, encontramos dos: rampas modulares (metálicas, móviles y con superficie antideslizante) y rampas adosadas (de obra, en ladrillo u hormigón)."
+          ],
+          "enCorto": [
+            "Las carretillas suben al camión por rampas metálicas adosadas manual o mecánicamente.",
+            "Dos tipos: modulares (metálicas, móviles y antideslizantes) y adosadas (de obra, ladrillo u hormigón)."
+          ]
+        },
+        {
+          "id": "cam-deslizaderas",
+          "emoji": "🛤️",
+          "titulo": "Mediante deslizaderas mecánicas",
+          "textoOficial": [
+            "Este tipo de sistema permite colocar las cargas sin necesidad de acceder a los camiones. Para esto debemos disponer de unos carriles dentro de estos que permitan deslizar las cargas a lo largo de toda la caja del camión, mediante el empuje de unas cargas a otras. El sistema funcionará como sigue: 1. Colocación de una carga en la parte trasera del camión. 2. Empuje de la primera carga con una segunda. 3. Repetir hasta completar la carga del camión."
+          ],
+          "enCorto": [
+            "Permiten cargar sin entrar en el camión gracias a carriles internos que deslizan los bultos.",
+            "Secuencia: 1) colocar carga atrás → 2) empujarla con la segunda → 3) repetir hasta llenar la caja."
+          ]
+        }
+      ],
+      "ejemplo": "Un almacén frigorífico usa muelles integrados con fuelle de abrigo para no perder frío al abrir las puertas; un almacén de materiales de construcción usa rampas modulares en el patio.",
+      "ojo": "No mezcles niveles: las rampas y las deslizaderas mecánicas son las dos formas de cargar dentro de las zonas independientes.",
+      "examen": true,
+      "puente": "Comprueba lo aprendido sobre expedición, muelles de salida y camiones antes de ver ferrocarril, buques y aviones.",
+      "pausa": [
+        {
+          "id": "pz-t12-1-5-1",
+          "tipo": "test",
+          "enunciado": "¿En qué área de la zona de expedición se cotejan las mercancías con los pedidos y se revisan los documentos?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Área de control de salidas"
+            },
+            {
+              "id": "b",
+              "texto": "Área de consolidación"
+            },
+            {
+              "id": "c",
+              "texto": "Área de embalaje"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "El área de control de salidas comprueba mercancías, embalaje y documentos frente al pedido del cliente.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t12-1-5-2",
+          "tipo": "test",
+          "enunciado": "¿Por qué conviene situar la zona de carga y la de descarga en lados opuestos cuando hay espacio?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque la ruta interna de la mercancía es prácticamente recta y reduce el tiempo al mínimo"
+            },
+            {
+              "id": "b",
+              "texto": "Porque así los camiones pueden usar los mismos muelles a la vez"
+            },
+            {
+              "id": "c",
+              "texto": "Porque elimina la necesidad de rampas niveladoras"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Colocarlas en lados opuestos hace que el recorrido interno sea recto y minimiza los tiempos de tránsito.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t12-1-5-3",
+          "tipo": "test",
+          "enunciado": "¿Cómo funciona la carga de camiones mediante deslizaderas mecánicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Se coloca una carga detrás y se empuja con la siguiente por carriles sin entrar en el camión"
+            },
+            {
+              "id": "b",
+              "texto": "La carretilla sube por una rampa modular hasta el fondo del camión"
+            },
+            {
+              "id": "c",
+              "texto": "Una grúa portuaria deposita el contenedor desde arriba"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Las deslizaderas usan carriles internos: cada nueva carga empuja a la anterior sin que el operario entre en la caja.",
+          "origen": "nexus"
+        }
+      ]
+    },
+    {
+      "id": "t1-2-l1-carga-ferrocarril",
+      "tipo": "tarjetas",
+      "titulo": "Zona de carga y descarga para ferrocarril",
+      "emoji": "🚆",
+      "estado": "completo",
+      "textoOficial": [
+        "Comúnmente, cuando pensamos en el transporte terrestre pensamos en camiones (más versátiles).",
+        "En muchos países europeos, muchos almacenes cuentan con un apartadero de ferrocarril y, por tanto, con una zona de carga y descarga diseñada al efecto.",
+        "Al igual que en el caso de los camiones, las zonas de carga y de descarga pueden estar o no integradas en el almacén."
+      ],
+      "ideaClave": "Los almacenes con apartadero ferroviario también pueden tener zona integrada (muelle a altura del vagón) o no integrada (rampas y deslizamiento transversal).",
+      "enCorto": [
+        "🇪🇺 Aunque en transporte terrestre dominan los camiones, en Europa muchos almacenes disponen de apartadero de tren.",
+        "↔️ Al cargarse siempre por los laterales del vagón, mover cargas dentro con máquinas resulta más difícil."
+      ],
+      "ilustracion": "ilu-medios-carga",
+      "items": [
+        {
+          "id": "fer-integrada",
+          "emoji": "🏭",
+          "titulo": "Cuando la zona está integrada en el almacén",
+          "textoOficial": [
+            "Cuando la zona está integrada en el almacén, se necesita que este cuente con muelles de carga situados a la altura de los vagones, de manera que los medios mecánicos utilizados en las actividades de carga y descarga puedan acceder a su interior. El proceso se ve dificultado en ocasiones debido a que la aproximación a los vagones no siempre es posible."
+          ],
+          "enCorto": [
+            "Requiere muelles a la altura del vagón para que las máquinas entren, aunque aproximarse a los vagones no siempre es fácil."
+          ]
+        },
+        {
+          "id": "fer-no-integrada",
+          "emoji": "🛤️",
+          "titulo": "Cuando la zona no está integrada en el almacén",
+          "textoOficial": [
+            "En zonas no integradas en el almacén habrá que disponer de rampas similares a las descritas en el apartado de las zonas de carga y descarga para camiones, con la recomendación de que los trenes cuenten con mecanismos de deslizamiento transversal de cargas, ya que la carga siempre se va a realizar desde los laterales de los vagones, dificultando esto cualquier intento de movimiento interno de la carga con medios mecánicos."
+          ],
+          "enCorto": [
+            "Usa rampas como en camiones y se recomiendan mecanismos de deslizamiento transversal porque la carga entra siempre por el lateral."
+          ]
+        }
+      ],
+      "ejemplo": "Una fábrica siderúrgica con vía propia mete los vagones junto a un andén elevado a la misma altura que el piso del tren para cargar bobinas con carretilla.",
+      "ojo": "A diferencia del camión (que suele cargarse por detrás), el vagón de tren se carga por los laterales, por eso se recomienda deslizamiento transversal.",
+      "puente": "Del transporte terrestre por tren pasamos al transporte marítimo en puertos."
+    },
+    {
+      "id": "t1-2-l1-carga-buques",
+      "tipo": "tarjetas",
+      "titulo": "Zona de carga y descarga para buques",
+      "emoji": "🚢",
+      "estado": "completo",
+      "textoOficial": [
+        "En lo referente al diseño de almacenes, solo consideramos las zonas de carga y descarga de buques como zonas no integradas en el almacén, ya que esta operación se debe realizar con otros remedios y sistemas.",
+        "En los almacenes portuarios se realizan fundamentalmente dos funciones:",
+        "Puede haber inspecciones durante este proceso y, si procede, el pago de aranceles de importación."
+      ],
+      "ideaClave": "Las zonas para buques son siempre no integradas en el almacén y los almacenes portuarios cumplen dos funciones: exportación e importación mediante grúas.",
+      "enCorto": [
+        "🏗️ Nunca se integran dentro de la nave: requieren grúas y medios portuarios específicos.",
+        "🛃 Durante el proceso puede haber inspecciones y pago de aranceles de importación."
+      ],
+      "items": [
+        {
+          "id": "buq-exportacion",
+          "emoji": "📤",
+          "titulo": "Exportación de mercancías",
+          "textoOficial": [
+            "El proceso en la exportación es la recepción por vías de transporte terrestres (camiones y ferrocarril) de mercancías, ya sean consolidadas en contenedores o en cargas menores que requieran consolidación en zonas del puerto, que posteriormente serán cargadas mediante grúas en los buques para zarpar."
+          ],
+          "enCorto": [
+            "Llega mercancía por camión o tren, se consolida si hace falta en el puerto y las grúas la cargan en el buque."
+          ]
+        },
+        {
+          "id": "buq-importacion",
+          "emoji": "📥",
+          "titulo": "Importación de mercancías",
+          "textoOficial": [
+            "En la importación el proceso se invierte, y son las grúas las que descargan de los buques para que continúe el transporte por medios terrestres hasta su destino."
+          ],
+          "enCorto": [
+            "Proceso inverso: las grúas descargan del buque para continuar el viaje por camión o ferrocarril hasta destino."
+          ]
+        }
+      ],
+      "ejemplo": "En el puerto de Valencia, contenedores llegados en tren se agrupan en terminal y las grúas pórtico los suben al portacontenedores (exportación).",
+      "ojo": "En diseño de almacenes, los buques se consideran SIEMPRE zonas no integradas, nunca adosadas como un muelle de camión.",
+      "examen": true,
+      "puente": "Por último, vemos el cuarto medio de transporte: las zonas de carga y descarga para aviones."
+    },
+    {
+      "id": "t1-2-l1-carga-aviones",
+      "tipo": "texto",
+      "titulo": "Zona de carga y descarga para aviones",
+      "emoji": "✈️",
+      "estado": "completo",
+      "textoOficial": [
+        "En este sentido, los almacenes destinados al tráfico de carga aérea poseen características muy",
+        "similares a las de tráfico marítimo, con las diferencias implícitas a cada medio de transporte. Al igual que en el caso de los buques, el medio de transporte aéreo es una continuación de otros medios de transporte terrestre, o sirve como precedente a estos."
+      ],
+      "ideaClave": "Los almacenes de carga aérea funcionan de forma muy similar a los portuarios: actúan como enlace previo o continuación del transporte terrestre.",
+      "enCorto": [
+        "🔄 Igual que los buques, el avión no llega a la puerta del cliente: enlaza siempre con camiones o transporte terrestre.",
+        "⚡ Comparte lógica con los almacenes marítimos, adaptada a los equipos y tiempos de la carga aérea."
+      ],
+      "ejemplo": "Un envío urgente de componentes electrónicos aterriza en el aeropuerto, pasa por el almacén de carga aérea y sale en furgoneta hacia la fábrica.",
+      "ojo": "Tanto buques como aviones son siempre continuación o precedente del transporte terrestre: nunca operan aislados.",
+      "puente": "Fin de la teoría del apartado 1. Repasa la chuleta y aprueba el test para desbloquear el apartado 2."
     }
   ],
   "resumen": [
@@ -1189,7 +1589,10 @@
     "Muelles: suelo a la altura del camión; mejor en el lateral y en «U».",
     "Recepción en 3 áreas: control de calidad, clasificación y adaptación.",
     "Almacenamiento en el suelo o en estanterías; lo de alta rotación, cerca del picking.",
-    "Picking integrado (en las mismas estanterías) o independiente (zona aparte)."
+    "Picking integrado (en las mismas estanterías) o independiente (zona aparte).",
+    "Zona de expedición en 3 áreas: consolidación, embalaje y control de salidas.",
+    "Muelles de salida: en lados opuestos a la descarga para lograr una ruta interna recta.",
+    "Zonas de carga según transporte: camiones y tren (integradas o independientes); buques y aviones (no integradas, enlace con transporte terrestre)."
   ],
   "chuleta": [
     {
@@ -1236,6 +1639,21 @@
       "emoji": "🧺",
       "concepto": "Picking",
       "clave": "Integrado (en las mismas estanterías) o independiente (zona aparte). No es obligatorio en todos los almacenes."
+    },
+    {
+      "emoji": "📤",
+      "concepto": "Expedición (3 áreas)",
+      "clave": "Consolidación (agrupar destino) · Embalaje (fuera de picking) · Control de salidas (cotejar pedido y documentos)."
+    },
+    {
+      "emoji": "🚪",
+      "concepto": "Muelles de salida",
+      "clave": "Ideal: carga y descarga en lados opuestos → ruta interna recta y menor tiempo."
+    },
+    {
+      "emoji": "🚢",
+      "concepto": "4 medios de carga",
+      "clave": "Camiones (integradas o independientes con rampas/deslizaderas) · Tren (lateral) · Buques (no integradas: exportación/importación) · Aviones (similar a marítimo)."
     }
   ],
   "repaso": [
@@ -1383,6 +1801,68 @@
       ],
       "correcta": "b",
       "explicacion": "Solo es imprescindible cuando la mercancía sale con una composición diferente a la que tenía guardada.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t12-r8",
+      "tipo": "test",
+      "enunciado": "¿Cuáles son las tres áreas en las que puede dividirse la zona de expedición?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Consolidación, embalaje y control de salidas"
+        },
+        {
+          "id": "b",
+          "texto": "Control de calidad, clasificación y adaptación"
+        },
+        {
+          "id": "c",
+          "texto": "Alta rotación, media rotación y reserva"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "La zona de expedición se divide en área de consolidación, área de embalaje y área de control de salidas.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t12-r9",
+      "tipo": "test",
+      "enunciado": "En las zonas independientes de carga para camiones, ¿qué dos tipos de rampas existen?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Rampas modulares (metálicas y móviles) y rampas adosadas (de obra)"
+        },
+        {
+          "id": "b",
+          "texto": "Rampas de tijera y rampas ferroviarias"
+        },
+        {
+          "id": "c",
+          "texto": "Rampas en U y rampas en T"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "El temario distingue rampas modulares (metálicas, móviles y antideslizantes) y rampas adosadas (de obra, ladrillo u hormigón).",
+      "origen": "nexus"
+    },
+    {
+      "id": "t12-r10",
+      "tipo": "verdaderoFalso",
+      "enunciado": "En diseño de almacenes, las zonas de carga y descarga para buques se consideran zonas no integradas en el almacén.",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Verdadero"
+        },
+        {
+          "id": "b",
+          "texto": "Falso"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Solo se consideran zonas no integradas porque la operación requiere grúas y otros medios portuarios.",
       "origen": "nexus"
     }
   ]

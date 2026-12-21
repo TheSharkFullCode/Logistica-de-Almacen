@@ -643,5 +643,90 @@
         "color": "morado"
       }
     ]
+  },
+  {
+    "id": "ilu-expedicion-3-areas",
+    "tipo": "flujo",
+    "titulo": "Las 3 áreas de la zona de expedición",
+    "nodos": [
+      {
+        "emoji": "📦",
+        "texto": "Consolidación",
+        "detalle": "Agrupa por destino",
+        "color": "azul"
+      },
+      {
+        "emoji": "🎁",
+        "texto": "Embalaje",
+        "detalle": "Prepara bultos especiales",
+        "color": "naranja"
+      },
+      {
+        "emoji": "✅",
+        "texto": "Control de salidas",
+        "detalle": "Coteja pedido y documentos",
+        "color": "verde"
+      }
+    ]
+  },
+  {
+    "id": "ilu-muelles-salida-recta",
+    "tipo": "flujo",
+    "titulo": "Carga y descarga en lados opuestos = ruta recta",
+    "nodos": [
+      {
+        "emoji": "📥",
+        "texto": "Descarga",
+        "detalle": "Lado de entrada",
+        "color": "azul"
+      },
+      {
+        "emoji": "🏭",
+        "texto": "Almacén",
+        "detalle": "Recorrido recto sin cruces",
+        "color": "cian"
+      },
+      {
+        "emoji": "📤",
+        "texto": "Carga",
+        "detalle": "Lado opuesto de salida",
+        "color": "verde"
+      }
+    ]
+  },
+  {
+    "id": "ilu-medios-carga",
+    "tipo": "rueda",
+    "titulo": "Zonas de carga según el transporte",
+    "centro": {
+      "emoji": "🚪",
+      "texto": "Carga y descarga"
+    },
+    "nodos": [
+      {
+        "emoji": "🚚",
+        "texto": "Camiones",
+        "detalle": "Integradas o independientes",
+        "color": "azul"
+      },
+      {
+        "emoji": "🚆",
+        "texto": "Ferrocarril",
+        "detalle": "Apartadero, carga lateral",
+        "color": "morado"
+      },
+      {
+        "emoji": "🚢",
+        "texto": "Buques",
+        "detalle": "No integradas, con grúas",
+        "color": "cian"
+      },
+      {
+        "emoji": "✈️",
+        "texto": "Aviones",
+        "detalle": "Similar a marítimo",
+        "color": "naranja"
+      }
+    ]
   }
 ]
