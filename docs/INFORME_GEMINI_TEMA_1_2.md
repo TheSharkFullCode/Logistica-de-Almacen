@@ -14,9 +14,9 @@
 | V1 · Emojis → iconos Nano Banana | ✅ | `09e5838` | 151 / 151 |
 | V2 · Escenas propias tema 1.2 | ✅ | `8e873fe` | 151 / 151 |
 | V3 · Revisión visual y docs | ✅ | `ab66697` | 151 / 151 |
-| P1 · 33 imágenes identificadas | ✅ | *(commit P1)* | 151 / 151 |
-| P2 · Imágenes colocadas + limpieza | ⏳ | — | — |
-| P3 · Test anti-repetidos y revisión | ⏳ | — | — |
+| P1 · 33 imágenes identificadas | ✅ | `ec30ace` | 151 / 151 |
+| P2 · Imágenes colocadas + limpieza | ✅ | `8aa29a8` | 151 / 151 |
+| P3 · Test anti-repetidos y revisión | ✅ | *(commit P3)* | 152 / 152 |
 
 ## 🧭 Línea base (antes de tocar nada)
 - **Rama:** `gemini/tema-1-2` (commit base `86fc896`).
@@ -227,5 +227,62 @@ Se revisaron visualmente los **33 archivos** de `../tema 1.2/`. Resultado: **27 
 | `image_84d50501.jpg` | *(sin identificar · duplicada)* | Almacén cuadrado visto desde arriba sin techo con estanterías ordenadas (variación repetida) | Duplicada de `beneficio-gestion` (no usada) |
 | `image_7d8a05c9.jpg` | *(sin identificar · duplicada)* | Fábrica con chimenea, camiones, tienda de barrio y persona con bolsa (variación repetida) | Duplicada de `canal-detallista`/`aprox-canal-corto` (no usada) |
 | `image_cca069b6.jpg` | *(sin identificar · duplicada)* | Fábrica con chimenea, camiones, tienda de barrio y persona con bolsas (variación repetida) | Duplicada de `canal-detallista`/`aprox-canal-corto` (no usada) |
+
+### Colocación final de las 27 imágenes identificadas (P2)
+| Archivo (`public/fotos/t1-2/`) | Apartado | Sección (`bloque` / `ilustración`) | Tarjeta o nodo |
+|---|---|---|---|
+| `rep-concesionarios.jpg` | Ap. 2 | `t1-2-l2-reparticion-geografica` | Tarjeta «Concesionarios autónomos» |
+| `rep-agencias-propias.jpg` | Ap. 2 | `t1-2-l2-reparticion-geografica` | Tarjeta «Agencias propias» |
+| `nivel-bajo.jpg` | Ap. 2 | `t1-2-l2-adaptacion-demanda` | Tarjeta «Nivel bajo» |
+| `nivel-medio.jpg` | Ap. 2 | `t1-2-l2-adaptacion-demanda` | Tarjeta «Nivel medio» |
+| `nivel-alto.jpg` | Ap. 2 | `t1-2-l2-adaptacion-demanda` | Tarjeta «Nivel alto» |
+| `factor-producto.jpg` | Ap. 2 | `t1-2-l2-localizacion` | Tarjeta «Producto» |
+| `factor-costes.jpg` | Ap. 2 | `t1-2-l2-localizacion` | Tarjeta «Costes» |
+| `factor-demanda.jpg` | Ap. 2 | `t1-2-l2-localizacion` | Tarjeta «Demanda» |
+| `factor-competencia.jpg` | Ap. 2 | `t1-2-l2-localizacion` | Tarjeta «Competencia» |
+| `canal-directo.jpg` | Ap. 2 | `t1-2-l2-niveles-distribucion` | Tarjeta «Canal directo» |
+| `canal-detallista.jpg` | Ap. 2 | `t1-2-l2-niveles-distribucion` | Tarjeta «Canal detallista» |
+| `canal-distribuidor.jpg` | Ap. 2 | `t1-2-l2-niveles-distribucion` | Tarjeta «Canal distribuidor» |
+| `canal-broker.jpg` | Ap. 2 | `t1-2-l2-niveles-distribucion` | Tarjeta «Canal bróker» |
+| `beneficio-gestion.jpg` | Ap. 3 | `ilu-beneficios-almacen` | Centro «Gestión» |
+| `beneficio-agilidad.jpg` | Ap. 3 | `ilu-beneficios-almacen` | Nodo «Agilidad» |
+| `beneficio-costes.jpg` | Ap. 3 | `ilu-beneficios-almacen` | Nodo «Costes» |
+| `beneficio-cliente.jpg` | Ap. 3 | `ilu-beneficios-almacen` | Nodo «Cliente» |
+| `beneficio-menos-papeleo.jpg` | Ap. 3 | `ilu-beneficios-almacen` | Nodo «Menos papeleo» |
+| `aprox-aprovisionamiento.jpg` | Ap. 3 | `t1-2-l3-canal-aproximacion` | Tarjeta «Canal de aprovisionamiento» |
+| `aprox-canal-corto.jpg` | Ap. 3 | `t1-2-l3-canal-aproximacion` | Tarjeta «Corto» |
+| `ergo-bajo-60.jpg` | Ap. 3 | `t1-2-l3-comodidad-seguridad` | Tarjeta «Por debajo de 60 cm» |
+| `ergo-60-180.jpg` | Ap. 3 | `t1-2-l3-comodidad-seguridad` | Tarjeta «Entre 60 y 180 cm (zona ideal)» |
+| `ergo-alto-180.jpg` | Ap. 3 | `t1-2-l3-comodidad-seguridad` | Tarjeta «Por encima de 180 cm» |
+| `pilar-prl.jpg` | Ap. 3 | `t1-2-l3-comodidad-seguridad` | Tarjeta «Objetivos generales de seguridad» |
+| `pilar-ergonomia.jpg` | Ap. 3 | `t1-2-l3-comodidad-seguridad` | Tarjeta «Objetivos ergonómicos físicos» |
+| `pilar-confort-5s.jpg` | Ap. 3 | `t1-2-l3-comodidad-seguridad` | Tarjeta «Objetivos de confort y bienestar» |
+| `pilar-wms.jpg` | Ap. 3 | `t1-2-l3-comodidad-seguridad` | Tarjeta «Objetivos organizativos y formativos» |
+
+*(El esquema `esc-centro-gravedad-mapa.jpg` no se ha tocado.)*
+
+### Archivos viejos borrados (P2)
+- `public/fotos/escenas/esc-red-distribucion.jpg` (sustituido por 2 tarjetas con `rep-concesionarios.jpg` y `rep-agencias-propias.jpg`)
+- `public/fotos/escenas/esc-canales-distancia-menor.jpg` (sustituido por 4 tarjetas `canal-*.jpg`; eliminado el pie antiguo)
+- `public/fotos/escenas/esc-canal-aproximacion.jpg` (sustituido por 5 tarjetas en `t1-2-l3-canal-aproximacion`)
+- `public/fotos/escenas/esc-ergonomia-seguridad-60-180.jpg` (sustituido por 7 tarjetas `ergo-*.jpg` y `pilar-*.jpg`)
+
+### Test anti-repetidos y revisión visual (P3)
+- **Test creado:** `src/data/imagenesUnicas.test.ts` — recorre los 3 apartados del tema 1.2, `ilustraciones.json` y `actividades.json` y falla si una misma imagen aparece en dos items o nodos con distinto título fuera de `EXCEPCIONES` justificadas. **Resultado:** ✅ **1 / 1 en verde** (suite completa: **20 archivos · 152 tests en verde**).
+- **Revisión en navegador (escritorio 1280×800 y móvil 390×844, claro y oscuro):** 0 imágenes rotas, 0 desbordamiento horizontal, 0 errores en consola. Se aplicó `border-radius: 50%; object-fit: cover;` a `.centroImagen` en `Ilustracion.module.css` para que `beneficio-gestion.jpg` se recorte en círculo limpio igual que los nodos.
+
+### Faltan imágenes (6 prompts de Oscar ausentes en `../tema 1.2/` + conceptos que quedaron sin icono tras limpiar reutilizaciones en P3)
+1. **De los 33 prompts de Oscar (6 faltantes por los 6 duplicados en `../tema 1.2/`):**
+   - `beneficio-calidad.jpg` (`ilu-beneficios-almacen` → nodo «Calidad»): *Cuadrada 1:1. Un operario con chaleco revisando con una lupa un producto dentro de una caja abierta sobre una mesa de control.*
+   - `aprox-distribucion.jpg` (`t1-2-l3-canal-aproximacion` → tarjeta «Canal de distribución»): *Nave de almacén con camión de reparto saliendo cargado hacia una persona en la puerta de su casa recibiendo el pedido.*
+   - `aprox-canal-directo.jpg` (`t1-2-l3-canal-aproximacion` → tarjeta «Directo»): *Pequeña granja vendiendo directamente una caja de verduras a una familia en la propia puerta, sin intermediarios.*
+   - `aprox-canal-largo.jpg` (`t1-2-l3-canal-aproximacion` → tarjeta «Largo»): *Cadena larga de izquierda a derecha: fábrica, camión, nave de mayorista, otro camión, tienda y persona comprando al final.*
+   - `servicio-95.jpg` (`ilu-nivel-servicio-rentabilidad` → nodo «95 % (1 máquina)»): *Almacén con UNA máquina empaquetadora trabajando, pila de cajas casi completa con un pequeño hueco y operario tranquilo.*
+   - `servicio-100.jpg` (`ilu-nivel-servicio-rentabilidad` → nodo «100 % (2 máquinas)»): *Almacén con DOS máquinas empaquetadoras (una casi parada), pila completa al 100 % y monedas cayendo de una hucha rota.*
+2. **Iconos propios pendientes para los items/nodos limpiados en P3 (sin reutilizar iconos de otros conceptos):**
+   - **Ap. 1 · Medios de carga:** zonas integradas vs. independientes de camiones, ferrocarril integrado vs. no integrado, exportación vs. importación marítima (6 escenas o iconos específicos por modalidad).
+   - **Ap. 2 · Situaciones de diseño y edificio:** nuevo almacén, ampliación, reorganización, instalaciones principales y 4 reglas del layout (5 iconos).
+   - **Ap. 2 · Producto y cálculos:** manejabilidad de cargas voluminosas/granel; pasos del centro de gravedad (Σv, coordenada X, coordenada Y, nodos de ciudades); 5 pasos y 6 factores de media ponderada (proveedores, costes laborales, terrenos, acceso, clima, costes instalación).
+   - **Ap. 3 · Beneficios y aproximación:** tarjetas agrupadas de beneficios (`ben-1..3`), distancia producción-consumo, movimiento frente a reposo, y nodos de `ilu-comodidad-seguridad-4` (Ergonomía, Organización) y `ilu-mapa-t1-2` (Diseño de planta, Objetivos).
 
 <p align="center">Hecho por <b>Oscar Rodríguez</b></p>

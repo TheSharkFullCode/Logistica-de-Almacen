@@ -63,8 +63,7 @@
           ],
           "enCorto": [
             "Arrancar desde cero eligiendo zonas según la carga y el espacio."
-          ],
-          "icono": "/fotos/iconos/ico-plano-planta.png"
+          ]
         },
         {
           "id": "sit-2",
@@ -75,8 +74,7 @@
           ],
           "enCorto": [
             "Sumar nueva superficie o zonas a una nave ya operativa."
-          ],
-          "icono": "/fotos/iconos/ico-crit-estructura.png"
+          ]
         },
         {
           "id": "sit-3",
@@ -87,8 +85,7 @@
           ],
           "enCorto": [
             "Redistribuir lo que ya tienes para ganar rotación, acceso y control."
-          ],
-          "icono": "/fotos/iconos/ico-crit-funcion.png"
+          ]
         }
       ],
       "ejemplo": "Una tienda online que duplica pedidos en Navidad reorganiza su nave actual: acerca los productos más vendidos a salida para reducir recorridos y facilitar el control.",
@@ -213,8 +210,7 @@
           ],
           "enCorto": [
             "Vista en planta; lo ideal son almacenes de una sola planta."
-          ],
-          "icono": "/fotos/iconos/ico-plano-planta.png"
+          ]
         },
         {
           "id": "dis-2",
@@ -225,8 +221,7 @@
           ],
           "enCorto": [
             "Columnado, electricidad, ventilación, antiincendios, seguridad, medio ambiente y accesibilidad."
-          ],
-          "icono": "/fotos/iconos/ico-seguridad.png"
+          ]
         },
         {
           "id": "dis-3",
@@ -252,8 +247,7 @@
           ],
           "enCorto": [
             "Sin congestiones, menos tiempos, mantenimiento fácil y mayor velocidad de movimiento."
-          ],
-          "icono": "/fotos/iconos/ico-productividad.png"
+          ]
         }
       ],
       "ejemplo": "Un almacén de alimentación elige pavimento epoxi antideslizante en una sola planta y pasillos despejados: las carretillas no se cruzan y la limpieza diaria es rápida.",
@@ -752,8 +746,7 @@
           ],
           "enCorto": [
             "Voluminosos, líquidos o áridos a granel deben sufrir los mínimos cambios de almacén."
-          ],
-          "icono": "/fotos/iconos/ico-medios-manipulacion.png"
+          ]
         }
       ],
       "ejemplo": "El pescado fresco evita almacenes intermedios (baja durabilidad), los productos químicos exigen cubetos y ventilación (inestabilidad) y la grava a granel se descarga una sola vez (baja manejabilidad).",
@@ -1163,8 +1156,7 @@
           ],
           "enCorto": [
             "Denominador común para X e Y."
-          ],
-          "icono": "/fotos/iconos/ico-volumen-entregas.png"
+          ]
         },
         {
           "id": "cg-2",
@@ -1176,8 +1168,7 @@
           ],
           "enCorto": [
             "327.500 / 1.500 = 218,33."
-          ],
-          "icono": "/fotos/iconos/ico-crit-localizacion.png"
+          ]
         },
         {
           "id": "cg-3",
@@ -1189,8 +1180,7 @@
           ],
           "enCorto": [
             "367.500 / 1.500 = 245."
-          ],
-          "icono": "/fotos/iconos/ico-activo-estrategico.png"
+          ]
         }
       ],
       "ejemplo": "En el caso de Frutas Martínez, aunque Bilbao está muy al norte (Y = 450), como solo pide 300 t frente a las 700 t de Madrid, el centro de gravedad (218,33; 245) tira hacia el centro-este.",
@@ -1306,8 +1296,7 @@
           ],
           "enCorto": [
             "Clave para Lean, Just in Time y productos frescos."
-          ],
-          "icono": "/fotos/iconos/ico-almacen-servicio.png"
+          ]
         },
         {
           "id": "mp-f2",
@@ -1318,8 +1307,7 @@
           ],
           "enCorto": [
             "Más decisivo en plantas de producción que en almacenes."
-          ],
-          "icono": "/fotos/iconos/ico-medios-manipulacion.png"
+          ]
         },
         {
           "id": "mp-f3",
@@ -1330,8 +1318,7 @@
           ],
           "enCorto": [
             "Comprobar si hay suelo disponible y su precio."
-          ],
-          "icono": "/fotos/iconos/ico-crit-localizacion.png"
+          ]
         },
         {
           "id": "mp-f4",
@@ -1342,8 +1329,7 @@
           ],
           "enCorto": [
             "Carreteras, curvas y orografía, sobre todo con carga frágil."
-          ],
-          "icono": "/fotos/iconos/ico-superficie-rodadura.png"
+          ]
         },
         {
           "id": "mp-f5",
@@ -1354,8 +1340,7 @@
           ],
           "enCorto": [
             "Influye en el coste de climatizar y proteger la mercancía."
-          ],
-          "icono": "/fotos/iconos/ico-estacionalidad.png"
+          ]
         },
         {
           "id": "mp-f6",
@@ -1366,8 +1351,7 @@
           ],
           "enCorto": [
             "Varían según ubicación, tipo y características de la nave."
-          ],
-          "icono": "/fotos/iconos/ico-mas-costes.png"
+          ]
         }
       ],
       "ejemplo": "Aunque la ubicación C saca solo un 2 en costes de instalación (peso 5 %), arrasa con un 10 en proximidad a proveedores (peso 30 %) y gana con 7,45 puntos.",

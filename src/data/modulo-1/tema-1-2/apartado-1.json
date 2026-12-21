@@ -1372,8 +1372,7 @@
           "enCorto": [
             "Construidas en los laterales: descarga directa a recepción y carga desde expedición, sin rodeos.",
             "Unidas con puerta (cierre metálico/seccional o fuelle de abrigo) o separadas por un andén si abrir la puerta compromete las condiciones del almacén."
-          ],
-          "icono": "/fotos/iconos/ico-equipos-acceso.png"
+          ]
         },
         {
           "id": "cam-independientes",
@@ -1387,8 +1386,7 @@
           "enCorto": [
             "Situadas fuera de la nave, en su entorno, con funcionamiento independiente al ciclo interno.",
             "Ventaja: se pierde menos tiempo adosando el camión y no interfiere con las tareas interiores."
-          ],
-          "icono": "/fotos/iconos/ico-carga-camion.png"
+          ]
         },
         {
           "id": "cam-rampas",
@@ -1517,8 +1515,7 @@
           ],
           "enCorto": [
             "Requiere muelles a la altura del vagón para que las máquinas entren, aunque aproximarse a los vagones no siempre es fácil."
-          ],
-          "icono": "/fotos/iconos/ico-carga-ferrocarril.png"
+          ]
         },
         {
           "id": "fer-no-integrada",
@@ -1529,8 +1526,7 @@
           ],
           "enCorto": [
             "Usa rampas como en camiones y se recomiendan mecanismos de deslizamiento transversal porque la carga entra siempre por el lateral."
-          ],
-          "icono": "/fotos/iconos/ico-equipos-manutencion.png"
+          ]
         }
       ],
       "ejemplo": "Una fábrica siderúrgica con vía propia mete los vagones junto a un andén elevado a la misma altura que el piso del tren para cargar bobinas con carretilla.",
@@ -1573,8 +1569,7 @@
           ],
           "enCorto": [
             "Llega mercancía por camión o tren, se consolida si hace falta en el puerto y las grúas la cargan en el buque."
-          ],
-          "icono": "/fotos/iconos/ico-carga-buque.png"
+          ]
         },
         {
           "id": "buq-importacion",
@@ -1585,8 +1580,7 @@
           ],
           "enCorto": [
             "Proceso inverso: las grúas descargan del buque para continuar el viaje por camión o ferrocarril hasta destino."
-          ],
-          "icono": "/fotos/iconos/ico-almacen-transito.png"
+          ]
         }
       ],
       "ejemplo": "En el puerto de Valencia, contenedores llegados en tren se agrupan en terminal y las grúas pórtico los suben al portacontenedores (exportación).",

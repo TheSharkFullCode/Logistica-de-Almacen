@@ -57,8 +57,7 @@
           ],
           "enCorto": [
             "Acelera el resto de procesos logísticos y reduce tiempos de proceso."
-          ],
-          "icono": "/fotos/iconos/ico-productividad.png"
+          ]
         },
         {
           "id": "ben-2",
@@ -70,8 +69,7 @@
           ],
           "enCorto": [
             "Mejora la calidad del producto y la satisfacción del cliente."
-          ],
-          "icono": "/fotos/iconos/ico-producto-terminado.png"
+          ]
         },
         {
           "id": "ben-3",
@@ -84,8 +82,7 @@
           ],
           "enCorto": [
             "Optimiza costes, la inversión en activo circulante y reduce tareas administrativas."
-          ],
-          "icono": "/fotos/iconos/ico-precios-mercado.png"
+          ]
         }
       ],
       "ejemplo": "Un almacén que ordena sus ubicaciones y digitaliza entradas reduce el tiempo de preparar cada pedido a la mitad y evita comprar stock de más que inmoviliza dinero.",
@@ -130,8 +127,7 @@
           "enCorto": [
             "Materias primas, empresas especializadas y consumidores no están en el mismo lugar."
           ],
-          "pareja": true,
-          "icono": "/fotos/iconos/ico-crit-localizacion.png"
+          "pareja": true
         },
         {
           "id": "apr-enlace",
@@ -143,8 +139,7 @@
           ],
           "enCorto": [
             "Transformación y transporte mueven el producto; el almacenaje lo mantiene en reposo y sirve de enlace."
-          ],
-          "icono": "/fotos/iconos/ico-espera-almacen.png"
+          ]
         }
       ],
       "ejemplo": "El cacao se cultiva en otro continente, se transforma en chocolate en una fábrica europea y se compra en tu barrio: los almacenes enlazan cada transporte sin romper el suministro.",

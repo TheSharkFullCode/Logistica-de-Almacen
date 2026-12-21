@@ -688,8 +688,7 @@
         "emoji": "🏭",
         "texto": "Almacén",
         "detalle": "Recorrido recto sin cruces",
-        "color": "cian",
-        "imagen": "/fotos/iconos/ico-flujo-directo.png"
+        "color": "cian"
       },
       {
         "emoji": "📤",
@@ -768,8 +767,7 @@
         "emoji": "🧩",
         "texto": "Flexibilidad",
         "detalle": "Al colocar productos",
-        "color": "verde",
-        "imagen": "/fotos/iconos/ico-crit-funcion.png"
+        "color": "verde"
       },
       {
         "emoji": "🤲",
@@ -782,15 +780,13 @@
         "emoji": "🚪",
         "texto": "Acceso",
         "detalle": "Fácil al producto",
-        "color": "morado",
-        "imagen": "/fotos/iconos/ico-equipos-acceso.png"
+        "color": "morado"
       },
       {
         "emoji": "📋",
         "texto": "Control",
         "detalle": "Cantidades claras",
-        "color": "ambar",
-        "imagen": "/fotos/iconos/ico-politica-inventarios.png"
+        "color": "ambar"
       }
     ]
   },
@@ -880,22 +876,19 @@
         "emoji": "⚡",
         "texto": "Directo",
         "detalle": "Productor → Consumidor",
-        "color": "verde",
-        "imagen": "/fotos/iconos/ico-almacen-logistico.png"
+        "color": "verde"
       },
       {
         "emoji": "🏪",
         "texto": "Detallista",
         "detalle": "+ Detallistas (2 etapas)",
-        "color": "azul",
-        "imagen": "/fotos/iconos/ico-se-consume.png"
+        "color": "azul"
       },
       {
         "emoji": "🚚",
         "texto": "Distribuidor",
         "detalle": "+ Distribuidores (3 etapas)",
-        "color": "naranja",
-        "imagen": "/fotos/iconos/ico-almacen-regional.png"
+        "color": "naranja"
       },
       {
         "emoji": "🤝",
@@ -912,37 +905,32 @@
     "titulo": "Centro de gravedad · Caso Frutas Martínez",
     "centro": {
       "emoji": "🎯",
-      "texto": "(218,33; 245)",
-      "imagen": "/fotos/iconos/ico-activo-estrategico.png"
+      "texto": "(218,33; 245)"
     },
     "nodos": [
       {
         "emoji": "🌊",
         "texto": "Barcelona",
         "detalle": "(325, 325) · 500 t",
-        "color": "azul",
-        "imagen": "/fotos/iconos/ico-crit-localizacion.png"
+        "color": "azul"
       },
       {
         "emoji": "🏛️",
         "texto": "Madrid",
         "detalle": "(150, 100) · 700 t",
-        "color": "naranja",
-        "imagen": "/fotos/iconos/ico-almacen-central.png"
+        "color": "naranja"
       },
       {
         "emoji": "⚓",
         "texto": "Bilbao",
         "detalle": "(200, 450) · 300 t",
-        "color": "verde",
-        "imagen": "/fotos/iconos/ico-almacen-regional.png"
+        "color": "verde"
       },
       {
         "emoji": "⚖️",
         "texto": "Total Σv",
         "detalle": "1.500 t / mes",
-        "color": "morado",
-        "imagen": "/fotos/iconos/ico-regulador.png"
+        "color": "morado"
       }
     ]
   },
@@ -955,36 +943,31 @@
         "emoji": "📋",
         "texto": "1. Factores",
         "detalle": "Elegir criterios",
-        "color": "azul",
-        "imagen": "/fotos/iconos/ico-politica-inventarios.png"
+        "color": "azul"
       },
       {
         "emoji": "⚖️",
         "texto": "2. Pesos %",
         "detalle": "Importancia relativa",
-        "color": "cian",
-        "imagen": "/fotos/iconos/ico-regulador.png"
+        "color": "cian"
       },
       {
         "emoji": "📏",
         "texto": "3. Escala",
         "detalle": "Común (ej. 1–10)",
-        "color": "verde",
-        "imagen": "/fotos/iconos/ico-altura-almacenaje.png"
+        "color": "verde"
       },
       {
         "emoji": "✖️",
         "texto": "4. Multiplicar",
         "detalle": "Nota × peso",
-        "color": "naranja",
-        "imagen": "/fotos/iconos/ico-precios-mercado.png"
+        "color": "naranja"
       },
       {
         "emoji": "🏆",
         "texto": "5. Sumar",
         "detalle": "Elegir el mayor",
-        "color": "morado",
-        "imagen": "/fotos/iconos/ico-activo-estrategico.png"
+        "color": "morado"
       }
     ]
   },
@@ -1057,15 +1040,13 @@
         "emoji": "⚡",
         "texto": "Directo (0)",
         "detalle": "Sin intermediarios",
-        "color": "verde",
-        "imagen": "/fotos/iconos/ico-almacen-logistico.png"
+        "color": "verde"
       },
       {
         "emoji": "🏪",
         "texto": "Corto (1)",
         "detalle": "1 intermediario",
-        "color": "naranja",
-        "imagen": "/fotos/iconos/ico-se-consume.png"
+        "color": "naranja"
       },
       {
         "emoji": "🔗",
@@ -1101,8 +1082,7 @@
     "titulo": "4 pilares de comodidad y seguridad en el almacén",
     "centro": {
       "emoji": "🦺",
-      "texto": "Personas",
-      "imagen": "/fotos/iconos/ico-seguridad.png"
+      "texto": "Personas"
     },
     "nodos": [
       {
@@ -1116,8 +1096,7 @@
         "emoji": "🧍",
         "texto": "Ergonomía",
         "detalle": "60–180 cm y ayudas",
-        "color": "verde",
-        "imagen": "/fotos/iconos/ico-equipos-manutencion.png"
+        "color": "verde"
       },
       {
         "emoji": "💡",
@@ -1130,8 +1109,7 @@
         "emoji": "📋",
         "texto": "Organización",
         "detalle": "Formación y WMS",
-        "color": "morado",
-        "imagen": "/fotos/iconos/ico-sistemas-informacion.png"
+        "color": "morado"
       }
     ]
   },
@@ -1151,15 +1129,13 @@
         "emoji": "📐",
         "texto": "2. Diseño de planta",
         "detalle": "Layout, propiedad, capacidad y cálculos",
-        "color": "verde",
-        "imagen": "/fotos/iconos/ico-plano-planta.png"
+        "color": "verde"
       },
       {
         "emoji": "🦺",
         "texto": "3. Objetivos",
         "detalle": "Canal, nivel de servicio y seguridad 5S",
-        "color": "morado",
-        "imagen": "/fotos/iconos/ico-seguridad.png"
+        "color": "morado"
       }
     ]
   }
