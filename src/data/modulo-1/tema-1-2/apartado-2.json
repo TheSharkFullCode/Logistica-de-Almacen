@@ -448,7 +448,12 @@
             "Empresas independientes: la empresa actúa como mayorista y almacena según su demanda."
           ],
           "pareja": true,
-          "icono": "/fotos/iconos/ico-almacen-regional.png"
+          "foto": {
+            "src": "/fotos/t1-2/rep-concesionarios.jpg",
+            "alt": "Almacén central enviando camiones a tres concesionarios independientes de distintos colores en norte, centro y sur",
+            "ancho": 1152,
+            "alto": 864
+          }
         },
         {
           "id": "rep-agen",
@@ -460,7 +465,12 @@
           "enCorto": [
             "Puntos de venta propios: almacenes cerca de la distribución con rol minorista."
           ],
-          "icono": "/fotos/iconos/ico-se-consume.png"
+          "foto": {
+            "src": "/fotos/t1-2/rep-agencias-propias.jpg",
+            "alt": "Dos almacenes locales azules pegados a sus tiendas propias del mismo color con una furgoneta azul de la empresa",
+            "ancho": 1152,
+            "alto": 864
+          }
         }
       ],
       "ejemplo": "Una marca de coches que trabaja con concesionarios independientes abastece según los pedidos de cada concesionario, cuidando que no haya dos en la misma calle ni una provincia vacía.",
@@ -509,16 +519,6 @@
           "correcta": "a",
           "explicacion": "Con agencias propias se sitúan almacenes cerca de los puntos de distribución y la empresa asume el rol de almacenamiento del minorista."
         }
-      ],
-      "fotos": [
-        {
-          "src": "/fotos/escenas/esc-red-distribucion.jpg",
-          "alt": "Esquema de red comercial comparando concesionarios autónomos (rol mayorista equilibrado) frente a agencias propias (almacenes locales, rol minorista)",
-          "ancho": 1200,
-          "alto": 900,
-          "pequena": true,
-          "pie": "Concesionarios autónomos frente a agencias propias"
-        }
       ]
     },
     {
@@ -556,7 +556,12 @@
           "enCorto": [
             "Solo clasifican y envasan: suele bastar un almacén central en la planta."
           ],
-          "icono": "/fotos/iconos/ico-almacen-central.png"
+          "foto": {
+            "src": "/fotos/t1-2/nivel-bajo.jpg",
+            "alt": "Nave pequeña y sencilla donde un operario clasifica y envasa producto en cajas junto a un palé",
+            "ancho": 1152,
+            "alto": 864
+          }
         },
         {
           "id": "transf-medio",
@@ -568,7 +573,12 @@
           "enCorto": [
             "3 almacenes (materias primas, en curso y terminados); con gran volumen, regionales o de tránsito."
           ],
-          "icono": "/fotos/iconos/ico-producto-en-curso.png"
+          "foto": {
+            "src": "/fotos/t1-2/nivel-medio.jpg",
+            "alt": "Tres naves en fila conectadas: materias primas, productos en curso en cinta y producto terminado cargando en camión",
+            "ancho": 1152,
+            "alto": 864
+          }
         },
         {
           "id": "transf-alto",
@@ -580,7 +590,12 @@
           "enCorto": [
             "Productos muy complejos: hacen falta aún más almacenes para productos intermedios."
           ],
-          "icono": "/fotos/iconos/ico-sector-industrial.png"
+          "foto": {
+            "src": "/fotos/t1-2/nivel-alto.jpg",
+            "alt": "Red amplia de distribución con una gran nave central, varias regionales y pequeñas de tránsito unidas por carreteras con camiones",
+            "ancho": 1152,
+            "alto": 864
+          }
         }
       ],
       "ejemplo": "Una cooperativa que solo lava y embolsa naranjas tiene un almacén junto a la envasadora (nivel bajo); una fábrica de automóviles necesita almacenes de chapa, piezas en curso, componentes intermedios y coches terminados (nivel alto).",
@@ -825,7 +840,12 @@
           "enCorto": [
             "Tipo de producto y cantidad que necesitas almacenar."
           ],
-          "icono": "/fotos/iconos/ico-crit-mercancia.png"
+          "foto": {
+            "src": "/fotos/t1-2/factor-producto.jpg",
+            "alt": "Palé con sacos, cajas de distintos tamaños y bidón metálico azul junto a una cinta métrica desplegada",
+            "ancho": 1152,
+            "alto": 864
+          }
         },
         {
           "id": "loc-2",
@@ -837,7 +857,12 @@
           "enCorto": [
             "Infraestructuras, mano de obra, transporte, manipulación y costes paralelos."
           ],
-          "icono": "/fotos/iconos/ico-mas-costes.png"
+          "foto": {
+            "src": "/fotos/t1-2/factor-costes.jpg",
+            "alt": "Oficina dentro del almacén con calculadora, facturas y maqueta de nave, con operario y carretilla al fondo",
+            "ancho": 1152,
+            "alto": 864
+          }
         },
         {
           "id": "loc-3",
@@ -849,7 +874,12 @@
           "enCorto": [
             "Dónde están los consumidores, curva anual, proximidad y velocidad de entrega."
           ],
-          "icono": "/fotos/iconos/ico-estacionalidad.png"
+          "foto": {
+            "src": "/fotos/t1-2/factor-demanda.jpg",
+            "alt": "Mapa isométrico con viviendas y tiendas marcadas con pines de ubicación y un camión saliendo desde el almacén hacia ellas",
+            "ancho": 1152,
+            "alto": 864
+          }
         },
         {
           "id": "loc-4",
@@ -861,7 +891,12 @@
           "enCorto": [
             "Cuota de mercado frente al nivel de servicio que ofrecen para decidir sin pasarte en costes."
           ],
-          "icono": "/fotos/iconos/ico-activo-estrategico.png"
+          "foto": {
+            "src": "/fotos/t1-2/factor-competencia.jpg",
+            "alt": "Dos almacenes de empresas rivales (azul y rojo) frente a frente enviando camiones hacia los mismos clientes",
+            "ancho": 1152,
+            "alto": 864
+          }
         }
       ],
       "ejemplo": "Una empresa de bebidas estudia abrir en un polígono barato pero a 120 km de su principal ciudad: el ahorro en suelo se pierde en combustible y en no igualar las entregas en 24 h de la competencia.",
@@ -900,22 +935,65 @@
             "Hace referencia a circuitos de comercialización cortos. En estos casos el productor o fabricante venden sin intermediarios el producto o servicio. Es más habitual que ocurra en ventas industriales pero también ocurre con bienes de consumo, como en el caso de Apple o Inditex. Con el auge del e-commerce ha surgido el fenómeno de la desintermediación y muchos fabricantes están aprovechando los canales digitales para vender directamente el producto sin perder margen a través de intermediarios. Pero existe otro fenómeno también curioso, en el que la empresa se vuelve productora de ciertos productos, bien con fábricas propias o encargando los productos a empresas especializadas en fabricar para marcas de distribuidor. Amazon, con su línea de Amazon Basics es un gran ejemplo en este sentido."
           ],
           "enCorto": [
-            "Sin intermediarios (Productor → Consumidor). Ejemplos: Apple, Inditex o marcas propias como Amazon Basics."
+            "Sin intermediarios (Productor → Consumidor). Habitual en ventas industriales y también en consumo (Apple, Inditex, e-commerce)."
           ],
-          "pareja": true,
-          "icono": "/fotos/iconos/ico-almacen-logistico.png"
+          "foto": {
+            "src": "/fotos/t1-2/canal-directo.jpg",
+            "alt": "Fábrica con chimenea enviando una furgoneta directamente a la puerta de un consumidor sin intermediarios",
+            "ancho": 1152,
+            "alto": 864
+          }
         },
         {
-          "id": "can-ind",
-          "emoji": "🔀",
-          "titulo": "Canal indirecto",
+          "id": "can-detallista",
+          "emoji": "🏪",
+          "titulo": "Canal detallista",
           "textoOficial": [
-            "En este caso sí existen intermediarios entre el proveedor y el consumidor final. Dentro del canal indirecto pueden distinguirse varias longitudes en función de la cantidad de agentes que pueden intervenir en el proceso:"
+            "Tiene dos etapas, con un único intermediario entre el fabricante y el consumidor, es decir el fabricante vende directamente a los detallistas."
           ],
           "enCorto": [
-            "Con intermediarios: detallista (2 etapas), distribuidor (3 etapas) o bróker (el más largo)."
+            "Dos etapas y un único intermediario: el fabricante vende directamente a los detallistas (Productor → Detallistas → Consumidor)."
           ],
-          "icono": "/fotos/iconos/ico-canal-broker.png"
+          "foto": {
+            "src": "/fotos/t1-2/canal-detallista.jpg",
+            "alt": "Fábrica enviando mercancía en camión a una tienda de barrio de la que sale un cliente con su compra",
+            "ancho": 1152,
+            "alto": 864
+          }
+        },
+        {
+          "id": "can-distribuidor",
+          "emoji": "🚚",
+          "titulo": "Canal distribuidor",
+          "textoOficial": [
+            "El fabricante vende el producto a distribuidores, quienes se encargan de revender a los detallistas para que a su vez coloquen el producto en sus establecimientos, es decir tiene tres etapas."
+          ],
+          "enCorto": [
+            "Tres etapas (dos intermediarios): Productor → Distribuidores → Detallistas → Consumidor."
+          ],
+          "foto": {
+            "src": "/fotos/t1-2/canal-distribuidor.jpg",
+            "alt": "Fábrica, nave de distribuidor con varios camiones cargando palés, tienda de barrio y cliente con su bolsa",
+            "ancho": 1152,
+            "alto": 864
+          }
+        },
+        {
+          "id": "can-broker",
+          "emoji": "🤝",
+          "titulo": "Canal bróker",
+          "textoOficial": [
+            "Este canal es el más largo, y en él intervienen brokers o agentes previo a los mayoristas. Es típico de productos commodity y agrícolas, como los combustibles o el aceite de oliva."
+          ],
+          "enCorto": [
+            "El canal más largo: añade brókers o agentes antes de los mayoristas. Típico de productos commodity y agrícolas (combustibles, aceite de oliva)."
+          ],
+          "foto": {
+            "src": "/fotos/t1-2/canal-broker.jpg",
+            "alt": "Agente firmando contrato junto a olivos y bidones de aceite, nave de distribuidor con camión, tienda de barrio y clienta",
+            "ancho": 1152,
+            "alto": 864
+          }
         }
       ],
       "tabla": {
@@ -940,17 +1018,7 @@
       },
       "ejemplo": "Un agricultor de aceite de oliva a granel vende mediante un bróker a mayoristas y estos a supermercados (canal bróker), mientras que una almazara con tienda online vende botellas directo a casa (canal directo).",
       "ojo": "El canal bróker es el más largo y es típico de productos commodity y agrícolas como combustibles o aceite de oliva.",
-      "puente": "Con el canal elegido, ¿desde qué dos perspectivas se aborda la ubicación exacta de un almacén?",
-      "fotos": [
-        {
-          "src": "/fotos/escenas/esc-canales-distancia-menor.jpg",
-          "alt": "Diagrama de los cuatro niveles de canal de distribución: directo, detallista, distribuidor y bróker, desde el productor hasta el consumidor",
-          "ancho": 1200,
-          "alto": 900,
-          "esquema": true,
-          "pie": "De canal directo a canal bróker (método de la distancia menor)"
-        }
-      ]
+      "puente": "Con el canal elegido, ¿desde qué dos perspectivas se aborda la ubicación exacta de un almacén?"
     },
     {
       "id": "t1-2-l2-ubicacion-almacenes",

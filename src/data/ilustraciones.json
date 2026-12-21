@@ -995,7 +995,7 @@
     "centro": {
       "emoji": "⭐",
       "texto": "Gestión",
-      "imagen": "/fotos/ilu/almacen-edificio.png"
+      "imagen": "/fotos/t1-2/beneficio-gestion.jpg"
     },
     "nodos": [
       {
@@ -1003,35 +1003,34 @@
         "texto": "Agilidad",
         "detalle": "Menos tiempos",
         "color": "azul",
-        "imagen": "/fotos/iconos/ico-productividad.png"
+        "imagen": "/fotos/t1-2/beneficio-agilidad.jpg"
       },
       {
         "emoji": "✅",
         "texto": "Calidad",
         "detalle": "Mejor producto",
-        "color": "verde",
-        "imagen": "/fotos/iconos/ico-producto-terminado.png"
+        "color": "verde"
       },
       {
         "emoji": "💶",
         "texto": "Costes",
         "detalle": "Y activo circulante",
         "color": "naranja",
-        "imagen": "/fotos/iconos/ico-precios-mercado.png"
+        "imagen": "/fotos/t1-2/beneficio-costes.jpg"
       },
       {
         "emoji": "😊",
         "texto": "Cliente",
         "detalle": "Más satisfacción",
         "color": "morado",
-        "imagen": "/fotos/iconos/ico-valor-anadido.png"
+        "imagen": "/fotos/t1-2/beneficio-cliente.jpg"
       },
       {
         "emoji": "📋",
         "texto": "Menos papeleo",
         "detalle": "Menos administración",
         "color": "cian",
-        "imagen": "/fotos/iconos/ico-sistemas-informacion.png"
+        "imagen": "/fotos/t1-2/beneficio-menos-papeleo.jpg"
       }
     ]
   },
@@ -1086,15 +1085,13 @@
         "emoji": "✅",
         "texto": "95 % (1 máquina)",
         "detalle": "1.000/1.050 pedidos · resultado positivo",
-        "color": "verde",
-        "imagen": "/fotos/iconos/ico-producto-terminado.png"
+        "color": "verde"
       },
       {
         "emoji": "📉",
         "texto": "100 % (2 máquinas)",
         "detalle": "1.050/1.050 pedidos · −160 € (salto semivariable)",
-        "color": "rojo",
-        "imagen": "/fotos/iconos/ico-mas-costes.png"
+        "color": "rojo"
       }
     ]
   },
