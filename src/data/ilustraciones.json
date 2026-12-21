@@ -947,5 +947,137 @@
         "color": "morado"
       }
     ]
+  },
+  {
+    "id": "ilu-beneficios-almacen",
+    "tipo": "rueda",
+    "titulo": "Beneficios de una buena gestión de almacenes",
+    "centro": {
+      "emoji": "⭐",
+      "texto": "Gestión"
+    },
+    "nodos": [
+      {
+        "emoji": "⚡",
+        "texto": "Agilidad",
+        "detalle": "Menos tiempos",
+        "color": "azul"
+      },
+      {
+        "emoji": "✅",
+        "texto": "Calidad",
+        "detalle": "Mejor producto",
+        "color": "verde"
+      },
+      {
+        "emoji": "💶",
+        "texto": "Costes",
+        "detalle": "Y activo circulante",
+        "color": "naranja"
+      },
+      {
+        "emoji": "😊",
+        "texto": "Cliente",
+        "detalle": "Más satisfacción",
+        "color": "morado"
+      },
+      {
+        "emoji": "📋",
+        "texto": "Menos papeleo",
+        "detalle": "Menos administración",
+        "color": "cian"
+      }
+    ]
+  },
+  {
+    "id": "ilu-canal-aproximacion",
+    "tipo": "flujo",
+    "titulo": "Canal de aproximación: 2 etapas y 3 longitudes",
+    "nodos": [
+      {
+        "emoji": "⛏️",
+        "texto": "Aprovisionamiento",
+        "detalle": "Extracción → fábrica",
+        "color": "azul"
+      },
+      {
+        "emoji": "🏭",
+        "texto": "Fábrica",
+        "detalle": "Transformación",
+        "color": "cian"
+      },
+      {
+        "emoji": "⚡",
+        "texto": "Directo (0)",
+        "detalle": "Sin intermediarios",
+        "color": "verde"
+      },
+      {
+        "emoji": "🏪",
+        "texto": "Corto (1)",
+        "detalle": "1 intermediario",
+        "color": "naranja"
+      },
+      {
+        "emoji": "🔗",
+        "texto": "Largo (≥2)",
+        "detalle": "Mayorista + minorista",
+        "color": "morado"
+      }
+    ]
+  },
+  {
+    "id": "ilu-nivel-servicio-rentabilidad",
+    "tipo": "comparar",
+    "titulo": "Nivel de servicio: 95 % rentable frente a 100 % con pérdidas",
+    "nodos": [
+      {
+        "emoji": "✅",
+        "texto": "95 % (1 máquina)",
+        "detalle": "1.000/1.050 pedidos · resultado positivo",
+        "color": "verde"
+      },
+      {
+        "emoji": "📉",
+        "texto": "100 % (2 máquinas)",
+        "detalle": "1.050/1.050 pedidos · −160 € (salto semivariable)",
+        "color": "rojo"
+      }
+    ]
+  },
+  {
+    "id": "ilu-comodidad-seguridad-4",
+    "tipo": "rueda",
+    "titulo": "4 pilares de comodidad y seguridad en el almacén",
+    "centro": {
+      "emoji": "🦺",
+      "texto": "Personas"
+    },
+    "nodos": [
+      {
+        "emoji": "🛡️",
+        "texto": "Seguridad",
+        "detalle": "PRL, pasillos y cargas",
+        "color": "azul"
+      },
+      {
+        "emoji": "🧍",
+        "texto": "Ergonomía",
+        "detalle": "60–180 cm y ayudas",
+        "color": "verde"
+      },
+      {
+        "emoji": "💡",
+        "texto": "Confort (5S)",
+        "detalle": "Luz, orden y descanso",
+        "color": "ambar"
+      },
+      {
+        "emoji": "📋",
+        "texto": "Organización",
+        "detalle": "Formación y WMS",
+        "color": "morado"
+      }
+    ]
   }
 ]

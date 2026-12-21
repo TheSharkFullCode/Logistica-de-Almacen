@@ -5,8 +5,8 @@
 |---|---|---|---|
 | F0 · Preparación | ✅ | `5a669e7` | 150 / 150 |
 | F1 · Apartado 1.2-1 completo | ✅ | `aafa181` | 150 / 150 |
-| F2 · Apartado 1.2-2 (diseño planta) | ✅ | *(commit F2)* | 150 / 150 |
-| F3 · Apartado 1.2-3 (objetivos diseño) | ⏳ | — | — |
+| F2 · Apartado 1.2-2 (diseño planta) | ✅ | `1009231` | 150 / 150 |
+| F3 · Apartado 1.2-3 (objetivos diseño) | ✅ | *(commit F3)* | 150 / 150 |
 | F4 · Cerrar tema 1.2 | ⏳ | — | — |
 | F5 · Sección Actividades + 🎯 Clave | ⏳ | — | — |
 | F6 · Documentación | ⏳ | — | — |
@@ -34,6 +34,12 @@
 - **Decisiones:** Agrupé secciones contiguas muy breves del bruto en bloques comparativos o de pasos sin perder ni una línea de texto oficial (`forma-u` + `flujo-directo`, `diseno` + `layout`, `almacenes-propios` + `almacenes-compartidos`, `optimizacion-dimension` + `otros-elementos`, `niveles-distribucion` + dibujo de `metodo-distancia-menor`) para lograr 5 misiones equilibradas y legibles.
 - **Lo que NO hice:** `t1-2-l2-factores-tipo` (vídeo 02:47 sin texto), vídeo 03:08 de localización y audios «016», «031» y «050» están descartados por Oscar en `bruto/INDICE.md`.
 
+## F3 · Apartado 1.2-3 (objetivos de diseño, nivel de servicio y seguridad)
+- **Qué hice:** Creado `src/data/modulo-1/tema-1-2/apartado-3.json` (`t1-2-l3`, 5 bloques al estándar completo en 2 misiones, 1 pausa ☕, guía, resumen, chuleta de 7 filas y 8 preguntas de repaso), añadidas 4 ilustraciones propias a `src/data/ilustraciones.json` (2 por misión), añadidas las siglas `5S`, `PRL` y `EPI` a `src/data/siglas.json` y registrado `t12a3` en `src/data/indice.ts`.
+- **Archivos creados / modificados:** `src/data/modulo-1/tema-1-2/apartado-3.json` (creado), `src/data/ilustraciones.json`, `src/data/siglas.json`, `src/data/indice.ts`, `docs/INFORME_GEMINI_TEMA_1_2.md`.
+- **Decisiones:** Agrupé `t1-2-l3-aproximando-producto` y `t1-2-l3-aproximacion-producto` (ambas de 2 párrafos) en `t1-2-l3-aproximacion` manteniendo el 100 % del texto oficial literal. Limpié el carácter residual del reloj de audio del PDF (`008`) al final de una frase en `t1-2-l3-metas-nivel-servicio`.
+- **Lo que NO hice:** Los audios «015» y «008» y el enlace de cápsula «desintermediación» están descartados por Oscar en `bruto/INDICE.md`.
+
 ## 🔗 Trazabilidad bruto → web
 | Sección del bruto (id) | Bloque en la web (id) | Apartado · misión |
 |---|---|---|
@@ -58,6 +64,11 @@
 | `t1-2-l2-ubicacion-almacenes` | `t1-2-l2-ubicacion-almacenes` | Ap. 2 · Misión 4 |
 | `t1-2-l2-centro-gravedad` | `t1-2-l2-centro-gravedad` | Ap. 2 · Misión 5 |
 | `t1-2-l2-media-ponderada` | `t1-2-l2-media-ponderada` | Ap. 2 · Misión 5 |
+| `t1-2-l3-beneficios` | `t1-2-l3-beneficios` | Ap. 3 · Misión 1 |
+| `t1-2-l3-aproximando-producto` + `t1-2-l3-aproximacion-producto` | `t1-2-l3-aproximacion` | Ap. 3 · Misión 1 |
+| `t1-2-l3-canal-aproximacion` | `t1-2-l3-canal-aproximacion` | Ap. 3 · Misión 1 |
+| `t1-2-l3-metas-nivel-servicio` | `t1-2-l3-metas-nivel-servicio` | Ap. 3 · Misión 2 |
+| `t1-2-l3-comodidad-seguridad` | `t1-2-l3-comodidad-seguridad` | Ap. 3 · Misión 2 |
 
 ## 🧮 Comprobación de los cálculos de los métodos (distancia menor, centro de gravedad, media ponderada)
 - **Método de la distancia menor (`t1-2-l2-metodo-distancia-menor`):** en el curso solo incluye el esquema de longitudes de los 4 canales (Directo: 2 nodos · Detallista: 3 · Distribuidor: 4 · Bróker: 5), sin operación numérica. Integrado en `t1-2-l2-niveles-distribucion` e `ilu-canales-distribucion`.
@@ -80,6 +91,6 @@
 *(Se rellena en F7.)*
 
 ## ⚠️ Dudas y cosas que debe revisar NEXUS
-*(Sin incidencias en F0.)*
+- **Errata aritmética del PDF original en `t1-2-l3-metas-nivel-servicio`:** el texto oficial del curso dice `1.000-500-100-100 = 200€, es decir un 20%` (aritméticamente sería `300€`), mientras que el segundo cálculo (`1.050 - 500 - 500 - 105 - 105 = -160€`) sí es exacto. Se ha mantenido el texto oficial **tal cual** por rigor y en la tabla resumen se indica «Positivo (margen)» frente a «−160 € (pérdida)».
 
 <p align="center">Hecho por <b>Oscar Rodríguez</b></p>

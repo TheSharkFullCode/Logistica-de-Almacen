@@ -16,6 +16,7 @@ import t11a3 from './modulo-1/tema-1-1/apartado-3.json';
 import tema12Json from './modulo-1/tema-1-2/tema.json';
 import t12a1 from './modulo-1/tema-1-2/apartado-1.json';
 import t12a2 from './modulo-1/tema-1-2/apartado-2.json';
+import t12a3 from './modulo-1/tema-1-2/apartado-3.json';
 import operacionesJson from './materiales/operaciones-almacen.json';
 import sgaJson from './materiales/sga-datatec.json';
 import manutencionJson from './materiales/equipos-manutencion.json';
@@ -31,7 +32,7 @@ export const evaluaciones = [evalInicialJson] as Evaluacion[];
 
 export const temas: Tema[] = [
   { ...(tema11Json as Omit<Tema, 'apartados'>), apartados: [t11a1, t11a2, t11a3] as Apartado[] },
-  { ...(tema12Json as Omit<Tema, 'apartados'>), apartados: [t12a1, t12a2] as Apartado[] },
+  { ...(tema12Json as Omit<Tema, 'apartados'>), apartados: [t12a1, t12a2, t12a3] as Apartado[] },
 ];
 
 export const materiales = [operacionesJson, sgaJson, manutencionJson, codificacionJson] as MaterialExtra[];

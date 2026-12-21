@@ -112,5 +112,23 @@
     "original": "Clasificación ABC (A, B, C)",
     "traduccion": "(por categorías de rotación)",
     "queEs": "Sistema que clasifica los productos del almacén en tres grupos según su rotación o importancia: A (los que más salen), B (rotación media) y C (los que menos se mueven)."
+  },
+  {
+    "sigla": "5S",
+    "original": "Seiri, Seiton, Seiso, Seiketsu, Shitsuke",
+    "traduccion": "clasificar, ordenar, limpiar, estandarizar y mantener",
+    "queEs": "Método japonés de organización del puesto de trabajo para mantener el almacén limpio, ordenado, despejado y seguro."
+  },
+  {
+    "sigla": "PRL",
+    "original": "Prevención de Riesgos Laborales",
+    "traduccion": "(ya está en español)",
+    "queEs": "Normativa y medidas técnicas y organizativas destinadas a evitar accidentes y proteger la salud de las personas trabajadoras."
+  },
+  {
+    "sigla": "EPI",
+    "original": "Equipo de Protección Individual",
+    "traduccion": "(ya está en español)",
+    "queEs": "Equipamiento que lleva cada operario para protegerse de riesgos (casco, calzado de seguridad, chaleco reflectante, guantes...)."
   }
 ]

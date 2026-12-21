@@ -1,0 +1,633 @@
+{
+  "id": "t1-2-l3",
+  "numero": 3,
+  "titulo": "Objetivos de diseño para mejorar el uso del espacio y la comodidad y seguridad de trabajadores y trabajadoras",
+  "emoji": "🦺",
+  "guia": {
+    "aprenderas": [
+      "Los 7 beneficios de gestionar bien el almacén, por qué existe el almacenamiento y cómo funciona el canal de aproximación (directo, corto y largo).",
+      "Qué es el nivel de servicio, por qué buscar el 100 % puede dejar de ser rentable y los 4 pilares de comodidad, ergonomía y seguridad laboral."
+    ],
+    "orden": [
+      "1️⃣ Valor y mercado: beneficios, aproximación al producto y canal de aproximación (con sus 3 longitudes).",
+      "2️⃣ Metas y personas: nivel de servicio frente a costes, y los 4 grupos de objetivos de seguridad y ergonomía."
+    ],
+    "comoEstudiar": [
+      "En la misión 1 fíjate en el papel del almacén como enlace en reposo y en los 3 tipos de canal; en la misión 2 repasa el ejemplo de la máquina (95 % vs. 100 %) y la franja ergonómica de 60 a 180 cm."
+    ]
+  },
+  "bloques": [
+    {
+      "id": "t1-2-l3-beneficios",
+      "tipo": "lista",
+      "titulo": "Beneficios de la gestión de almacenes",
+      "emoji": "⭐",
+      "estado": "completo",
+      "ideaClave": "Una buena gestión de almacenes aporta 7 beneficios directos: agilidad, calidad, menos costes, satisfacción del cliente, mejor activo circulante, menos papeleo y menos tiempos.",
+      "enCorto": [
+        "Gestionar bien el almacén no solo ordena cajas: mejora la calidad, recorta tiempos y reduce tareas administrativas.",
+        "También optimiza el dinero inmovilizado en stock (activo circulante) y eleva la satisfacción del cliente."
+      ],
+      "ilustracion": "ilu-beneficios-almacen",
+      "textoOficial": [
+        "Agilidad del desarrollo del resto de procesos logísticos.",
+        "Mejora de la calidad del producto.",
+        "Optimización de costes.",
+        "Nivel de satisfacción del cliente.",
+        "Optimización de la gestión del nivel de inversión en activo circulante.",
+        "Reducción de tareas administrativas.",
+        "Reducción de tiempos de proceso."
+      ],
+      "concepto": {
+        "termino": "Beneficios clave de la gestión de almacenes",
+        "definicion": "Optimización de la gestión del nivel de inversión en activo circulante.",
+        "claves": [
+          "inversión",
+          "activo circulante"
+        ]
+      },
+      "items": [
+        {
+          "id": "ben-1",
+          "emoji": "⚡",
+          "titulo": "Agilidad y tiempos",
+          "textoOficial": [
+            "Agilidad del desarrollo del resto de procesos logísticos.",
+            "Reducción de tiempos de proceso."
+          ],
+          "enCorto": [
+            "Acelera el resto de procesos logísticos y reduce tiempos de proceso."
+          ]
+        },
+        {
+          "id": "ben-2",
+          "emoji": "✅",
+          "titulo": "Calidad y cliente",
+          "textoOficial": [
+            "Mejora de la calidad del producto.",
+            "Nivel de satisfacción del cliente."
+          ],
+          "enCorto": [
+            "Mejora la calidad del producto y la satisfacción del cliente."
+          ]
+        },
+        {
+          "id": "ben-3",
+          "emoji": "💶",
+          "titulo": "Costes, inversión y administración",
+          "textoOficial": [
+            "Optimización de costes.",
+            "Optimización de la gestión del nivel de inversión en activo circulante.",
+            "Reducción de tareas administrativas."
+          ],
+          "enCorto": [
+            "Optimiza costes, la inversión en activo circulante y reduce tareas administrativas."
+          ]
+        }
+      ],
+      "ejemplo": "Un almacén que ordena sus ubicaciones y digitaliza entradas reduce el tiempo de preparar cada pedido a la mitad y evita comprar stock de más que inmoviliza dinero.",
+      "ojo": "Recuerda la expresión «activo circulante»: es el dinero invertido en existencias que rota a corto plazo; gestionarlo bien evita tener capital parado en estanterías.",
+      "puente": "Ahora que sabes qué aporta un almacén bien gestionado, veamos por qué es necesario almacenar para acercar el producto al mercado."
+    },
+    {
+      "id": "t1-2-l3-aproximacion",
+      "tipo": "tarjetas",
+      "titulo": "Aproximando el producto al mercado",
+      "emoji": "🌍",
+      "estado": "completo",
+      "ideaClave": "El almacenaje existe porque producción y consumo están lejos: transformación y transporte mueven el producto, mientras el almacenaje lo guarda en reposo como enlace.",
+      "enCorto": [
+        "Materias primas, fábricas y clientes se reparten por distintos puntos de la geografía.",
+        "Transformación y transporte generan movimiento físico; el almacenaje mantiene el producto en reposo y une ambas fases."
+      ],
+      "textoOficial": [
+        "Uno de los primeros factores que hacen patente la necesidad del almacenamiento es que, obviamente, los centros de producción y consumo no están en el mismo lugar.",
+        "Estas distancias se deben a que tanto las materias primas y componentes con que se fabrican los productos como las empresas especializadas en creación de valor se hallan en puntos alejados de la geografía.",
+        "Es el proceso logístico que se realiza a través de las actividades de transformación, almacenaje y",
+        "transporte. Las actividades de transformación y transporte originan el movimiento físico del producto, mientras que las de almacenaje mantienen el producto en reposo y sirven de enlace entre unas y otras."
+      ],
+      "concepto": {
+        "termino": "Aproximación al producto",
+        "definicion": "Las actividades de transformación y transporte originan el movimiento físico del producto, mientras que las de almacenaje mantienen el producto en reposo y sirven de enlace entre unas y otras.",
+        "claves": [
+          "movimiento físico",
+          "reposo",
+          "enlace"
+        ]
+      },
+      "items": [
+        {
+          "id": "apr-distancia",
+          "emoji": "📍",
+          "titulo": "Distancia producción-consumo",
+          "textoOficial": [
+            "Uno de los primeros factores que hacen patente la necesidad del almacenamiento es que, obviamente, los centros de producción y consumo no están en el mismo lugar.",
+            "Estas distancias se deben a que tanto las materias primas y componentes con que se fabrican los productos como las empresas especializadas en creación de valor se hallan en puntos alejados de la geografía."
+          ],
+          "enCorto": [
+            "Materias primas, empresas especializadas y consumidores no están en el mismo lugar."
+          ],
+          "pareja": true
+        },
+        {
+          "id": "apr-enlace",
+          "emoji": "🔗",
+          "titulo": "Movimiento frente a reposo",
+          "textoOficial": [
+            "Es el proceso logístico que se realiza a través de las actividades de transformación, almacenaje y",
+            "transporte. Las actividades de transformación y transporte originan el movimiento físico del producto, mientras que las de almacenaje mantienen el producto en reposo y sirven de enlace entre unas y otras."
+          ],
+          "enCorto": [
+            "Transformación y transporte mueven el producto; el almacenaje lo mantiene en reposo y sirve de enlace."
+          ]
+        }
+      ],
+      "ejemplo": "El cacao se cultiva en otro continente, se transforma en chocolate en una fábrica europea y se compra en tu barrio: los almacenes enlazan cada transporte sin romper el suministro.",
+      "ojo": "Idea de examen muy limpia: transformación + transporte = movimiento físico; almacenaje = reposo y enlace.",
+      "puente": "Ese recorrido completo desde la materia prima hasta el cliente tiene nombre propio: el canal de aproximación."
+    },
+    {
+      "id": "t1-2-l3-canal-aproximacion",
+      "tipo": "tarjetas",
+      "titulo": "Canal de aproximación y sus 3 longitudes",
+      "emoji": "🛤️",
+      "estado": "completo",
+      "examen": true,
+      "ideaClave": "El canal de aproximación une aprovisionamiento (hasta fábrica) y distribución (hasta consumidor) y puede ser directo, corto (1 intermediario) o largo (2 o más).",
+      "enCorto": [
+        "Cada intermediario añade un movimiento entre almacenes y encarece el precio final.",
+        "El e-commerce favorece la desintermediación y permite precios más ventajosos al consumidor."
+      ],
+      "ilustracion": "ilu-canal-aproximacion",
+      "textoOficial": [
+        "El recorrido que siguen las materias primas desde su extracción hasta su transformación y consumo como producto final se denomina canal de aproximación. Este se divide en dos etapas: el canal de aprovisionamiento, que abarca desde la extracción hasta la llegada a la fábrica, y el canal de distribución, que comprende desde la fábrica hasta el consumidor final.",
+        "El canal de aproximación tiene tres longitudes:",
+        "Cada intermediario se considera una etapa del canal y en cada etapa se produce un movimiento físico del almacén del vendedor al comprador. Ni que decir tiene también que cada etapa supone un recargo sobre el precio final del producto, debido a los costes de almacenamiento, transporte y márgenes comerciales.",
+        "Tendencias de actualidad como el e-commerce colaboran en la desintermediación y es uno de los motivos por el que los consumidores están encontrando precios cada vez más ventajosos para los productos."
+      ],
+      "concepto": {
+        "termino": "Canal de aproximación",
+        "definicion": "El recorrido que siguen las materias primas desde su extracción hasta su transformación y consumo como producto final se denomina canal de aproximación.",
+        "claves": [
+          "extracción",
+          "transformación",
+          "consumo",
+          "canal de aproximación"
+        ]
+      },
+      "items": [
+        {
+          "id": "can-directo",
+          "emoji": "⚡",
+          "titulo": "Directo",
+          "textoOficial": [
+            "No hay intermediarios entre fabricante y consumidor. Es una venta directa de productos cuyo valor unitario es muy alto (maquinaria industrial, mainframes, aviación, etc.)."
+          ],
+          "enCorto": [
+            "Sin intermediarios; típico de productos de muy alto valor unitario (maquinaria, aviación...)."
+          ]
+        },
+        {
+          "id": "can-corto",
+          "emoji": "🏪",
+          "titulo": "Corto",
+          "textoOficial": [
+            "Existe un solo intermediario (mayorista o minorista) antes de que el producto llegue al consumidor."
+          ],
+          "enCorto": [
+            "Un único intermediario (mayorista o minorista) antes del consumidor."
+          ]
+        },
+        {
+          "id": "can-largo",
+          "emoji": "🔗",
+          "titulo": "Largo",
+          "textoOficial": [
+            "Existen al menos dos intermediarios antes de llegar al cliente final (mayorista y minorista) y, en ocasiones, intervienen más intermediarios, como pueden ser distribuidores, agentes comerciales, representantes, etc."
+          ],
+          "enCorto": [
+            "Al menos dos intermediarios (mayorista y minorista), y a veces distribuidores o agentes."
+          ]
+        }
+      ],
+      "ejemplo": "Un avión comercial se vende en canal directo; un mueble vendido a una tienda local usa canal corto; un refresco que pasa por mayorista y supermercado sigue un canal largo.",
+      "ojo": "No confundas las dos etapas del canal de aproximación: aprovisionamiento (extracción → fábrica) y distribución (fábrica → consumidor).",
+      "puente": "Con el canal claro, pasamos a la misión 2: fijar un nivel de servicio rentable y diseñar un almacén cómodo y seguro para las personas.",
+      "pausa": [
+        {
+          "id": "pz-t12-3-1-1",
+          "tipo": "test",
+          "enunciado": "En el proceso de aproximación al producto, ¿qué papel cumplen las actividades de almacenaje?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Originan el movimiento físico del producto entre países."
+            },
+            {
+              "id": "b",
+              "texto": "Mantienen el producto en reposo y sirven de enlace entre transformación y transporte."
+            },
+            {
+              "id": "c",
+              "texto": "Sustituyen por completo a la fabricación."
+            }
+          ],
+          "correcta": "b",
+          "explicacion": "Transformación y transporte generan el movimiento físico; el almacenaje mantiene el producto en reposo y sirve de enlace."
+        },
+        {
+          "id": "pz-t12-3-1-2",
+          "tipo": "test",
+          "enunciado": "¿Qué caracteriza al canal de aproximación «corto»?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "No tiene ningún intermediario entre fabricante y consumidor."
+            },
+            {
+              "id": "b",
+              "texto": "Existe un solo intermediario (mayorista o minorista) antes de llegar al consumidor."
+            },
+            {
+              "id": "c",
+              "texto": "Intervienen al menos dos intermediarios (mayorista y minorista)."
+            }
+          ],
+          "correcta": "b",
+          "explicacion": "Directo = 0 intermediarios; corto = 1 intermediario (mayorista o minorista); largo = al menos 2 intermediarios."
+        }
+      ]
+    },
+    {
+      "id": "t1-2-l3-metas-nivel-servicio",
+      "tipo": "tabla",
+      "titulo": "Metas: nivel de servicio y punto de rentabilidad",
+      "emoji": "🎯",
+      "estado": "completo",
+      "examen": true,
+      "ideaClave": "El nivel de servicio mide qué parte de la demanda puedes atender, pero llegar al 100 % puede provocar pérdidas por gastos semivariables.",
+      "enCorto": [
+        "Atender 1.000 de 1.050 pedidos da un 95 % rentable; meter una segunda máquina solo por 50 pedidos más hunde el resultado a −160 €.",
+        "Inventario y nivel de servicio van de la mano: a veces compensa sacrificar algo de margen por estrategia y fiabilidad."
+      ],
+      "ilustracion": "ilu-nivel-servicio-rentabilidad",
+      "textoOficial": [
+        "Podemos definir el nivel de servicio como el beneficio máximo al que opta una empresa, es decir aquel que se conseguiría si se atendiese el 100% de los pedidos del 100% de los clientes.",
+        "Por tanto, un nivel de servicio determinado es en la práctica la capacidad que tiene la empresa para atender la demanda de sus productos y servicios.",
+        "Obviamente cumplir un pedido determinado conlleva un uso de recursos concreto. Por la naturaleza de los distintos recursos existe siempre un punto en el que alcanzar un determinado nivel de servicio deja de ser rentable. Esto se encuentra tremendamente asociado con el nivel de inventarios y con los gastos semivariables (aquellos que son fijos para un tramo de actividad de x pero que aumentan en x+1, tardándose en rentabilidad otro tramo del mismo valor que x.",
+        "Poniendo un ejemplo muy sencillo, una máquina produce 1.000 unidades de un producto concreto sobre el que recibo pedidos. Suelo recibir 1.050 pedidos, de los que atiendo 1.000 porque es mi capacidad productiva. Esto quiere decir que mi nivel de servicio es de 1.000/1.050 = 95%, un nivel de servicio más que aceptable.",
+        "Ahora imagina que, independientemente del coste de comprar una nueva máquina, el coste de operarla anualmente es de 500€. Tus costes unitarios totales para producir 1000 unidades son 100€, es decir 0,10€ por producto. Los costes logísticos y otros costes asociados a la venta son otros 100€. Vendes tus productos a 1€. Por lo",
+        "tanto, tu margen actual es de 1.000-500-100-100 = 200€, es decir un 20%. Si decidieses atender esos 50 pedidos para alcanzar un nivel de servicio del 100%, tus nuevos gastos serían:",
+        "Coste de operar dos máquinas: 500€ + 500€ = 1.000€",
+        "Coste de materiales: 0,10 por unidad x 1.050 unidades = 105€",
+        "Otros costes asociados: 0,10 por unidad x 1.050 unidades = 105€",
+        "Ventas: 1.050 unidades a 1€/unidad = 1.050€",
+        "Con lo cual, el nuevo resultado sería:",
+        "1.050 – 500 – 500 – 105 – 105 = -160, es decir ya estaría perdiendo dinero.",
+        "En la práctica los cálculos serían mucho más complejos con otras variables en juego pero como ejemplo valdrá para ilustrar la importancia de escoger un nivel de servicio adecuado.",
+        "Uno de los aspectos intrínsecamente ligados al nivel de servicio todo lo vinculado a los niveles de inventario. En ocasiones la capacidad de atender la demanda depende de cuánto podemos o queremos almacenar en nuestras instalaciones.",
+        "Aquí lo que debemos plantearnos es lo que queremos cambiar:",
+        "¿El proceso de inventario?",
+        "¿El nivel de servicio?",
+        "En cualquier caso, se trata de dos conceptos estrechamente interrelacionados. Conviene tener en cuenta que no todo se reduce al margen, en determinadas situaciones puede resultar conveniente elevar el nivel de servicio, aun cuando ello implique una ligera reducción del margen, por razones estratégicas, comerciales o de desarrollo de mercado.",
+        "Además, si se dejan de atender de forma recurrente numerosos pedidos, el mercado puede empezar a percibir a la empresa como un proveedor poco fiable o incapaz de satisfacer adecuadamente las necesidades de sus clientes.",
+        "Es importante ser consciente de que un cambio en esta materia puede tener consecuencias muy serias."
+      ],
+      "concepto": {
+        "termino": "Nivel de servicio",
+        "definicion": "Por tanto, un nivel de servicio determinado es en la práctica la capacidad que tiene la empresa para atender la demanda de sus productos y servicios.",
+        "claves": [
+          "capacidad",
+          "atender la demanda"
+        ]
+      },
+      "tabla": {
+        "columnas": [
+          "Escenario",
+          "Pedidos atendidos",
+          "Nivel de servicio",
+          "Coste máquinas",
+          "Materiales + logística",
+          "Ventas",
+          "Resultado"
+        ],
+        "filas": [
+          [
+            "1 máquina (actual)",
+            "1.000 / 1.050",
+            "95 %",
+            "500 €",
+            "100 € + 100 €",
+            "1.000 €",
+            "Positivo (margen)"
+          ],
+          [
+            "2 máquinas (100 %)",
+            "1.050 / 1.050",
+            "100 %",
+            "1.000 €",
+            "105 € + 105 €",
+            "1.050 €",
+            "−160 € (pérdida)"
+          ]
+        ]
+      },
+      "ejemplo": "Una fábrica con 1 máquina atiende el 95 % de pedidos con beneficios; si añade una segunda máquina (gasto semivariable que salta de 500 € a 1.000 €) solo para 50 pedidos extra, pasa a perder 160 €.",
+      "ojo": "Un gasto semivariable es fijo dentro de un tramo de actividad (x), pero pega un salto al pasar a x+1; aun así, dejar muchos pedidos sin atender daña tu reputación como proveedor fiable.",
+      "puente": "Un buen diseño no solo busca rentabilidad y espacio: también protege la salud, comodidad y seguridad de quienes trabajan en el almacén."
+    },
+    {
+      "id": "t1-2-l3-comodidad-seguridad",
+      "tipo": "tarjetas",
+      "titulo": "Comodidad y seguridad de los profesionales",
+      "emoji": "🦺",
+      "estado": "completo",
+      "examen": true,
+      "siglas": [
+        "WMS",
+        "5S"
+      ],
+      "ideaClave": "El diseño del almacén debe reducir accidentes y carga física/mental apoyándose en 4 pilares: seguridad general, ergonomía (60–180 cm), confort (5S) y organización (WMS).",
+      "enCorto": [
+        "Pasillos seguros, normativa PRL, alturas cómodas de 60 a 180 cm y ayudas mecánicas evitan lesiones.",
+        "Buena luz, clima, orden 5S, zonas de descanso, formación y un WMS reducen fatiga, estrés y errores."
+      ],
+      "ilustracion": "ilu-comodidad-seguridad-4",
+      "textoOficial": [
+        "El diseño del almacén también debe tener como objetivos reducir los riesgos de accidente y lesión, minimizar la carga física y mental, y favorecer un entorno de trabajo cómodo, saludable y eficiente."
+      ],
+      "concepto": {
+        "termino": "Objetivos de diseño para las personas",
+        "definicion": "El diseño del almacén también debe tener como objetivos reducir los riesgos de accidente y lesión, minimizar la carga física y mental, y favorecer un entorno de trabajo cómodo, saludable y eficiente.",
+        "claves": [
+          "riesgos de accidente",
+          "carga física y mental",
+          "cómodo, saludable y eficiente"
+        ]
+      },
+      "items": [
+        {
+          "id": "seg-1",
+          "emoji": "🛡️",
+          "titulo": "Objetivos generales de seguridad",
+          "textoOficial": [
+            "Prevenir accidentes laborales (atropellos, caídas, golpes con estanterías o cargas) mediante una distribución segura de pasillos, zonas peatonales y equipos.",
+            "Cumplir la normativa de prevención de riesgos laborales, garantizando protecciones colectivas, equipos de protección individual y planes de emergencia adecuados.",
+            "Asegurar la estabilidad de estructuras y cargas, con sistemas de almacenaje dimensionados, señalizados y mantenidos para evitar vuelcos y desplomes."
+          ],
+          "enCorto": [
+            "Prevenir atropellos/caídas, cumplir PRL (protecciones, EPI, emergencias) y asegurar estabilidad de cargas."
+          ]
+        },
+        {
+          "id": "seg-2",
+          "emoji": "🧍",
+          "titulo": "Objetivos ergonómicos físicos",
+          "textoOficial": [
+            "Adaptar alturas de estanterías y puestos de trabajo para mantener las zonas de manipulación habitual entre 60 y 180 cm, evitando posturas forzadas y sobreesfuerzos.",
+            "Reducir manipulación manual de cargas mediante ayudas mecánicas (carretillas, mesas elevadoras, brazos hidráulicos) y pesos unitarios compatibles con la capacidad humana.",
+            "Diseñar recorridos y flujos que minimicen desplazamientos, giros y movimientos repetitivos, mejorando la accesibilidad a productos de alta rotación."
+          ],
+          "enCorto": [
+            "Manipulación habitual entre 60 y 180 cm, ayudas mecánicas y recorridos que eviten giros repetitivos."
+          ]
+        },
+        {
+          "id": "seg-3",
+          "emoji": "💡",
+          "titulo": "Objetivos de confort y bienestar",
+          "textoOficial": [
+            "Disponer de iluminación adecuada, ventilación, control de temperatura y niveles de ruido aceptables para disminuir fatiga y errores.",
+            "Organizar espacios de trabajo ordenados, limpios y despejados, con criterios 5S, reduciendo estrés y riesgos derivados del desorden.",
+            "Habilitar zonas de descanso, vestuarios y servicios suficientes y cercanos, favoreciendo la recuperación y la satisfacción laboral."
+          ],
+          "enCorto": [
+            "Iluminación, ventilación, temperatura y ruido adecuados, espacios ordenados con 5S y zonas de descanso."
+          ]
+        },
+        {
+          "id": "seg-4",
+          "emoji": "📋",
+          "titulo": "Objetivos organizativos y formativos",
+          "textoOficial": [
+            "Estandarizar procedimientos seguros de recepción, almacenamiento, picking y expedición, integrando instrucciones ergonómicas (formas de levantar, empujar, colocar).",
+            "Formar a toda la plantilla en seguridad, ergonomía y uso correcto de equipos, promoviendo una cultura preventiva participativa.",
+            "Utilizar sistemas de información (WMS) para reducir presión temporal, errores y retrabajos, facilitando tareas claras y bien planificadas."
+          ],
+          "enCorto": [
+            "Procedimientos seguros estandarizados, formación continua y uso de WMS para bajar presión y errores."
+          ]
+        }
+      ],
+      "ejemplo": "Colocar las referencias de alta rotación en baldas entre la cintura y los hombros (60–180 cm), con suelo señalizado para peatones y tareas guiadas por WMS, reduce bajas y errores de picking.",
+      "ojo": "Apunta dos datos concretos de examen: la franja ergonómica de manipulación habitual es de 60 a 180 cm y el orden y limpieza se apoyan en criterios 5S.",
+      "puente": "Has terminado los 3 apartados del tema 1.2. Haz la chuleta y el test de repaso, y ve al cierre del tema para el test final."
+    }
+  ],
+  "resumen": [
+    "La gestión de almacenes aporta 7 beneficios: agilidad logística, calidad, optimización de costes y activo circulante, satisfacción del cliente y menos tareas administrativas y tiempos.",
+    "El almacenaje enlaza en reposo las actividades de transformación y transporte dentro del canal de aproximación (aprovisionamiento + distribución), que puede ser directo, corto o largo.",
+    "El nivel de servicio mide la capacidad de atender la demanda: alcanzar el 100 % puede no ser rentable por los gastos semivariables, aunque también cuenta la fiabilidad estratégica.",
+    "El diseño del almacén debe garantizar comodidad y seguridad en 4 ejes: seguridad general, ergonomía física (60–180 cm), confort/bienestar (5S) y organización/formación (WMS)."
+  ],
+  "chuleta": [
+    {
+      "concepto": "7 beneficios del almacén",
+      "clave": "Agilidad, calidad, costes, satisfacción cliente, activo circulante, menos administración y menos tiempos."
+    },
+    {
+      "concepto": "Movimiento vs. reposo",
+      "clave": "Transformación y transporte = movimiento físico. Almacenaje = reposo y enlace entre ambos."
+    },
+    {
+      "concepto": "Canal de aproximación",
+      "clave": "2 etapas: aprovisionamiento (extracción → fábrica) + distribución (fábrica → consumidor)."
+    },
+    {
+      "concepto": "3 longitudes de canal",
+      "clave": "Directo (0 intermediarios) · Corto (1: mayorista o minorista) · Largo (≥2 intermediarios). E-commerce desintermedia."
+    },
+    {
+      "concepto": "Nivel de servicio y semivariables",
+      "clave": "Capacidad de atender la demanda. Llegar al 100 % puede dar pérdidas al saltar un gasto semivariable (ej. 2.ª máquina)."
+    },
+    {
+      "concepto": "Franja ergonómica",
+      "clave": "Mantener las zonas de manipulación habitual entre 60 y 180 cm y usar ayudas mecánicas."
+    },
+    {
+      "concepto": "4 pilares de seguridad y confort",
+      "clave": "Seguridad general (PRL/estructuras), ergonomía física, confort/bienestar (5S) y organización/formación (WMS)."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "t12-3-r1",
+      "tipo": "test",
+      "enunciado": "¿Cuál de los siguientes es uno de los beneficios de la gestión de almacenes recogidos en el temario?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Aumento de las tareas administrativas."
+        },
+        {
+          "id": "b",
+          "texto": "Optimización de la gestión del nivel de inversión en activo circulante."
+        },
+        {
+          "id": "c",
+          "texto": "Eliminación total del transporte de mercancías."
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Entre los 7 beneficios figuran la optimización de la inversión en activo circulante y la reducción de tareas administrativas."
+    },
+    {
+      "id": "t12-3-r2",
+      "tipo": "test",
+      "enunciado": "En la aproximación al producto, ¿qué actividades originan el movimiento físico y cuáles actúan como enlace en reposo?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Transformación y transporte originan el movimiento físico; el almacenaje mantiene el producto en reposo como enlace."
+        },
+        {
+          "id": "b",
+          "texto": "El almacenaje genera el movimiento físico y el transporte mantiene el producto en reposo."
+        },
+        {
+          "id": "c",
+          "texto": "Todas las actividades mantienen el producto en reposo."
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Transformación y transporte mueven el producto; el almacenaje lo mantiene en reposo enlazando ambas actividades."
+    },
+    {
+      "id": "t12-3-r3",
+      "tipo": "test",
+      "enunciado": "¿Qué dos etapas componen el canal de aproximación?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Canal de picking y canal de devoluciones."
+        },
+        {
+          "id": "b",
+          "texto": "Canal de aprovisionamiento (extracción a fábrica) y canal de distribución (fábrica a consumidor final)."
+        },
+        {
+          "id": "c",
+          "texto": "Canal interno y canal marítimo."
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "El canal de aproximación se divide en canal de aprovisionamiento y canal de distribución."
+    },
+    {
+      "id": "t12-3-r4",
+      "tipo": "test",
+      "enunciado": "¿Por qué el e-commerce suele ofrecer precios más ventajosos al consumidor según el temario?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque añade siempre tres o más intermediarios."
+        },
+        {
+          "id": "b",
+          "texto": "Porque colabora en la desintermediación, reduciendo etapas y recargos de almacenamiento, transporte y márgenes."
+        },
+        {
+          "id": "c",
+          "texto": "Porque elimina la necesidad de cualquier almacén."
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Cada etapa intermedia añade costes y márgenes; el e-commerce impulsa la desintermediación y abarata el precio final."
+    },
+    {
+      "id": "t12-3-r5",
+      "tipo": "test",
+      "enunciado": "¿Qué es un gasto semivariable?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Un gasto que nunca cambia aunque se multiplique por diez la producción."
+        },
+        {
+          "id": "b",
+          "texto": "Un gasto fijo para un tramo de actividad x que aumenta al pasar a x+1."
+        },
+        {
+          "id": "c",
+          "texto": "Un gasto que solo existe cuando el almacén está cerrado."
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Los gastos semivariables son fijos en un tramo de actividad x y saltan al subir a x+1 (como incorporar una segunda máquina)."
+    },
+    {
+      "id": "t12-3-r6",
+      "tipo": "test",
+      "enunciado": "En el ejemplo de la máquina (1.000 uds de capacidad y 1.050 pedidos), ¿qué ocurre si se añade una segunda máquina para pasar del 95 % al 100 % de nivel de servicio?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El beneficio se duplica automáticamente."
+        },
+        {
+          "id": "b",
+          "texto": "La empresa pasa a tener pérdidas (−160 €) porque el coste extra supera el ingreso de esos 50 pedidos."
+        },
+        {
+          "id": "c",
+          "texto": "El nivel de servicio baja al 50 %."
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Atender esos 50 pedidos extra exige operar una segunda máquina (+500 €), llevando el resultado a −160 €."
+    },
+    {
+      "id": "t12-3-r7",
+      "tipo": "test",
+      "enunciado": "Según los objetivos ergonómicos físicos, ¿entre qué alturas conviene mantener las zonas de manipulación habitual?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Entre 10 y 90 cm."
+        },
+        {
+          "id": "b",
+          "texto": "Entre 60 y 180 cm."
+        },
+        {
+          "id": "c",
+          "texto": "Entre 150 y 250 cm."
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Las alturas de manipulación habitual deben mantenerse entre 60 y 180 cm para evitar posturas forzadas y sobreesfuerzos."
+    },
+    {
+      "id": "t12-3-r8",
+      "tipo": "test",
+      "enunciado": "¿Qué metodología se cita en los objetivos de confort y bienestar para mantener espacios ordenados, limpios y despejados?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Criterios 5S."
+        },
+        {
+          "id": "b",
+          "texto": "Sistema LIFO."
+        },
+        {
+          "id": "c",
+          "texto": "Método del centro de gravedad."
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Los objetivos de confort y bienestar indican organizar espacios ordenados, limpios y despejados con criterios 5S."
+    }
+  ]
+}
