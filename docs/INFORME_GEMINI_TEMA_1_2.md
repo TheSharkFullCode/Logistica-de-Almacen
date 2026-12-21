@@ -13,7 +13,10 @@
 | F7 · Revisión y prueba en navegador | ✅ | `6e4ab0b` | 151 / 151 |
 | V1 · Emojis → iconos Nano Banana | ✅ | `09e5838` | 151 / 151 |
 | V2 · Escenas propias tema 1.2 | ✅ | `8e873fe` | 151 / 151 |
-| V3 · Revisión visual y docs | ✅ | *(commit V3)* | 151 / 151 |
+| V3 · Revisión visual y docs | ✅ | `ab66697` | 151 / 151 |
+| P1 · 33 imágenes identificadas | ✅ | *(commit P1)* | 151 / 151 |
+| P2 · Imágenes colocadas + limpieza | ⏳ | — | — |
+| P3 · Test anti-repetidos y revisión | ⏳ | — | — |
 
 ## 🧭 Línea base (antes de tocar nada)
 - **Rama:** `gemini/tema-1-2` (commit base `86fc896`).
@@ -183,5 +186,46 @@ No se ha modificado ningún componente; permanecen únicamente los emojis donde 
 - **Deformación / pixelado:** `0` fallos (iconos `256×256` en relación 1:1; escenas `1200×900` en relación 4:3 tanto en escritorio como en móvil 390 px).
 - **Desbordamiento horizontal:** `0` fallos (`scrollWidth ≤ innerWidth` en escritorio y móvil 390 px, claro y oscuro).
 - **Errores de consola:** `0`.
+
+## 🖼️ Imágenes de Oscar (P1 · P2 · P3)
+
+### Identificación de las 33 imágenes de `../tema 1.2/` (P1)
+Se revisaron visualmente los **33 archivos** de `../tema 1.2/`. Resultado: **27 identificados** y copiados optimizados a `public/fotos/t1-2/` (escenas ≤ 1200 px de ancho; `beneficio-*.jpg` cuadradas 512×512), y **6 duplicados** sin usar (porque en la carpeta había 4 versiones de `beneficio-agilidad`, 2 de `beneficio-gestion` y 4 de `canal-detallista`/`aprox-canal-corto`, faltando 6 prompts que se listan en «Faltan imágenes»).
+
+| Archivo original | Nombre final | Qué se ve en la imagen (inspección visual) | Prompt con el que coincide |
+|---|---|---|---|
+| `image_cfc2538a.jpg` | `rep-concesionarios.jpg` | Gran nave central con camiones saliendo por carreteras hacia tres concesionarios independientes con toldos verde, naranja y amarillo | `rep-concesionarios.jpg` |
+| `image_bf88094b.jpg` | `rep-agencias-propias.jpg` | Dos pequeñas naves azules idénticas pegadas a sus tiendas del mismo color azul con furgoneta azul en medio | `rep-agencias-propias.jpg` |
+| `image_e331e13a.jpg` | `nivel-bajo.jpg` | Nave pequeña abierta con un operario clasificando y metiendo producto en cajas sobre una mesa junto a un palé | `nivel-bajo.jpg` |
+| `image_e0c2d724.jpg` | `nivel-medio.jpg` | Tres naves en fila unidas por camino: 1.ª materia prima (sacos/bobinas), 2.ª cinta de montaje en curso, 3.ª producto terminado cargando en camión | `nivel-medio.jpg` |
+| `image_a6aadb81.jpg` | `nivel-alto.jpg` | Vista isométrica de territorio amplio con gran nave central, varias regionales y pequeñas de tránsito unidas por carreteras con camiones | `nivel-alto.jpg` |
+| `image_960d39d0.jpg` | `factor-producto.jpg` | Palé de madera con sacos, cajas de varios tamaños y bidón metálico azul, con cinta métrica amarilla desplegada al lado | `factor-producto.jpg` |
+| `image_840a8c8f.jpg` | `factor-costes.jpg` | Mesa de oficina dentro del almacén con calculadora grande, facturas, maqueta de nave, y al fondo operario y carretilla | `factor-costes.jpg` |
+| `image_5b3f73f0.jpg` | `factor-demanda.jpg` | Mapa isométrico con casas y tiendas marcadas con pines naranjas y nave de almacén con camión saliendo hacia ellas | `factor-demanda.jpg` |
+| `image_f23750b0.jpg` | `factor-competencia.jpg` | Dos naves rivales frente a frente (azul y roja) separadas por carretera enviando camiones hacia las mismas casas y tiendas | `factor-competencia.jpg` |
+| `image_c4ab031d.jpg` | `canal-directo.jpg` | Fábrica con chimenea a la izquierda, furgoneta azul saliendo y repartidor entregando caja en la puerta de una casa a la derecha | `canal-directo.jpg` |
+| `image_4ec59455.jpg` | `canal-detallista.jpg` | Fábrica con chimenea a la izquierda, camiones repartiendo a tienda de barrio con toldo azul y clienta saliendo con bolsa | `canal-detallista.jpg` |
+| `image_9e85be96.jpg` | `canal-distribuidor.jpg` | Fábrica con chimenea, nave de distribuidor con varios camiones cargando palés, tienda de barrio y persona con bolsa | `canal-distribuidor.jpg` |
+| `image_26657f6c.jpg` | `canal-broker.jpg` | Campo de olivos con bidones de aceite, agente de traje con maletín firmando contrato, nave de distribuidor con camión, tienda y clienta | `canal-broker.jpg` |
+| `image_cb3d71cd.jpg` | `beneficio-gestion.jpg` | Cuadrada 1:1 · Nave de almacén con techo transparente mostrando estanterías ordenadas, pasillos despejados y carretilla | `beneficio-gestion.png` (guardado `.jpg`) |
+| `image_4ccbe6e2.jpg` | `beneficio-agilidad.jpg` | Cuadrada 1:1 · Carretilla elevadora naranja con operario avanzando rápido con un palé y líneas suaves de movimiento | `beneficio-agilidad.png` (guardado `.jpg`) |
+| `image_c85170d8.jpg` | `beneficio-costes.jpg` | Cuadrada 1:1 · Hucha cerdito junto a gráfico de barras descendente y monedas | `beneficio-costes.png` (guardado `.jpg`) |
+| `image_81dc7591.jpg` | `beneficio-cliente.jpg` | Cuadrada 1:1 · Clienta sonriente en la puerta de su casa recibiendo un paquete en perfecto estado de un repartidor | `beneficio-cliente.png` (guardado `.jpg`) |
+| `image_a728051.jpg` | `beneficio-menos-papeleo.jpg` | Cuadrada 1:1 · Escritorio limpio sin papeles con monitor de datos, lector de códigos de barras y tablet | `beneficio-menos-papeleo.png` (guardado `.jpg`) |
+| `image_f96eb222.jpg` | `aprox-aprovisionamiento.jpg` | Cantera con excavadora cargando camión volquete que lleva materia prima a una fábrica a la derecha | `aprox-aprovisionamiento.jpg` |
+| `image_679069a1.jpg` | `aprox-canal-corto.jpg` | Fábrica a la izquierda, camión descargando en tienda de barrio en el centro y persona saliendo de comprar a la derecha | `aprox-canal-corto.jpg` |
+| `image_4301b14d.jpg` | `ergo-bajo-60.jpg` | Operario agachado con espalda doblada cogiendo una caja del nivel más bajo junto a estantería y palé | `ergo-bajo-60.jpg` |
+| `image_fea71de0.jpg` | `ergo-60-180.jpg` | Operario de pie y erguido cogiendo cómodamente una caja de una balda a la altura de cintura/pecho | `ergo-60-180.jpg` |
+| `image_6ce7885d.jpg` | `ergo-alto-180.jpg` | Carretilla elevadora retráctil subiendo un palé a la balda más alta de la estantería con el operario sentado | `ergo-alto-180.jpg` |
+| `image_cda1c1e3.jpg` | `pilar-prl.jpg` | Pasillo con líneas amarillas separando peatones y carretilla, señales de seguridad, botiquín y operario con EPI | `pilar-prl.jpg` |
+| `image_877036d2.jpg` | `pilar-ergonomia.jpg` | Operario levantando caja con rodillas flexionadas y espalda recta junto a una transpaleta | `pilar-ergonomia.jpg` |
+| `image_e4807701.jpg` | `pilar-confort-5s.jpg` | Almacén luminoso y limpio con estanterías por colores, carro de limpieza y zona de descanso con mesa y agua | `pilar-confort-5s.jpg` |
+| `image_42dd10b6.jpg` | `pilar-wms.jpg` | Operario en pasillo escaneando código de barras de una caja en estantería con terminal de mano | `pilar-wms.jpg` |
+| `image_625236f9.jpg` | *(sin identificar · duplicada)* | Carretilla naranja rápida con palé y líneas de movimiento (variación repetida) | Duplicada de `beneficio-agilidad` (no usada) |
+| `image_7c39f911.jpg` | *(sin identificar · duplicada)* | Carretilla naranja rápida con palé y líneas de velocidad (variación repetida) | Duplicada de `beneficio-agilidad` (no usada) |
+| `image_ab5d9ef6.jpg` | *(sin identificar · duplicada)* | Carretilla naranja rápida con palé y líneas curvas de velocidad (variación repetida) | Duplicada de `beneficio-agilidad` (no usada) |
+| `image_84d50501.jpg` | *(sin identificar · duplicada)* | Almacén cuadrado visto desde arriba sin techo con estanterías ordenadas (variación repetida) | Duplicada de `beneficio-gestion` (no usada) |
+| `image_7d8a05c9.jpg` | *(sin identificar · duplicada)* | Fábrica con chimenea, camiones, tienda de barrio y persona con bolsa (variación repetida) | Duplicada de `canal-detallista`/`aprox-canal-corto` (no usada) |
+| `image_cca069b6.jpg` | *(sin identificar · duplicada)* | Fábrica con chimenea, camiones, tienda de barrio y persona con bolsas (variación repetida) | Duplicada de `canal-detallista`/`aprox-canal-corto` (no usada) |
 
 <p align="center">Hecho por <b>Oscar Rodríguez</b></p>
