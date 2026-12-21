@@ -43,6 +43,7 @@ Cuando lo hayas leído todo, **ponte a trabajar sin pedir nada**.
 - Trabajar fuera de la rama `gemini/tema-1-2`, hacer `git push`, merge a `main`, `reset --hard` o reescribir historial.
 - Modificar el **modo profesor** (`src/lib/modoProfesor.ts`, la acción `alternarModoProfesor`, el botón/aviso de `src/app/Layout.tsx`, y su uso en `useAcceso.ts` / `useMisiones.ts`). Ojo: la carpeta `components/profesor/` (guía, chuleta, pausas, puentes) **sí** se puede tocar; lo prohibido es el *modo* profesor (el botón que abre toda la web).
 - Publicar imágenes del PDF (`material-curso/img/`). Solo sirven para saber qué dibujar.
+- Abrir el PDF del tema («1.2. Caracterización de las zonas comunes…pdf», 149 MB) ni ningún PDF del temario: **todo el texto ya está en `bruto/`**, que es tu única fuente. Los únicos PDF que lees son los 4 de las actividades (F5), que pesan pocos KB.
 - Inventar contenido. `textoOficial` y `concepto.definicion` = copia literal del bruto.
 - Cambiar el contenido de los apartados del tema 1.1 (solo puedes añadir la marca 🎯 a items de su chuleta, fase 5).
 - Añadir dependencias npm, subir la versión del progreso guardado, tocar el ticket T-74.
