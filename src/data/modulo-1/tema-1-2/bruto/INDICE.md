@@ -2,16 +2,16 @@
 
 <p align="center">🏭 🚚 📐 🦺</p>
 
-Datos sacados del PDF del curso, **sin conectar a la web**. Se montan otro día siguiendo `docs/ESTANDAR_ACADEMIA.md`.
+Datos sacados del PDF del curso. **Montado y cerrado en la web** (T-75) siguiendo `docs/ESTANDAR_ACADEMIA.md`.
 
-| | Lección | Págs. | Secciones |
-|---|---|---|---|
-| 1 | Relación y características de las zonas comunes: muelles de entrada, zona de protección, zonas de almacenamiento, zonas de expedición, y muelles de salida | 2–35 | 13 |
-| 2 | Elementos básicos de diseño de la distribución de la planta | 36–99 | 20 |
-| 3 | Objetivos de diseño para mejorar el uso del espacio y la comodidad y seguridad de trabajadores y trabajadoras | 100–113 | 6 |
-| 4 | Fin de la unidad | 114 | — |
+| | Lección | Págs. | Secciones | Estado web |
+|---|---|---|---|---|
+| 1 | Relación y características de las zonas comunes: muelles de entrada, zona de protección, zonas de almacenamiento, zonas de expedición, y muelles de salida | 2–35 | 13 | ✅ `apartado-1.json` |
+| 2 | Elementos básicos de diseño de la distribución de la planta | 36–99 | 20 | ✅ `apartado-2.json` |
+| 3 | Objetivos de diseño para mejorar el uso del espacio y la comodidad y seguridad de trabajadores y trabajadoras | 100–113 | 6 | ✅ `apartado-3.json` |
+| 4 | Fin de la unidad | 114 | — | ✅ `tema.json` (`cierre`) |
 
-## 🏗️ Lección 1
+## 🏗️ Lección 1 (`apartado-1.json`)
 - **Muelles de entrada · Introducción** (págs. 2–3) · 2 img · en la web: `t1-2-l1-introduccion`
 - **Zonas de acceso** (págs. 3–9) · 3 img · en la web: `t1-2-l1-zonas-acceso`
 - **Muelles** (págs. 9–10) · 2 img · en la web: `t1-2-l1-muelles · t1-2-l1-muelles-cuantos · t1-2-l1-rampas-detalle`
@@ -19,42 +19,42 @@ Datos sacados del PDF del curso, **sin conectar a la web**. Se montan otro día 
 - **Zonas de almacenamiento** (págs. 16–17) · 3 img · en la web: `t1-2-l1-zona-almacenamiento`
 - **Zonificación del almacenamiento** (págs. 17–18) · 3 img · en la web: `t1-2-l1-zonificacion`
 - **Zonas de expedición · Zona de picking** (págs. 18–19) · 1 img · en la web: `t1-2-l1-picking`
-- **Zona de expedición** (págs. 19–24) · 6 img · en la web: `revisar: parte puede estar ya en t1-2-l1-picking`
-- **Muelles de salida** (págs. 24–25) · 5 img · 🆕 falta en la web
-- **Zona de carga y descarga para camiones** (págs. 26–29) · 1 img · 🆕 falta en la web
-- **Zona de carga y descarga para ferrocarril** (págs. 29–31) · 5 img · 🆕 falta en la web
-- **Zona de carga y descarga para buques** (págs. 31–34) · 4 img · 🆕 falta en la web
-- **Zona de carga y descarga para aviones** (págs. 35–35) · 2 img · 🆕 falta en la web
+- **Zona de expedición** (págs. 19–24) · 6 img · en la web: `t1-2-l1-expedicion`
+- **Muelles de salida** (págs. 24–25) · 5 img · en la web: `t1-2-l1-muelles-salida`
+- **Zona de carga y descarga para camiones** (págs. 26–29) · 1 img · en la web: `t1-2-l1-carga-camiones`
+- **Zona de carga y descarga para ferrocarril** (págs. 29–31) · 5 img · en la web: `t1-2-l1-carga-ferrocarril`
+- **Zona de carga y descarga para buques** (págs. 31–34) · 4 img · en la web: `t1-2-l1-carga-buques`
+- **Zona de carga y descarga para aviones** (págs. 35–35) · 2 img · en la web: `t1-2-l1-carga-aviones`
 
-## 📐 Lección 2
-- **Introducción** (págs. 36–45) · 0 img
-- **Almacenes en forma de U** (págs. 45–46) · 0 img
-- **Almacenes de flujo directo** (págs. 46–46) · 0 img
-- **El diseño de un almacén debe tener en cuenta...** (págs. 47–47) · 1 img
-- **Distribución del plano o layout** (págs. 48–48) · 0 img
-- **Almacenes propios** (págs. 49–49) · 2 img
-- **Almacenes compartidos (operador logístico)** (págs. 50–51) · 3 img
-- **Factores a tener en cuenta para escoger el tipo de almacenamiento** (págs. 51–52) · 5 img
-- **Número de almacenes** (págs. 52–54) · 13 img
-- **Repartición geográfica · Red de distribución necesaria** (págs. 54–55) · 3 img
-- **Adaptación a la demanda · Capacidad de fabricación de la industria** (págs. 56–59) · 2 img
-- **Optimización de la dimensión** (págs. 59–64) · 2 img
-- **Otros elementos que deben evaluarse** (págs. 64–65) · 2 img
-- **Estimación de los recursos necesarios · Características del producto** (págs. 66–69) · 0 img
-- **Localización de las unidades de producción** (págs. 69–73) · 7 img
-- **Determinación de los niveles de distribución** (págs. 73–76) · 1 img
-- **Método de la distancia menor** (págs. 76–81) · 5 img
-- **Método de analogía mecánica · Ubicación de almacenes** (págs. 81–82) · 2 img
-- **Centro de gravedad** (págs. 82–84) · 3 img
-- **Método numérico analítico · Media ponderada** (págs. 85–99) · 4 img
+## 📐 Lección 2 (`apartado-2.json`)
+- **Introducción** (págs. 36–45) · en la web: `t1-2-l2-introduccion`
+- **Almacenes en forma de U** (págs. 45–46) · en la web: `t1-2-l2-forma-u-flujo`
+- **Almacenes de flujo directo** (págs. 46–46) · en la web: `t1-2-l2-forma-u-flujo`
+- **El diseño de un almacén debe tener en cuenta...** (págs. 47–47) · en la web: `t1-2-l2-diseno-layout`
+- **Distribución del plano o layout** (págs. 48–48) · en la web: `t1-2-l2-diseno-layout`
+- **Almacenes propios** (págs. 49–49) · en la web: `t1-2-l2-propio-compartido`
+- **Almacenes compartidos (operador logístico)** (págs. 50–51) · en la web: `t1-2-l2-propio-compartido`
+- **Factores a tener en cuenta para escoger el tipo de almacenamiento** (págs. 51–52) · descartado (vídeo 02:47 sin texto)
+- **Número de almacenes** (págs. 52–54) · en la web: `t1-2-l2-numero-almacenes`
+- **Repartición geográfica · Red de distribución necesaria** (págs. 54–55) · en la web: `t1-2-l2-reparticion-geografica`
+- **Adaptación a la demanda · Capacidad de fabricación de la industria** (págs. 56–59) · en la web: `t1-2-l2-adaptacion-demanda`
+- **Optimización de la dimensión** (págs. 59–64) · en la web: `t1-2-l2-optimizacion-dimension`
+- **Otros elementos que deben evaluarse** (págs. 64–65) · en la web: `t1-2-l2-optimizacion-dimension`
+- **Estimación de los recursos necesarios · Características del producto** (págs. 66–69) · en la web: `t1-2-l2-recursos-producto`
+- **Localización de las unidades de producción** (págs. 69–73) · en la web: `t1-2-l2-localizacion`
+- **Determinación de los niveles de distribución** (págs. 73–76) · en la web: `t1-2-l2-niveles-distribucion`
+- **Método de la distancia menor** (págs. 76–81) · en la web: `t1-2-l2-niveles-distribucion` + `ilu-canales-distribucion`
+- **Método de analogía mecánica · Ubicación de almacenes** (págs. 81–82) · en la web: `t1-2-l2-ubicacion-almacenes`
+- **Centro de gravedad** (págs. 82–84) · en la web: `t1-2-l2-centro-gravedad`
+- **Método numérico analítico · Media ponderada** (págs. 85–99) · en la web: `t1-2-l2-media-ponderada`
 
-## 🦺 Lección 3
-- **Beneficios de la gestión de almacenes** (págs. 100–101) · 0 img
-- **Aproximando el producto al mercado** (págs. 101–101) · 0 img
-- **Aproximación al producto** (págs. 102–102) · 0 img
-- **Canal de aproximación** (págs. 102–106) · 2 img
-- **Metas · Nivel de servicio** (págs. 106–111) · 6 img
-- **Comodidad y seguridad de los profesionales** (págs. 111–113) · 5 img
+## 🦺 Lección 3 (`apartado-3.json`)
+- **Beneficios de la gestión de almacenes** (págs. 100–101) · en la web: `t1-2-l3-beneficios`
+- **Aproximando el producto al mercado** (págs. 101–101) · en la web: `t1-2-l3-aproximacion`
+- **Aproximación al producto** (págs. 102–102) · en la web: `t1-2-l3-aproximacion`
+- **Canal de aproximación** (págs. 102–106) · en la web: `t1-2-l3-canal-aproximacion`
+- **Metas · Nivel de servicio** (págs. 106–111) · en la web: `t1-2-l3-metas-nivel-servicio`
+- **Comodidad y seguridad de los profesionales** (págs. 111–113) · en la web: `t1-2-l3-comodidad-seguridad`
 
 ## 📸 Lo que no trae el PDF — DESCARTADO por Oscar (20-12-2026): no hace falta pedirlo, se monta sin ello
 - ~~L1 · Muelles de salida: Elemento multimedia en la cápsula (número «031» en el PDF, probablemente audio): no viene en el PDF (junto a «¡Importante!»).~~

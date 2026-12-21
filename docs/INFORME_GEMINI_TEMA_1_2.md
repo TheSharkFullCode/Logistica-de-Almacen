@@ -8,8 +8,8 @@
 | F2 · Apartado 1.2-2 (diseño planta) | ✅ | `1009231` | 150 / 150 |
 | F3 · Apartado 1.2-3 (objetivos diseño) | ✅ | `0934114` | 150 / 150 |
 | F4 · Cerrar tema 1.2 | ✅ | `281e857` | 150 / 150 |
-| F5 · Sección Actividades + 🎯 Clave | ✅ | *(commit F5)* | 151 / 151 |
-| F6 · Documentación | ⏳ | — | — |
+| F5 · Sección Actividades + 🎯 Clave | ✅ | `b89beab` | 151 / 151 |
+| F6 · Documentación | ✅ | *(commit F6)* | 151 / 151 |
 | F7 · Revisión y prueba en navegador | ⏳ | — | — |
 
 ## 🧭 Línea base (antes de tocar nada)
@@ -51,6 +51,12 @@
 - **Archivos creados / modificados:** `material-curso/Actividad-zonas-del-almacen.pdf`, `material-curso/Actividad-drive-in-o-drive-through.pdf`, `src/data/actividades.json`, `src/features/actividades/ActividadesPage.tsx`, `src/features/actividades/ActividadesPage.module.css`, `src/features/temario/components/profesor/ChuletaBadge.module.css`, `src/features/temario/components/profesor/Chuleta.tsx`, `src/types/curso.ts`, `src/types/plataforma.ts`, `src/data/indice.ts`, `src/data/menu.ts`, `src/app/App.tsx`, `src/lib/validarCurso.ts`, `src/data/indice.test.ts`, `src/data/modulo-1/tema-1-1/apartado-1.json`, `src/data/modulo-1/tema-1-1/apartado-3.json`, `src/data/modulo-1/tema-1-2/apartado-1.json`, `src/data/modulo-1/tema-1-2/apartado-2.json`, `src/data/modulo-1/tema-1-2/apartado-3.json`, `docs/INFORME_GEMINI_TEMA_1_2.md`.
 - **Decisiones:** Puse los estilos de la insignia `🎯 Clave` en `ChuletaBadge.module.css` para no superar las 200 líneas en `Profesor.module.css`. Aproveché para añadir `emoji` a las filas de `chuleta` de `t1-2/apartado-2.json` y `apartado-3.json`.
 - **Lo que NO hice:** No se modificó ningún texto ni bloque de los apartados del tema 1.1 (solo el campo opcional `actividad` en sus chuletas) ni nada del modo profesor.
+
+## F6 · Documentación
+- **Qué hice:** Actualizados `docs/CEREBRO.md` (Estado, Mapa del código, Flujo acordado, Rutas `/actividades`, Datos `Actividad`, Contenido pendiente y cierre de **T-75** sin tocar T-74), `docs/HISTORIAL.md` (entrada T-75) y `src/data/modulo-1/tema-1-2/bruto/INDICE.md` (enlazadas todas las secciones del bruto con sus ids reales en la web, sin 🆕).
+- **Archivos creados / modificados:** `docs/CEREBRO.md`, `docs/HISTORIAL.md`, `src/data/modulo-1/tema-1-2/bruto/INDICE.md`, `docs/INFORME_GEMINI_TEMA_1_2.md`.
+- **Decisiones:** Dejé T-74 intacto en `docs/CEREBRO.md` tal como indica el encargo.
+- **Lo que NO hice:** Ningún cambio en código fuente en esta fase (solo documentación).
 
 ## 🔗 Trazabilidad bruto → web
 | Sección del bruto (id) | Bloque en la web (id) | Apartado · misión |
