@@ -10,7 +10,10 @@
 | F4 · Cerrar tema 1.2 | ✅ | `281e857` | 150 / 150 |
 | F5 · Sección Actividades + 🎯 Clave | ✅ | `b89beab` | 151 / 151 |
 | F6 · Documentación | ✅ | `3bcd7d5` | 151 / 151 |
-| F7 · Revisión y prueba en navegador | ✅ | *(commit F7)* | 151 / 151 |
+| F7 · Revisión y prueba en navegador | ✅ | `6e4ab0b` | 151 / 151 |
+| V1 · Emojis → iconos Nano Banana | ✅ | `09e5838` | 151 / 151 |
+| V2 · Escenas propias tema 1.2 | ✅ | `8e873fe` | 151 / 151 |
+| V3 · Revisión visual y docs | ✅ | *(commit V3)* | 151 / 151 |
 
 ## 🧭 Línea base (antes de tocar nada)
 - **Rama:** `gemini/tema-1-2` (commit base `86fc896`).
@@ -135,5 +138,50 @@ Medidas en escritorio (1280×800, con Modo profesor, navegando por misiones):
 
 ## ⚠️ Dudas y cosas que debe revisar NEXUS
 - **Errata aritmética del PDF original en `t1-2-l3-metas-nivel-servicio`:** el texto oficial del curso dice `1.000-500-100-100 = 200€, es decir un 20%` (aritméticamente sería `300€`), mientras que el segundo cálculo (`1.050 - 500 - 500 - 105 - 105 = -160€`) sí es exacto. Se ha mantenido el texto oficial **tal cual** por rigor y en la tabla resumen se indica «Positivo (margen)» frente a «−160 € (pérdida)».
+- **Cuota de Nano Banana en V1/V2:** tras generar 14 iconos nuevos con Nano Banana en V1, el servicio alcanzó el límite de cuota (`HTTP 429 RESOURCE_EXHAUSTED`, reinicio en ~5 h). Para completar V1 sin dejar emojis en tarjetas ni ilustraciones se reutilizaron iconos Nano Banana existentes cuando coincidía el concepto (`♻️`, siguiendo `IMAGENES_NANO_BANANA.md`), y en V2 las 8 escenas/esquemas `1200×900` JPG se generaron como infografías vectoriales originales propias (cero copias del PDF), dejando sus prompts de estilo B anotados en `docs/IMAGENES_NANO_BANANA.md` por si se desea regenerar alguna más adelante.
+
+## 🎨 Fase visual (V1 · V2 · V3)
+
+### Imágenes nuevas creadas (22 archivos: 14 iconos PNG 256×256 + 8 escenas JPG 1200×900)
+| Archivo | Tipo / Origen | Dónde va (apartado · sección / ilustración) | Qué sustituye o qué explica |
+|---|---|---|---|
+| `public/fotos/iconos/ico-embalaje.png` | PNG 256px · Nano Banana | Ap. 1 · `t1-2-l1-expedicion` (`exp-embalaje`) e `ilu-expedicion-3-areas` | Sustituye emoji 📦 · Área de embalaje |
+| `public/fotos/iconos/ico-control-salidas.png` | PNG 256px · Nano Banana | Ap. 1 · `t1-2-l1-expedicion` (`exp-control`) e `ilu-expedicion-3-areas` | Sustituye emoji ✅ · Control de salidas |
+| `public/fotos/iconos/ico-carga-camion.png` | PNG 256px · Nano Banana | Ap. 1 · `t1-2-l1-carga-camiones` (`cam-independientes`) e `ilu-medios-carga` | Sustituye emoji 🚛 · Carga de camiones |
+| `public/fotos/iconos/ico-carga-ferrocarril.png` | PNG 256px · Nano Banana | Ap. 1 · `t1-2-l1-carga-ferrocarril` (`fer-integrada`) e `ilu-medios-carga` | Sustituye emoji 🚂 · Carga ferroviaria |
+| `public/fotos/iconos/ico-carga-buque.png` | PNG 256px · Nano Banana | Ap. 1 · `t1-2-l1-carga-buques` (`buq-exportacion`) e `ilu-medios-carga` | Sustituye emoji 🚢 · Carga marítima (buques) |
+| `public/fotos/iconos/ico-carga-avion.png` | PNG 256px · Nano Banana | Ap. 1 · `ilu-medios-carga` (nodo Aviones) | Sustituye emoji ✈️ · Carga aérea |
+| `public/fotos/iconos/ico-layout-u.png` | PNG 256px · Nano Banana | Ap. 2 · `t1-2-l2-forma-u-flujo` (`u-layout`) e `ilu-layout-u-vs-directo` | Sustituye emoji ↪️ · Layout en forma de U |
+| `public/fotos/iconos/ico-flujo-directo.png` | PNG 256px · Nano Banana | Ap. 2 · `t1-2-l2-forma-u-flujo` (`flujo-directo`), `ilu-layout-u-vs-directo`, `ilu-muelles-salida-recta` | Sustituye emoji ➡️ · Flujo directo en línea |
+| `public/fotos/iconos/ico-plano-planta.png` | PNG 256px · Nano Banana | Ap. 2 · `t1-2-l2-introduccion`, `diseno-layout`, `optimizacion-dimension`, `ilu-diseno-6-necesidades`, `ilu-capacidad-4-pasos`, `ilu-mapa-t1-2` | Sustituye emoji 📐/🗺️ · Plano y diseño de planta |
+| `public/fotos/iconos/ico-operador-logistico.png` | PNG 256px · Nano Banana | Ap. 2 · `t1-2-l2-propio-compartido` (`compartido`) e `ilu-propio-vs-compartido` | Sustituye emoji 🤝 · Almacén compartido / operador logístico |
+| `public/fotos/iconos/ico-altura-almacenaje.png` | PNG 256px · Nano Banana | Ap. 2 · `t1-2-l2-optimizacion-dimension` (`cap-2`), `ilu-capacidad-4-pasos`, `ilu-media-ponderada-5-pasos` | Sustituye emoji 📏 · Altura máxima y escala |
+| `public/fotos/iconos/ico-estabilidad-producto.png` | PNG 256px · Nano Banana | Ap. 2 · `t1-2-l2-recursos-producto` (`prod-est`) | Sustituye emoji ⚠️ · Estabilidad intrínseca |
+| `public/fotos/iconos/ico-canal-broker.png` | PNG 256px · Nano Banana | Ap. 2 y Ap. 3 · `t1-2-l2-niveles-distribucion`, `t1-2-l3-canal-aproximacion`, `ilu-canales-distribucion`, `ilu-canal-aproximacion` | Sustituye emoji 🔗 · Canal indirecto / largo / bróker |
+| `public/fotos/iconos/ico-confort-5s.png` | PNG 256px · Nano Banana | Ap. 3 · `t1-2-l3-comodidad-seguridad` (`seg-3`) e `ilu-comodidad-seguridad-4` | Sustituye emoji 💡 · Confort, bienestar y orden 5S |
+| `public/fotos/escenas/esc-muelles-salida-recta.jpg` | JPG 1200×900 · Infografía original | Ap. 1 · Misión 5 · `t1-2-l1-muelles-salida` (`pequena: true`) | Explica el recorrido en línea recta entre muelles opuestos |
+| `public/fotos/escenas/esc-medios-carga-4.jpg` | JPG 1200×900 · Infografía original | Ap. 1 · Misión 6 · `t1-2-l1-carga-ferrocarril` (`esquema: true`) | Compara las zonas de carga de camiones, tren, buques y aviones |
+| `public/fotos/escenas/esc-layout-u-vs-directo.jpg` | JPG 1200×900 · Infografía original | Ap. 2 · Misión 1 · `t1-2-l2-forma-u-flujo` (`esquema: true`) | Compara planta, ventajas y sistema ABC en U frente a flujo directo |
+| `public/fotos/escenas/esc-red-distribucion.jpg` | JPG 1200×900 · Infografía original | Ap. 2 · Misión 2 · `t1-2-l2-reparticion-geografica` (`pequena: true`) | Explica concesionarios autónomos (mayorista) frente a agencias propias (minorista) |
+| `public/fotos/escenas/esc-canales-distancia-menor.jpg` | JPG 1200×900 · Infografía original | Ap. 2 · Misión 4 · `t1-2-l2-niveles-distribucion` (`esquema: true`) | Diagrama de etapas: directo, detallista, distribuidor y bróker |
+| `public/fotos/escenas/esc-centro-gravedad-mapa.jpg` | JPG 1200×900 · Infografía original | Ap. 2 · Misión 5 · `t1-2-l2-centro-gravedad` (`esquema: true`) | Gráfica cartesiana exacta de Frutas Martínez y fórmulas → `(218,33; 245)` |
+| `public/fotos/escenas/esc-canal-aproximacion.jpg` | JPG 1200×900 · Infografía original | Ap. 3 · Misión 1 · `t1-2-l3-canal-aproximacion` (`pequena: true`) | Explica las 2 etapas (aprovisionamiento + distribución) y 3 longitudes |
+| `public/fotos/escenas/esc-ergonomia-seguridad-60-180.jpg` | JPG 1200×900 · Infografía original | Ap. 3 · Misión 2 · `t1-2-l3-comodidad-seguridad` (`esquema: true`) | Franja ergonómica 60–180 cm y los 4 pilares de comodidad y seguridad |
+
+*(Además se reutilizaron iconos Nano Banana existentes `public/fotos/iconos/ico-*.png` y `public/fotos/ilu/*.png` en el resto de los 61 items y 15 ilustraciones del tema 1.2, cumpliendo «mismo concepto = mismo icono».)*
+
+### Emojis que quedan y por qué (51 en total, solo en campos de texto sin imagen)
+No se ha modificado ningún componente; permanecen únicamente los emojis donde el componente solo admite texto:
+- **Títulos de bloque nuevos (`Bloque.emoji`):** 25 (6 en Ap. 1 · 14 en Ap. 2 · 5 en Ap. 3).
+- **Títulos de apartado nuevos (`Apartado.emoji`):** 2 (`📐` Ap. 2 y `🦺` Ap. 3).
+- **Filas de chuleta nuevas (`FilaChuleta.emoji`):** 20 (3 en Ap. 1 · 10 en Ap. 2 · 7 en Ap. 3).
+- **Títulos de actividades (`Actividad.emoji`):** 4 en `src/data/actividades.json` (más `✍️` en la entrada del menú).
+
+### Resultado del recorrido visual V3 (escritorio 1280×800 y móvil 390×844, claro y oscuro)
+- **Rutas verificadas:** `/tema/t1-2`, `/tema/t1-2/t1-2-l1` (M5 y M6), `/tema/t1-2/t1-2-l2` (M1, M2, M4 y M5), `/tema/t1-2/t1-2-l3` (M1 y M2), `/tema/t1-2/fin` y `/actividades`.
+- **Imágenes rotas:** `0` (todas las rutas `/fotos/iconos/*`, `/fotos/ilu/*` y `/fotos/escenas/*` cargadas con HTTP 200 y `naturalWidth > 0`).
+- **Deformación / pixelado:** `0` fallos (iconos `256×256` en relación 1:1; escenas `1200×900` en relación 4:3 tanto en escritorio como en móvil 390 px).
+- **Desbordamiento horizontal:** `0` fallos (`scrollWidth ≤ innerWidth` en escritorio y móvil 390 px, claro y oscuro).
+- **Errores de consola:** `0`.
 
 <p align="center">Hecho por <b>Oscar Rodríguez</b></p>
