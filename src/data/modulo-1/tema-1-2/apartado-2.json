@@ -161,7 +161,17 @@
       ],
       "ejemplo": "Una plataforma de paquetería que solo clasifica y reenvía paquetes el mismo día usa flujo directo; un almacén general de repuestos prefiere forma en U para combinar stock ABC y seguridad.",
       "ojo": "Si en examen preguntan por el inconveniente del flujo directo, recuerda siempre: plantea problemas para organizar los materiales en sistemas ABC.",
-      "puente": "Elegido el flujo, ahora vemos qué elementos físicos del edificio y qué reglas del plano hay que cuidar."
+      "puente": "Elegido el flujo, ahora vemos qué elementos físicos del edificio y qué reglas del plano hay que cuidar.",
+      "fotos": [
+        {
+          "src": "/fotos/escenas/esc-layout-u-vs-directo.jpg",
+          "alt": "Comparativa visual de planta entre el almacén en forma de U (recepción y despacho juntos, ampliable en tres lados) y el almacén de flujo directo",
+          "ancho": 1200,
+          "alto": 900,
+          "esquema": true,
+          "pie": "Layout en forma de U frente a flujo directo"
+        }
+      ]
     },
     {
       "id": "t1-2-l2-diseno-layout",
@@ -498,6 +508,16 @@
           ],
           "correcta": "a",
           "explicacion": "Con agencias propias se sitúan almacenes cerca de los puntos de distribución y la empresa asume el rol de almacenamiento del minorista."
+        }
+      ],
+      "fotos": [
+        {
+          "src": "/fotos/escenas/esc-red-distribucion.jpg",
+          "alt": "Esquema de red comercial comparando concesionarios autónomos (rol mayorista equilibrado) frente a agencias propias (almacenes locales, rol minorista)",
+          "ancho": 1200,
+          "alto": 900,
+          "pequena": true,
+          "pie": "Concesionarios autónomos frente a agencias propias"
         }
       ]
     },
@@ -920,7 +940,17 @@
       },
       "ejemplo": "Un agricultor de aceite de oliva a granel vende mediante un bróker a mayoristas y estos a supermercados (canal bróker), mientras que una almazara con tienda online vende botellas directo a casa (canal directo).",
       "ojo": "El canal bróker es el más largo y es típico de productos commodity y agrícolas como combustibles o aceite de oliva.",
-      "puente": "Con el canal elegido, ¿desde qué dos perspectivas se aborda la ubicación exacta de un almacén?"
+      "puente": "Con el canal elegido, ¿desde qué dos perspectivas se aborda la ubicación exacta de un almacén?",
+      "fotos": [
+        {
+          "src": "/fotos/escenas/esc-canales-distancia-menor.jpg",
+          "alt": "Diagrama de los cuatro niveles de canal de distribución: directo, detallista, distribuidor y bróker, desde el productor hasta el consumidor",
+          "ancho": 1200,
+          "alto": 900,
+          "esquema": true,
+          "pie": "De canal directo a canal bróker (método de la distancia menor)"
+        }
+      ]
     },
     {
       "id": "t1-2-l2-ubicacion-almacenes",
@@ -1097,7 +1127,17 @@
       ],
       "ejemplo": "En el caso de Frutas Martínez, aunque Bilbao está muy al norte (Y = 450), como solo pide 300 t frente a las 700 t de Madrid, el centro de gravedad (218,33; 245) tira hacia el centro-este.",
       "ojo": "Recuerda que el centro de gravedad no es una media simple de coordenadas: pesa cada destino por su demanda/consumo.",
-      "puente": "Cuando además de distancias importan sueldos, clima, terrenos o impuestos, entra la segunda herramienta: la media ponderada."
+      "puente": "Cuando además de distancias importan sueldos, clima, terrenos o impuestos, entra la segunda herramienta: la media ponderada.",
+      "fotos": [
+        {
+          "src": "/fotos/escenas/esc-centro-gravedad-mapa.jpg",
+          "alt": "Gráfica cartesiana del centro de gravedad de Frutas Martínez con Barcelona (325, 325), Madrid (150, 100), Bilbao (200, 450) y el punto óptimo (218,33; 245)",
+          "ancho": 1200,
+          "alto": 900,
+          "esquema": true,
+          "pie": "Centro de gravedad · Caso Frutas Martínez (218,33; 245)"
+        }
+      ]
     },
     {
       "id": "t1-2-l2-media-ponderada",

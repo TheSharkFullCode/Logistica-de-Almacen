@@ -1331,7 +1331,17 @@
       "ejemplo": "Una plataforma de paquetería descarga camiones en la fachada norte y carga las furgonetas de reparto en la fachada sur: las cintas cruzan en línea recta sin entorpecerse.",
       "ojo": "Aunque en flujo circular compartan zona, siempre que haya espacio conviene diferenciar y separar carga y descarga.",
       "examen": true,
-      "puente": "Empezamos viendo el medio más habitual en logística terrestre: las zonas de carga y descarga para camiones."
+      "puente": "Empezamos viendo el medio más habitual en logística terrestre: las zonas de carga y descarga para camiones.",
+      "fotos": [
+        {
+          "src": "/fotos/escenas/esc-muelles-salida-recta.jpg",
+          "alt": "Esquema de nave con muelles de entrada a la izquierda y muelles de salida en el lado opuesto para un flujo en línea recta sin cruces",
+          "ancho": 1200,
+          "alto": 900,
+          "pequena": true,
+          "pie": "Muelles opuestos: recorrido en línea recta"
+        }
+      ]
     },
     {
       "id": "t1-2-l1-carga-camiones",
@@ -1525,7 +1535,17 @@
       ],
       "ejemplo": "Una fábrica siderúrgica con vía propia mete los vagones junto a un andén elevado a la misma altura que el piso del tren para cargar bobinas con carretilla.",
       "ojo": "A diferencia del camión (que suele cargarse por detrás), el vagón de tren se carga por los laterales, por eso se recomienda deslizamiento transversal.",
-      "puente": "Del transporte terrestre por tren pasamos al transporte marítimo en puertos."
+      "puente": "Del transporte terrestre por tren pasamos al transporte marítimo en puertos.",
+      "fotos": [
+        {
+          "src": "/fotos/escenas/esc-medios-carga-4.jpg",
+          "alt": "Cuadro comparativo de las zonas de carga y descarga para los cuatro medios de transporte: camiones, ferrocarril, buques y aviones",
+          "ancho": 1200,
+          "alto": 900,
+          "esquema": true,
+          "pie": "Comparativa de los 4 medios de carga y descarga"
+        }
+      ]
     },
     {
       "id": "t1-2-l1-carga-buques",

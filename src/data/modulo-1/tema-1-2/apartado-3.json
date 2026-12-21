@@ -264,6 +264,16 @@
           "correcta": "b",
           "explicacion": "Directo = 0 intermediarios; corto = 1 intermediario (mayorista o minorista); largo = al menos 2 intermediarios."
         }
+      ],
+      "fotos": [
+        {
+          "src": "/fotos/escenas/esc-canal-aproximacion.jpg",
+          "alt": "Esquema del canal de aproximación dividido en aprovisionamiento y distribución con sus tres longitudes: directo, corto y largo",
+          "ancho": 1200,
+          "alto": 900,
+          "pequena": true,
+          "pie": "Canal de aproximación: 2 etapas y 3 longitudes"
+        }
       ]
     },
     {
@@ -433,7 +443,17 @@
       ],
       "ejemplo": "Colocar las referencias de alta rotación en baldas entre la cintura y los hombros (60–180 cm), con suelo señalizado para peatones y tareas guiadas por WMS, reduce bajas y errores de picking.",
       "ojo": "Apunta dos datos concretos de examen: la franja ergonómica de manipulación habitual es de 60 a 180 cm y el orden y limpieza se apoyan en criterios 5S.",
-      "puente": "Has terminado los 3 apartados del tema 1.2. Haz la chuleta y el test de repaso, y ve al cierre del tema para el test final."
+      "puente": "Has terminado los 3 apartados del tema 1.2. Haz la chuleta y el test de repaso, y ve al cierre del tema para el test final.",
+      "fotos": [
+        {
+          "src": "/fotos/escenas/esc-ergonomia-seguridad-60-180.jpg",
+          "alt": "Infografía de comodidad y seguridad laboral mostrando la franja ergonómica ideal entre 60 y 180 cm de altura y los cuatro pilares preventivos",
+          "ancho": 1200,
+          "alto": 900,
+          "esquema": true,
+          "pie": "Franja ergonómica (60–180 cm) y 4 pilares preventivos"
+        }
+      ]
     }
   ],
   "resumen": [

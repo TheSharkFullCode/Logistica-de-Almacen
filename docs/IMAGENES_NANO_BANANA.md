@@ -150,6 +150,20 @@ Asunto:
 | 84 | `ico-canal-broker.png` | Ap. 2 y Ap. 3 · canales indirectos/largos, `ilu-canales-distribucion` e `ilu-canal-aproximacion` | A · una cadena de tres eslabones grandes de colores azul, naranja y verde conectando una fábrica pequeña con una tienda pequeña |
 | 85 | `ico-confort-5s.png` | Ap. 3 · «Comodidad y seguridad» → Confort y bienestar e `ilu-comodidad-seguridad-4` | A · una mesa de trabajo de almacén impecable y ordenada con herramientas colgadas en su sitio, una lámpara encendida y una pequeña planta verde |
 
+## 🖼️ Tanda 7 · Tema 1.2 completo (escenas y esquemas didácticos V2 · 1200×900 JPG)
+> Nota: al agotarse la cuota de Nano Banana tras los 14 iconos de la Tanda 6 (`HTTP 429 RESOURCE_EXHAUSTED`, reinicio en ~5 h), estas 8 imágenes de `1200×900` JPG se generaron como **infografías vectoriales originales propias** (cero copias del PDF). Se incluyen sus asuntos de estilo B por si se desea regenerar alguna con Nano Banana más adelante.
+
+| # | Archivo | Dónde va | Asunto (estilo B si se regenera en Nano Banana) |
+|---|---|---|---|
+| 86 | `esc-muelles-salida-recta.jpg` | Ap. 1 · Misión 5 · `t1-2-l1-muelles-salida` (`pequena: true`) | B · planta isométrica de nave con muelles de entrada a la izquierda y muelles de salida en el lado opuesto formando un flujo recto sin cruces |
+| 87 | `esc-medios-carga-4.jpg` | Ap. 1 · Misión 6 · `t1-2-l1-carga-ferrocarril` (`esquema: true`) | B · infografía comparativa en cuadrícula de los 4 medios de carga y descarga: camión en muelle, vagón ferroviario en apartadero, buque con grúa portuaria y avión de carga |
+| 88 | `esc-layout-u-vs-directo.jpg` | Ap. 2 · Misión 1 · `t1-2-l2-forma-u-flujo` (`esquema: true`) | B · comparativa de planta entre almacén en forma de U (recepción y despacho adyacentes, 1 acceso) y almacén de flujo directo en línea |
+| 89 | `esc-red-distribucion.jpg` | Ap. 2 · Misión 2 · `t1-2-l2-reparticion-geografica` (`pequena: true`) | B · esquema de red comercial comparando concesionarios autónomos (rol mayorista) frente a agencias propias (almacenes locales, rol minorista) |
+| 90 | `esc-canales-distancia-menor.jpg` | Ap. 2 · Misión 4 · `t1-2-l2-niveles-distribucion` (`esquema: true`) | B · diagrama de los cuatro niveles de canal de distribución: directo, detallista, distribuidor y bróker |
+| 91 | `esc-centro-gravedad-mapa.jpg` | Ap. 2 · Misión 5 · `t1-2-l2-centro-gravedad` (`esquema: true`) | B · gráfica cartesiana del centro de gravedad de Frutas Martínez con Barcelona (325, 325), Madrid (150, 100), Bilbao (200, 450) y el punto óptimo (218,33; 245) |
+| 92 | `esc-canal-aproximacion.jpg` | Ap. 3 · Misión 1 · `t1-2-l3-canal-aproximacion` (`pequena: true`) | B · recorrido del canal de aproximación dividido en aprovisionamiento y distribución con sus tres longitudes (directo, corto y largo) |
+| 93 | `esc-ergonomia-seguridad-60-180.jpg` | Ap. 3 · Misión 2 · `t1-2-l3-comodidad-seguridad` (`esquema: true`) | B · infografía de comodidad y seguridad laboral destacando la franja ergonómica de 60 a 180 cm y los cuatro pilares preventivos |
+
 > En «Zonas de acceso», la tarjeta **Accesos en forma de «Y»** usará el recorte que ya existe (`acc-parte-1-acceso-y.jpg`): no hace falta crearla.
 
 ## ✅ Lo que se queda como está
@@ -167,6 +181,7 @@ Asunto:
 | 4 | Tema 1.1 · Ap. 3 | 20 | 5 |
 | 5 | Tema 1.2 · Ap. 1 | 3 | 3 |
 | 6 | Tema 1.2 · Ap. 1–3 (V1) | 14 | 0 |
-| | **Total: 85** | **76** | **9** |
+| 7 | Tema 1.2 · Ap. 1–3 (V2) | 0 | 8 |
+| | **Total: 93** | **76** | **17** |
 
 <p align="center">Hecho por <b>Oscar Rodríguez</b></p>
