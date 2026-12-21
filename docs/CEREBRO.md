@@ -138,6 +138,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 
 ## 🎫 Tickets abiertos
 - **T-74** · Pasar a la web el test de práctica del módulo 1 que hizo Oscar en la plataforma (8/10): está en `src/data/evaluaciones/bruto/test-modulo1-practica.json`, sin conectar.
+- **T-75** · contenido+feature · Montar el tema 1.2 completo desde `bruto/` (completar apartado 1, crear apartados 2 y 3, cerrar tema 1.2) + sección Actividades (4 del módulo 1) y marca 🎯 Clave en chuletas · archivos: `src/data/modulo-1/tema-1-2/*`, `src/data/actividades.json`, `src/data/ilustraciones.json`, `src/data/glosario.json`, `src/data/siglas.json`, `src/data/curso.json`, `src/data/indice.ts`, `src/data/menu.ts`, `src/types/*`, `src/lib/validar*`, `src/features/actividades/*`, `src/features/temario/components/profesor/Chuleta.tsx`, `src/app/App.tsx`, `docs/*` · impacto: Temario, Tema 1.2, Cierre, Evaluación, Glosario, Actividades y Chuletas · carril: completo · cómo se comprueba: `npm run check` en verde + recorrido completo en navegador (PC/móvil, claro/oscuro) + `docs/INFORME_GEMINI_TEMA_1_2.md`.
 
 ---- (a partir de aquí, solo si hace falta) ----
 
