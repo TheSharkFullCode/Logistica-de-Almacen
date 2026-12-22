@@ -13,6 +13,7 @@ import GlosarioPage from '../features/glosario/GlosarioPage';
 import MaterialesPage from '../features/materiales/MaterialesPage';
 import MaterialPage from '../features/materiales/MaterialPage';
 import ActividadesPage from '../features/actividades/ActividadesPage';
+import ResumenPage from '../features/resumen/ResumenPage';
 import NoEncontradaPage from './NoEncontradaPage';
 
 export default function App() {
@@ -26,6 +27,7 @@ export default function App() {
           <Route path="tema/:temaId" element={<PortadaTemaPage />} />
           <Route path="tema/:temaId/fin" element={<CierreTemaPage />} />
           <Route path="tema/:temaId/:apartadoId" element={<ApartadoPage />} />
+          <Route path="resumen" element={<ResumenPage />} />
           <Route path="evaluacion" element={<EvaluacionesPage />} />
           <Route path="evaluacion/:cuestionarioId" element={<CuestionarioPage />} />
           <Route path="actividades" element={<ActividadesPage />} />

@@ -1,21 +1,34 @@
-// Guarda y lee el progreso en el navegador (localStorage). Si el navegador no deja, se trabaja en memoria.
-import { estadoInicial, normalizar, type EstadoProgreso } from './progresoLogica';
+// Guarda y lee en el navegador (localStorage) los datos de la academia. Si el navegador no deja, se trabaja en memoria.
+const PREFIJO = 'almacen:';
+const PREFIJO_VIEJO = 'logistica-de-almacen:';
 
-const CLAVE = 'logistica-de-almacen:progreso';
+export type Cajon = 'progreso' | 'apuntes' | 'alumno';
 
-export function leerProgreso(): EstadoProgreso {
+/** Borra lo guardado por versiones anteriores de esta web. Las demás webs del mismo navegador no se tocan. */
+function limpiarViejo(): void {
+  Object.keys(window.localStorage).filter((c) => c.startsWith(PREFIJO_VIEJO)).forEach((c) => window.localStorage.removeItem(c));
+}
+
+try {
+  limpiarViejo();
+} catch {
+  // Sin almacenamiento no hay nada que limpiar.
+}
+
+export function leer(cajon: Cajon): unknown {
   try {
-    const texto = window.localStorage.getItem(CLAVE);
-    return texto ? normalizar(JSON.parse(texto)) : estadoInicial();
+    return JSON.parse(window.localStorage.getItem(PREFIJO + cajon) ?? 'null');
   } catch {
-    return estadoInicial();
+    return null;
   }
 }
 
-export function guardarProgreso(estado: EstadoProgreso): void {
+/** Con null, borra el cajón. */
+export function guardar(cajon: Cajon, valor: unknown): void {
   try {
-    window.localStorage.setItem(CLAVE, JSON.stringify(estado));
+    if (valor === null) window.localStorage.removeItem(PREFIJO + cajon);
+    else window.localStorage.setItem(PREFIJO + cajon, JSON.stringify(valor));
   } catch {
-    // Sin almacenamiento disponible: el progreso dura hasta cerrar la pestaña.
+    // Sin almacenamiento disponible: los datos duran hasta cerrar la pestaña.
   }
 }

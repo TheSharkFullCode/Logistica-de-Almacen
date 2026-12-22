@@ -1,0 +1,143 @@
+/* Ficha del resumen. --ilu y --ilu-fondo llegan del componente. */
+.ficha {
+  overflow: hidden;
+  border-radius: calc(var(--radio-lg) * 1.2);
+  background: var(--color-superficie);
+  border: var(--grosor-borde-fuerte) solid color-mix(in srgb, var(--ilu) 35%, var(--color-borde));
+  box-shadow: var(--sombra);
+}
+
+.ficha header {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: var(--espacio-4);
+  padding: var(--espacio-4) var(--espacio-5);
+  background: var(--ilu-fondo);
+}
+
+.emoji {
+  font-size: 3.4rem;
+  line-height: 1;
+}
+
+.ficha h2 {
+  margin: 0;
+  color: var(--ilu);
+}
+
+.ficha header p {
+  margin: var(--espacio-1) 0 0;
+  color: var(--color-texto-suave);
+}
+
+.puntos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr));
+  gap: var(--espacio-3);
+  margin: 0;
+  padding: var(--espacio-5);
+  list-style: none;
+}
+
+.puntos li {
+  display: grid;
+  align-content: start;
+  gap: var(--espacio-1);
+  padding: var(--espacio-3) var(--espacio-4);
+  border-radius: var(--radio-md);
+  border-left: 4px solid var(--ilu);
+  background: var(--color-superficie-alta);
+}
+
+.puntos strong {
+  color: var(--ilu);
+}
+
+.pasos {
+  counter-reset: paso;
+}
+
+.pasos li {
+  counter-increment: paso;
+  grid-template-columns: 2.6rem minmax(0, 1fr);
+  border-left: 0;
+}
+
+.pasos li::before {
+  content: counter(paso);
+  grid-row: span 2;
+  display: grid;
+  place-items: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 50%;
+  border: 3px solid var(--ilu);
+  color: var(--ilu);
+  font-weight: var(--peso-fuerte);
+}
+
+.tabla {
+  overflow-x: auto;
+  padding: var(--espacio-5) var(--espacio-5) 0;
+}
+
+.ficha:not(:has(.puntos)) .tabla {
+  padding-bottom: var(--espacio-5);
+}
+
+.tabla table {
+  width: 100%;
+  min-width: 34rem;
+  border-collapse: collapse;
+}
+
+.tabla th,
+.tabla td {
+  padding: var(--espacio-3);
+  border-bottom: var(--grosor-borde) solid var(--color-borde);
+  text-align: left;
+  vertical-align: top;
+}
+
+.tabla thead th {
+  background: var(--ilu-fondo);
+  color: var(--ilu);
+}
+
+.ficha footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espacio-3);
+  padding: var(--espacio-4) var(--espacio-5);
+  border-top: 2px dashed color-mix(in srgb, var(--ilu) 40%, transparent);
+}
+
+.ficha footer p {
+  margin: 0;
+  font-weight: var(--peso-medio);
+}
+
+.ficha footer a {
+  color: var(--ilu);
+  font-weight: var(--peso-fuerte);
+}
+
+.ficha footer > span {
+  color: var(--color-texto-tenue);
+  font-size: var(--texto-sm);
+}
+
+@media (max-width: 40rem) {
+  .ficha header,
+  .puntos,
+  .ficha footer {
+    padding: var(--espacio-4);
+  }
+
+  .emoji {
+    font-size: 2.6rem;
+  }
+}

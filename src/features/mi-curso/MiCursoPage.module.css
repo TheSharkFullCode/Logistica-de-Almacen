@@ -1,44 +1,181 @@
 /* Estilos de Mi curso. */
-.porcentaje {
-  font-size: var(--texto-xxl);
-  font-weight: var(--peso-fuerte);
-  margin: 0;
-  color: var(--color-acento);
+.accion {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--espacio-4) var(--espacio-5);
 }
 
-.lista {
+.cifras {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--espacio-4);
+  margin: var(--espacio-5) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cifras li {
+  --cifra: linear-gradient(135deg, #0369a1, #0e7490);
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  padding: var(--espacio-4) var(--espacio-5);
+  border-radius: var(--radio-lg);
+  background: var(--cifra);
+  color: #ffffff;
+  font-weight: var(--peso-medio);
+  box-shadow: var(--sombra);
+}
+
+.cifras li:nth-child(2) { --cifra: linear-gradient(135deg, #7c3aed, #be185d); }
+.cifras li:nth-child(3) { --cifra: linear-gradient(135deg, #15803d, #0f766e); }
+.cifras li:nth-child(4) { --cifra: linear-gradient(135deg, #b45309, #c2410c); }
+
+.cifras strong {
+  font-size: 2.6rem;
+  line-height: 1.1;
+}
+
+.cifras small {
+  font-size: var(--texto-lg);
+}
+
+.cifraEmoji {
+  position: absolute;
+  right: 0.4rem;
+  bottom: -0.5rem;
+  font-size: 4.5rem;
+  line-height: 1;
+  opacity: 0.25;
+}
+
+.seccion {
+  margin-top: var(--espacio-7);
+}
+
+.seccion > h2 {
+  margin-bottom: var(--espacio-4);
+  font-size: var(--texto-2xl);
+}
+
+.camino {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(19rem, 100%), 1fr));
+  align-items: start;
+  gap: var(--espacio-5);
+}
+
+.vacio {
   margin: 0;
-  padding-left: var(--espacio-5);
+  padding: var(--espacio-5);
+  border-radius: var(--radio-lg);
+  background: var(--ilu-verde-fondo);
+  text-align: center;
+  font-weight: var(--peso-medio);
+}
+
+.repasar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(24rem, 100%), 1fr));
+  gap: var(--espacio-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.repasar a {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espacio-2) var(--espacio-3);
+  height: 100%;
+  padding: var(--espacio-3) var(--espacio-4);
+  border-radius: var(--radio-md);
+  background: var(--ilu-ambar-fondo);
+  color: var(--color-texto);
+  font-weight: var(--peso-medio);
+  text-decoration: none;
+  transition: transform var(--transicion);
+}
+
+.repasar a:hover {
+  transform: translateX(5px);
+}
+
+.marcador {
+  font-size: var(--texto-xs);
+  color: var(--ilu-ambar);
+}
+
+/* 🧠 Trucos como notas pegadas */
+.trucos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr));
+  gap: var(--espacio-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.trucos li {
+  padding: var(--espacio-4) var(--espacio-5) var(--espacio-5);
+  border-radius: var(--radio-lg);
+  background: var(--ilu-ambar-fondo);
+  transition: transform var(--transicion);
+}
+
+.trucos li:hover {
+  transform: rotate(-1deg) translateY(-4px);
+}
+
+.trucos li:nth-child(4n + 2) { background: var(--ilu-rosa-fondo); }
+.trucos li:nth-child(4n + 3) { background: var(--ilu-azul-fondo); }
+.trucos li:nth-child(4n) { background: var(--ilu-verde-fondo); }
+
+.trucoEmoji {
+  font-size: 2.6rem;
+  line-height: 1.2;
+}
+
+.trucos h3 {
+  margin: var(--espacio-1) 0;
+}
+
+.trucos p {
+  margin: 0;
   color: var(--color-texto-suave);
 }
 
-.criterios {
+.porModulo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(19rem, 100%), 1fr));
+  gap: var(--espacio-4);
   margin-top: var(--espacio-4);
 }
 
-.tareas {
-  list-style: none;
+.porModulo > div {
+  padding: var(--espacio-5);
+  border-radius: var(--radio-lg);
+  color: #ffffff;
+}
+
+.porModulo h3 {
+  margin: 0 0 var(--espacio-2);
+}
+
+.porModulo p {
   margin: 0;
-  padding: 0;
-  display: grid;
-  gap: var(--espacio-3);
 }
 
-.tarea {
-  display: flex;
-  gap: var(--espacio-3);
-  align-items: flex-start;
-  cursor: pointer;
-}
+@media (max-width: 60rem) {
+  .cifras {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--espacio-3);
+  }
 
-.tarea input {
-  width: 1.25rem;
-  height: 1.25rem;
-  margin-top: var(--espacio-1);
-  accent-color: var(--color-acento);
-}
-
-.hecha {
-  text-decoration: line-through;
-  color: var(--color-texto-tenue);
+  .cifras li {
+    padding: var(--espacio-3) var(--espacio-4);
+  }
 }

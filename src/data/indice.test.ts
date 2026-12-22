@@ -1,7 +1,7 @@
 // Comprueba que TODOS los datos reales del curso son correctos y coherentes.
 /// <reference types="node" />
 import { describe, expect, it } from 'vitest';
-import { actividades, evaluaciones, fichaCurso, glosario, ilustraciones, materiales, planSemanal, siglas, temas } from './indice';
+import { actividades, evaluaciones, fichaCurso, glosario, ilustraciones, materiales, siglas, temas } from './indice';
 import { candidatasASigla } from '../lib/siglas';
 import { validarActividades, validarEvaluacion, validarFicha, validarGlosario, validarIdsUnicos, validarIlustraciones, validarMaterial } from '../lib/validarCurso';
 import { validarTema } from '../lib/validarTema';
@@ -42,25 +42,12 @@ describe('datos del curso', () => {
     expect(validarGlosario(glosario, idsValidos)).toEqual([]);
   });
 
-  it('las tareas de test del plan semanal caen en semanas de test de su módulo', () => {
-    planSemanal.forEach((semana) => {
-      const modulo = fichaCurso.modulos.find((m) => m.id === semana.moduloId);
-      const tieneTest = semana.tareas.some((t) => t.cuentaPara === 'parcial' && t.texto.includes('evaluación'));
-      if (tieneTest) expect(modulo?.semanasTest).toContain(semana.numero);
-    });
-  });
-
   it('ilustraciones bien formadas y todas las que piden los bloques existen', () => {
     const bloques = [...temas.flatMap((t) => t.apartados.flatMap((a) => a.bloques)), ...materiales.flatMap((m) => m.bloques)];
     const mapas = temas.flatMap((t) => (t.mapa ? [t.mapa] : []));
     const pedidas = [...bloques.flatMap((b) => (b.ilustracion ? [b.ilustracion] : [])), ...mapas];
     expect(pedidas.length).toBeGreaterThan(0);
     expect(validarIlustraciones(ilustraciones, pedidas)).toEqual([]);
-  });
-
-  it('plan semanal apunta a módulos que existen', () => {
-    const modulos = fichaCurso.modulos.map((m) => m.id);
-    expect(planSemanal.every((s) => modulos.includes(s.moduloId))).toBe(true);
   });
 
   it('toda sigla que aparece en el contenido está explicada en siglas.json', () => {

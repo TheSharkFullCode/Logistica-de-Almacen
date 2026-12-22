@@ -1,9 +1,9 @@
 // Evaluación: tu siguiente reto, los exámenes del curso y los tests de cada tema (sus repasos y el final) con su medalla.
 // Los tests de tema y los repasos siguen la cadena de desbloqueo (🔒 con lo que falta).
-import { Link } from 'react-router';
 import CabeceraViva from '../../components/CabeceraViva';
 import { fichaCurso } from '../../data/indice';
 import { MEDALLAS } from '../../data/medallas';
+import BotonReto from './components/BotonReto';
 import TarjetaExamen from './components/TarjetaExamen';
 import TarjetaRetosTema from './components/TarjetaRetosTema';
 import { useRetos } from './useRetos';
@@ -18,13 +18,7 @@ export default function EvaluacionesPage() {
           <li><strong>{superados}<small>/{total}</small></strong> tests superados</li>
           <li><strong>{perfectos}</strong> 🏆 perfectos</li>
         </ul>
-        {siguiente ? (
-          <Link to={siguiente.to} className={estilos.siguiente}>
-            <span aria-hidden="true">🎯</span>
-            <span><small>Tu siguiente reto</small><strong>{siguiente.titulo}</strong></span>
-            <span className={estilos.flecha} aria-hidden="true">➜</span>
-          </Link>
-        ) : <p>🎉 ¡Lo tienes todo aprobado! Ahora, a por los perfectos.</p>}
+        <BotonReto reto={siguiente} />
       </CabeceraViva>
 
       <ul className={estilos.leyenda} aria-label="Qué significa cada medalla">

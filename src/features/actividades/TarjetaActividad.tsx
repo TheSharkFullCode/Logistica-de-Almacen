@@ -1,4 +1,4 @@
-// Una actividad como misión: imagen, caso y tres pestañas (la teoría esencial, tu respuesta y la práctica).
+// Una actividad como misión: imagen, caso y tres pestañas (la teoría esencial, una respuesta de ejemplo y la práctica).
 import { useState, type KeyboardEvent } from 'react';
 import { Link } from 'react-router';
 import { IMAGEN_ACTIVIDAD } from '../../data/actividades';
@@ -14,7 +14,7 @@ import estilos from './TarjetaActividad.module.css';
 
 const PESTANAS = [
   { id: 'teoria', texto: '📖 Lo esencial' },
-  { id: 'respuesta', texto: '📄 Mi respuesta' },
+  { id: 'respuesta', texto: '📄 Respuesta de ejemplo' },
   { id: 'practica', texto: '🎮 Practica' },
 ] as const;
 type Pestana = (typeof PESTANAS)[number]['id'];

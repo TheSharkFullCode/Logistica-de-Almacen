@@ -12,12 +12,13 @@ import estilos from './GlosarioPage.module.css';
 type Mazo = 'palabras' | 'siglas';
 
 export default function GlosarioPage() {
-  const [mazo, setMazo] = useState<Mazo>(useLocation().hash === '#siglas' ? 'siglas' : 'palabras');
+  const { hash } = useLocation();
+  const [mazo, setMazo] = useState<Mazo>(hash === '#siglas' ? 'siglas' : 'palabras');
   const [temaId, setTemaId] = useState('');
   const [busqueda, setBusqueda] = useState('');
   const [orden, setOrden] = useState<string[] | null>(null);
   const [volteadas, setVolteadas] = useState<ReadonlySet<string>>(new Set());
-  const [estudiando, setEstudiando] = useState(false);
+  const [estudiando, setEstudiando] = useState(hash === '#estudio');
 
   const delMazo = mazo === 'siglas' ? SIGLAS : PALABRAS.filter((f) => !temaId || f.temaId === temaId);
   const ordenadas = orden ? orden.flatMap((id) => delMazo.find((f) => f.id === id) ?? []) : delMazo;

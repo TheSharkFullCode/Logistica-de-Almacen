@@ -1,5 +1,5 @@
 // Acceso a temas, apartados y cierres según las notas guardadas (cadena de desbloqueo de lib/desbloqueo.ts).
-// Con el 👨‍🏫 modo profesor activo, todo se abre (lib/modoProfesor.ts); «Seguir» sigue marcando lo pendiente.
+// Con el 🔓 modo desbloqueado activo, todo se abre (lib/modoProfesor.ts); «Seguir» sigue marcando lo pendiente.
 import type { Tema } from '../../../types/curso';
 import { fichaCurso, temas } from '../../../data/indice';
 import { accesoApartado, accesoCierre, accesoTema, apartadoAprobado, apartadoParaSeguir } from '../../../lib/desbloqueo';

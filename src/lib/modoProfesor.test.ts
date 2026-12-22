@@ -1,4 +1,4 @@
-// Tests del modo profesor: con él activo todo se abre; apagado, manda la cadena de desbloqueo.
+// Tests del modo desbloqueado: con él activo todo se abre; apagado, manda la cadena de desbloqueo.
 import { describe, expect, it } from 'vitest';
 import { accesoProfesor, misionesProfesor } from './modoProfesor';
 

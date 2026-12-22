@@ -1,4 +1,4 @@
-// Tipos de la organización del curso: ficha general, evaluaciones, plan semanal, glosario y materiales extra.
+// Tipos de la organización del curso: ficha general, evaluaciones, glosario y materiales extra.
 import type { Bloque, EstadoContenido, Modulo, Pregunta } from './curso';
 
 export interface PesoEvaluacion {
@@ -40,20 +40,6 @@ export interface Evaluacion {
   moduloId: string | null;
   preguntas: Pregunta[];
   intentos: IntentoRegistrado[];
-}
-
-export interface TareaSemana {
-  id: string;
-  emoji: string;
-  texto: string;
-  fecha?: string;
-  cuentaPara: string;
-}
-
-export interface Semana {
-  numero: number;
-  moduloId: string;
-  tareas: TareaSemana[];
 }
 
 export interface Termino {

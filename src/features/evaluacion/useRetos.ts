@@ -45,6 +45,7 @@ export function useRetos() {
   return {
     porTema,
     examenes,
+    todos: todos as Reto[],
     total: todos.length,
     superados: todos.filter((r) => superada(r.medalla)).length,
     perfectos: todos.filter((r) => r.medalla === 'perfecta').length,

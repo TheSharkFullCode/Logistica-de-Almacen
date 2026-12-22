@@ -1,4 +1,4 @@
-// Página de un test del curso: tu intento en la plataforma y el cuestionario para practicar.
+// Página de un test del curso: el cuestionario para practicar.
 import { Link, useParams } from 'react-router';
 import CabeceraViva from '../../components/CabeceraViva';
 import comun from '../../components/comun.module.css';
@@ -10,13 +10,12 @@ export default function CuestionarioPage() {
   const { cuestionarioId } = useParams();
   const evaluacion = evaluaciones.find((e) => e.id === cuestionarioId);
   if (!evaluacion) return <NoEncontradaPage />;
-  const intento = evaluacion.intentos.at(-1);
 
   return (
     <>
       <CabeceraViva
         titulo={`📝 ${evaluacion.titulo}`}
-        texto={<>{evaluacion.preguntas.length} preguntas · las opciones salen en otro orden cada vez.{intento ? <> En la plataforma sacaste <strong>{intento.nota} / {intento.sobre}</strong>.</> : null}</>}
+        texto={`${evaluacion.preguntas.length} preguntas · las opciones salen en otro orden cada vez.`}
         color="violeta"
         profesor="examen"
         compacta

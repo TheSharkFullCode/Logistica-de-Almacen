@@ -43,5 +43,5 @@ describe('misionVisible', () => {
 describe('bloquesAbiertos', () => {
   it('al empezar, solo las secciones de la misión 1', () => expect([...bloquesAbiertos(bloques, {}, 5)]).toEqual(['a', 'b']));
   it('con la pausa aprobada, también la misión 2', () => expect(bloquesAbiertos(bloques, { [idPausa('b')]: 7 }, 5).has('d')).toBe(true));
-  it('en modo profesor, todas', () => expect(bloquesAbiertos(bloques, {}, 5, true).size).toBe(5));
+  it('en modo desbloqueado, todas', () => expect(bloquesAbiertos(bloques, {}, 5, true).size).toBe(5));
 });

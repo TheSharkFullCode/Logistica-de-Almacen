@@ -81,31 +81,38 @@
   font-size: var(--texto-md);
 }
 
-.botonProfesor {
-  background: var(--color-superficie);
-  color: var(--color-texto-suave);
-  border: var(--grosor-borde) solid var(--color-borde);
+/* 🎓🔓 Selector de modo */
+.modos {
+  display: flex;
+  padding: 0.2rem;
   border-radius: var(--radio-pildora);
-  padding: var(--espacio-2);
-  white-space: nowrap;
-  font-size: var(--texto-sm);
+  background: var(--color-superficie-alta);
+}
+
+.modos button {
+  padding: var(--espacio-1) var(--espacio-3);
+  border: 0;
+  border-radius: var(--radio-pildora);
+  background: transparent;
+  color: var(--color-texto-suave);
+  font: inherit;
+  font-size: var(--texto-xs);
   font-weight: var(--peso-medio);
   white-space: nowrap;
+  cursor: pointer;
   transition: background var(--transicion), color var(--transicion);
 }
 
-.botonProfesor:hover {
-  color: var(--color-texto);
+.modos button[aria-pressed='true'] {
+  background: linear-gradient(135deg, #1d4ed8, #7c3aed);
+  color: #ffffff;
 }
 
-.profesorActivo,
-.profesorActivo:hover {
-  background: var(--color-aviso-fondo);
-  color: var(--color-aviso);
-  border-color: var(--color-aviso);
+.modos button:last-child[aria-pressed='true'] {
+  background: linear-gradient(135deg, #c2410c, #be185d);
 }
 
-.avisoProfesor {
+.avisoModo {
   margin: 0;
   padding: var(--espacio-2) var(--espacio-4);
   text-align: center;
@@ -157,12 +164,8 @@
   }
 
   .botonTema,
-  .botonProfesor {
+  .modos button {
     min-height: 2.75rem;
-  }
-
-  .textoProfesor {
-    display: none;
   }
 }
 

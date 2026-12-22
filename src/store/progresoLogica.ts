@@ -1,22 +1,21 @@
 // Lógica pura del progreso del alumno: forma del estado guardado y cómo cambia (sin React ni localStorage).
 
-/** Versión 2 (19-12-2026): la academia empieza de cero con misiones y cadena de desbloqueo. */
-export const VERSION_PROGRESO = 2;
+/** Versión 3 (22-12-2026): el curso empieza de cero para cualquier alumno; fuera el plan semanal. */
+export const VERSION_PROGRESO = 3;
 
 export type Tema = 'oscuro' | 'claro';
 
 export interface EstadoProgreso {
   version: typeof VERSION_PROGRESO;
   vistos: string[];
-  tareas: string[];
   notas: Record<string, number>;
   tema: Tema;
-  /** 👨‍🏫 Modo profesor: toda la web abierta para revisarla (no cambia notas ni vistos). */
+  /** 🔓 Modo desbloqueado: toda la web abierta. En false, 🎓 modo alumno (se avanza aprobando). */
   modoProfesor: boolean;
 }
 
 export function estadoInicial(): EstadoProgreso {
-  return { version: VERSION_PROGRESO, vistos: [], tareas: [], notas: {}, tema: 'claro', modoProfesor: false };
+  return { version: VERSION_PROGRESO, vistos: [], notas: {}, tema: 'claro', modoProfesor: false };
 }
 
 function esListaDeTextos(valor: unknown): valor is string[] {
@@ -34,12 +33,11 @@ export function normalizar(datos: unknown): EstadoProgreso {
   if (typeof datos !== 'object' || datos === null) return base;
   const d = datos as Record<string, unknown>;
   const tema: Tema = d.tema === 'oscuro' ? 'oscuro' : 'claro';
-  // Otra versión: se empieza de cero, pero se respeta si usaba el modo oscuro.
-  if (d.version !== VERSION_PROGRESO) return { ...base, tema: d.version === 1 ? tema : base.tema };
+  // Otra versión: se empieza de cero.
+  if (d.version !== VERSION_PROGRESO) return base;
   return {
     version: VERSION_PROGRESO,
     vistos: esListaDeTextos(d.vistos) ? d.vistos : base.vistos,
-    tareas: esListaDeTextos(d.tareas) ? d.tareas : base.tareas,
     notas: esMapaDeNotas(d.notas) ? d.notas : base.notas,
     tema,
     modoProfesor: d.modoProfesor === true,
@@ -49,13 +47,6 @@ export function normalizar(datos: unknown): EstadoProgreso {
 export function conVisto(estado: EstadoProgreso, bloqueId: string): EstadoProgreso {
   if (estado.vistos.includes(bloqueId)) return estado;
   return { ...estado, vistos: [...estado.vistos, bloqueId] };
-}
-
-export function conTareaAlternada(estado: EstadoProgreso, tareaId: string): EstadoProgreso {
-  const tareas = estado.tareas.includes(tareaId)
-    ? estado.tareas.filter((t) => t !== tareaId)
-    : [...estado.tareas, tareaId];
-  return { ...estado, tareas };
 }
 
 /** Guarda la nota solo si mejora la anterior (cuenta el mejor intento). */
@@ -69,6 +60,13 @@ export function conTemaAlternado(estado: EstadoProgreso): EstadoProgreso {
   return { ...estado, tema: estado.tema === 'oscuro' ? 'claro' : 'oscuro' };
 }
 
-export function conModoProfesorAlternado(estado: EstadoProgreso): EstadoProgreso {
-  return { ...estado, modoProfesor: !estado.modoProfesor };
+export function conModoProfesor(estado: EstadoProgreso, activo: boolean): EstadoProgreso {
+  return estado.modoProfesor === activo ? estado : { ...estado, modoProfesor: activo };
+}
+
+/** Junta lo hecho en este navegador con lo guardado en la nube: lo visto en cualquiera y la mejor nota. Tema y modo, los de aquí. */
+export function fusionarProgreso(aqui: EstadoProgreso, nube: EstadoProgreso): EstadoProgreso {
+  const notas = { ...nube.notas };
+  Object.entries(aqui.notas).forEach(([id, nota]) => { notas[id] = Math.max(nota, notas[id] ?? 0); });
+  return { ...aqui, vistos: [...new Set([...nube.vistos, ...aqui.vistos])], notas };
 }

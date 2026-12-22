@@ -1,4 +1,4 @@
-// Marco común de todas las páginas: menú, botón 👨‍🏫 modo profesor, botón claro/oscuro, contenido y pie con la firma.
+// Marco común de todas las páginas: menú, selector de modo (🎓 alumno o 🔓 desbloqueado), botón claro/oscuro, contenido y pie con la firma.
 import { useEffect } from 'react';
 import { NavLink, Outlet, useLocation } from 'react-router';
 import { acciones, useProgreso } from '../store/progresoStore';
@@ -33,16 +33,10 @@ export default function Layout() {
             </NavLink>
           ))}
         </nav>
-        <button
-          type="button"
-          className={modoProfesor ? `${estilos.botonProfesor} ${estilos.profesorActivo}` : estilos.botonProfesor}
-          onClick={acciones.alternarModoProfesor}
-          aria-pressed={modoProfesor}
-          aria-label="Modo profesor"
-          title="Abre toda la web para revisarla sin hacer los ejercicios. Tu progreso no cambia."
-        >
-          <span aria-hidden="true">👨‍🏫</span> <span className={estilos.textoProfesor}>Modo profesor</span>
-        </button>
+        <div className={estilos.modos} role="group" aria-label="Cómo quieres ver el curso">
+          <button type="button" aria-pressed={!modoProfesor} onClick={() => acciones.ponerModoProfesor(false)} title="Modo alumno: cada paso se abre al aprobar el anterior">🎓 Alumno</button>
+          <button type="button" aria-pressed={modoProfesor} onClick={() => acciones.ponerModoProfesor(true)} title="Modo desbloqueado: todo abierto, sin restricción">🔓 Desbloqueado</button>
+        </div>
         <button
           type="button"
           className={estilos.botonTema}
@@ -53,9 +47,7 @@ export default function Layout() {
         </button>
       </header>
       {modoProfesor && (
-        <p className={estilos.avisoProfesor} role="status">
-          👨‍🏫 <strong>Modo profesor activo:</strong> todo está abierto para revisar. Tu progreso no cambia; al apagarlo vuelven los 🔒.
-        </p>
+        <p className={estilos.avisoModo} role="status">🔓 <strong>Modo desbloqueado:</strong> todo el curso está abierto. Vuelve a «🎓 Alumno» para avanzar paso a paso.</p>
       )}
       <main className={estilos.contenido}>
         <Outlet />

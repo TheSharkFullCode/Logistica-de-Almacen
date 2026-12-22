@@ -27,7 +27,7 @@ export default function Chuleta({ titulo, filas }: { titulo: string; filas: Fila
               ) : null}
               {fila.test ? (
                 <Link to={`/evaluacion/${fila.test}`} className={insignia.insignia}>
-                  🎯 Clave · Fallada en el test de práctica
+                  🎯 Clave · Cae en un examen
                 </Link>
               ) : null}
             </div>

@@ -55,7 +55,7 @@ export function misionVisible(misiones: Mision[], abiertas: number, destino?: st
   return abiertas - 1;
 }
 
-/** Secciones (ids) de las misiones abiertas: las demás salen con 🔒 en los índices. `todas` = modo profesor. */
+/** Secciones (ids) de las misiones abiertas: las demás salen con 🔒 en los índices. `todas` = modo desbloqueado. */
 export function bloquesAbiertos(bloques: Bloque[], notas: Record<string, number>, notaMinima: number, todas = false): Set<string> {
   const misiones = partirEnMisiones(bloques);
   const abiertas = todas ? misiones.length : misionesAbiertas(misiones, notas, notaMinima);

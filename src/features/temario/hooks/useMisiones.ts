@@ -1,5 +1,5 @@
 // Misiones del apartado abierto: cuáles están abiertas (según las pausas aprobadas) y cuál se enseña (según el #destino).
-// Con el 👨‍🏫 modo profesor todas están abiertas y se empieza por la 1.
+// Con el 🔓 modo desbloqueado todas están abiertas y se empieza por la 1.
 // Al entrar se enseña la última abierta y se queda fija: aprobar una pausa no cambia de misión hasta que pulsas «Siguiente».
 import { useState } from 'react';
 import { useLocation } from 'react-router';

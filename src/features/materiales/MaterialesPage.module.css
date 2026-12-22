@@ -1,0 +1,89 @@
+/* Estilos de la lista de materiales. Texto blanco sobre cada degradado con contraste ≥ 4,5. */
+.rejilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(26rem, 100%), 1fr));
+  gap: var(--espacio-5);
+  margin-top: var(--espacio-6);
+}
+
+.material {
+  --mat: linear-gradient(135deg, #1d4ed8, #4f46e5);
+  display: grid;
+  grid-template-columns: 9rem minmax(0, 1fr);
+  overflow: hidden;
+  border-radius: calc(var(--radio-lg) * 1.2);
+  background: var(--color-superficie);
+  border: var(--grosor-borde) solid var(--color-borde);
+  color: var(--color-texto);
+  text-decoration: none;
+  box-shadow: var(--sombra);
+  transition: transform var(--transicion), box-shadow var(--transicion);
+}
+
+.material:nth-child(4n + 2) { --mat: linear-gradient(135deg, #0f766e, #0369a1); }
+.material:nth-child(4n + 3) { --mat: linear-gradient(135deg, #c2410c, #be185d); }
+.material:nth-child(4n) { --mat: linear-gradient(135deg, #7c3aed, #a21caf); }
+
+.material:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 38px rgba(17, 24, 39, 0.2);
+}
+
+.portada {
+  display: grid;
+  place-items: center;
+  background: var(--mat);
+  font-size: 4.5rem;
+  line-height: 1;
+}
+
+.cuerpo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-2);
+  padding: var(--espacio-5);
+}
+
+.cuerpo h2 {
+  margin: 0;
+  font-size: var(--texto-xl);
+}
+
+.origen {
+  font-size: var(--texto-sm);
+  color: var(--color-texto-tenue);
+}
+
+.pie {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espacio-3);
+  margin-top: auto;
+  padding-top: var(--espacio-3);
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-medio);
+}
+
+.boton {
+  padding: var(--espacio-2) var(--espacio-5);
+  border-radius: var(--radio-pildora);
+  background: var(--mat);
+  color: #ffffff;
+  font-weight: var(--peso-fuerte);
+}
+
+@media (max-width: 30rem) {
+  .material {
+    grid-template-columns: 5.5rem minmax(0, 1fr);
+  }
+
+  .portada {
+    font-size: 3rem;
+  }
+
+  .cuerpo {
+    padding: var(--espacio-4);
+  }
+}

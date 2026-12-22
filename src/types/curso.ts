@@ -166,7 +166,7 @@ export interface FilaChuleta {
   clave: string;
   /** Código de la actividad del curso que trabaja este punto (p. ej. "1.1"), si aplica. */
   actividad?: string;
-  /** Id de la evaluación donde Oscar falló este punto (p. ej. "test-modulo1-practica"), si aplica. */
+  /** Id de la evaluación donde cae este punto (p. ej. "test-modulo1-practica"), si aplica. */
   test?: string;
 }
 

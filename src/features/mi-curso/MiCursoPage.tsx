@@ -1,87 +1,74 @@
-// Mi curso: cómo se aprueba, plan semanal con casillas y tus notas.
-import Hero from '../../components/Hero';
-import BarraProgreso from '../../components/BarraProgreso';
-import comun from '../../components/comun.module.css';
-import { evaluaciones, fichaCurso, planSemanal, temas } from '../../data/indice';
+// Mi curso: el progreso real de quien estudia. Cuánto lleva, su camino por los temas, qué repasar y cómo estudiarlo.
+import AnilloProgreso from '../../components/AnilloProgreso';
+import CabeceraViva from '../../components/CabeceraViva';
+import { fichaCurso, temas } from '../../data/indice';
+import { TRUCO_MODULO, TRUCOS } from '../../data/trucos';
 import { idsTemasCurso } from '../../lib/curso';
-import { progresoCurso } from '../../lib/progreso';
-import { acciones, useProgreso } from '../../store/progresoStore';
+import { idsBloquesTema, progresoCurso } from '../../lib/progreso';
+import { superada } from '../../lib/medallas';
+import { useProgreso } from '../../store/progresoStore';
+import BotonReto from '../evaluacion/components/BotonReto';
+import { useRetos } from '../evaluacion/useRetos';
+import CaminoModulo from './CaminoModulo';
+import ParaRepasar from './ParaRepasar';
 import estilos from './MiCursoPage.module.css';
-import { aciertosDeNota } from '../../lib/corregir';
-
-function formatearFecha(iso: string): string {
-  return new Date(`${iso}T12:00:00`).toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long' });
-}
 
 export default function MiCursoPage() {
-  const { tareas, notas, vistos } = useProgreso();
-  const progreso = progresoCurso(idsTemasCurso(fichaCurso), temas, new Set(vistos));
-  const totalApartados = temas.reduce((acc, t) => acc + t.apartados.length, 0);
+  const vistos = new Set(useProgreso().vistos);
+  const retos = useRetos();
+  const progreso = progresoCurso(idsTemasCurso(fichaCurso), temas, vistos);
+  const secciones = temas.flatMap(idsBloquesTema);
+  const cifras = [
+    { emoji: '📖', numero: secciones.filter((id) => vistos.has(id)).length, total: secciones.length, texto: 'secciones estudiadas' },
+    { emoji: '📝', numero: retos.superados, total: retos.total, texto: 'tests superados' },
+    { emoji: '🏁', numero: retos.porTema.filter((t) => superada(t.final.medalla)).length, total: temas.length, texto: 'temas aprobados' },
+    { emoji: '🏆', numero: retos.perfectos, total: retos.total, texto: 'tests perfectos' },
+  ];
 
   return (
     <>
-      <Hero titulo="📊 Mi curso" subtitulo={`Tutor: ${fichaCurso.tutor} · Apruebas con ${fichaCurso.notaMinima} sobre 10`}>
-        <BarraProgreso valor={progreso} etiqueta={`Avance global (${temas.length} temas disponibles · ${totalApartados} apartados)`} sobreDegradado />
-      </Hero>
+      <CabeceraViva titulo="📊 Mi curso" texto="Tu progreso de verdad: solo sube con lo que estudias y con los tests que apruebas." profesor={progreso === 100 ? 'celebra' : 'saluda'}>
+        <div className={estilos.accion}>
+          <AnilloProgreso valor={progreso} etiqueta="Del curso estudiado" />
+          <BotonReto reto={retos.siguiente} />
+        </div>
+      </CabeceraViva>
 
-      <section className={comun.seccion}>
-        <h2>✅ Cómo se aprueba</h2>
-        <div className={comun.rejilla}>
-          {fichaCurso.evaluacion.map((peso) => (
-            <div key={peso.id} className={comun.tarjeta}>
-              <p className={estilos.porcentaje}>{peso.porcentaje}%</p>
-              <h3>{peso.titulo}</h3>
-              <p className={comun.tenue}>{peso.semanas}</p>
-              <ul className={estilos.lista}>
-                {peso.incluye.map((linea) => <li key={linea}>{linea}</li>)}
-              </ul>
-            </div>
+      <ul className={estilos.cifras}>
+        {cifras.map((c) => (
+          <li key={c.texto}>
+            <span className={estilos.cifraEmoji} aria-hidden="true">{c.emoji}</span>
+            <strong>{c.numero}<small>/{c.total}</small></strong>
+            <span>{c.texto}</span>
+          </li>
+        ))}
+      </ul>
+
+      <section className={estilos.seccion}>
+        <h2>🗺️ Tu camino</h2>
+        <div className={estilos.camino}>
+          {fichaCurso.modulos.map((modulo) => (
+            <CaminoModulo key={modulo.id} modulo={modulo} retos={retos.porTema} vistos={vistos} />
           ))}
         </div>
-        <div className={`${comun.tarjeta} ${estilos.criterios}`}>
-          <h3>💬 Qué mira el tutor en la participación</h3>
-          <ul className={estilos.lista}>
-            {fichaCurso.criteriosParticipacion.map((c) => <li key={c}>{c}</li>)}
-          </ul>
-        </div>
       </section>
 
-      <section className={comun.seccion}>
-        <h2>📅 Plan semanal</h2>
-        {planSemanal.map((semana) => (
-          <div key={semana.numero} className={comun.tarjeta}>
-            <h3>Semana {semana.numero}</h3>
-            <ul className={estilos.tareas}>
-              {semana.tareas.map((tarea) => (
-                <li key={tarea.id}>
-                  <label className={estilos.tarea}>
-                    <input type="checkbox" checked={tareas.includes(tarea.id)} onChange={() => acciones.alternarTarea(tarea.id)} />
-                    <span className={tareas.includes(tarea.id) ? estilos.hecha : undefined}>
-                      {tarea.emoji} {tarea.texto}
-                      {tarea.fecha ? <span className={comun.tenue}> · {formatearFecha(tarea.fecha)}</span> : null}
-                    </span>
-                  </label>
-                </li>
-              ))}
-            </ul>
-          </div>
-        ))}
-      </section>
+      <ParaRepasar retos={retos.todos} />
 
-      <section className={comun.seccion}>
-        <h2>🏅 Tus notas</h2>
-        <div className={comun.rejilla}>
-          {evaluaciones.map((ev) => {
-            const plataforma = ev.intentos.at(-1);
-            const practica = notas[ev.id];
-            return (
-              <div key={ev.id} className={comun.tarjeta}>
-                <h3>{ev.titulo}</h3>
-                <p>En la plataforma: <strong>{plataforma ? `${plataforma.nota} / ${plataforma.sobre}` : '—'}</strong></p>
-                <p>Mejor práctica aquí: <strong>{practica === undefined ? '—' : `${aciertosDeNota(practica, ev.preguntas.length)} de ${ev.preguntas.length}`}</strong></p>
-              </div>
-            );
-          })}
+      <section className={estilos.seccion}>
+        <h2>🧠 Trucos para estudiarlo</h2>
+        <ul className={estilos.trucos}>
+          {TRUCOS.map((t) => (
+            <li key={t.titulo}><span className={estilos.trucoEmoji} aria-hidden="true">{t.emoji}</span><h3>{t.titulo}</h3><p>{t.texto}</p></li>
+          ))}
+        </ul>
+        <div className={estilos.porModulo}>
+          {fichaCurso.modulos.map((m) => (
+            <div key={m.id} style={{ background: `var(--degradado-m${m.numero})` }}>
+              <h3>{m.emoji} Para el módulo {m.numero}</h3>
+              <p>{TRUCO_MODULO[m.id]}</p>
+            </div>
+          ))}
         </div>
       </section>
     </>
