@@ -9,8 +9,8 @@ export const TIPOS_BLOQUE = [
 ] as const;
 export type TipoBloque = (typeof TIPOS_BLOQUE)[number];
 
-/** Cómo se colocan las tarjetas o pasos: «horizontal» = una por fila, con insignia (teoría completa); «resumen» = mini tarjetas en rejilla tipo infografía. */
-export const DISPOSICIONES = ['horizontal', 'resumen'] as const;
+/** Cómo se colocan las tarjetas o pasos: «horizontal» = una por fila, con insignia (teoría completa); «resumen» = mini tarjetas en rejilla tipo infografía; «desplegable» = viñetas que se abren con un clic (módulos 2 y 3). */
+export const DISPOSICIONES = ['horizontal', 'resumen', 'desplegable'] as const;
 export type Disposicion = (typeof DISPOSICIONES)[number];
 
 export const ESTADOS_CONTENIDO = ['completo', 'parcial', 'pendiente'] as const;
@@ -31,6 +31,8 @@ export interface Item {
   iconos?: IconoConTexto[];
   /** true = este paso va al lado del siguiente (dos cosas que se comparan). */
   pareja?: boolean;
+  /** Escena propia del concepto (módulos 2 y 3): archivo dentro de public/fotos/. Si aún no existe, se ve su emoji. */
+  escena?: string;
 }
 
 export interface IconoConTexto {
@@ -71,6 +73,15 @@ export interface Tabla {
   iconosColumnas?: string[];
 }
 
+/** ⚡ Pregunta rápida de una sección: no da nota ni bloquea. Con varias correctas es de opción múltiple. */
+export interface PreguntaRapida {
+  pregunta: string;
+  opciones: string[];
+  /** Posiciones de las opciones correctas (empezando en 0). */
+  correctas: number[];
+  explicacion: string;
+}
+
 export interface Bloque {
   id: string;
   tipo: TipoBloque;
@@ -100,6 +111,12 @@ export interface Bloque {
   examen?: boolean;
   /** ➡️ Frase del profesor que enlaza esta sección con la siguiente. */
   puente?: string;
+  /** Escena principal de la sección (módulos 2 y 3): archivo dentro de public/fotos/. */
+  escena?: string;
+  /** Páginas del PDF del curso donde está la definición oficial, si la sección está escrita con palabras propias. */
+  paginas?: string;
+  /** ⚡ Pregunta rápida (módulos 2 y 3). */
+  rapida?: PreguntaRapida;
   /** ☕ Pausa al final de la sección: preguntas rápidas para comprobar que se ha entendido antes de seguir. */
   pausa?: Pregunta[];
 }

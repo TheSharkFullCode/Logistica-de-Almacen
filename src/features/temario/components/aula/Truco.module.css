@@ -1,0 +1,103 @@
+/* 🧠 Truco: hoja de cuaderno de anillas con líneas; las flechas se encienden una detrás de otra. */
+.cuaderno {
+  position: relative;
+  margin-top: var(--espacio-6);
+  padding: var(--espacio-5) var(--espacio-5) var(--espacio-5) 4.5rem;
+  border-radius: var(--radio-md) var(--radio-lg) var(--radio-lg) var(--radio-md);
+  background-color: var(--color-superficie);
+  background-image:
+    radial-gradient(circle at 1.4rem 1.2rem, var(--color-fondo) 0 0.45rem, var(--color-borde-fuerte) 0.46rem 0.58rem, transparent 0.6rem),
+    linear-gradient(90deg, transparent 3.4rem, color-mix(in srgb, #ef4444 50%, transparent) 3.4rem calc(3.4rem + 2px), transparent calc(3.4rem + 2px));
+  background-size: 2.8rem 2.4rem, 100% 100%;
+  background-repeat: repeat-y, no-repeat;
+  border: var(--grosor-borde) solid var(--color-borde-fuerte);
+  box-shadow: 0 12px 28px rgba(17, 24, 39, 0.12), 6px 6px 0 -1px var(--acento-apartado-fondo), 6px 6px 0 0 var(--color-borde-fuerte);
+}
+
+.titulo {
+  margin-bottom: var(--espacio-3);
+  color: var(--color-acento);
+}
+
+.cabecera,
+.fila {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) 3rem minmax(0, 3fr);
+  align-items: center;
+  gap: var(--espacio-2);
+}
+
+.cabecera {
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-fuerte);
+  color: var(--color-texto-tenue);
+}
+
+.cabecera > :last-child {
+  grid-column: 3;
+}
+
+.filas {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.fila {
+  padding: var(--espacio-3) 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--ilu-azul) 25%, transparent);
+}
+
+.flecha {
+  text-align: center;
+  font-size: 1.6rem;
+  color: var(--color-borde-fuerte);
+  animation: encender 6s ease-in-out infinite;
+  animation-delay: calc(var(--orden) * 450ms);
+}
+
+.fila:hover .flecha {
+  color: var(--color-acento);
+  animation: none;
+  transform: translateX(4px);
+}
+
+.respuesta {
+  font-weight: var(--peso-medio);
+}
+
+.reto {
+  margin: var(--espacio-4) 0 0;
+  text-align: center;
+  font-weight: var(--peso-fuerte);
+}
+
+@keyframes encender {
+  0%, 18%, 100% { color: var(--color-borde-fuerte); transform: none; text-shadow: none; }
+  8% { color: var(--color-acento); transform: translateX(5px); text-shadow: 0 0 12px color-mix(in srgb, var(--color-acento) 70%, transparent); }
+}
+
+@media (max-width: 40rem) {
+  .cuaderno {
+    padding: var(--espacio-4) var(--espacio-3) var(--espacio-4) 3.9rem;
+  }
+
+  .cabecera {
+    display: none;
+  }
+
+  .fila {
+    grid-template-columns: 1.8rem minmax(0, 1fr);
+  }
+
+  .fila > strong {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flecha {
+    animation: none;
+    color: var(--color-acento);
+  }
+}

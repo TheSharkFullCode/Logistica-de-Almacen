@@ -11,7 +11,7 @@ import { minutosApartado, minutosTema } from '../../lib/tiempoLectura';
 import { useProgreso } from '../../store/progresoStore';
 import Ilustracion from './components/ilustraciones/Ilustracion';
 import NoEncontradaPage from '../../app/NoEncontradaPage';
-import { rutaApartado, rutaCierre } from './rutas';
+import { imagenTema, rutaApartado, rutaCierre } from './rutas';
 import { useAcceso } from './hooks/useAcceso';
 import SeccionesApartado from './components/arbol/SeccionesApartado';
 import Bloqueado from './components/Bloqueado';
@@ -37,7 +37,7 @@ export default function PortadaTemaPage() {
     <div data-unidad={tema.id}>
       <Hero
         compacto
-        imagen={`/fotos/temas/tema-${tema.id}.png`}
+        imagen={imagenTema(tema.id)}
         etiqueta={`Módulo ${moduloDeTema(fichaCurso, tema.id)?.numero ?? ''} · Tema ${tema.codigo}`}
         titulo={`${tema.emoji} ${tema.titulo}`}
         subtitulo={`⏱️ ${minutosTema(tema)} min de estudio · ${tema.apartados.length} ${tema.apartados.length === 1 ? 'apartado' : 'apartados'} · ${seccionesTema(tema)} secciones`}

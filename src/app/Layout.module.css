@@ -173,3 +173,13 @@
     position: static;
   }
 }
+
+/* 🖥️ Modo aula (módulos 2 y 3): el menú se esconde y el contenido usa casi toda la pantalla. Lo activa useModoAula. */
+:global(:root[data-aula='limpia']) .cabecera {
+  display: none;
+}
+
+:global(:root[data-aula]) .contenido {
+  max-width: 100rem;
+  padding: 0 var(--espacio-4) var(--espacio-7);
+}

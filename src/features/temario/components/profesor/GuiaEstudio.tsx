@@ -23,7 +23,10 @@ function Lista({ textos, ordenada }: { textos: string[]; ordenada?: boolean }) {
   return ordenada ? <ol className={estilos.sinNumeros}>{items}</ol> : <ul>{items}</ul>;
 }
 
-export default function GuiaEstudio({ guia }: { guia: Guia }) {
+// En los módulos 2 y 3 el «Ojo» se llama «Consejo».
+const LEYENDA_AULA = LEYENDA.map(([color, texto]) => (color === 'naranja' ? ['ambar', '📌 Consejo'] : [color, texto]));
+
+export default function GuiaEstudio({ guia, aula = false }: { guia: Guia; aula?: boolean }) {
   return (
     <section className={estilos.guia} aria-labelledby="guia-titulo">
       <FichaImagenPuntos
@@ -38,7 +41,7 @@ export default function GuiaEstudio({ guia }: { guia: Guia }) {
         ]}
       >
         <ul className={leyenda.leyenda} aria-label="Qué significa cada color">
-          {LEYENDA.map(([color, texto]) => <li key={texto} style={{ '--color-leyenda': `var(--ilu-${color})` } as CSSProperties}>{texto}</li>)}
+          {(aula ? LEYENDA_AULA : LEYENDA).map(([color, texto]) => <li key={texto} style={{ '--color-leyenda': `var(--ilu-${color})` } as CSSProperties}>{texto}</li>)}
         </ul>
       </FichaImagenPuntos>
     </section>

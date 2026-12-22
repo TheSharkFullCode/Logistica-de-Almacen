@@ -25,6 +25,23 @@ describe('validarSeccion', () => {
   });
 });
 
+describe('secciones con palabras propias (módulos 2 y 3)', () => {
+  const propia = { ...seccion, textoOficial: [], enCorto: ['algo'], concepto: { termino: 'Red', definicion: 'almacenar y transportar' } };
+  it('sin texto oficial, exige la página del PDF', () => {
+    expect(validarSeccion(propia)).toHaveLength(1);
+    expect(validarSeccion({ ...propia, paginas: '16–17' })).toEqual([]);
+  });
+  it('con texto oficial se sigue exigiendo la cita literal aunque haya página', () => {
+    expect(validarSeccion({ ...propia, textoOficial: ['otro texto'], paginas: '3' })).toHaveLength(1);
+  });
+  it('la pregunta rápida necesita respuestas correctas que existan', () => {
+    const rapida = { pregunta: '¿?', opciones: ['a', 'b'], correctas: [1], explicacion: 'x' };
+    expect(validarSeccion({ ...seccion, rapida })).toEqual([]);
+    expect(validarSeccion({ ...seccion, rapida: { ...rapida, correctas: [2] } })).toHaveLength(1);
+    expect(validarSeccion({ ...seccion, rapida: { ...rapida, correctas: [] } })).toHaveLength(1);
+  });
+});
+
 describe('validarTema', () => {
   it('tema bien formado', () => expect(validarTema(conResumen)).toEqual([]));
   it('apartado sin resumen', () => {

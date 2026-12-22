@@ -8,6 +8,21 @@ function textoOficialCompleto(bloque: Bloque): string {
   return [...bloque.textoOficial, ...(bloque.items ?? []).flatMap((i) => i.textoOficial)].join(' ');
 }
 
+/** Sección sin texto oficial que remite a la página del PDF (módulos 2 y 3). */
+function escritaConPalabrasPropias(bloque: Bloque): boolean {
+  return Boolean(bloque.paginas?.trim()) && !textoOficialCompleto(bloque).trim();
+}
+
+function validarRapida(bloque: Bloque, donde: string): string[] {
+  if (!bloque.rapida) return [];
+  const { pregunta, opciones, correctas, explicacion } = bloque.rapida;
+  const errores: string[] = [];
+  if (!pregunta.trim() || !explicacion.trim()) errores.push(`${donde}: pregunta rápida incompleta`);
+  if (opciones.length < 2 || new Set(opciones).size !== opciones.length) errores.push(`${donde}: la pregunta rápida necesita 2 opciones distintas o más`);
+  if (!correctas.length || correctas.some((c) => !Number.isInteger(c) || c < 0 || c >= opciones.length)) errores.push(`${donde}: la pregunta rápida no tiene una respuesta correcta válida`);
+  return errores;
+}
+
 /** Id reservado para la página de cierre del tema (/tema/:temaId/fin). */
 export const ID_CIERRE = 'fin';
 
@@ -23,7 +38,8 @@ export function validarSeccion(bloque: Bloque): string[] {
   if (bloque.concepto) {
     const { termino, definicion } = bloque.concepto;
     if (!termino.trim() || !definicion.trim()) errores.push(`${donde}: concepto incompleto`);
-    else if (!textoOficialCompleto(bloque).includes(definicion)) {
+    // Con palabras propias (sin texto oficial) no hay cita que comprobar: se exige la página del PDF.
+    else if (!escritaConPalabrasPropias(bloque) && !textoOficialCompleto(bloque).includes(definicion)) {
       errores.push(`${donde}: la definición de «${termino}» no aparece tal cual en el texto oficial`);
     }
     bloque.concepto.claves?.filter((c) => !definicion.includes(c)).forEach((c) => errores.push(`${donde}: la palabra clave «${c}» no está en la definición`));
@@ -34,6 +50,7 @@ export function validarSeccion(bloque: Bloque): string[] {
     if (!bloque.ilustracion) errores.push(`${donde}: el desglose necesita la ilustración de la que salen las tarjetas`);
   }
   if (bloque.ojo !== undefined && !bloque.ojo.trim()) errores.push(`${donde}: «ojo» vacío`);
+  errores.push(...validarRapida(bloque, donde));
   if (bloque.puente !== undefined && !bloque.puente.trim()) errores.push(`${donde}: «puente» vacío`);
   return errores;
 }

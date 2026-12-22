@@ -25,7 +25,7 @@ export default function Hero({ titulo, etiqueta, subtitulo, degradado = 'princip
         {subtitulo ? <p className={estilos.subtitulo}>{subtitulo}</p> : null}
         {children}
       </div>
-      {imagen ? <img className={estilos.ilustracion} src={imagen} alt="" aria-hidden="true" /> : null}
+      {imagen ? <img className={estilos.ilustracion} src={imagen} alt="" aria-hidden="true" onError={(e) => { e.currentTarget.style.display = 'none'; }} /> : null}
     </header>
   );
 }

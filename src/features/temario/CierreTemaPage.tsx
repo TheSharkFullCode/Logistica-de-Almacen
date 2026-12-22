@@ -12,7 +12,7 @@ import TarjetasRepaso from './components/TarjetasRepaso';
 import Ilustracion from './components/ilustraciones/Ilustracion';
 import Cuestionario from '../evaluacion/components/Cuestionario';
 import NoEncontradaPage from '../../app/NoEncontradaPage';
-import { rutaTema } from './rutas';
+import { imagenTema, rutaTema } from './rutas';
 import { useAcceso } from './hooks/useAcceso';
 import Bloqueado from './components/Bloqueado';
 import { idTestTema } from '../../lib/desbloqueo';
@@ -37,7 +37,7 @@ export default function CierreTemaPage() {
 
   return (
     <div data-unidad={tema.id}>
-      <Hero compacto imagen={`/fotos/temas/tema-${tema.id}.png`} etiqueta={`Tema ${tema.codigo} · Cierre`} titulo={`🏁 Fin del tema ${tema.codigo}`} subtitulo={tema.cierre.enCorto.join(' ') || tema.cierre.textoOficial.join(' ')} />
+      <Hero compacto imagen={imagenTema(tema.id)} etiqueta={`Tema ${tema.codigo} · Cierre`} titulo={`🏁 Fin del tema ${tema.codigo}`} subtitulo={tema.cierre.enCorto.join(' ') || tema.cierre.textoOficial.join(' ')} />
 
       <div className={estilos.conIndice}>
         <IndiceLateral key="cierre" tema={tema} vistos={new Set(vistos)} />

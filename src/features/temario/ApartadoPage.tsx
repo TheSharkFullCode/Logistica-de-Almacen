@@ -12,7 +12,7 @@ import { misionesAbiertas } from '../../lib/misiones';
 import { useMisiones } from './hooks/useMisiones';
 import { useAcceso } from './hooks/useAcceso';
 import Bloqueado from './components/Bloqueado';
-import { rutaApartado, rutaTema } from './rutas';
+import { imagenTema, rutaApartado, rutaTema } from './rutas';
 import Bloque from './components/Bloque';
 import IndiceLateral from './components/IndiceLateral';
 import GuiaEstudio from './components/profesor/GuiaEstudio';
@@ -21,6 +21,8 @@ import FinMision from './components/misiones/FinMision';
 import PasosSecciones from './components/misiones/PasosSecciones';
 import misionEstilos from './components/misiones/Misiones.module.css';
 import FinApartado from './components/FinApartado';
+import AulaApartado from './components/aula/AulaApartado';
+import { ambienteDe } from '../../data/ambientes';
 import NoEncontradaPage from '../../app/NoEncontradaPage';
 import estilos from './Tema.module.css';
 
@@ -49,6 +51,11 @@ export default function ApartadoPage() {
   const vecinos = vecinosApartado(tema, apartado.id);
   const modulo = moduloDeTema(fichaCurso, tema.id);
   const ruta = rutaApartado(tema.id, apartado.id);
+  // Módulos 2 y 3: aula nueva, con otro diseño y la pantalla despejada. El módulo 1 sigue como siempre.
+  const ambiente = ambienteDe(modulo?.id);
+  if (ambiente) {
+    return <AulaApartado key={apartado.id} ambiente={ambiente} tema={tema} apartado={apartado} misiones={misiones} bloque={bloqueActual} vistos={vistosSet} vecinos={vecinos} />;
+  }
   const siguiente = misiones.lista[misiones.visible + 1];
   const anteriorBloque = bloquesMision[indice - 1];
   const siguienteBloque = bloquesMision[indice + 1];
@@ -58,7 +65,7 @@ export default function ApartadoPage() {
     <div data-unidad={tema.id} data-apartado={apartado.numero}>
       <Hero
         compacto
-        imagen={`/fotos/temas/tema-${tema.id}.png`}
+        imagen={imagenTema(tema.id)}
         etiqueta={`Módulo ${modulo?.numero ?? ''} · Tema ${tema.codigo} · Apartado ${vecinos.posicion} de ${vecinos.total} · ⏱️ ${minutosApartado(apartado)} min`}
         titulo={`${apartado.emoji} ${apartado.titulo}`}
       >
