@@ -135,7 +135,15 @@
         ],
         "explicacion": "El producto ya está acabado, así que es externa."
       },
-      "puente": "Dentro de esas dos hay seis logísticas con nombre propio."
+      "puente": "Dentro de esas dos hay seis logísticas con nombre propio.",
+      "concepto": {
+        "termino": "Logística interna y externa",
+        "definicion": "La interna reúne las actividades previas a la producción; la externa, las posteriores, hasta que el producto llega al comprador.",
+        "claves": [
+          "previas a la producción",
+          "posteriores"
+        ]
+      }
     },
     {
       "id": "t2-1-l1-seis-logisticas",
@@ -298,7 +306,14 @@
           "explicacion": "Salva la diferencia entre dónde, cuándo y cuánto se fabrica y se consume.",
           "origen": "nexus"
         }
-      ]
+      ],
+      "concepto": {
+        "termino": "Logística empresarial",
+        "definicion": "Conjunto de actividades que acompañan al producto en toda su vida: comprar, fabricar, distribuir, atender después de la venta, cuidar el medio ambiente y recuperar lo usado.",
+        "claves": [
+          "en toda su vida"
+        ]
+      }
     },
     {
       "id": "t2-1-l1-proceso",
@@ -644,7 +659,15 @@
           "explicacion": "Sin intermediario se multiplica: 2 × 6 = 12.",
           "origen": "nexus"
         }
-      ]
+      ],
+      "concepto": {
+        "termino": "Decisiones de la red logística",
+        "definicion": "Las de largo plazo fijan inversiones que duran años; las de corto plazo organizan el flujo de materiales y de trabajo.",
+        "claves": [
+          "inversiones que duran años",
+          "flujo de materiales y de trabajo"
+        ]
+      }
     },
     {
       "id": "t2-1-l1-departamentos",
@@ -720,7 +743,15 @@
         ],
         "explicacion": "El WMS, el sistema de gestión de almacén."
       },
-      "puente": "De esas cuatro cosas, empezamos por la que mira al futuro: la previsión de ventas."
+      "puente": "De esas cuatro cosas, empezamos por la que mira al futuro: la previsión de ventas.",
+      "concepto": {
+        "termino": "Almacén como punto central",
+        "definicion": "Lugar por el que pasan los materiales que la empresa gestiona para vender y que necesita comunicarse con todos los departamentos.",
+        "claves": [
+          "pasan los materiales",
+          "comunicarse con todos los departamentos"
+        ]
+      }
     },
     {
       "id": "t2-1-l1-sop",
@@ -919,7 +950,15 @@
         ],
         "explicacion": "Se miran precio, condiciones de pago, plazo y calidad."
       },
-      "puente": "Todo lo que entra se registra en un sistema. Vamos con el protagonista: el WMS."
+      "puente": "Todo lo que entra se registra en un sistema. Vamos con el protagonista: el WMS.",
+      "concepto": {
+        "termino": "Proceso de compras",
+        "definicion": "Serie de pasos que va desde detectar que falta algo hasta tenerlo guardado y registrado en el almacén.",
+        "claves": [
+          "detectar que falta algo",
+          "guardado y registrado"
+        ]
+      }
     },
     {
       "id": "t2-1-l1-wms",

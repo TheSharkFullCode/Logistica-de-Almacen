@@ -62,7 +62,6 @@ export default function BloqueAula({ bloque, ambiente, visto, numero, total }: P
           {bloque.enCorto.length ? (
             <ul className={estilos.corto}>{bloque.enCorto.map((linea) => <li key={linea}><ConSiglas texto={linea} /></li>)}</ul>
           ) : null}
-          {bloque.paginas ? <p className={estilos.paginas}>📄 La definición oficial está en el PDF del tema, pág. {bloque.paginas}.</p> : null}
         </div>
         {bloque.escena ? <Escena archivo={bloque.escena} alt={bloque.titulo} emoji={bloque.emoji} /> : null}
       </div>

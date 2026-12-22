@@ -1,4 +1,4 @@
-// Barra fina del aula, siempre a la vista: dónde estás y los botones que despliegan debajo el índice, tu progreso y el menú.
+// Barra fina del aula, siempre a la vista: dónde estás y los botones que despliegan debajo el índice y tu progreso.
 import { useEffect, type MouseEvent, type ReactNode } from 'react';
 import type { PanelAula } from '../../hooks/useModoAula';
 import estilos from './Marco.module.css';
@@ -32,7 +32,6 @@ export default function BarraAula({ donde, progreso, abierto, alternar, cerrar, 
       {boton('indice', '☰', 'Índice')}
       <p className={estilos.donde}>📍 {donde}</p>
       {boton('progreso', '📊', `${progreso} %`)}
-      {boton('menu', '🏠', 'Menú')}
       <span className={estilos.hilo} style={{ width: `${progreso}%` }} aria-hidden="true" />
       {desplegado ? <div className={estilos.panel} onClick={alElegir}>{children}</div> : null}
     </div>

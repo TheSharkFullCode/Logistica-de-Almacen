@@ -21,7 +21,6 @@ import MapaMisiones from '../misiones/MapaMisiones';
 import GuiaEstudio from '../profesor/GuiaEstudio';
 import BarraAula from './BarraAula';
 import BloqueAula from './BloqueAula';
-import MenuAula from './MenuAula';
 import FlechasSeccion, { type DestinoSeccion } from './FlechasSeccion';
 import estilos from './Marco.module.css';
 
@@ -60,7 +59,6 @@ export default function AulaApartado({ ambiente, tema, apartado, misiones, bloqu
   return (
     <div className={estilos.aula} data-unidad={tema.id} data-apartado={apartado.numero}>
       <BarraAula donde={`Tema ${tema.codigo} · Apartado ${apartado.numero} · Sección ${numero} de ${apartado.bloques.length}`} progreso={progreso} abierto={aula.abierto} alternar={aula.alternar} cerrar={aula.cerrar} desplegado={aula.desplegado !== null}>
-        {aula.desplegado === 'menu' ? <MenuAula /> : null}
         {aula.desplegado === 'indice' ? indiceTema : null}
         {aula.desplegado === 'progreso' ? (
           <>

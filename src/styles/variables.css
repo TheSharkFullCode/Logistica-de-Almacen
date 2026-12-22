@@ -281,5 +281,5 @@
 [data-unidad^='t3-'][data-apartado='3'] { --acento-apartado: #1d4ed8; --acento-apartado-fondo: var(--ilu-azul-fondo); }
 
 :root[data-aula] {
-  --margen-salto: 5rem;
+  --margen-salto: calc(var(--alto-menu, 4.3rem) + 5rem);
 }

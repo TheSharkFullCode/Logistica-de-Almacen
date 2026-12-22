@@ -79,7 +79,14 @@
         ],
         "explicacion": "Siempre falla. La pregunta útil es por cuánto y en qué dirección."
       },
-      "puente": "Si algo hay que tener, conviene saber qué tipos hay."
+      "puente": "Si algo hay que tener, conviene saber qué tipos hay.",
+      "concepto": {
+        "termino": "Despilfarro de inventario",
+        "definicion": "Mercancía guardada por encima de lo que hace falta para atender la demanda.",
+        "claves": [
+          "por encima de lo que hace falta"
+        ]
+      }
     },
     {
       "id": "t2-1-l2-flujo",
@@ -404,7 +411,15 @@
           "explicacion": "En el sistema pull es la demanda del cliente la que tira.",
           "origen": "nexus"
         }
-      ]
+      ],
+      "concepto": {
+        "termino": "Gestión de inventarios",
+        "definicion": "Decidir cuánto se guarda, dónde y cómo se transporta, coordinando a todas las áreas de la empresa.",
+        "claves": [
+          "cuánto se guarda, dónde y cómo se transporta",
+          "coordinando"
+        ]
+      }
     },
     {
       "id": "t2-1-l2-costes",
@@ -487,7 +502,17 @@
         ],
         "explicacion": "Es lo que cuesta tener la mercancía guardada: coste de posesión."
       },
-      "puente": "Tres de esos costes tienen fórmula. Con números se entienden enseguida."
+      "puente": "Tres de esos costes tienen fórmula. Con números se entienden enseguida.",
+      "concepto": {
+        "termino": "Coste total",
+        "definicion": "Suma del precio de compra, los costes financieros, los gastos de aprovisionamiento y los gastos de almacén.",
+        "claves": [
+          "precio de compra",
+          "costes financieros",
+          "gastos de aprovisionamiento",
+          "gastos de almacén"
+        ]
+      }
     },
     {
       "id": "t2-1-l2-formulas",
@@ -549,6 +574,13 @@
           0
         ],
         "explicacion": "600 / 200 = 3 pedidos; 3 × 30 € = 90 €."
+      },
+      "concepto": {
+        "termino": "Volumen de pedido (q)",
+        "definicion": "Unidades que se compran en cada pedido. De él dependen el coste de pedir y el de guardar.",
+        "claves": [
+          "Unidades que se compran en cada pedido"
+        ]
       }
     }
   ],
