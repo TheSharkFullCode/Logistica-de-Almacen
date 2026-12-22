@@ -1,0 +1,287 @@
+{
+  "id": "evaluacion-2",
+  "tipo": "parcial",
+  "titulo": "Evaluación 2 · Técnicas de almacenaje, stock y envíos (plataforma)",
+  "moduloId": "m2",
+  "preguntas": [
+    {
+      "id": "ev2-p1",
+      "tipo": "test",
+      "enunciado": "¿Qué acrónimo define las unidades de almacenaje en la gestión de inventarios?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "SKU (Stock Keeping Units)"
+        },
+        {
+          "id": "b",
+          "texto": "ERP"
+        },
+        {
+          "id": "c",
+          "texto": "WMS"
+        },
+        {
+          "id": "d",
+          "texto": "TMS"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. SKU es el acrónimo inglés que define las unidades de almacenaje (Stock Keeping Units), pudiendo existir diferencias entre las SKU recepcionadas y las almacenadas.",
+      "origen": "curso"
+    },
+    {
+      "id": "ev2-p2",
+      "tipo": "test",
+      "enunciado": "¿Qué elemento debe contener una orden de compra según el documento?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Número de comprobante, fecha de emisión, nombre del proveedor, cantidad, precio, condiciones de pago y firma"
+        },
+        {
+          "id": "b",
+          "texto": "Solo la cantidad de productos"
+        },
+        {
+          "id": "c",
+          "texto": "Únicamente la fecha de entrega"
+        },
+        {
+          "id": "d",
+          "texto": "Solo la firma del comprador"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. La orden de compra debe contener número de comprobante, fecha de emisión, nombre y domicilio del proveedor, cantidad, descripción y precio, condiciones de pago, fecha de entrega, lugar de entrega y firma del comprador.",
+      "origen": "curso"
+    },
+    {
+      "id": "ev2-p3",
+      "tipo": "test",
+      "enunciado": "¿Qué tipo de preparación de pedidos consolida varios pedidos para que el preparador realice un solo recorrido?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Preparación consolidada o por lotes"
+        },
+        {
+          "id": "b",
+          "texto": "Preparación individual"
+        },
+        {
+          "id": "c",
+          "texto": "Preparación secuencial"
+        },
+        {
+          "id": "d",
+          "texto": "Preparación en línea"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. La preparación consolidada o por lotes consolida varios pedidos para que el preparador realice un solo recorrido, haciendo más eficiente la utilización del tiempo y reduciendo el tiempo medio de preparación.",
+      "origen": "curso"
+    },
+    {
+      "id": "ev2-p4",
+      "tipo": "test",
+      "enunciado": "¿Qué tipo de decisión sobre proveedores se refiere a si se va a actuar con un único proveedor o se van a tener varias fuentes de suministro?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Uno solo o múltiples"
+        },
+        {
+          "id": "b",
+          "texto": "Fabricante o distribuidor"
+        },
+        {
+          "id": "c",
+          "texto": "Local, nacional o internacional"
+        },
+        {
+          "id": "d",
+          "texto": "Grande o pequeño"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "La respuesta correcta es «Uno solo o múltiples»: la decisión de trabajar con un único proveedor o con varias fuentes de suministro. Ojo: «Fabricante o distribuidor» es otra decisión distinta (a quién se compra).",
+      "origen": "curso"
+    },
+    {
+      "id": "ev2-p5",
+      "tipo": "test",
+      "enunciado": "¿Qué tipo de sistemas de inventario permiten minimizar la cantidad de inventario necesario mediante herramientas como Just in Time o Kanban?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Sistemas pull"
+        },
+        {
+          "id": "b",
+          "texto": "Sistemas push"
+        },
+        {
+          "id": "c",
+          "texto": "Sistemas mixtos"
+        },
+        {
+          "id": "d",
+          "texto": "Sistemas batch"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "La respuesta correcta es «Sistemas pull»: minimizan el inventario necesario con herramientas como Just in Time o Kanban.",
+      "origen": "curso"
+    },
+    {
+      "id": "ev2-p6",
+      "tipo": "test",
+      "enunciado": "¿Cuál de los siguientes NO es un criterio clave para evaluar a los proveedores mencionado en el documento?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Número de empleados"
+        },
+        {
+          "id": "b",
+          "texto": "Entregas"
+        },
+        {
+          "id": "c",
+          "texto": "Calidad"
+        },
+        {
+          "id": "d",
+          "texto": "Reducción de costes"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. Los criterios clave mencionados para evaluar proveedores son entregas, calidad y reducción de costes. El número de empleados no es un criterio de evaluación mencionado.",
+      "origen": "curso"
+    },
+    {
+      "id": "ev2-p7",
+      "tipo": "test",
+      "enunciado": "¿Qué proceso logístico permite descargar materiales de un medio de transporte y expedirlos directamente en otros medios sin prácticamente almacenarlos?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Cross docking"
+        },
+        {
+          "id": "b",
+          "texto": "Postponement"
+        },
+        {
+          "id": "c",
+          "texto": "Planificación del trabajo"
+        },
+        {
+          "id": "d",
+          "texto": "Rastreo de flujo de materiales"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. El cross docking consiste en descargar materiales de un medio de transporte y expedirlos directamente en otros medios, sin prácticamente llegar a almacenarlos, reduciendo costes de picking entre un 15 y un 21%.",
+      "origen": "curso"
+    },
+    {
+      "id": "ev2-p8",
+      "tipo": "test",
+      "enunciado": "¿Qué empresa es citada como caso de éxito por su capacidad de construir y entregar productos personalizados en cuestión de días manteniendo un nivel mínimo de inventario?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Dell Inc."
+        },
+        {
+          "id": "b",
+          "texto": "Apple"
+        },
+        {
+          "id": "c",
+          "texto": "Amazon"
+        },
+        {
+          "id": "d",
+          "texto": "LEGO"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "La respuesta correcta es «Dell Inc.»: el caso de éxito citado por construir y entregar productos personalizados en cuestión de días con un nivel mínimo de inventario.",
+      "origen": "curso"
+    },
+    {
+      "id": "ev2-p9",
+      "tipo": "test",
+      "enunciado": "¿Qué porcentaje del total de activos puede representar el inventario para un fabricante según el documento?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Entre el 5% y el 30%"
+        },
+        {
+          "id": "b",
+          "texto": "Entre el 1% y el 5%"
+        },
+        {
+          "id": "c",
+          "texto": "Entre el 30% y el 50%"
+        },
+        {
+          "id": "d",
+          "texto": "Entre el 50% y el 70%"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "El documento indica que el inventario representa por lo general entre el 5% y el 30% del total de activos de un fabricante, y puede llegar hasta la mitad de los activos de un distribuidor. (Explicación oficial de la plataforma en la Evaluación final.)",
+      "origen": "curso"
+    },
+    {
+      "id": "ev2-p10",
+      "tipo": "test",
+      "enunciado": "¿Qué tipo de logística trata de todas las operaciones relacionadas con la reutilización de productos y materias primas?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Logística inversa"
+        },
+        {
+          "id": "b",
+          "texto": "Logística verde"
+        },
+        {
+          "id": "c",
+          "texto": "Logística de postventa"
+        },
+        {
+          "id": "d",
+          "texto": "Logística de distribución"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. La logística inversa trata de todas aquellas operaciones relacionadas con la reutilización de productos y materias primas, incluyendo la gestión de excedentes y devoluciones.",
+      "origen": "curso"
+    }
+  ],
+  "intentos": [
+    {
+      "fecha": "2026-12-22T18:45",
+      "nota": 6,
+      "sobre": 10,
+      "respuestasDadas": {
+        "ev2-p1": "a",
+        "ev2-p2": "a",
+        "ev2-p3": "a",
+        "ev2-p4": "b",
+        "ev2-p5": "d",
+        "ev2-p6": "a",
+        "ev2-p7": "a",
+        "ev2-p8": "c",
+        "ev2-p9": "c",
+        "ev2-p10": "a"
+      }
+    }
+  ]
+}

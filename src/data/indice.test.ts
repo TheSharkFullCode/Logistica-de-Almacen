@@ -13,7 +13,7 @@ const PALABRAS_EN_MAYUSCULAS = new Set([
   // Secuencias y rótulos en mayúsculas del tema 1.3 (no son siglas).
   'ABCD', 'DCBA', 'ABCD/DCBA', 'ABCD/ABCD', 'DRIVE', 'IN', 'THROUGH', 'OPERARIO', 'PRODUCTO', 'SOLO',
   // Nombres de empresas (marcas), no siglas que haya que estudiar.
-  'SEUR', 'DHL', 'SAP',
+  'SEUR', 'DHL', 'SAP', 'LEGO',
 ]);
 
 describe('datos del curso', () => {

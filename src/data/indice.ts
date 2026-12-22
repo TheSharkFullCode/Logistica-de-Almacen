@@ -10,6 +10,7 @@ import planJson from './plan-semanal.json';
 import glosarioJson from './glosario.json';
 import evalInicialJson from './evaluaciones/inicial.json';
 import evalPracticaM1Json from './evaluaciones/practica-modulo-1.json';
+import eval2Json from './evaluaciones/evaluacion-2.json';
 import eval3Json from './evaluaciones/evaluacion-3.json';
 import evalFinalJson from './evaluaciones/evaluacion-final.json';
 import tema11Json from './modulo-1/tema-1-1/tema.json';
@@ -35,7 +36,7 @@ export const fichaCurso = cursoJson as FichaCurso;
 export const planSemanal = planJson as Semana[];
 export const glosario = glosarioJson as Termino[];
 
-export const evaluaciones = [evalInicialJson, evalPracticaM1Json, eval3Json, evalFinalJson] as Evaluacion[];
+export const evaluaciones = [evalInicialJson, evalPracticaM1Json, eval2Json, eval3Json, evalFinalJson] as Evaluacion[];
 
 export const temas: Tema[] = [
   { ...(tema11Json as Omit<Tema, 'apartados'>), apartados: [t11a1, t11a2, t11a3] as Apartado[] },

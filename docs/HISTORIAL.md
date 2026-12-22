@@ -79,3 +79,4 @@
 | 2026-12-22 | T-74 | Test de práctica del módulo 1 (10 preguntas literales de la plataforma, intento 8/10) en `/evaluacion`; explicaciones de las 2 falladas desde el texto oficial; marca 🎯 «Fallada en el test de práctica» en las chuletas 1.2-2 (6 necesidades) y 1.3-1 (miniload). |
 | 2026-12-22 | — | Evaluación 3 de la plataforma (Test 3, módulo 3, intento 7/10) en `/evaluacion`; sigla KPI añadida. |
 | 2026-12-22 | — | Evaluación final de la plataforma (15 preguntas, intento 8/15 = 5,33) en `/evaluacion`; 🎯 en la chuleta «Canales de distribución» (1.2-2); siglas ERP, TMS y PERT. |
+| 2026-12-22 | — | Evaluación 2 de la plataforma (módulo 2, intento 6/10) en `/evaluacion`. |
