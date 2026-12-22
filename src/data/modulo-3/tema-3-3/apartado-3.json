@@ -1,0 +1,676 @@
+{
+  "id": "t3-3-l3",
+  "numero": 3,
+  "titulo": "La legislación higiénico-sanitaria",
+  "emoji": "🩺",
+  "guia": {
+    "aprenderas": [
+      "Cómo protegerte del ruido, el calor, el frío y los productos químicos.",
+      "Cómo colocar la silla y la pantalla.",
+      "Qué hacer en una evacuación."
+    ],
+    "orden": [
+      "1️⃣ Ruido, temperatura y químicos → pausa ☕",
+      "2️⃣ Silla, pantalla y emergencias → truco y test"
+    ],
+    "comoEstudiar": [
+      "Comprueba tu propia silla y tu pantalla con la lista de la sección 4."
+    ]
+  },
+  "bloques": [
+    {
+      "id": "t3-3-l3-ruido",
+      "tipo": "tarjetas",
+      "titulo": "El ruido",
+      "emoji": "👂",
+      "estado": "completo",
+      "paginas": "14–15",
+      "examen": true,
+      "siglas": [
+        "CE"
+      ],
+      "ideaClave": "El oído que se pierde no se recupera.",
+      "textoOficial": [],
+      "enCorto": [
+        "Primero se reduce el tiempo de exposición. Si no se puede, se usa protección.",
+        "En la norma española, a partir de 80 dB(A) la empresa debe ofrecer protectores, y desde 85 dB(A) es obligatorio usarlos."
+      ],
+      "concepto": {
+        "termino": "Exposición al ruido",
+        "definicion": "Riesgo de perder parte o toda la audición por trabajar en ambientes con un ruido elevado.",
+        "claves": [
+          "perder parte o toda la audición"
+        ]
+      },
+      "escena": "t3-3/ruido.jpg",
+      "disposicion": "desplegable",
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "🎧",
+          "titulo": "Qué protectores hay",
+          "textoOficial": [],
+          "enCorto": [
+            "Cascos antirruido, auriculares y tapones."
+          ]
+        },
+        {
+          "id": "i2",
+          "emoji": "✅",
+          "titulo": "Cómo deben ser",
+          "textoOficial": [],
+          "enCorto": [
+            "Con marcado CE y adecuados al tipo de ruido."
+          ]
+        },
+        {
+          "id": "i3",
+          "emoji": "🙋",
+          "titulo": "Cómo se usan",
+          "textoOficial": [],
+          "enCorto": [
+            "Son personales y hay que mantenerlos en buen estado."
+          ]
+        }
+      ],
+      "ejemplo": "Si tienes que gritar para que te oiga alguien a un metro, hay demasiado ruido.",
+      "ojo": "El número del curso es 80 dB(A) en una jornada de 8 horas.",
+      "rapida": {
+        "pregunta": "¿Cómo deben ser los protectores auditivos?",
+        "opciones": [
+          "Compartidos entre turnos",
+          "Personales",
+          "Con marcado CE"
+        ],
+        "correctas": [
+          1,
+          2
+        ],
+        "explicacion": "Son de uso personal."
+      },
+      "puente": "De los oídos pasamos a la piel."
+    },
+    {
+      "id": "t3-3-l3-termico",
+      "tipo": "tarjetas",
+      "titulo": "El ambiente térmico",
+      "emoji": "🌡️",
+      "estado": "completo",
+      "paginas": "15–16",
+      "ideaClave": "El cuerpo avisa tarde: con calor o frío extremos, descansa antes de notarlo.",
+      "textoOficial": [],
+      "enCorto": [
+        "Con calor hay que beber agua a menudo, pero no muy fría, para reponer el sudor."
+      ],
+      "concepto": {
+        "termino": "Ambiente térmico",
+        "definicion": "Condiciones de temperatura del puesto. Si son extremas, pueden causar lesiones por calor o por frío.",
+        "claves": [
+          "calor o por frío"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "⏱️",
+          "titulo": "Menos exposición",
+          "textoOficial": [],
+          "enCorto": [
+            "Acortar el tiempo en la zona."
+          ],
+          "escena": "t3-3/ter-tiempo.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "🧥",
+          "titulo": "Ropa específica",
+          "textoOficial": [],
+          "enCorto": [
+            "Adecuada para el frío o el calor."
+          ],
+          "escena": "t3-3/ter-ropa.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "😌",
+          "titulo": "Descansos",
+          "textoOficial": [],
+          "enCorto": [
+            "En una zona con temperatura agradable."
+          ],
+          "escena": "t3-3/ter-descanso.jpg"
+        },
+        {
+          "id": "i4",
+          "emoji": "🩺",
+          "titulo": "Reconocimientos",
+          "textoOficial": [],
+          "enCorto": [
+            "Al empezar y cada cierto tiempo."
+          ],
+          "escena": "t3-3/ter-medico.jpg"
+        }
+      ],
+      "ejemplo": "En una cámara a −20 °C no se está el turno entero: se entra, se sale y se entra en calor.",
+      "ojo": "Los contactos también cuentan: tocar algo muy caliente o muy frío es riesgo térmico.",
+      "rapida": {
+        "pregunta": "¿Qué se recomienda beber con calor?",
+        "opciones": [
+          "Nada hasta el descanso",
+          "Agua no muy fría y a menudo",
+          "Agua helada de golpe"
+        ],
+        "correctas": [
+          1
+        ],
+        "explicacion": "Repone lo que se pierde al sudar."
+      },
+      "puente": "Hay otro riesgo que a veces ni se ve."
+    },
+    {
+      "id": "t3-3-l3-quimicas",
+      "tipo": "tarjetas",
+      "titulo": "Las sustancias químicas",
+      "emoji": "🧪",
+      "estado": "completo",
+      "paginas": "16–17",
+      "examen": true,
+      "ideaClave": "Antes de abrir el bote, lee la etiqueta.",
+      "textoOficial": [],
+      "enCorto": [
+        "Pueden presentarse como polvo, humo, gas o vapor."
+      ],
+      "concepto": {
+        "termino": "Sustancia química peligrosa",
+        "definicion": "Elemento o compuesto que puede dañar a las personas, los bienes o el medio ambiente.",
+        "claves": [
+          "dañar a las personas, los bienes o el medio ambiente"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "😮‍💨",
+          "titulo": "Cómo daña",
+          "textoOficial": [],
+          "enCorto": [
+            "Por respirarla, tocarla o tragarla, y también por incendio o explosión."
+          ],
+          "escena": "t3-3/qui-riesgo.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "🏷️",
+          "titulo": "Etiqueta y ficha",
+          "textoOficial": [],
+          "enCorto": [
+            "Todo producto debe llevarlas, claras y legibles."
+          ],
+          "escena": "t3-3/qui-etiqueta.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "🚫",
+          "titulo": "No mezclar",
+          "textoOficial": [],
+          "enCorto": [
+            "Si no conoces lo que puede pasar."
+          ],
+          "escena": "t3-3/qui-mezcla.jpg"
+        },
+        {
+          "id": "i4",
+          "emoji": "💧",
+          "titulo": "Evitar el vertido libre",
+          "textoOficial": [],
+          "enCorto": [
+            "No trasvasar a pulso."
+          ],
+          "escena": "t3-3/qui-vertido.jpg"
+        }
+      ],
+      "ejemplo": "Mezclar lejía con otros limpiadores puede soltar un gas tóxico. Pasa en casa y en el almacén.",
+      "ojo": "Dos documentos: la etiqueta va en el envase; la ficha explica con detalle.",
+      "rapida": {
+        "pregunta": "¿Qué se hace antes de manipular un producto químico?",
+        "opciones": [
+          "Mezclarlo con agua",
+          "Leer su etiqueta y su ficha de seguridad",
+          "Olerlo"
+        ],
+        "correctas": [
+          1
+        ],
+        "explicacion": "Así se conocen los riesgos y la protección necesaria."
+      },
+      "puente": "El trabajo de oficina también tiene riesgos.",
+      "pausa": [
+        {
+          "id": "pz-t33-3-quimicas-1",
+          "tipo": "test",
+          "enunciado": "¿Cuál es el nivel de ruido de referencia del curso?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "120 dB(A) en 1 hora"
+            },
+            {
+              "id": "b",
+              "texto": "80 dB(A) en 8 horas"
+            },
+            {
+              "id": "c",
+              "texto": "40 dB(A) en 8 horas"
+            }
+          ],
+          "correcta": "b",
+          "explicacion": "Por encima hay que actuar.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t33-3-quimicas-2",
+          "tipo": "test",
+          "enunciado": "¿Qué medida ayuda en un ambiente térmico extremo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Quitarse la protección"
+            },
+            {
+              "id": "b",
+              "texto": "Descansar en zonas con temperatura suave"
+            },
+            {
+              "id": "c",
+              "texto": "Trabajar más deprisa"
+            }
+          ],
+          "correcta": "b",
+          "explicacion": "Y reducir el tiempo de exposición.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t33-3-quimicas-3",
+          "tipo": "test",
+          "enunciado": "¿Qué no se debe hacer con sustancias químicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Mezclarlas sin conocer las consecuencias"
+            },
+            {
+              "id": "b",
+              "texto": "Leer la etiqueta"
+            },
+            {
+              "id": "c",
+              "texto": "Seguir las instrucciones"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Pueden reaccionar entre sí.",
+          "origen": "nexus"
+        }
+      ]
+    },
+    {
+      "id": "t3-3-l3-pantallas",
+      "tipo": "tabla",
+      "titulo": "La silla y la pantalla",
+      "emoji": "🖥️",
+      "estado": "completo",
+      "paginas": "17–18",
+      "examen": true,
+      "siglas": [
+        "PVD"
+      ],
+      "ideaClave": "Si tienes que estirar el cuello, algo está mal colocado.",
+      "textoOficial": [],
+      "enCorto": [
+        "La silla debe dejar la espalda recta y relajada y el cuello sin forzar.",
+        "Hay que evitar los reflejos y apoyar los brazos y las muñecas."
+      ],
+      "concepto": {
+        "termino": "Pantalla de visualización de datos (PVD)",
+        "definicion": "Pantalla con la que se trabaja. Hay que cuidar su posición, altura, inclinación e iluminación.",
+        "claves": [
+          "posición, altura, inclinación e iluminación"
+        ]
+      },
+      "escena": "t3-3/pantalla.jpg",
+      "tabla": {
+        "columnas": [
+          "Qué",
+          "Cómo"
+        ],
+        "filas": [
+          [
+            "Silla",
+            "Regulable en altura e inclinación, giratoria y con 5 puntos de apoyo"
+          ],
+          [
+            "Respaldo",
+            "Con apoyo lumbar cóncavo y móvil"
+          ],
+          [
+            "Asiento",
+            "Un poco inclinado hacia atrás"
+          ],
+          [
+            "Borde superior de la pantalla",
+            "A la altura de los ojos"
+          ],
+          [
+            "Distancia a los ojos",
+            "45–50 cm"
+          ],
+          [
+            "Codos y rodillas",
+            "En ángulo de 90 grados"
+          ]
+        ]
+      },
+      "ejemplo": "Con el portátil sobre la mesa miras hacia abajo. Súbelo con unos libros y usa un teclado aparte.",
+      "ojo": "Los ojos van al borde de arriba, no al centro de la pantalla.",
+      "rapida": {
+        "pregunta": "¿A qué altura va el borde superior de la pantalla?",
+        "opciones": [
+          "A la de los ojos",
+          "A la de la barbilla",
+          "A la del pecho"
+        ],
+        "correctas": [
+          0
+        ],
+        "explicacion": "Así el cuello no se fuerza."
+      },
+      "puente": "Y lo que esperas no usar nunca: el plan de emergencia."
+    },
+    {
+      "id": "t3-3-l3-emergencia",
+      "tipo": "pasos",
+      "titulo": "Emergencia y evacuación",
+      "emoji": "🚨",
+      "estado": "completo",
+      "paginas": "19",
+      "examen": true,
+      "ideaClave": "En una emergencia no se improvisa: se hace lo que ya sabías.",
+      "textoOficial": [],
+      "enCorto": [
+        "Los siete pasos son los del curso."
+      ],
+      "concepto": {
+        "termino": "Plan de emergencia",
+        "definicion": "Documento que fija qué personas y qué medios se usan para hacer frente a una emergencia y cómo hacerlo.",
+        "claves": [
+          "qué personas y qué medios",
+          "cómo hacerlo"
+        ]
+      },
+      "escena": "t3-3/evacuacion.jpg",
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "👂",
+          "titulo": "Sigue las instrucciones",
+          "textoOficial": [],
+          "enCorto": [
+            "De los equipos de intervención."
+          ]
+        },
+        {
+          "id": "i2",
+          "emoji": "🧘",
+          "titulo": "Mantén la calma",
+          "textoOficial": [],
+          "enCorto": [
+            "Sin gritar."
+          ]
+        },
+        {
+          "id": "i3",
+          "emoji": "🚶",
+          "titulo": "Rápido, sin correr",
+          "textoOficial": [],
+          "enCorto": [
+            "Y cerca de la pared."
+          ]
+        },
+        {
+          "id": "i4",
+          "emoji": "🎒",
+          "titulo": "No vuelvas atrás",
+          "textoOficial": [],
+          "enCorto": [
+            "Tus cosas no importan."
+          ]
+        },
+        {
+          "id": "i5",
+          "emoji": "🚪",
+          "titulo": "Cierra puertas y ventanas",
+          "textoOficial": [],
+          "enCorto": [
+            "Las que encuentres al salir."
+          ]
+        },
+        {
+          "id": "i6",
+          "emoji": "📍",
+          "titulo": "Ve al punto de reunión",
+          "textoOficial": [],
+          "enCorto": [
+            "Y quédate hasta que te avisen."
+          ]
+        },
+        {
+          "id": "i7",
+          "emoji": "💨",
+          "titulo": "Con humo, agachado",
+          "textoOficial": [],
+          "enCorto": [
+            "Gatea y, si puedes, tápate boca y nariz con un pañuelo mojado."
+          ]
+        }
+      ],
+      "ejemplo": "Suena la alarma y tienes el móvil en la taquilla. Se queda allí: tú sales.",
+      "ojo": "El humo sube: el aire mejor está abajo. Por eso se va agachado.",
+      "rapida": {
+        "pregunta": "¿Qué se hace en una evacuación?",
+        "opciones": [
+          "Volver a por las cosas personales",
+          "Cerrar las puertas del camino",
+          "Salir rápido sin correr"
+        ],
+        "correctas": [
+          1,
+          2
+        ],
+        "explicacion": "Nunca se retrocede a recoger objetos."
+      }
+    }
+  ],
+  "resumen": [
+    "Por encima de 80 dB(A) en 8 horas hay que reducir la exposición o protegerse.",
+    "Con calor o frío extremos: menos tiempo, ropa adecuada y descansos.",
+    "Los productos químicos llevan etiqueta y ficha de seguridad, y se leen antes de usarlos.",
+    "La parte de arriba de la pantalla va a la altura de los ojos.",
+    "En una evacuación se va rápido, pero sin correr y sin volver atrás."
+  ],
+  "chuleta": [
+    {
+      "emoji": "👂",
+      "concepto": "Ruido",
+      "clave": "🔊 80 dB(A) en 8 horas"
+    },
+    {
+      "emoji": "🎧",
+      "concepto": "Protectores",
+      "clave": "🙋 Personales · ✅ con marcado CE"
+    },
+    {
+      "emoji": "🌡️",
+      "concepto": "Calor o frío",
+      "clave": "⏱️ Menos tiempo · 🧥 ropa · 😌 descansos"
+    },
+    {
+      "emoji": "🧪",
+      "concepto": "Químicos",
+      "clave": "🏷️ Etiqueta ➕ 📄 ficha · 🚫 no mezclar"
+    },
+    {
+      "emoji": "🪑",
+      "concepto": "Silla",
+      "clave": "5️⃣ apoyos · 🔄 giratoria · ↕️ regulable"
+    },
+    {
+      "emoji": "🖥️",
+      "concepto": "Pantalla",
+      "clave": "👀 Borde a la altura de los ojos · 📏 45–50 cm"
+    },
+    {
+      "emoji": "📐",
+      "concepto": "Codos y rodillas",
+      "clave": "9️⃣0️⃣ grados"
+    },
+    {
+      "emoji": "🚨",
+      "concepto": "Evacuar",
+      "clave": "🚶 Rápido sin correr · 🚫 no volver · 💨 con humo, agachado"
+    }
+  ],
+  "repaso": [
+    {
+      "id": "t33-3-r1",
+      "tipo": "test",
+      "enunciado": "¿Qué riesgo tiene el ruido elevado?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La pérdida de audición"
+        },
+        {
+          "id": "b",
+          "texto": "Las caídas"
+        },
+        {
+          "id": "c",
+          "texto": "El frío"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Puede ser parcial o total.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t33-3-r2",
+      "tipo": "test",
+      "enunciado": "¿Cómo pueden entrar en el cuerpo las sustancias químicas?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Solo por inhalación"
+        },
+        {
+          "id": "b",
+          "texto": "Por inhalación, contacto o ingestión"
+        },
+        {
+          "id": "c",
+          "texto": "No pueden entrar"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Son las tres vías que cita el tema.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t33-3-r3",
+      "tipo": "test",
+      "enunciado": "¿Cuántos puntos de apoyo debe tener la silla?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Cuatro"
+        },
+        {
+          "id": "b",
+          "texto": "Tres"
+        },
+        {
+          "id": "c",
+          "texto": "Cinco"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "Y tiene que ser giratoria y regulable.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t33-3-r4",
+      "tipo": "test",
+      "enunciado": "¿Qué ángulo se recomienda en los codos?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "90 grados"
+        },
+        {
+          "id": "b",
+          "texto": "45 grados"
+        },
+        {
+          "id": "c",
+          "texto": "180 grados"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "También en las rodillas.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t33-3-r5",
+      "tipo": "test",
+      "enunciado": "¿Cómo te mueves si hay mucho humo?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Agachado o gateando"
+        },
+        {
+          "id": "b",
+          "texto": "Saltando"
+        },
+        {
+          "id": "c",
+          "texto": "Corriendo erguido"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Abajo hay menos humo.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t33-3-r6",
+      "tipo": "test",
+      "enunciado": "¿Qué se hace en el punto de reunión?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Irse a casa"
+        },
+        {
+          "id": "b",
+          "texto": "Volver a entrar"
+        },
+        {
+          "id": "c",
+          "texto": "Permanecer hasta que se indique"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "Así se puede contar a todo el mundo.",
+      "origen": "nexus"
+    }
+  ]
+}

@@ -131,6 +131,18 @@
           "codigo": "3.1",
           "titulo": "Organización y gestión general del almacén",
           "estado": "completo"
+        },
+        {
+          "id": "t3-2",
+          "codigo": "3.2",
+          "titulo": "Gestión de los recursos humanos en el almacén",
+          "estado": "completo"
+        },
+        {
+          "id": "t3-3",
+          "codigo": "3.3",
+          "titulo": "Descripción de la prevención de riesgos en el almacén",
+          "estado": "completo"
         }
       ]
     }

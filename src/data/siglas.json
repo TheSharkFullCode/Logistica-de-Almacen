@@ -208,5 +208,53 @@
     "original": "Polyvinyl chloride",
     "traduccion": "policloruro de vinilo",
     "queEs": "Un plástico muy usado en tuberías. Los tubos ocupan mucho y pesan poco."
+  },
+  {
+    "sigla": "PDA",
+    "original": "Personal Digital Assistant",
+    "traduccion": "asistente digital personal",
+    "queEs": "Un ordenador de mano. En el almacén se usa para leer códigos y registrar movimientos."
+  },
+  {
+    "sigla": "CRM",
+    "original": "Customer Relationship Management",
+    "traduccion": "gestión de la relación con el cliente",
+    "queEs": "Un programa que guarda qué necesita, qué prefiere y qué has hablado con cada cliente."
+  },
+  {
+    "sigla": "VMI",
+    "original": "Vendor Managed Inventory",
+    "traduccion": "inventario gestionado por el proveedor",
+    "queEs": "El proveedor vigila tu stock y te repone sin que tengas que pedírselo."
+  },
+  {
+    "sigla": "OMS",
+    "original": "Organización Mundial de la Salud",
+    "traduccion": "Organización Mundial de la Salud",
+    "queEs": "El organismo de las Naciones Unidas que se ocupa de la salud en todo el mundo."
+  },
+  {
+    "sigla": "PVD",
+    "original": "Pantalla de visualización de datos",
+    "traduccion": "pantalla de visualización de datos",
+    "queEs": "La pantalla con la que trabajas: la del ordenador, por ejemplo."
+  },
+  {
+    "sigla": "CE",
+    "original": "Conformité Européenne",
+    "traduccion": "conformidad europea",
+    "queEs": "La marca que indica que un producto cumple las normas de seguridad europeas."
+  },
+  {
+    "sigla": "LED",
+    "original": "Light-Emitting Diode",
+    "traduccion": "diodo emisor de luz",
+    "queEs": "Un tipo de bombilla que gasta muy poco y dura mucho."
+  },
+  {
+    "sigla": "LEED",
+    "original": "Leadership in Energy and Environmental Design",
+    "traduccion": "liderazgo en diseño energético y ambiental",
+    "queEs": "Un certificado para edificios que gastan menos energía, agua y materiales."
   }
 ]

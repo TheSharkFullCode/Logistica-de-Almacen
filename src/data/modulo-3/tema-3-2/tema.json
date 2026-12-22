@@ -1,0 +1,22 @@
+{
+  "id": "t3-2",
+  "codigo": "3.2",
+  "titulo": "Gestión de los recursos humanos en el almacén",
+  "emoji": "👥",
+  "estado": "completo",
+  "mapa": "ilu-mapa-t3-2",
+  "objetivos": [
+    "Explicar la estrategia de personal y los tipos de liderazgo.",
+    "Calcular cuántos mandos necesita un almacén y reconocer cada puesto.",
+    "Justificar el uso de PDA industriales y de la intranet.",
+    "Describir qué es un ERP, cómo se implanta, qué módulos tiene y qué aporta.",
+    "Diferenciar un ERP de un CRM."
+  ],
+  "cierre": {
+    "textoOficial": [],
+    "enCorto": [
+      "Has completado el tema 3.2: 1️⃣ las personas, 2️⃣ cuántas y con qué puesto, y 3️⃣ la tecnología que las ayuda.",
+      "Repasa las tarjetas y haz el test del tema para seguir."
+    ]
+  }
+}

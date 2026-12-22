@@ -14,6 +14,8 @@ const PALABRAS_EN_MAYUSCULAS = new Set([
   'ABCD', 'DCBA', 'ABCD/DCBA', 'ABCD/ABCD', 'DRIVE', 'IN', 'THROUGH', 'OPERARIO', 'PRODUCTO', 'SOLO',
   // Trozo de «S&OP», que sí está explicada entera en siglas.json.
   'OP',
+  // Parte del nombre comercial «Pocket PC».
+  'PC',
   // Nombres de empresas (marcas), no siglas que haya que estudiar.
   'SEUR', 'DHL', 'SAP', 'LEGO',
 ]);

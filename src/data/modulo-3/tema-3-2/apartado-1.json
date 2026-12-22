@@ -1,0 +1,439 @@
+{
+  "id": "t3-2-l1",
+  "numero": 1,
+  "titulo": "El factor humano en el almacén",
+  "emoji": "🧑‍🤝‍🧑",
+  "guia": {
+    "aprenderas": [
+      "En qué se basa la estrategia de personal.",
+      "Qué diferencia a un líder formal de uno informal.",
+      "Por qué el conocimiento debe estar escrito."
+    ],
+    "orden": [
+      "1️⃣ Seleccionar, formar y liderar → pausa ☕",
+      "2️⃣ La información y el buen trabajador → truco y test"
+    ],
+    "comoEstudiar": [
+      "Piensa en un trabajo que hayas tenido: quién mandaba de verdad y quién lo sabía todo."
+    ]
+  },
+  "bloques": [
+    {
+      "id": "t3-2-l1-seleccion",
+      "tipo": "tarjetas",
+      "titulo": "Seleccionar y formar",
+      "emoji": "🎯",
+      "estado": "completo",
+      "paginas": "2",
+      "examen": true,
+      "ideaClave": "Un buen equipo se construye dos veces: al contratar y cada día después.",
+      "textoOficial": [],
+      "enCorto": [
+        "El perfil no es solo técnico: cuenta más encajar en la cultura de la empresa y llevar bien los cambios.",
+        "El trabajador tiene que notar que la empresa se preocupa por su carrera."
+      ],
+      "concepto": {
+        "termino": "Estrategia de personal",
+        "definicion": "Plan con dos pilares: una política clara para elegir a gente nueva y un programa de formación para la que ya trabaja.",
+        "claves": [
+          "elegir a gente nueva",
+          "programa de formación"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "🔍",
+          "titulo": "Selección",
+          "textoOficial": [],
+          "enCorto": [
+            "Definir bien el perfil de cada puesto y seguir siempre el mismo criterio."
+          ],
+          "escena": "t3-2/rh-seleccion.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "🎓",
+          "titulo": "Formación",
+          "textoOficial": [],
+          "enCorto": [
+            "En su puesto y también en lo que le ayude a crecer como persona."
+          ],
+          "escena": "t3-2/rh-formacion.jpg"
+        }
+      ],
+      "ejemplo": "Entre un experto que no acepta cambios y alguien con ganas de aprender, el curso se queda con el segundo.",
+      "ojo": "Si te preguntan qué pesa más, no marques los conocimientos técnicos: marca la adaptación.",
+      "rapida": {
+        "pregunta": "¿Qué importa más que los conocimientos técnicos al seleccionar?",
+        "opciones": [
+          "Adaptarse al cambio",
+          "Vivir cerca",
+          "Adaptarse a la cultura de la empresa"
+        ],
+        "correctas": [
+          0,
+          2
+        ],
+        "explicacion": "Son las dos capacidades que destaca el tema."
+      },
+      "puente": "Ya tienes equipo. ¿Quién lo guía?"
+    },
+    {
+      "id": "t3-2-l1-lideres",
+      "tipo": "tarjetas",
+      "titulo": "Líderes formales e informales",
+      "emoji": "🌟",
+      "estado": "completo",
+      "paginas": "2–4",
+      "examen": true,
+      "ideaClave": "Un cargo te da mando; que la gente te siga te lo ganas tú.",
+      "textoOficial": [],
+      "enCorto": [
+        "Para saber cómo va un equipo basta con bajar al almacén y mirar: el ambiente, el trato, la imagen y la comunicación."
+      ],
+      "concepto": {
+        "termino": "Líder informal",
+        "definicion": "Persona a la que los demás siguen por su trabajo, su carisma o lo que sabe, aunque no aparezca como jefe en el organigrama.",
+        "claves": [
+          "los demás siguen",
+          "no aparezca como jefe"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "👔",
+          "titulo": "Líder formal",
+          "textoOficial": [],
+          "enCorto": [
+            "La empresa lo contrata para coordinar y dirigir un equipo."
+          ],
+          "escena": "t3-2/lid-formal.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "🌟",
+          "titulo": "Líder informal",
+          "textoOficial": [],
+          "enCorto": [
+            "Nadie lo nombró, pero todos le preguntan a él."
+          ],
+          "escena": "t3-2/lid-informal.jpg"
+        }
+      ],
+      "ejemplo": "El jefe se llama Luis, pero cuando la máquina falla todos buscan a Carmen, que lleva 20 años.",
+      "ojo": "La prueba es el organigrama: si sale, formal; si no sale, informal.",
+      "rapida": {
+        "pregunta": "Una compañera sin cargo es a quien todos siguen. ¿Qué tipo de líder es?",
+        "opciones": [
+          "Formal",
+          "Financiero",
+          "Informal"
+        ],
+        "correctas": [
+          2
+        ],
+        "explicacion": "No consta en el organigrama."
+      },
+      "puente": "¿Y si Carmen se jubila con todo lo que sabe?",
+      "pausa": [
+        {
+          "id": "pz-t32-1-lideres-1",
+          "tipo": "test",
+          "enunciado": "¿En qué dos aspectos se centra la estrategia de personal?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Selección de nuevo personal y formación del que ya hay"
+            },
+            {
+              "id": "b",
+              "texto": "Sueldos y vacaciones"
+            },
+            {
+              "id": "c",
+              "texto": "Turnos y uniformes"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Son los dos pilares.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t32-1-lideres-2",
+          "tipo": "test",
+          "enunciado": "¿Dónde aparece un líder formal?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "En ningún sitio"
+            },
+            {
+              "id": "b",
+              "texto": "En el albarán"
+            },
+            {
+              "id": "c",
+              "texto": "En el organigrama"
+            }
+          ],
+          "correcta": "c",
+          "explicacion": "La empresa le ha dado ese puesto.",
+          "origen": "nexus"
+        }
+      ]
+    },
+    {
+      "id": "t3-2-l1-informacion",
+      "tipo": "texto",
+      "titulo": "La información no puede depender de una persona",
+      "emoji": "🧠",
+      "estado": "completo",
+      "paginas": "4",
+      "examen": true,
+      "ideaClave": "Si solo lo sabe uno, la empresa tiene un problema el día que falte.",
+      "textoOficial": [],
+      "enCorto": [
+        "El conocimiento se crea trabajando, pero pertenece a la empresa."
+      ],
+      "concepto": {
+        "termino": "Gestión de la información",
+        "definicion": "Guardar el conocimiento en sistemas, bases de datos y procedimientos escritos para que nadie sea imprescindible.",
+        "claves": [
+          "sistemas, bases de datos y procedimientos escritos",
+          "nadie sea imprescindible"
+        ]
+      },
+      "escena": "t3-2/rh-informacion.jpg",
+      "ejemplo": "Solo Pepe sabe cómo se ordena el pasillo 7. Pepe se pone malo y nadie encuentra nada.",
+      "ojo": "La palabra clave es escrito: separa el conocimiento de la persona.",
+      "rapida": {
+        "pregunta": "¿Con qué se evita que un trabajador sea imprescindible?",
+        "opciones": [
+          "Procedimientos escritos",
+          "Guardarlo todo en la memoria",
+          "Bases de datos"
+        ],
+        "correctas": [
+          0,
+          2
+        ],
+        "explicacion": "La memoria de una persona es justo lo que hay que evitar."
+      },
+      "puente": "¿Y cómo es la persona ideal para el puesto?"
+    },
+    {
+      "id": "t3-2-l1-perfil",
+      "tipo": "tarjetas",
+      "titulo": "El perfil ideal del trabajador",
+      "emoji": "🦸",
+      "estado": "completo",
+      "paginas": "5–6",
+      "ideaClave": "No se busca a quien lo sabe todo, sino a quien aprende, resuelve y cuida al cliente.",
+      "textoOficial": [],
+      "enCorto": [
+        "Se le evalúa de forma continua, preguntando a todo el mundo: a él, a sus compañeros, a sus jefes e incluso a los clientes."
+      ],
+      "concepto": {
+        "termino": "Perfil ideal",
+        "definicion": "Persona con capacidad de aprender, gusto por el trabajo bien hecho, iniciativa para resolver y vocación de servicio.",
+        "claves": [
+          "capacidad de aprender",
+          "trabajo bien hecho",
+          "iniciativa",
+          "vocación de servicio"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "📚",
+          "titulo": "Aprende",
+          "textoOficial": [],
+          "enCorto": [
+            "Se adapta a lo nuevo."
+          ]
+        },
+        {
+          "id": "i2",
+          "emoji": "🎯",
+          "titulo": "Es preciso",
+          "textoOficial": [],
+          "enCorto": [
+            "Busca hacerlo bien a la primera."
+          ]
+        },
+        {
+          "id": "i3",
+          "emoji": "🛠️",
+          "titulo": "Resuelve",
+          "textoOficial": [],
+          "enCorto": [
+            "Tiene iniciativa y encuentra soluciones prácticas."
+          ]
+        },
+        {
+          "id": "i4",
+          "emoji": "😊",
+          "titulo": "Piensa en el cliente",
+          "textoOficial": [],
+          "enCorto": [
+            "Sabe para quién trabaja."
+          ]
+        }
+      ],
+      "ejemplo": "Llega un palé mal etiquetado. No lo aparta y se va: busca el albarán, lo corrige y avisa.",
+      "ojo": "La evaluación es continua, no una vez al año.",
+      "rapida": {
+        "pregunta": "¿De quién se obtiene información para evaluar a un trabajador?",
+        "opciones": [
+          "De los clientes",
+          "De compañeros y jefes",
+          "Del propio empleado",
+          "De la competencia"
+        ],
+        "correctas": [
+          0,
+          1,
+          2
+        ],
+        "explicacion": "Se pregunta a todos los que trabajan con él."
+      }
+    }
+  ],
+  "resumen": [
+    "La estrategia tiene dos patas: seleccionar bien y formar a los que ya están.",
+    "Más que los conocimientos, importa adaptarse a la cultura de la empresa y al cambio.",
+    "El líder formal está en el organigrama; el informal se gana el puesto.",
+    "El conocimiento debe estar en sistemas y procedimientos, no en la cabeza de una persona.",
+    "El buen trabajador aprende, es preciso, resuelve y piensa en el cliente."
+  ],
+  "chuleta": [
+    {
+      "emoji": "🎯",
+      "concepto": "Estrategia de personal",
+      "clave": "🔍 Seleccionar ➕ 🎓 formar"
+    },
+    {
+      "emoji": "🔑",
+      "concepto": "Lo más importante al elegir",
+      "clave": "🧩 Encajar en la cultura y 🔄 adaptarse al cambio"
+    },
+    {
+      "emoji": "👔",
+      "concepto": "Líder formal",
+      "clave": "📋 Está en el organigrama"
+    },
+    {
+      "emoji": "🌟",
+      "concepto": "Líder informal",
+      "clave": "💪 Trabajo, carisma o experiencia"
+    },
+    {
+      "emoji": "🧠",
+      "concepto": "El conocimiento",
+      "clave": "📝 Escrito · 🚫 nunca en una sola cabeza"
+    },
+    {
+      "emoji": "🦸",
+      "concepto": "Buen trabajador",
+      "clave": "📚 Aprende · 🎯 preciso · 🛠️ resuelve · 😊 cliente"
+    },
+    {
+      "emoji": "🔍",
+      "concepto": "Quién lo evalúa",
+      "clave": "🙋 Él · 👥 compañeros · 👔 jefes · 🛍️ clientes"
+    }
+  ],
+  "repaso": [
+    {
+      "id": "t32-1-r1",
+      "tipo": "test",
+      "enunciado": "¿Qué se debe transmitir a los trabajadores con la formación?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que la empresa se preocupa por su carrera"
+        },
+        {
+          "id": "b",
+          "texto": "Que es un castigo"
+        },
+        {
+          "id": "c",
+          "texto": "Que pueden ser sustituidos"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Así crecen con la empresa.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t32-1-r2",
+      "tipo": "test",
+      "enunciado": "¿Cómo se conoce fácilmente el ambiente de trabajo?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Bajando al almacén a verlo"
+        },
+        {
+          "id": "b",
+          "texto": "Preguntando al proveedor"
+        },
+        {
+          "id": "c",
+          "texto": "Leyendo la contabilidad"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Es lo que el tema llama bajar a las trincheras.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t32-1-r3",
+      "tipo": "test",
+      "enunciado": "¿Por qué puede surgir un líder informal?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque lo nombra la dirección"
+        },
+        {
+          "id": "b",
+          "texto": "Porque cobra más"
+        },
+        {
+          "id": "c",
+          "texto": "Por su trabajo, carisma o conocimiento"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "No tiene cargo.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t32-1-r4",
+      "tipo": "test",
+      "enunciado": "¿A quién pertenece el conocimiento que se genera en la empresa?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "A la empresa"
+        },
+        {
+          "id": "b",
+          "texto": "Al trabajador más antiguo"
+        },
+        {
+          "id": "c",
+          "texto": "Al proveedor"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Por eso debe quedar registrado.",
+      "origen": "nexus"
+    }
+  ]
+}

@@ -1268,5 +1268,79 @@
         "color": "azul"
       }
     ]
+  },
+  {
+    "id": "ilu-mapa-t3-2",
+    "tipo": "flujo",
+    "titulo": "Mapa del tema 3.2",
+    "nodos": [
+      {
+        "emoji": "🧑‍🤝‍🧑",
+        "texto": "1. Personas",
+        "detalle": "Elegir, formar y liderar",
+        "color": "verde"
+      },
+      {
+        "emoji": "📏",
+        "texto": "2. Plantilla",
+        "detalle": "Factores, mandos y puestos",
+        "color": "naranja"
+      },
+      {
+        "emoji": "📱",
+        "texto": "3. Dispositivos",
+        "detalle": "PDA, intranet y organizadores",
+        "color": "azul"
+      },
+      {
+        "emoji": "🧩",
+        "texto": "4. ERP",
+        "detalle": "Toda la empresa en un sistema",
+        "color": "morado"
+      },
+      {
+        "emoji": "💬",
+        "texto": "5. CRM",
+        "detalle": "Conocer al cliente",
+        "color": "rosa"
+      }
+    ]
+  },
+  {
+    "id": "ilu-mapa-t3-3",
+    "tipo": "flujo",
+    "titulo": "Mapa del tema 3.3",
+    "nodos": [
+      {
+        "emoji": "⚖️",
+        "texto": "1. La ley",
+        "detalle": "Cultura preventiva y causas",
+        "color": "verde"
+      },
+      {
+        "emoji": "📦",
+        "texto": "2. Manipular",
+        "detalle": "Derechos, deberes y cargas",
+        "color": "naranja"
+      },
+      {
+        "emoji": "🩺",
+        "texto": "3. Higiene",
+        "detalle": "Ruido, clima, químicos y pantallas",
+        "color": "azul"
+      },
+      {
+        "emoji": "🚨",
+        "texto": "4. Emergencia",
+        "detalle": "Salir con calma y sin volver",
+        "color": "rojo"
+      },
+      {
+        "emoji": "🌱",
+        "texto": "5. Ambiente",
+        "detalle": "Residuos, energía y sostenibilidad",
+        "color": "cian"
+      }
+    ]
   }
 ]

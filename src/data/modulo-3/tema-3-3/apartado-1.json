@@ -1,0 +1,363 @@
+{
+  "id": "t3-3-l1",
+  "numero": 1,
+  "titulo": "La normativa de riesgos laborales aplicable a los almacenes",
+  "emoji": "⚖️",
+  "guia": {
+    "aprenderas": [
+      "Qué pide de verdad la ley de prevención.",
+      "Qué diferencia a un accidente de una enfermedad profesional.",
+      "Por qué ocurren los accidentes."
+    ],
+    "orden": [
+      "1️⃣ La ley → definiciones → causas → truco y test"
+    ],
+    "comoEstudiar": [
+      "Pon ejemplos de trabajos que conozcas: ¿fue de golpe o poco a poco?"
+    ]
+  },
+  "bloques": [
+    {
+      "id": "t3-3-l1-ley",
+      "tipo": "texto",
+      "titulo": "La Ley de Prevención de Riesgos Laborales",
+      "emoji": "⚖️",
+      "estado": "completo",
+      "paginas": "2",
+      "examen": true,
+      "siglas": [
+        "PRL"
+      ],
+      "ideaClave": "Tener los papeles en regla no basta: hay que trabajar seguro de verdad.",
+      "textoOficial": [],
+      "enCorto": [
+        "La protección del trabajador exige a la empresa ir más allá de cumplir una lista de deberes."
+      ],
+      "concepto": {
+        "termino": "Cultura preventiva",
+        "definicion": "Forma de trabajar en la que todos conocen los riesgos y las medidas para evitarlos, gracias a la información y la formación.",
+        "claves": [
+          "conocen los riesgos",
+          "información y la formación"
+        ]
+      },
+      "escena": "t3-3/prl-cultura.jpg",
+      "ejemplo": "Un cartel de «usa casco» es un papel. Que un compañero te avise si no lo llevas es cultura preventiva.",
+      "ojo": "Recuerda las dos bases: información y formación.",
+      "rapida": {
+        "pregunta": "¿En qué se basa la cultura preventiva?",
+        "opciones": [
+          "En la formación",
+          "En la información",
+          "En las multas"
+        ],
+        "correctas": [
+          0,
+          1
+        ],
+        "explicacion": "Así se conocen los riesgos y cómo evitarlos."
+      },
+      "puente": "Hay tres palabras que hay que tener claras."
+    },
+    {
+      "id": "t3-3-l1-definiciones",
+      "tipo": "tarjetas",
+      "titulo": "Accidente, enfermedad profesional y salud",
+      "emoji": "📖",
+      "estado": "completo",
+      "paginas": "3–4",
+      "examen": true,
+      "siglas": [
+        "OMS"
+      ],
+      "ideaClave": "El accidente llega de golpe; la enfermedad profesional, gota a gota.",
+      "textoOficial": [],
+      "enCorto": [
+        "El curso cita el Real Decreto Legislativo 1/1994. Hoy esa definición está en la Ley General de la Seguridad Social de 2015, con el mismo sentido."
+      ],
+      "concepto": {
+        "termino": "Accidente de trabajo",
+        "definicion": "Lesión corporal que sufre una persona por el trabajo que hace para otro, o con ocasión de él.",
+        "claves": [
+          "Lesión corporal",
+          "que hace para otro"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "💥",
+          "titulo": "Accidente de trabajo",
+          "textoOficial": [],
+          "enCorto": [
+            "Una lesión concreta: una caída, un corte o un golpe."
+          ],
+          "escena": "t3-3/def-accidente.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "🐢",
+          "titulo": "Enfermedad profesional",
+          "textoOficial": [],
+          "enCorto": [
+            "La salud se deteriora despacio por estar expuesto mucho tiempo."
+          ],
+          "escena": "t3-3/def-enfermedad.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "😊",
+          "titulo": "Salud",
+          "textoOficial": [],
+          "enCorto": [
+            "Según la OMS, no es solo no estar enfermo: es estar bien de cuerpo, mente y con los demás."
+          ],
+          "escena": "t3-3/def-salud.jpg"
+        }
+      ],
+      "ejemplo": "Te cae una caja en el pie: accidente. Pierdes oído tras 15 años con ruido: enfermedad profesional.",
+      "ojo": "Hazte una pregunta: ¿ocurrió en un momento concreto o poco a poco?",
+      "rapida": {
+        "pregunta": "Un trabajador pierde audición tras años junto a una máquina. ¿Qué es?",
+        "opciones": [
+          "Accidente de trabajo",
+          "Enfermedad profesional",
+          "Baja voluntaria"
+        ],
+        "correctas": [
+          1
+        ],
+        "explicacion": "Es un deterioro lento por exposición continuada."
+      },
+      "puente": "¿Y por qué ocurren?"
+    },
+    {
+      "id": "t3-3-l1-causas",
+      "tipo": "tarjetas",
+      "titulo": "Las causas de los accidentes",
+      "emoji": "🔎",
+      "estado": "completo",
+      "paginas": "4",
+      "examen": true,
+      "ideaClave": "Detrás de cada accidente hay algo que se vio tarde y algo que venía de antes.",
+      "textoOficial": [],
+      "enCorto": [
+        "Las básicas explican por qué se llegó a esa situación. Las inmediatas son lo último que falla."
+      ],
+      "concepto": {
+        "termino": "Causa inmediata",
+        "definicion": "Lo que provoca directamente el accidente: un acto o una condición insegura. Las causas básicas son su origen.",
+        "claves": [
+          "un acto o una condición insegura",
+          "su origen"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "👤",
+          "titulo": "Básicas: personales",
+          "textoOficial": [],
+          "enCorto": [
+            "Falta de formación o motivación, querer ahorrar tiempo o esfuerzo."
+          ],
+          "escena": "t3-3/cau-personal.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "🏭",
+          "titulo": "Básicas: del trabajo",
+          "textoOficial": [],
+          "enCorto": [
+            "Malos hábitos y máquinas sin mantenimiento."
+          ],
+          "escena": "t3-3/cau-trabajo.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "🙈",
+          "titulo": "Inmediatas: actos inseguros",
+          "textoOficial": [],
+          "enCorto": [
+            "Hacer algo sin estar cualificado, anular una protección o usar herramientas rotas."
+          ],
+          "escena": "t3-3/cau-acto.jpg"
+        },
+        {
+          "id": "i4",
+          "emoji": "🚧",
+          "titulo": "Inmediatas: condiciones inseguras",
+          "textoOficial": [],
+          "enCorto": [
+            "Máquinas sin protección, falta de señales, desorden."
+          ],
+          "escena": "t3-3/cau-condicion.jpg"
+        }
+      ],
+      "ejemplo": "Un mozo sin carné coge la carretilla y choca. Acto inseguro: conducirla. Causa básica: nadie lo formó.",
+      "ojo": "Acto es lo que hace la persona; condición, cómo está el sitio.",
+      "rapida": {
+        "pregunta": "Una máquina no tiene resguardo. ¿Qué causa es?",
+        "opciones": [
+          "Condición insegura",
+          "Acto inseguro",
+          "Factor personal"
+        ],
+        "correctas": [
+          0
+        ],
+        "explicacion": "Es un fallo del entorno y es causa inmediata."
+      }
+    }
+  ],
+  "resumen": [
+    "La ley pide una cultura preventiva, no solo cumplir papeles.",
+    "El accidente es una lesión por el trabajo; la enfermedad profesional daña poco a poco.",
+    "La salud es bienestar físico, mental y social.",
+    "Las causas básicas están detrás; las inmediatas se ven justo antes del accidente."
+  ],
+  "chuleta": [
+    {
+      "emoji": "⚖️",
+      "concepto": "Qué pide la ley",
+      "clave": "🧠 Cultura preventiva: ℹ️ informar ➕ 🎓 formar"
+    },
+    {
+      "emoji": "💥",
+      "concepto": "Accidente de trabajo",
+      "clave": "⚡ Lesión con ocasión o por consecuencia del trabajo"
+    },
+    {
+      "emoji": "🐢",
+      "concepto": "Enfermedad profesional",
+      "clave": "⏳ Deterioro lento por exposición"
+    },
+    {
+      "emoji": "😊",
+      "concepto": "Salud",
+      "clave": "💪 Física · 🧠 mental · 👥 social"
+    },
+    {
+      "emoji": "🌱",
+      "concepto": "Causas básicas",
+      "clave": "👤 Personales · 🏭 del trabajo"
+    },
+    {
+      "emoji": "🔥",
+      "concepto": "Causas inmediatas",
+      "clave": "🙈 Actos inseguros · 🚧 condiciones inseguras"
+    }
+  ],
+  "repaso": [
+    {
+      "id": "t33-1-r1",
+      "tipo": "test",
+      "enunciado": "¿Qué exige la ley además de cumplir deberes formales?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Una auténtica cultura preventiva"
+        },
+        {
+          "id": "b",
+          "texto": "Un seguro privado"
+        },
+        {
+          "id": "c",
+          "texto": "Más horas de trabajo"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Con información y formación.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t33-1-r2",
+      "tipo": "test",
+      "enunciado": "Un corte en la mano abriendo una caja es…",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Una causa básica"
+        },
+        {
+          "id": "b",
+          "texto": "Una enfermedad profesional"
+        },
+        {
+          "id": "c",
+          "texto": "Un accidente de trabajo"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "Es una lesión concreta.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t33-1-r3",
+      "tipo": "test",
+      "enunciado": "¿Qué incluye la salud según la OMS?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Solo estar en forma"
+        },
+        {
+          "id": "b",
+          "texto": "Solo no estar enfermo"
+        },
+        {
+          "id": "c",
+          "texto": "Bienestar físico, mental y social"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "Es un estado completo de bienestar.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t33-1-r4",
+      "tipo": "test",
+      "enunciado": "Anular un dispositivo de seguridad es…",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Una condición insegura"
+        },
+        {
+          "id": "b",
+          "texto": "Un acto inseguro"
+        },
+        {
+          "id": "c",
+          "texto": "Una enfermedad"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Lo hace una persona.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t33-1-r5",
+      "tipo": "test",
+      "enunciado": "La falta de formación es una causa…",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Ambiental"
+        },
+        {
+          "id": "b",
+          "texto": "Inmediata, de condición"
+        },
+        {
+          "id": "c",
+          "texto": "Básica, personal"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "Está en el origen del problema.",
+      "origen": "nexus"
+    }
+  ]
+}

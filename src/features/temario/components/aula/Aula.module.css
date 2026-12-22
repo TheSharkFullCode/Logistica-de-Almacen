@@ -726,3 +726,10 @@
     opacity: 1;
   }
 }
+
+/* En pantallas estrechas, una palabra larga se parte con guion en vez de salirse de su tarjeta. */
+.tarjeta h3 {
+  min-width: 0;
+  hyphens: auto;
+  overflow-wrap: anywhere;
+}

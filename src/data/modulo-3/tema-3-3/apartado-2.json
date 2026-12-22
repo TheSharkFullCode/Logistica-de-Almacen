@@ -1,0 +1,671 @@
+{
+  "id": "t3-3-l2",
+  "numero": 2,
+  "titulo": "La manipulación de productos y normativa aplicable a los almacenes",
+  "emoji": "📦",
+  "guia": {
+    "aprenderas": [
+      "Tus derechos y tus obligaciones en seguridad.",
+      "Los riesgos más comunes y cómo evitarlos.",
+      "Cómo levantar una carga sin hacerte daño."
+    ],
+    "orden": [
+      "1️⃣ Derechos, obligaciones y lugar de trabajo → pausa ☕",
+      "2️⃣ Cargas → truco y test"
+    ],
+    "comoEstudiar": [
+      "Practica el levantamiento con una caja vacía mientras lees los pasos."
+    ]
+  },
+  "bloques": [
+    {
+      "id": "t3-3-l2-derechos",
+      "tipo": "tarjetas",
+      "titulo": "Tus derechos",
+      "emoji": "🛡️",
+      "estado": "completo",
+      "paginas": "5–6",
+      "examen": true,
+      "ideaClave": "Tu seguridad va antes que la producción.",
+      "textoOficial": [],
+      "enCorto": [
+        "La seguridad personal y colectiva se antepone al proceso productivo."
+      ],
+      "concepto": {
+        "termino": "Derecho a la protección",
+        "definicion": "Derecho de todo trabajador a una protección eficaz de su seguridad y su salud en el trabajo.",
+        "claves": [
+          "protección eficaz"
+        ]
+      },
+      "escena": "t3-3/derecho-parar.jpg",
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "ℹ️",
+          "titulo": "Información",
+          "textoOficial": [],
+          "enCorto": [
+            "Conocer los riesgos para trabajar seguro."
+          ]
+        },
+        {
+          "id": "i2",
+          "emoji": "🎓",
+          "titulo": "Formación",
+          "textoOficial": [],
+          "enCorto": [
+            "Teórica y práctica, sobre equipos y seguridad."
+          ]
+        },
+        {
+          "id": "i3",
+          "emoji": "🗣️",
+          "titulo": "Consulta y participación",
+          "textoOficial": [],
+          "enCorto": [
+            "Opinar en lo que afecte a tu seguridad."
+          ]
+        },
+        {
+          "id": "i4",
+          "emoji": "🛑",
+          "titulo": "Parar",
+          "textoOficial": [],
+          "enCorto": [
+            "Interrumpir el trabajo si hay un riesgo grave e inminente."
+          ]
+        },
+        {
+          "id": "i5",
+          "emoji": "🩺",
+          "titulo": "Vigilancia de la salud",
+          "textoOficial": [],
+          "enCorto": [
+            "Reconocimientos médicos para detectar problemas."
+          ]
+        }
+      ],
+      "ejemplo": "La estantería se está doblando. Puedes dejar de trabajar debajo sin esperar permiso.",
+      "ojo": "Fíjate en las dos palabras: grave e inminente. Las dos a la vez.",
+      "rapida": {
+        "pregunta": "¿Cuándo puedes interrumpir la actividad?",
+        "opciones": [
+          "Ante un riesgo grave e inminente",
+          "Cuando lo pida un cliente",
+          "Cuando estés cansado del turno"
+        ],
+        "correctas": [
+          0
+        ],
+        "explicacion": "Es un derecho del trabajador."
+      },
+      "puente": "Los derechos vienen con deberes."
+    },
+    {
+      "id": "t3-3-l2-obligaciones",
+      "tipo": "tarjetas",
+      "titulo": "Tus obligaciones",
+      "emoji": "🤝",
+      "estado": "completo",
+      "paginas": "6",
+      "examen": true,
+      "ideaClave": "Cuidarte tú es también cuidar al de al lado.",
+      "textoOficial": [],
+      "enCorto": [
+        "El aviso se da al jefe directo y a los trabajadores o servicio encargados de la prevención."
+      ],
+      "concepto": {
+        "termino": "Obligación preventiva",
+        "definicion": "Deber del trabajador de velar por su seguridad y por la de quienes puedan verse afectados por su trabajo.",
+        "claves": [
+          "su seguridad",
+          "quienes puedan verse afectados"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "🔧",
+          "titulo": "Usar bien los medios",
+          "textoOficial": [],
+          "enCorto": [
+            "Máquinas, herramientas, transporte y sustancias."
+          ],
+          "escena": "t3-3/obl-medios.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "🥽",
+          "titulo": "Usar las protecciones",
+          "textoOficial": [],
+          "enCorto": [
+            "Como indica la empresa."
+          ],
+          "escena": "t3-3/obl-epi.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "🔒",
+          "titulo": "No anular la seguridad",
+          "textoOficial": [],
+          "enCorto": [
+            "Los dispositivos se dejan puestos y funcionando."
+          ],
+          "escena": "t3-3/obl-dispositivo.jpg"
+        },
+        {
+          "id": "i4",
+          "emoji": "📣",
+          "titulo": "Avisar de los riesgos",
+          "textoOficial": [],
+          "enCorto": [
+            "De inmediato."
+          ],
+          "escena": "t3-3/obl-avisar.jpg"
+        }
+      ],
+      "ejemplo": "Ves aceite en el pasillo. No es tu zona, pero lo señalizas y avisas.",
+      "ojo": "No vale «no es mi zona»: tu deber incluye a tus compañeros.",
+      "rapida": {
+        "pregunta": "¿Qué estás obligado a hacer?",
+        "opciones": [
+          "Informar de los riesgos",
+          "Quitar un resguardo para ir más rápido",
+          "Usar bien los equipos de protección"
+        ],
+        "correctas": [
+          0,
+          2
+        ],
+        "explicacion": "Quitar un resguardo es un acto inseguro."
+      },
+      "puente": "Veamos el sitio donde ocurre todo."
+    },
+    {
+      "id": "t3-3-l2-lugar",
+      "tipo": "tarjetas",
+      "titulo": "El lugar de trabajo: riesgos y orden",
+      "emoji": "🧹",
+      "estado": "completo",
+      "paginas": "7–8",
+      "examen": true,
+      "ideaClave": "La mayoría de los tropiezos se evitan recogiendo.",
+      "textoOficial": [],
+      "enCorto": [
+        "También son lugar de trabajo las zonas de descanso, primeros auxilios, aseos y comedores.",
+        "Medidas: pasillos, escaleras y salidas despejados y bien iluminados, suelos sin agua ni grasa, y los residuos, retirados al momento a su recipiente."
+      ],
+      "concepto": {
+        "termino": "Lugar de trabajo",
+        "definicion": "Áreas del centro, edificadas o no, en las que el trabajador debe estar o a las que puede acceder por su trabajo.",
+        "claves": [
+          "edificadas o no",
+          "puede acceder por su trabajo"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "🫳",
+          "titulo": "Caídas al mismo nivel",
+          "textoOficial": [],
+          "enCorto": [
+            "Resbalones y tropiezos."
+          ],
+          "escena": "t3-3/rie-mismo.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "🪜",
+          "titulo": "Caídas a distinto nivel",
+          "textoOficial": [],
+          "enCorto": [
+            "Desde escaleras, muelles o plataformas."
+          ],
+          "escena": "t3-3/rie-distinto.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "🧱",
+          "titulo": "Golpes contra objetos",
+          "textoOficial": [],
+          "enCorto": [
+            "Contra estanterías o cargas que sobresalen."
+          ],
+          "escena": "t3-3/rie-golpe.jpg"
+        },
+        {
+          "id": "i4",
+          "emoji": "🚜",
+          "titulo": "Atropellos",
+          "textoOficial": [],
+          "enCorto": [
+            "Por carretillas y otros vehículos."
+          ],
+          "escena": "t3-3/rie-atropello.jpg"
+        }
+      ],
+      "ejemplo": "Un fleje en el suelo parece poca cosa hasta que alguien lo pisa cargando una caja.",
+      "ojo": "La frase del curso vale como regla: un sitio para cada cosa y cada cosa en su sitio.",
+      "rapida": {
+        "pregunta": "¿Quién es responsable del orden y la limpieza?",
+        "opciones": [
+          "Todos",
+          "Solo el personal de limpieza",
+          "Solo el encargado"
+        ],
+        "correctas": [
+          0
+        ],
+        "explicacion": "Es tarea de todos para prevenir accidentes."
+      },
+      "puente": "Ahora, el esfuerzo que más espaldas estropea.",
+      "pausa": [
+        {
+          "id": "pz-t33-2-lugar-1",
+          "tipo": "test",
+          "enunciado": "¿Qué va antes, según los derechos del trabajador?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El plazo de entrega"
+            },
+            {
+              "id": "b",
+              "texto": "La seguridad"
+            },
+            {
+              "id": "c",
+              "texto": "La producción"
+            }
+          ],
+          "correcta": "b",
+          "explicacion": "Se antepone al proceso productivo.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t33-2-lugar-2",
+          "tipo": "test",
+          "enunciado": "¿A quién se informa de un riesgo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Al superior directo y al servicio de prevención"
+            },
+            {
+              "id": "b",
+              "texto": "Solo a la familia"
+            },
+            {
+              "id": "c",
+              "texto": "Al cliente"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Y de inmediato.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t33-2-lugar-3",
+          "tipo": "test",
+          "enunciado": "¿El comedor de la empresa es lugar de trabajo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "No"
+            },
+            {
+              "id": "b",
+              "texto": "Sí"
+            },
+            {
+              "id": "c",
+              "texto": "Solo a mediodía"
+            }
+          ],
+          "correcta": "b",
+          "explicacion": "Se incluyen también aseos y zonas de descanso.",
+          "origen": "nexus"
+        }
+      ]
+    },
+    {
+      "id": "t3-3-l2-cargas",
+      "tipo": "tarjetas",
+      "titulo": "Manipulación manual de cargas",
+      "emoji": "⚖️",
+      "estado": "completo",
+      "paginas": "8–9",
+      "examen": true,
+      "ideaClave": "La mejor forma de mover peso es no moverlo tú.",
+      "textoOficial": [],
+      "enCorto": [
+        "Riesgos: fatiga, lesiones en la espalda, cortes, golpes y atrapamientos.",
+        "El curso da 25 kg como máximo general. La guía del Instituto Nacional de Seguridad y Salud en el Trabajo baja a 15 kg si se quiere proteger a la mayoría, incluidas mujeres, jóvenes y mayores."
+      ],
+      "concepto": {
+        "termino": "Manipulación manual de cargas",
+        "definicion": "Transportar o sujetar una carga entre una o varias personas: levantarla, colocarla, empujarla, arrastrarla o desplazarla.",
+        "claves": [
+          "Transportar o sujetar una carga",
+          "levantarla, colocarla, empujarla, arrastrarla o desplazarla"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "🚜",
+          "titulo": "Usar medios mecánicos",
+          "textoOficial": [],
+          "enCorto": [
+            "Siempre que se pueda."
+          ],
+          "escena": "t3-3/car-medios.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "🔄",
+          "titulo": "Evitar giros y flexiones",
+          "textoOficial": [],
+          "enCorto": [
+            "Ni torcer ni doblar el tronco."
+          ],
+          "escena": "t3-3/car-giros.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "📏",
+          "titulo": "Acortar distancias",
+          "textoOficial": [],
+          "enCorto": [
+            "De subida, bajada y transporte."
+          ],
+          "escena": "t3-3/car-distancia.jpg"
+        },
+        {
+          "id": "i4",
+          "emoji": "🔁",
+          "titulo": "Menos repeticiones",
+          "textoOficial": [],
+          "enCorto": [
+            "Y sin posturas forzadas."
+          ],
+          "escena": "t3-3/car-repeticion.jpg"
+        }
+      ],
+      "ejemplo": "Un saco de 30 kg no se levanta solo: transpaleta, o se hace entre dos.",
+      "ojo": "Empujar y arrastrar también es manipular: no solo levantar.",
+      "rapida": {
+        "pregunta": "¿Qué peso máximo recomienda el curso en general?",
+        "opciones": [
+          "40 kg",
+          "25 kg",
+          "50 kg"
+        ],
+        "correctas": [
+          1
+        ],
+        "explicacion": "Para trabajos habituales de manipulación."
+      },
+      "puente": "Y si no queda más remedio, se hace así."
+    },
+    {
+      "id": "t3-3-l2-levantar",
+      "tipo": "pasos",
+      "titulo": "Cómo levantar una carga",
+      "emoji": "🏋️",
+      "estado": "completo",
+      "paginas": "9–13",
+      "examen": true,
+      "ideaClave": "Trabajan las piernas; la espalda solo se queda recta.",
+      "textoOficial": [],
+      "enCorto": [
+        "Antes de levantar, mira el camino: que no haya obstáculos."
+      ],
+      "concepto": {
+        "termino": "Levantamiento correcto",
+        "definicion": "Coger la carga cerca del cuerpo, con las rodillas dobladas y la espalda recta, y subir con la fuerza de las piernas.",
+        "claves": [
+          "cerca del cuerpo",
+          "espalda recta",
+          "fuerza de las piernas"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "👣",
+          "titulo": "Acércate",
+          "textoOficial": [],
+          "enCorto": [
+            "Separa las piernas y dobla las rodillas."
+          ],
+          "escena": "t3-3/lev-acercarse.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "🤲",
+          "titulo": "Agarra",
+          "textoOficial": [],
+          "enCorto": [
+            "Con las dos manos y la carga cerca del cuerpo."
+          ],
+          "escena": "t3-3/lev-agarrar.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "🦵",
+          "titulo": "Levanta",
+          "textoOficial": [],
+          "enCorto": [
+            "Con la fuerza de las piernas y la espalda recta."
+          ],
+          "escena": "t3-3/lev-levantar.jpg"
+        },
+        {
+          "id": "i4",
+          "emoji": "🔄",
+          "titulo": "Gira con los pies",
+          "textoOficial": [],
+          "enCorto": [
+            "No dobles ni tuerzas la espalda."
+          ],
+          "escena": "t3-3/lev-girar.jpg"
+        }
+      ],
+      "ejemplo": "Fíjate en cómo levantan los de mudanzas: bajan ellos, no doblan la espalda.",
+      "ojo": "Si tienes que girar, mueve los pies. Nunca la cintura.",
+      "rapida": {
+        "pregunta": "¿Con qué se hace la fuerza al levantar una carga?",
+        "opciones": [
+          "Con la espalda",
+          "Con las piernas",
+          "Con el cuello"
+        ],
+        "correctas": [
+          1
+        ],
+        "explicacion": "La espalda se mantiene recta."
+      }
+    }
+  ],
+  "resumen": [
+    "Tienes derecho a protección, información, formación, consulta, vigilancia de la salud y a parar ante un riesgo grave e inminente.",
+    "Debes usar bien los equipos y protecciones, no anular la seguridad e informar de los riesgos.",
+    "El orden y la limpieza son tarea de todos.",
+    "El peso máximo recomendado, en general, es de 25 kg.",
+    "Se levanta con las piernas, con la espalda recta y la carga pegada al cuerpo."
+  ],
+  "chuleta": [
+    {
+      "emoji": "✋",
+      "concepto": "Derecho clave",
+      "clave": "🛑 Parar si hay riesgo grave e inminente"
+    },
+    {
+      "emoji": "📋",
+      "concepto": "Más derechos",
+      "clave": "🛡️ Protección · ℹ️ información · 🎓 formación · 🩺 salud"
+    },
+    {
+      "emoji": "🤝",
+      "concepto": "Obligación clave",
+      "clave": "📣 Avisar de los riesgos y 🚫 no anular la seguridad"
+    },
+    {
+      "emoji": "🧹",
+      "concepto": "Orden",
+      "clave": "📍 Un sitio para cada cosa"
+    },
+    {
+      "emoji": "⚖️",
+      "concepto": "Peso máximo",
+      "clave": "🏋️ 25 kg en general"
+    },
+    {
+      "emoji": "🦵",
+      "concepto": "Levantar",
+      "clave": "🦵 Piernas · 📏 espalda recta · 🤗 carga pegada"
+    },
+    {
+      "emoji": "🔄",
+      "concepto": "Girar",
+      "clave": "👣 Con los pies · 🚫 con la espalda"
+    }
+  ],
+  "repaso": [
+    {
+      "id": "t33-2-r1",
+      "tipo": "test",
+      "enunciado": "¿Qué formación debe recibir el trabajador?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Teórica y práctica"
+        },
+        {
+          "id": "b",
+          "texto": "Solo teórica"
+        },
+        {
+          "id": "c",
+          "texto": "Ninguna"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Sobre equipos de trabajo y seguridad.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t33-2-r2",
+      "tipo": "test",
+      "enunciado": "¿Para qué sirven los reconocimientos médicos?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Para calcular el sueldo"
+        },
+        {
+          "id": "b",
+          "texto": "Para despedir"
+        },
+        {
+          "id": "c",
+          "texto": "Para detectar problemas de salud laboral"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "Son parte de la vigilancia de la salud.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t33-2-r3",
+      "tipo": "test",
+      "enunciado": "¿Qué se hace con una mancha de grasa en el suelo?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Taparla con un cartón"
+        },
+        {
+          "id": "b",
+          "texto": "Eliminarla inmediatamente"
+        },
+        {
+          "id": "c",
+          "texto": "Dejarla para el turno siguiente"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Puede provocar caídas.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t33-2-r4",
+      "tipo": "test",
+      "enunciado": "¿Cuál de estos es un riesgo por manipular cargas?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Lesiones en la zona lumbar"
+        },
+        {
+          "id": "b",
+          "texto": "Intoxicación"
+        },
+        {
+          "id": "c",
+          "texto": "Pérdida de audición"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "La fatiga física está en el origen de muchas.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t33-2-r5",
+      "tipo": "test",
+      "enunciado": "¿Cómo se da la vuelta con una carga?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Girando la cintura"
+        },
+        {
+          "id": "b",
+          "texto": "Moviendo los pies"
+        },
+        {
+          "id": "c",
+          "texto": "Doblando la espalda"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "La espalda no se gira ni se dobla.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t33-2-r6",
+      "tipo": "test",
+      "enunciado": "¿Dónde debe ir la carga al llevarla?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Sobre la cabeza"
+        },
+        {
+          "id": "b",
+          "texto": "Cerca del cuerpo"
+        },
+        {
+          "id": "c",
+          "texto": "Con los brazos estirados"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Así se reduce el esfuerzo.",
+      "origen": "nexus"
+    }
+  ]
+}

@@ -1,0 +1,594 @@
+{
+  "id": "t3-3-l4",
+  "numero": 4,
+  "titulo": "La normativa ambiental aplicada en el ámbito de los almacenes: buenas prácticas de un almacén sostenible",
+  "emoji": "🌱",
+  "guia": {
+    "aprenderas": [
+      "Qué normas ambientales afectan a un almacén.",
+      "La jerarquía de residuos, en orden.",
+      "Cómo gastar menos energía y tener un almacén más sostenible."
+    ],
+    "orden": [
+      "1️⃣ Normas y residuos → pausa ☕",
+      "2️⃣ Energía y diseño sostenible → truco y test"
+    ],
+    "comoEstudiar": [
+      "Recorre con la mente un día de almacén y busca dónde se tira algo: cartón, luz o kilómetros."
+    ]
+  },
+  "bloques": [
+    {
+      "id": "t3-3-l4-normas",
+      "tipo": "tarjetas",
+      "titulo": "Las normas ambientales",
+      "emoji": "📜",
+      "estado": "completo",
+      "paginas": "20–21",
+      "examen": true,
+      "siglas": [
+        "ISO",
+        "LEED"
+      ],
+      "ideaClave": "El almacén no tiene una ley propia: cumple las de toda la empresa.",
+      "textoOficial": [],
+      "enCorto": [
+        "La directiva europea de envases que cita el curso (94/62/CE) la ha sustituido un reglamento de la Unión Europea de 2025.",
+        "Los certificados son voluntarios, pero ayudan a cumplir y a mejorar."
+      ],
+      "concepto": {
+        "termino": "Economía circular",
+        "definicion": "Modelo que alarga la vida de los materiales: se evita el residuo, se reutiliza y se recicla.",
+        "claves": [
+          "alarga la vida de los materiales"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "♻️",
+          "titulo": "Ley 7/2022 de residuos",
+          "textoOficial": [],
+          "enCorto": [
+            "Prevenir, separar en origen, entregar a un gestor autorizado y no mezclar los peligrosos."
+          ],
+          "escena": "t3-3/nor-residuos.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "📦",
+          "titulo": "Envases",
+          "textoOficial": [],
+          "enCorto": [
+            "Menos envases y más reutilizables."
+          ],
+          "escena": "t3-3/nor-envases.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "🌍",
+          "titulo": "ISO 14001",
+          "textoOficial": [],
+          "enCorto": [
+            "Sistema de gestión ambiental: fijar objetivos, controlar y mejorar."
+          ],
+          "escena": "t3-3/nor-iso.jpg"
+        },
+        {
+          "id": "i4",
+          "emoji": "🏢",
+          "titulo": "Edificio sostenible",
+          "textoOficial": [],
+          "enCorto": [
+            "Certificados como LEED, para gastar menos energía, agua y materiales."
+          ],
+          "escena": "t3-3/nor-edificio.jpg"
+        }
+      ],
+      "ejemplo": "Los botes de pintura vacíos no van con el cartón: son residuos peligrosos y los recoge un gestor.",
+      "ojo": "Asocia ISO 14001 con medio ambiente.",
+      "rapida": {
+        "pregunta": "¿Qué obliga a hacer la Ley 7/2022?",
+        "opciones": [
+          "Mezclar los peligrosos con los demás",
+          "Prevenir residuos",
+          "Entregarlos a un gestor autorizado"
+        ],
+        "correctas": [
+          1,
+          2
+        ],
+        "explicacion": "Mezclarlos está prohibido."
+      },
+      "puente": "Vamos a los residuos, que son el pan de cada día."
+    },
+    {
+      "id": "t3-3-l4-residuos",
+      "tipo": "pasos",
+      "titulo": "La gestión de residuos",
+      "emoji": "🗑️",
+      "estado": "completo",
+      "paginas": "21–23",
+      "examen": true,
+      "ideaClave": "El mejor residuo es el que no existe.",
+      "textoOficial": [],
+      "enCorto": [
+        "Cada recipiente, etiquetado y junto al sitio donde se genera el residuo.",
+        "Los peligrosos se guardan poco tiempo, con cubetos y material absorbente.",
+        "Se guardan los registros para seguir el residuo hasta el gestor final.",
+        "También se forma al equipo, se comparten los resultados y se piden productos reciclables a los proveedores."
+      ],
+      "concepto": {
+        "termino": "Jerarquía de residuos",
+        "definicion": "Orden de preferencia para tratar los residuos: prevenir, reutilizar, reciclar, valorizar y eliminar.",
+        "claves": [
+          "prevenir, reutilizar, reciclar, valorizar y eliminar"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "🙅",
+          "titulo": "Prevenir",
+          "textoOficial": [],
+          "enCorto": [
+            "Usar menos envases y evitar lo de un solo uso."
+          ],
+          "escena": "t3-3/res-prevenir.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "🔁",
+          "titulo": "Reutilizar",
+          "textoOficial": [],
+          "enCorto": [
+            "Palés, cajas y contenedores, otra vez."
+          ],
+          "escena": "t3-3/res-reutilizar.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "♻️",
+          "titulo": "Reciclar",
+          "textoOficial": [],
+          "enCorto": [
+            "Separar papel, plástico, metal, madera y vidrio."
+          ],
+          "escena": "t3-3/res-reciclar.jpg"
+        },
+        {
+          "id": "i4",
+          "emoji": "🔥",
+          "titulo": "Valorizar",
+          "textoOficial": [],
+          "enCorto": [
+            "Sacar energía de lo que no se puede reciclar."
+          ],
+          "escena": "t3-3/res-valorizar.jpg"
+        },
+        {
+          "id": "i5",
+          "emoji": "⛔",
+          "titulo": "Eliminar",
+          "textoOficial": [],
+          "enCorto": [
+            "Vertedero, solo como último recurso."
+          ],
+          "escena": "t3-3/res-eliminar.jpg"
+        }
+      ],
+      "ejemplo": "El film sobrante: primero usa menos, luego guárdalo para otra carga y solo al final, al contenedor.",
+      "ojo": "Ordénalos de mejor a peor: el primero no genera nada y el último solo entierra.",
+      "rapida": {
+        "pregunta": "¿Qué va justo después de prevenir?",
+        "opciones": [
+          "Reciclar",
+          "Eliminar",
+          "Reutilizar"
+        ],
+        "correctas": [
+          2
+        ],
+        "explicacion": "Antes de reciclar algo, se intenta usar otra vez."
+      },
+      "puente": "Además de basura, un almacén gasta mucha energía.",
+      "pausa": [
+        {
+          "id": "pz-t33-4-residuos-1",
+          "tipo": "test",
+          "enunciado": "¿Cuál es la última opción para un residuo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Reutilizarlo"
+            },
+            {
+              "id": "b",
+              "texto": "Eliminarlo"
+            },
+            {
+              "id": "c",
+              "texto": "Prevenirlo"
+            }
+          ],
+          "correcta": "b",
+          "explicacion": "Solo para lo que no se puede reciclar ni valorizar.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t33-4-residuos-2",
+          "tipo": "test",
+          "enunciado": "¿A quién se entregan los residuos?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "A un gestor autorizado"
+            },
+            {
+              "id": "b",
+              "texto": "Al vecino"
+            },
+            {
+              "id": "c",
+              "texto": "Al transportista del proveedor siempre"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Hay que comprobar sus permisos.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t33-4-residuos-3",
+          "tipo": "test",
+          "enunciado": "¿Qué norma internacional certifica la gestión ambiental?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El packing list"
+            },
+            {
+              "id": "b",
+              "texto": "ISO 14001"
+            },
+            {
+              "id": "c",
+              "texto": "El PERT"
+            }
+          ],
+          "correcta": "b",
+          "explicacion": "Es un sistema de mejora continua.",
+          "origen": "nexus"
+        }
+      ]
+    },
+    {
+      "id": "t3-3-l4-energia",
+      "tipo": "tarjetas",
+      "titulo": "Eficiencia energética y recursos",
+      "emoji": "💡",
+      "estado": "completo",
+      "paginas": "24–25",
+      "examen": true,
+      "siglas": [
+        "LED"
+      ],
+      "ideaClave": "Se trata de gastar menos sin trabajar peor.",
+      "textoOficial": [],
+      "enCorto": [
+        "También cuentan el agua (fugas, bajo consumo) y los envases (sin sobreembalaje)."
+      ],
+      "concepto": {
+        "termino": "Eficiencia energética",
+        "definicion": "Hacer el mismo trabajo con menos energía y materiales, gracias a mejoras técnicas, de organización y de hábitos.",
+        "claves": [
+          "mismo trabajo con menos energía"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "💡",
+          "titulo": "Luz y clima",
+          "textoOficial": [],
+          "enCorto": [
+            "LED con sensores, luz natural, buen aislamiento y zonas separadas."
+          ],
+          "escena": "t3-3/ene-luz.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "🔌",
+          "titulo": "Equipos y espacio",
+          "textoOficial": [],
+          "enCorto": [
+            "Carretillas eléctricas, equipos eficientes y zonas concentradas."
+          ],
+          "escena": "t3-3/ene-equipos.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "☀️",
+          "titulo": "Renovables",
+          "textoOficial": [],
+          "enCorto": [
+            "Placas solares en el tejado para consumo propio."
+          ],
+          "escena": "t3-3/ene-solar.jpg"
+        },
+        {
+          "id": "i4",
+          "emoji": "📊",
+          "titulo": "Medir y formar",
+          "textoOficial": [],
+          "enCorto": [
+            "Contadores por zonas y buenos hábitos: apagar y cerrar puertas."
+          ],
+          "escena": "t3-3/ene-medir.jpg"
+        }
+      ],
+      "ejemplo": "Una puerta de cámara abierta media hora tira más energía que muchas bombillas encendidas.",
+      "ojo": "Hay mejoras de tres tipos: técnicas, de organización y de comportamiento.",
+      "rapida": {
+        "pregunta": "¿Qué ahorra energía en iluminación?",
+        "opciones": [
+          "Dejar todo encendido",
+          "Usar LED",
+          "Poner sensores de presencia",
+          "Aprovechar la luz natural"
+        ],
+        "correctas": [
+          1,
+          2,
+          3
+        ],
+        "explicacion": "La luz encendida sin necesidad es derroche."
+      },
+      "puente": "Y todo junto forma un almacén sostenible."
+    },
+    {
+      "id": "t3-3-l4-sostenible",
+      "tipo": "tarjetas",
+      "titulo": "Buenas prácticas para un almacén sostenible",
+      "emoji": "🌿",
+      "estado": "completo",
+      "paginas": "25–27",
+      "examen": true,
+      "siglas": [
+        "SGA"
+      ],
+      "ideaClave": "Lo que es bueno para el planeta suele ahorrar pasos, kilómetros y dinero.",
+      "textoOficial": [],
+      "enCorto": [
+        "Mejoran a la vez el medio ambiente, los costes, la seguridad y el servicio."
+      ],
+      "concepto": {
+        "termino": "Almacén sostenible",
+        "definicion": "El que reduce su impacto ambiental y sus costes con un buen diseño, buenos flujos y menos desperdicio.",
+        "claves": [
+          "reduce su impacto ambiental y sus costes"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "➡️",
+          "titulo": "Flujos",
+          "textoOficial": [],
+          "enCorto": [
+            "De recepción a expedición sin cruces ni atascos, con rutas cortas y bien ubicado por rotación."
+          ],
+          "escena": "t3-3/sos-flujo.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "🏗️",
+          "titulo": "Layout",
+          "textoOficial": [],
+          "enCorto": [
+            "Compacto y en altura, con lo que más se mueve cerca de los muelles. Pasillos seguros y cómodos."
+          ],
+          "escena": "t3-3/sos-layout.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "🤖",
+          "titulo": "Tecnología responsable",
+          "textoOficial": [],
+          "enCorto": [
+            "Un SGA, sensores o robots evitan errores y viajes."
+          ],
+          "escena": "t3-3/sos-tecnologia.jpg"
+        },
+        {
+          "id": "i4",
+          "emoji": "🚚",
+          "titulo": "Transporte verde",
+          "textoOficial": [],
+          "enCorto": [
+            "Agrupar envíos y estar cerca del cliente."
+          ],
+          "escena": "t3-3/sos-transporte.jpg"
+        },
+        {
+          "id": "i5",
+          "emoji": "📦",
+          "titulo": "Embalaje circular",
+          "textoOficial": [],
+          "enCorto": [
+            "Reutilizable, reciclado y sin exceso. Menos roturas, menos residuos."
+          ],
+          "escena": "t3-3/sos-embalaje.jpg"
+        }
+      ],
+      "ejemplo": "Juntas tres envíos a la misma ciudad en un camión: dos viajes menos.",
+      "ojo": "Si una medida quita viajes, metros o envases, es sostenible.",
+      "rapida": {
+        "pregunta": "¿Dónde conviene poner los productos que más se mueven?",
+        "opciones": [
+          "En el rincón más alejado",
+          "En otra nave",
+          "Cerca de los muelles"
+        ],
+        "correctas": [
+          2
+        ],
+        "explicacion": "Así se acortan los desplazamientos."
+      }
+    }
+  ],
+  "resumen": [
+    "La Ley 7/2022 obliga a prevenir residuos, separarlos y entregarlos a un gestor autorizado.",
+    "La jerarquía de residuos es prevenir, reutilizar, reciclar, valorizar y eliminar.",
+    "La energía se ahorra con luz LED, buen aislamiento, equipos eficientes y renovables.",
+    "Un almacén sostenible acorta recorridos, aprovecha la altura, agrupa envíos y reutiliza embalajes."
+  ],
+  "chuleta": [
+    {
+      "emoji": "📜",
+      "concepto": "Ley clave",
+      "clave": "♻️ 7/2022: prevenir, separar y entregar a gestor"
+    },
+    {
+      "emoji": "🏅",
+      "concepto": "Certificado",
+      "clave": "🌍 ISO 14001"
+    },
+    {
+      "emoji": "🔢",
+      "concepto": "Jerarquía de residuos",
+      "clave": "1️⃣ Prevenir ➜ 2️⃣ reutilizar ➜ 3️⃣ reciclar ➜ 4️⃣ valorizar ➜ 5️⃣ eliminar"
+    },
+    {
+      "emoji": "☣️",
+      "concepto": "Peligrosos",
+      "clave": "🚫 Nunca mezclados · 📄 con registro"
+    },
+    {
+      "emoji": "💡",
+      "concepto": "Luz",
+      "clave": "🔆 LED ➕ 👋 sensores ➕ ☀️ luz natural"
+    },
+    {
+      "emoji": "🏗️",
+      "concepto": "Layout sostenible",
+      "clave": "⬆️ Aprovechar la altura · ⬇️ menos metros que climatizar"
+    },
+    {
+      "emoji": "🚚",
+      "concepto": "Transporte",
+      "clave": "📦 Agrupar envíos · 📍 almacenes cerca"
+    }
+  ],
+  "repaso": [
+    {
+      "id": "t33-4-r1",
+      "tipo": "test",
+      "enunciado": "¿Qué busca la economía circular?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Usar y tirar"
+        },
+        {
+          "id": "b",
+          "texto": "Transportar en círculo"
+        },
+        {
+          "id": "c",
+          "texto": "Alargar la vida de los materiales"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "Se evita, se reutiliza y se recicla.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t33-4-r2",
+      "tipo": "test",
+      "enunciado": "¿Cuál es el orden correcto de la jerarquía de residuos?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Prevenir, reutilizar, reciclar, valorizar, eliminar"
+        },
+        {
+          "id": "b",
+          "texto": "Reciclar, prevenir, eliminar, reutilizar, valorizar"
+        },
+        {
+          "id": "c",
+          "texto": "Eliminar, reciclar, prevenir, valorizar, reutilizar"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Va de la mejor opción a la peor.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t33-4-r3",
+      "tipo": "test",
+      "enunciado": "¿Cómo se guardan los residuos peligrosos?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Poco tiempo, con contención y sin mezclar"
+        },
+        {
+          "id": "b",
+          "texto": "Sin etiqueta"
+        },
+        {
+          "id": "c",
+          "texto": "Mezclados con el cartón"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Y con sus fichas de seguridad.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t33-4-r4",
+      "tipo": "test",
+      "enunciado": "¿Qué aporta un layout compacto en altura?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Más consumo"
+        },
+        {
+          "id": "b",
+          "texto": "Menos superficie que iluminar y climatizar"
+        },
+        {
+          "id": "c",
+          "texto": "Más pasillos"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Aprovecha mejor el volumen.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t33-4-r5",
+      "tipo": "test",
+      "enunciado": "¿Cómo se reduce la huella del transporte?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Alejando los almacenes"
+        },
+        {
+          "id": "b",
+          "texto": "Agrupando envíos"
+        },
+        {
+          "id": "c",
+          "texto": "Haciendo más viajes vacíos"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Menos viajes y menos kilómetros.",
+      "origen": "nexus"
+    }
+  ]
+}

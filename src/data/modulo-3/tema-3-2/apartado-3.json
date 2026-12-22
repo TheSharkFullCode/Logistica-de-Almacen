@@ -1,0 +1,1468 @@
+{
+  "id": "t3-2-l3",
+  "numero": 3,
+  "titulo": "El papel de las nuevas tecnologías en la organización del trabajo: herramientas disponibles",
+  "emoji": "💻",
+  "guia": {
+    "aprenderas": [
+      "Por qué un móvil normal no sustituye a una PDA industrial.",
+      "Qué es un ERP, de dónde viene, cómo se implanta y qué módulos tiene.",
+      "Qué diferencia a un ERP de un CRM."
+    ],
+    "orden": [
+      "1️⃣ PDA, intranet y ERP → pausa ☕",
+      "2️⃣ Implantar un ERP → pausa ☕",
+      "3️⃣ Módulos, software libre y CRM → pausa ☕",
+      "4️⃣ Project y organizadores → truco y test"
+    ],
+    "comoEstudiar": [
+      "El protagonista es el ERP: si vas con prisa, céntrate en las misiones 1, 2 y 3."
+    ]
+  },
+  "bloques": [
+    {
+      "id": "t3-2-l3-pda",
+      "tipo": "tarjetas",
+      "titulo": "Las PDA",
+      "emoji": "📱",
+      "estado": "completo",
+      "paginas": "12–17",
+      "examen": true,
+      "siglas": [
+        "PDA"
+      ],
+      "ideaClave": "Un móvil sirve en la oficina; en el almacén se cae, se moja y se queda sin batería.",
+      "textoOficial": [],
+      "enCorto": [
+        "Nacieron como agendas electrónicas en los años ochenta. En el uso diario, el móvil inteligente las ha sustituido.",
+        "Hoy tienen pantalla táctil, memoria y conexión sin cables. Las industriales funcionan sobre todo con Windows o Android.",
+        "La tecnología suele llegar primero al consumidor y luego a la industria: es la consumerización."
+      ],
+      "concepto": {
+        "termino": "PDA",
+        "definicion": "Ordenador de mano que empezó como agenda personal y que en el almacén se usa para leer, consultar y registrar datos.",
+        "claves": [
+          "Ordenador de mano",
+          "leer, consultar y registrar datos"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "💪",
+          "titulo": "Robusta",
+          "textoOficial": [],
+          "enCorto": [
+            "Aguanta polvo, agua, vibraciones y golpes."
+          ],
+          "escena": "t3-2/pda-robusta.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "🔌",
+          "titulo": "Integrada",
+          "textoOficial": [],
+          "enCorto": [
+            "Lleva dentro el lector y lo que haga falta."
+          ],
+          "escena": "t3-2/pda-integrada.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "🔋",
+          "titulo": "Batería larga",
+          "textoOficial": [],
+          "enCorto": [
+            "Resiste un turno entero de uso intenso."
+          ],
+          "escena": "t3-2/pda-bateria.jpg"
+        }
+      ],
+      "ejemplo": "Tu móvil no aguantaría leer 800 códigos en un turno con guantes y a −18 °C.",
+      "ojo": "Si preguntan si las PDA están obsoletas en la industria, el curso responde que no.",
+      "rapida": {
+        "pregunta": "¿Qué se pide a un dispositivo industrial?",
+        "opciones": [
+          "Robustez",
+          "Periféricos integrados",
+          "Más duración de batería",
+          "Que sea muy fino"
+        ],
+        "correctas": [
+          0,
+          1,
+          2
+        ],
+        "explicacion": "Lo fino no ayuda a resistir golpes."
+      },
+      "puente": "Del aparato pasamos a la red de la empresa."
+    },
+    {
+      "id": "t3-2-l3-intranet",
+      "tipo": "tarjetas",
+      "titulo": "La intranet corporativa",
+      "emoji": "🔒",
+      "estado": "completo",
+      "paginas": "17–20",
+      "ideaClave": "Es como internet, pero solo para la gente de casa.",
+      "textoOficial": [],
+      "enCorto": [
+        "Internet nació, según el curso, al abrir al mundo una red privada de universidades.",
+        "La intranet basada en web pierde peso con la nube, porque gestiona los archivos de forma muy básica, y deja sitio al ERP."
+      ],
+      "concepto": {
+        "termino": "Intranet",
+        "definicion": "Red privada que permite a los miembros de una empresa compartir recursos e información.",
+        "claves": [
+          "Red privada",
+          "compartir recursos e información"
+        ]
+      },
+      "escena": "t3-2/intranet.jpg",
+      "disposicion": "desplegable",
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "🏠",
+          "titulo": "Trabajar desde cualquier lugar",
+          "textoOficial": [],
+          "enCorto": [
+            "Sin ella es difícil."
+          ]
+        },
+        {
+          "id": "i2",
+          "emoji": "🔎",
+          "titulo": "Encontrar la información",
+          "textoOficial": [],
+          "enCorto": [
+            "Evita perder tiempo buscando."
+          ]
+        },
+        {
+          "id": "i3",
+          "emoji": "📧",
+          "titulo": "Menos correos",
+          "textoOficial": [],
+          "enCorto": [
+            "No todo tiene que ir por email."
+          ]
+        },
+        {
+          "id": "i4",
+          "emoji": "⚙️",
+          "titulo": "Procesos automáticos",
+          "textoOficial": [],
+          "enCorto": [
+            "Menos pasos a mano."
+          ]
+        },
+        {
+          "id": "i5",
+          "emoji": "🗂️",
+          "titulo": "Un solo archivo",
+          "textoOficial": [],
+          "enCorto": [
+            "Sin copias repetidas ni descontrol."
+          ]
+        },
+        {
+          "id": "i6",
+          "emoji": "🧠",
+          "titulo": "El conocimiento se queda",
+          "textoOficial": [],
+          "enCorto": [
+            "No se va con quien deja la empresa."
+          ]
+        }
+      ],
+      "ejemplo": "El plan de vacaciones está en un único sitio, y no en doce correos con doce versiones.",
+      "ojo": "Intra significa dentro: red de puertas adentro.",
+      "rapida": {
+        "pregunta": "¿Qué distingue a una intranet de una web normal?",
+        "opciones": [
+          "Que es privada",
+          "Que no usa ordenadores",
+          "Que es más grande"
+        ],
+        "correctas": [
+          0
+        ],
+        "explicacion": "Solo la usan los miembros de la empresa."
+      },
+      "puente": "El paso siguiente es un sistema que lo junta todo: el ERP."
+    },
+    {
+      "id": "t3-2-l3-erp",
+      "tipo": "tarjetas",
+      "titulo": "Qué es un ERP",
+      "emoji": "🧩",
+      "estado": "completo",
+      "paginas": "20–22, 32–34",
+      "examen": true,
+      "siglas": [
+        "ERP"
+      ],
+      "ideaClave": "Un solo programa para toda la empresa: si vendes, el almacén y contabilidad lo saben al momento.",
+      "textoOficial": [],
+      "enCorto": [
+        "Sus objetivos: optimizar procesos, dar acceso a la información, compartirla entre todos y quitar datos y operaciones que sobran.",
+        "El PDF también lo llama «Enterprise Resources Program», pero el nombre habitual es Planning, y así aparece más adelante."
+      ],
+      "concepto": {
+        "termino": "ERP",
+        "definicion": "Sistema de gestión que integra en una sola aplicación la información y los procesos de todas las áreas de la empresa.",
+        "claves": [
+          "integra en una sola aplicación",
+          "todas las áreas"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "🧱",
+          "titulo": "Modular",
+          "textoOficial": [],
+          "enCorto": [
+            "Se instalan solo las piezas que hacen falta y se puede ir por etapas."
+          ],
+          "escena": "t3-2/erp-modular.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "🎚️",
+          "titulo": "Configurable",
+          "textoOficial": [],
+          "enCorto": [
+            "Se adapta a cada empresa. Una divide lotes y otra no."
+          ],
+          "escena": "t3-2/erp-configurable.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "🗄️",
+          "titulo": "Una sola base de datos",
+          "textoOficial": [],
+          "enCorto": [
+            "Los datos se meten una vez y son iguales para todos."
+          ],
+          "escena": "t3-2/erp-datos.jpg"
+        }
+      ],
+      "ejemplo": "Vendes una bici: baja el stock, sale la factura y se apunta el ingreso, sin que nadie lo copie.",
+      "ojo": "Dos palabras lo distinguen de otros programas: modular y configurable.",
+      "rapida": {
+        "pregunta": "¿Qué dos rasgos distinguen a un ERP?",
+        "opciones": [
+          "Es configurable",
+          "Es solo para contabilidad",
+          "Es modular"
+        ],
+        "correctas": [
+          0,
+          2
+        ],
+        "explicacion": "Cubre todas las áreas, no solo una."
+      },
+      "puente": "No apareció de la nada: tiene un abuelo."
+    },
+    {
+      "id": "t3-2-l3-origen",
+      "tipo": "pasos",
+      "titulo": "El origen: del MRP al ERP",
+      "emoji": "👴",
+      "estado": "completo",
+      "paginas": "23–29",
+      "examen": true,
+      "siglas": [
+        "MRP",
+        "ERP"
+      ],
+      "ideaClave": "Empezó contando materiales y acabó gestionando la empresa entera.",
+      "textoOficial": [],
+      "enCorto": [
+        "Las multinacionales usaban un programa distinto en cada país y no podían juntar sus cuentas."
+      ],
+      "concepto": {
+        "termino": "MRP",
+        "definicion": "Sistema que calcula qué materiales hacen falta para producir y cuándo hay que pedirlos. Es el antecesor del ERP.",
+        "claves": [
+          "qué materiales hacen falta",
+          "cuándo hay que pedirlos",
+          "antecesor del ERP"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "1️⃣",
+          "titulo": "MRP",
+          "textoOficial": [],
+          "enCorto": [
+            "Solo planificaba materiales y tiempos de pedido."
+          ]
+        },
+        {
+          "id": "i2",
+          "emoji": "2️⃣",
+          "titulo": "MRP ampliado",
+          "textoOficial": [],
+          "enCorto": [
+            "Suma inventario, compras, planta y finanzas."
+          ]
+        },
+        {
+          "id": "i3",
+          "emoji": "3️⃣",
+          "titulo": "ERP",
+          "textoOficial": [],
+          "enCorto": [
+            "La competencia mundial pide un sistema para todo."
+          ]
+        },
+        {
+          "id": "i4",
+          "emoji": "4️⃣",
+          "titulo": "SAP",
+          "textoOficial": [],
+          "enCorto": [
+            "La empresa alemana ofrece un programa por módulos que vale para cada país."
+          ]
+        },
+        {
+          "id": "i5",
+          "emoji": "5️⃣",
+          "titulo": "Consultoras",
+          "textoOficial": [],
+          "enCorto": [
+            "Lo venden e implantan. Su trabajo cuesta entre 3 y 7 veces lo que vale el programa."
+          ]
+        },
+        {
+          "id": "i6",
+          "emoji": "6️⃣",
+          "titulo": "Más fabricantes",
+          "textoOficial": [],
+          "enCorto": [
+            "Otras empresas lanzan los suyos y nace el mercado de los ERP."
+          ]
+        }
+      ],
+      "ejemplo": "Es como pasar de una lista de la compra a una aplicación que lleva toda la casa.",
+      "ojo": "M de materiales, E de empresa: la primera letra te dice cuánto abarca cada uno.",
+      "rapida": {
+        "pregunta": "¿Qué planificaba el MRP original?",
+        "opciones": [
+          "Las nóminas",
+          "Los materiales",
+          "La publicidad"
+        ],
+        "correctas": [
+          1
+        ],
+        "explicacion": "Después se fue ampliando."
+      },
+      "puente": "Suena bien, pero implantarlo no es cosa de una tarde.",
+      "pausa": [
+        {
+          "id": "pz-t32-3-origen-1",
+          "tipo": "test",
+          "enunciado": "¿Por qué no basta un móvil normal en el almacén?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque no se puede programar"
+            },
+            {
+              "id": "b",
+              "texto": "Porque no tiene pantalla"
+            },
+            {
+              "id": "c",
+              "texto": "Porque el entorno es mucho más duro"
+            }
+          ],
+          "correcta": "c",
+          "explicacion": "Hay golpes, polvo, agua y uso intensivo.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t32-3-origen-2",
+          "tipo": "test",
+          "enunciado": "¿Qué es una intranet?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Una red privada de la empresa"
+            },
+            {
+              "id": "b",
+              "texto": "Un programa de nóminas"
+            },
+            {
+              "id": "c",
+              "texto": "Un tipo de carretilla"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Comparte recursos entre sus miembros.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t32-3-origen-3",
+          "tipo": "test",
+          "enunciado": "¿De qué sistema viene el ERP?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Del CRM"
+            },
+            {
+              "id": "b",
+              "texto": "Del FIFO"
+            },
+            {
+              "id": "c",
+              "texto": "Del MRP"
+            }
+          ],
+          "correcta": "c",
+          "explicacion": "Usa su misma lógica, ampliada.",
+          "origen": "nexus"
+        }
+      ]
+    },
+    {
+      "id": "t3-2-l3-etapas",
+      "tipo": "pasos",
+      "titulo": "Cómo se implanta un ERP",
+      "emoji": "🪜",
+      "estado": "completo",
+      "paginas": "29–31",
+      "examen": true,
+      "siglas": [
+        "ERP"
+      ],
+      "ideaClave": "Cambiar de ERP es cambiar todas las herramientas de la empresa a la vez: mejor sin prisas.",
+      "textoOficial": [],
+      "enCorto": [
+        "El motivo para hacerlo es ser más competitivos: más productividad, calidad y servicio, con menos costes.",
+        "Hay once tareas antes, durante y después: van desde definir los resultados que se buscan hasta auditar el sistema."
+      ],
+      "concepto": {
+        "termino": "Implantación de un ERP",
+        "definicion": "Proceso por etapas para sustituir los programas de la empresa por un sistema único y adaptarlo a ella.",
+        "claves": [
+          "por etapas",
+          "sistema único"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "🤔",
+          "titulo": "Necesidad",
+          "textoOficial": [],
+          "enCorto": [
+            "Ver cómo está la empresa y conseguir que toda la dirección esté de acuerdo."
+          ]
+        },
+        {
+          "id": "i2",
+          "emoji": "🔍",
+          "titulo": "Selección",
+          "textoOficial": [],
+          "enCorto": [
+            "Quién decide, con qué criterios y qué opción aporta más."
+          ]
+        },
+        {
+          "id": "i3",
+          "emoji": "🛠️",
+          "titulo": "Implementación",
+          "textoOficial": [],
+          "enCorto": [
+            "Instalarlo y adaptarlo."
+          ]
+        },
+        {
+          "id": "i4",
+          "emoji": "🚀",
+          "titulo": "Puesta en marcha",
+          "textoOficial": [],
+          "enCorto": [
+            "Empezar a usarlo de verdad."
+          ]
+        },
+        {
+          "id": "i5",
+          "emoji": "📊",
+          "titulo": "Impacto",
+          "textoOficial": [],
+          "enCorto": [
+            "Ver qué ha cambiado en la organización."
+          ]
+        }
+      ],
+      "ejemplo": "Es como mudarte de casa: decides si hace falta, buscas, preparas, te mudas y compruebas cómo vives.",
+      "ojo": "El primer paso no es elegir programa: es comprobar que hace falta.",
+      "rapida": {
+        "pregunta": "¿Cuál es la primera etapa?",
+        "opciones": [
+          "Seleccionar la solución",
+          "Ponerlo en marcha",
+          "Establecer la necesidad del cambio"
+        ],
+        "correctas": [
+          2
+        ],
+        "explicacion": "Con el consenso de la dirección."
+      },
+      "puente": "Y hay dos caminos para hacerlo."
+    },
+    {
+      "id": "t3-2-l3-bob",
+      "tipo": "tabla",
+      "titulo": "Integrado o Best of Breed",
+      "emoji": "🥇",
+      "estado": "completo",
+      "paginas": "35–37",
+      "examen": true,
+      "siglas": [
+        "TMS",
+        "VMI"
+      ],
+      "ideaClave": "O un traje completo de una marca, o la mejor prenda de cada tienda.",
+      "textoOficial": [],
+      "enCorto": [
+        "Best of Breed significa «lo mejor de cada clase».",
+        "Cuanto más grande es la empresa, más ventaja tiene lo integrado.",
+        "Un ERP integrado puede incluir también el transporte (TMS) o el inventario gestionado por el proveedor (VMI)."
+      ],
+      "concepto": {
+        "termino": "Best of Breed (BoB)",
+        "definicion": "Elegir para cada actividad el programa especializado que mejor encaja, en lugar de un sistema único para todo.",
+        "claves": [
+          "para cada actividad",
+          "programa especializado"
+        ]
+      },
+      "escena": "t3-2/bob.jpg",
+      "tabla": {
+        "columnas": [
+          "",
+          "ERP integrado",
+          "Best of Breed"
+        ],
+        "filas": [
+          [
+            "Implantación",
+            "Todos los módulos a la vez, 12–18 meses",
+            "Poco a poco"
+          ],
+          [
+            "Coste y tiempo total",
+            "Menor, si hay recursos",
+            "Mayor"
+          ],
+          [
+            "Aprendizaje",
+            "Un solo sistema",
+            "Cada programa es distinto"
+          ],
+          [
+            "Adaptación",
+            "Menos flexible, necesita consultores",
+            "Más flexible"
+          ],
+          [
+            "Información",
+            "Uniforme en toda la empresa",
+            "Unirla es caro y se puede perder"
+          ]
+        ]
+      },
+      "ejemplo": "Un taller pequeño usa un programa de facturas y otro de citas. Una cadena de 200 talleres quiere uno solo.",
+      "ojo": "Integrado, uniforme. Best of Breed, a medida.",
+      "rapida": {
+        "pregunta": "¿Qué ventajas tiene el Best of Breed?",
+        "opciones": [
+          "La información es más uniforme",
+          "Se puede implantar poco a poco",
+          "Se adapta mejor"
+        ],
+        "correctas": [
+          1,
+          2
+        ],
+        "explicacion": "La uniformidad es la ventaja del sistema integrado."
+      },
+      "puente": "¿Compensa tanto esfuerzo?"
+    },
+    {
+      "id": "t3-2-l3-beneficios",
+      "tipo": "tarjetas",
+      "titulo": "Los beneficios de un ERP",
+      "emoji": "📈",
+      "estado": "completo",
+      "paginas": "37–39",
+      "examen": true,
+      "siglas": [
+        "ERP"
+      ],
+      "ideaClave": "Se nota en cuatro sitios: almacén, personal, ventas y cobros.",
+      "textoOficial": [],
+      "enCorto": [
+        "Las cifras son las que da el curso."
+      ],
+      "concepto": {
+        "termino": "Beneficio de un ERP",
+        "definicion": "Mejora en inventarios, costes, servicio y cobros por trabajar todos con la misma información.",
+        "claves": [
+          "trabajar todos con la misma información"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "📦",
+          "titulo": "Menos inventario",
+          "textoOficial": [],
+          "enCorto": [
+            "Hasta un 20 % menos. La integración con proveedores suma un 1–2 % más."
+          ],
+          "escena": "t3-2/ben-inventario.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "👷",
+          "titulo": "Menos coste de personal",
+          "textoOficial": [],
+          "enCorto": [
+            "Alrededor de un 10 %, sobre todo en administración: menos horas extra y menos trabajo repetido."
+          ],
+          "escena": "t3-2/ben-personal.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "😊",
+          "titulo": "Mejor servicio",
+          "textoOficial": [],
+          "enCorto": [
+            "Se cumplen los plazos. En el mejor caso, un 10 % más de ventas."
+          ],
+          "escena": "t3-2/ben-servicio.jpg"
+        },
+        {
+          "id": "i4",
+          "emoji": "💶",
+          "titulo": "Cobros más rápidos",
+          "textoOficial": [],
+          "enCorto": [
+            "Las facturas salen antes. Los impagos bajan un 18 %."
+          ],
+          "escena": "t3-2/ben-cobros.jpg"
+        }
+      ],
+      "ejemplo": "Con 100.000 € de inventario, un 20 % menos son 20.000 € que dejan de estar parados.",
+      "ojo": "Recuerda las cifras en orden: 20 inventario, 10 personal, 10 ventas y 18 impagos.",
+      "rapida": {
+        "pregunta": "¿Hasta cuánto se puede reducir el inventario con un ERP, según el curso?",
+        "opciones": [
+          "20 %",
+          "2 %",
+          "50 %"
+        ],
+        "correctas": [
+          0
+        ],
+        "explicacion": "Gracias a una mejor planificación."
+      },
+      "puente": "Abramos el ERP para ver sus piezas.",
+      "pausa": [
+        {
+          "id": "pz-t32-3-beneficios-1",
+          "tipo": "test",
+          "enunciado": "¿Cuánto suele durar la implantación de un ERP integrado?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Entre 12 y 18 meses"
+            },
+            {
+              "id": "b",
+              "texto": "10 años"
+            },
+            {
+              "id": "c",
+              "texto": "Una semana"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Todos los módulos dependen unos de otros.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t32-3-beneficios-2",
+          "tipo": "test",
+          "enunciado": "Elegir el mejor programa para cada actividad se llama…",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Intranet"
+            },
+            {
+              "id": "b",
+              "texto": "Just in time"
+            },
+            {
+              "id": "c",
+              "texto": "Best of Breed"
+            }
+          ],
+          "correcta": "c",
+          "explicacion": "Es la alternativa al sistema integrado.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t32-3-beneficios-3",
+          "tipo": "test",
+          "enunciado": "¿Dónde se ahorra más mano de obra con un ERP?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "En el personal administrativo"
+            },
+            {
+              "id": "b",
+              "texto": "En los centros de distribución"
+            },
+            {
+              "id": "c",
+              "texto": "En mantenimiento"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Es lo que señala el tema.",
+          "origen": "nexus"
+        }
+      ]
+    },
+    {
+      "id": "t3-2-l3-modulos",
+      "tipo": "tarjetas",
+      "titulo": "Los módulos de un ERP",
+      "emoji": "🧱",
+      "estado": "completo",
+      "paginas": "39–51",
+      "examen": true,
+      "siglas": [
+        "ERP"
+      ],
+      "ideaClave": "Cada departamento tiene su pieza, y todas comparten los mismos datos.",
+      "textoOficial": [],
+      "enCorto": [
+        "El primero que se instala suele ser el de finanzas. Después se añaden los demás según el tipo de empresa."
+      ],
+      "concepto": {
+        "termino": "Módulo de un ERP",
+        "definicion": "Parte del sistema que cubre un área de la empresa y que se puede instalar por separado.",
+        "claves": [
+          "cubre un área",
+          "instalar por separado"
+        ]
+      },
+      "escena": "t3-2/modulos.jpg",
+      "disposicion": "desplegable",
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "💰",
+          "titulo": "Finanzas",
+          "textoOficial": [],
+          "enCorto": [
+            "Contabilidad, cobros, pagos, facturas, impuestos y tesorería."
+          ]
+        },
+        {
+          "id": "i2",
+          "emoji": "👥",
+          "titulo": "Recursos humanos",
+          "textoOficial": [],
+          "enCorto": [
+            "Personal, nóminas, tiempos y desarrollo."
+          ]
+        },
+        {
+          "id": "i3",
+          "emoji": "🏭",
+          "titulo": "Producción",
+          "textoOficial": [],
+          "enCorto": [
+            "Materiales, control de planta, calidad y costes."
+          ]
+        },
+        {
+          "id": "i4",
+          "emoji": "🛒",
+          "titulo": "Compras",
+          "textoOficial": [],
+          "enCorto": [
+            "Ofertas, solicitudes, contratos, proveedores y tarifas."
+          ]
+        },
+        {
+          "id": "i5",
+          "emoji": "🚚",
+          "titulo": "Ventas y distribución",
+          "textoOficial": [],
+          "enCorto": [
+            "Preventa, presupuestos, pedidos, envíos y facturas."
+          ]
+        },
+        {
+          "id": "i6",
+          "emoji": "🔧",
+          "titulo": "Mantenimiento de planta",
+          "textoOficial": [],
+          "enCorto": [
+            "Revisiones preventivas y seguimiento de equipos."
+          ]
+        },
+        {
+          "id": "i7",
+          "emoji": "📦",
+          "titulo": "Gestión de materiales",
+          "textoOficial": [],
+          "enCorto": [
+            "Qué inventario hace falta, cómo reponerlo y cómo va."
+          ]
+        },
+        {
+          "id": "i8",
+          "emoji": "📣",
+          "titulo": "Marketing",
+          "textoOficial": [],
+          "enCorto": [
+            "Clientes potenciales y actividad comercial."
+          ]
+        },
+        {
+          "id": "i9",
+          "emoji": "🏅",
+          "titulo": "Calidad",
+          "textoOficial": [],
+          "enCorto": [
+            "Planificar, inspeccionar y controlar."
+          ]
+        }
+      ],
+      "ejemplo": "Una panadería empieza con finanzas y compras. Al abrir tres tiendas, añade ventas.",
+      "ojo": "El orden de entrada es fácil: primero el dinero.",
+      "rapida": {
+        "pregunta": "¿Qué módulo se suele instalar primero?",
+        "opciones": [
+          "Marketing",
+          "Calidad",
+          "Finanzas"
+        ],
+        "correctas": [
+          2
+        ],
+        "explicacion": "Los demás se integran después."
+      },
+      "puente": "¿Y se paga o es gratis?"
+    },
+    {
+      "id": "t3-2-l3-libre",
+      "tipo": "tarjetas",
+      "titulo": "ERP de pago o de código abierto",
+      "emoji": "🆓",
+      "estado": "completo",
+      "paginas": "51–53",
+      "ideaClave": "Gratis no significa peor: muchos ojos revisan el código.",
+      "textoOficial": [],
+      "enCorto": [
+        "De pago, el curso cita SAP, Oracle y Microsoft Dynamics. De código abierto, OpenBravo y OpenERP."
+      ],
+      "concepto": {
+        "termino": "Software libre",
+        "definicion": "Programa cuyo código se puede ver y modificar, casi siempre con licencia gratuita.",
+        "claves": [
+          "código se puede ver y modificar",
+          "licencia gratuita"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "💶",
+          "titulo": "Precio",
+          "textoOficial": [],
+          "enCorto": [
+            "La licencia suele ser gratis."
+          ],
+          "escena": "t3-2/lib-precio.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "👀",
+          "titulo": "Acceso al código",
+          "textoOficial": [],
+          "enCorto": [
+            "Puedes ver cómo funciona y cambiarlo."
+          ],
+          "escena": "t3-2/lib-codigo.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "👥",
+          "titulo": "Comunidad",
+          "textoOficial": [],
+          "enCorto": [
+            "Muchos expertos lo revisan y mejoran su seguridad."
+          ],
+          "escena": "t3-2/lib-comunidad.jpg"
+        }
+      ],
+      "ejemplo": "Es como una receta que puedes leer, cambiar y mejorar, frente a un plato precocinado.",
+      "ojo": "Son tres ventajas: precio, código y comunidad.",
+      "rapida": {
+        "pregunta": "¿Cuáles son las ventajas del software libre?",
+        "opciones": [
+          "El precio",
+          "Que nadie lo revisa",
+          "La comunidad",
+          "El acceso al código"
+        ],
+        "correctas": [
+          0,
+          2,
+          3
+        ],
+        "explicacion": "Justo lo contrario: lo revisa mucha gente."
+      },
+      "puente": "Falta alguien importante en todo esto: el cliente."
+    },
+    {
+      "id": "t3-2-l3-crm",
+      "tipo": "tarjetas",
+      "titulo": "ERP y CRM",
+      "emoji": "💬",
+      "estado": "completo",
+      "paginas": "53–54",
+      "examen": true,
+      "siglas": [
+        "ERP",
+        "CRM"
+      ],
+      "ideaClave": "El ERP sabe cuánto te debe el cliente; el CRM sabe cómo es.",
+      "textoOficial": [],
+      "enCorto": [
+        "Son complementarios: con un buen ERP y un buen CRM se conoce el negocio y a quien compra."
+      ],
+      "concepto": {
+        "termino": "CRM",
+        "definicion": "Sistema para gestionar la relación con el cliente: qué necesita, qué prefiere y cuándo se ha hablado con él.",
+        "claves": [
+          "relación con el cliente",
+          "qué necesita, qué prefiere"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "⚙️",
+          "titulo": "ERP",
+          "textoOficial": [],
+          "enCorto": [
+            "Producción, facturas, cobros y contabilidad."
+          ],
+          "escena": "t3-2/crm-erp.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "💬",
+          "titulo": "CRM",
+          "textoOficial": [],
+          "enCorto": [
+            "Preferencias, conversaciones, último pedido y mensajes enviados."
+          ],
+          "escena": "t3-2/crm-cliente.jpg"
+        }
+      ],
+      "ejemplo": "El ERP dice que Ana compró hace 6 meses. El CRM, que prefiere que la llamen por la tarde y le gusta el azul.",
+      "ojo": "La C es de cliente (Customer): ahí tienes la diferencia.",
+      "rapida": {
+        "pregunta": "¿Dónde miras qué prefiere un cliente y cuándo hablaste con él?",
+        "opciones": [
+          "En el CRM",
+          "En el MRP",
+          "En el ERP"
+        ],
+        "correctas": [
+          0
+        ],
+        "explicacion": "El CRM guarda la historia de la relación."
+      },
+      "puente": "Quedan dos herramientas para organizarse.",
+      "pausa": [
+        {
+          "id": "pz-t32-3-crm-1",
+          "tipo": "test",
+          "enunciado": "¿Qué permite la composición por módulos?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "No tener que pagar"
+            },
+            {
+              "id": "b",
+              "texto": "Implantar el sistema por etapas"
+            },
+            {
+              "id": "c",
+              "texto": "No usar datos"
+            }
+          ],
+          "correcta": "b",
+          "explicacion": "Se empieza por unos y se añaden otros.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t32-3-crm-2",
+          "tipo": "test",
+          "enunciado": "¿Qué gestiona un CRM?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La relación con el cliente"
+            },
+            {
+              "id": "b",
+              "texto": "Los materiales de fábrica"
+            },
+            {
+              "id": "c",
+              "texto": "El mantenimiento de equipos"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Customer Relationship Management.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t32-3-crm-3",
+          "tipo": "test",
+          "enunciado": "¿Por qué el software libre puede ser más seguro?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque es caro"
+            },
+            {
+              "id": "b",
+              "texto": "Porque es secreto"
+            },
+            {
+              "id": "c",
+              "texto": "Porque muchos expertos revisan el código"
+            }
+          ],
+          "correcta": "c",
+          "explicacion": "La comunidad detecta y corrige fallos.",
+          "origen": "nexus"
+        }
+      ]
+    },
+    {
+      "id": "t3-2-l3-project",
+      "tipo": "tarjetas",
+      "titulo": "Microsoft Project",
+      "emoji": "📅",
+      "estado": "completo",
+      "paginas": "55–60",
+      "siglas": [
+        "PERT"
+      ],
+      "ideaClave": "Sirve para ver de un vistazo qué tarea va antes, cuánto dura y quién la hace.",
+      "textoOficial": [],
+      "enCorto": [
+        "La primera versión es de 1984 y la primera para Windows, de 1990. Es de la familia Office, pero no viene incluido.",
+        "Tiene dos ediciones: Standard y Professional.",
+        "Vale para cualquier sector que trabaje con proyectos."
+      ],
+      "concepto": {
+        "termino": "Microsoft Project",
+        "definicion": "Programa para crear, seguir y controlar proyectos mediante calendarios y diagramas.",
+        "claves": [
+          "crear, seguir y controlar proyectos"
+        ]
+      },
+      "escena": "t3-2/project.jpg",
+      "disposicion": "desplegable",
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "📊",
+          "titulo": "Diagrama de Gantt",
+          "textoOficial": [],
+          "enCorto": [
+            "Cada tarea es una barra en el calendario."
+          ]
+        },
+        {
+          "id": "i2",
+          "emoji": "🕸️",
+          "titulo": "Diagrama PERT",
+          "textoOficial": [],
+          "enCorto": [
+            "Muestra qué tarea depende de otra."
+          ]
+        },
+        {
+          "id": "i3",
+          "emoji": "🚦",
+          "titulo": "Ruta crítica",
+          "textoOficial": [],
+          "enCorto": [
+            "Las tareas que, si se retrasan, retrasan todo."
+          ]
+        },
+        {
+          "id": "i4",
+          "emoji": "🥵",
+          "titulo": "Sobrecarga",
+          "textoOficial": [],
+          "enCorto": [
+            "Avisa de quién tiene demasiado trabajo."
+          ]
+        },
+        {
+          "id": "i5",
+          "emoji": "💶",
+          "titulo": "Costes",
+          "textoOficial": [],
+          "enCorto": [
+            "Calcula lo que cuesta el proyecto."
+          ]
+        },
+        {
+          "id": "i6",
+          "emoji": "👤",
+          "titulo": "Permisos",
+          "textoOficial": [],
+          "enCorto": [
+            "Cada usuario ve lo que le toca."
+          ]
+        }
+      ],
+      "ejemplo": "Montar un almacén: no puedes poner estanterías hasta que se seque el suelo. Project lo enseña.",
+      "ojo": "Gantt, barras; PERT, red de tareas.",
+      "rapida": {
+        "pregunta": "¿Qué diagrama muestra las tareas como barras en un calendario?",
+        "opciones": [
+          "La campana de Gauss",
+          "El de Gantt",
+          "El de Pareto"
+        ],
+        "correctas": [
+          1
+        ],
+        "explicacion": "Es el más conocido de Project."
+      },
+      "puente": "Y para terminar, la agenda."
+    },
+    {
+      "id": "t3-2-l3-organizadores",
+      "tipo": "tabla",
+      "titulo": "Los organizadores personales",
+      "emoji": "🗓️",
+      "estado": "completo",
+      "paginas": "60–63",
+      "ideaClave": "La agenda de papel se hizo digital y acabó dentro del móvil.",
+      "textoOficial": [],
+      "enCorto": [
+        "Además de agenda, hacen casi lo mismo que un ordenador: textos, hojas de cálculo, correo, internet, nube y programas de gestión."
+      ],
+      "concepto": {
+        "termino": "Organizador personal",
+        "definicion": "Agenda electrónica que añade funciones parecidas a las de un ordenador.",
+        "claves": [
+          "Agenda electrónica",
+          "parecidas a las de un ordenador"
+        ]
+      },
+      "escena": "t3-2/organizadores.jpg",
+      "tabla": {
+        "columnas": [
+          "Clasificación",
+          "Tipos"
+        ],
+        "filas": [
+          [
+            "Agendas, según su sistema operativo",
+            "Palm (con su propio sistema) y Pocket PC (con Windows Mobile)"
+          ],
+          [
+            "Asistentes digitales",
+            "Solo agenda con funciones de ordenador, o móvil inteligente"
+          ]
+        ]
+      },
+      "ejemplo": "Hoy tu móvil es agenda, correo, calculadora y teléfono a la vez.",
+      "ojo": "La diferencia entre los dos asistentes es una: si se puede llamar con él.",
+      "rapida": {
+        "pregunta": "¿Qué dos tipos de agendas cita el curso?",
+        "opciones": [
+          "Pocket PC",
+          "Gantt",
+          "Palm"
+        ],
+        "correctas": [
+          0,
+          2
+        ],
+        "explicacion": "Se distinguen por su sistema operativo. Gantt es un diagrama."
+      }
+    }
+  ],
+  "resumen": [
+    "La PDA industrial aguanta golpes, lleva integrado lo que necesita y su batería dura más.",
+    "La intranet es una red privada para compartir información dentro de la empresa.",
+    "El ERP reúne todas las áreas en un solo sistema, por módulos y configurable. Viene del MRP.",
+    "Se puede implantar todo integrado o elegir el mejor programa para cada área (Best of Breed).",
+    "El ERP mira hacia dentro y el CRM, hacia el cliente: se complementan.",
+    "Microsoft Project sirve para planificar proyectos con diagramas de Gantt y PERT."
+  ],
+  "chuleta": [
+    {
+      "emoji": "📱",
+      "concepto": "PDA industrial",
+      "clave": "💪 Robusta · 🔌 integrada · 🔋 batería larga"
+    },
+    {
+      "emoji": "🔒",
+      "concepto": "Intranet",
+      "clave": "🏠 Red privada de la empresa"
+    },
+    {
+      "emoji": "🧩",
+      "concepto": "ERP",
+      "clave": "🔗 Todas las áreas en un sistema · modular ➕ configurable"
+    },
+    {
+      "emoji": "👴",
+      "concepto": "De dónde viene el ERP",
+      "clave": "📦 MRP ➜ 🏢 ERP"
+    },
+    {
+      "emoji": "⏳",
+      "concepto": "Implantarlo",
+      "clave": "🗓️ De 12 a 18 meses"
+    },
+    {
+      "emoji": "🥇",
+      "concepto": "Best of Breed",
+      "clave": "🎯 El mejor programa para cada cosa"
+    },
+    {
+      "emoji": "💰",
+      "concepto": "Primer módulo",
+      "clave": "🏦 Finanzas"
+    },
+    {
+      "emoji": "🏢",
+      "concepto": "ERP o CRM",
+      "clave": "⚙️ ERP: por dentro · 💬 CRM: el cliente"
+    },
+    {
+      "emoji": "🆓",
+      "concepto": "Software libre",
+      "clave": "💶 Precio · 👀 código · 👥 comunidad"
+    },
+    {
+      "emoji": "📊",
+      "concepto": "Project",
+      "clave": "📅 Gantt · 🕸️ PERT · 🚦 ruta crítica"
+    }
+  ],
+  "repaso": [
+    {
+      "id": "t32-3-r1",
+      "tipo": "test",
+      "enunciado": "¿Cómo se llama que la tecnología llegue antes al consumidor que a la industria?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Automatización"
+        },
+        {
+          "id": "b",
+          "texto": "Obsolescencia"
+        },
+        {
+          "id": "c",
+          "texto": "Consumerización"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "Pasa con los dispositivos móviles.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t32-3-r2",
+      "tipo": "test",
+      "enunciado": "¿Cuál es un motivo para tener intranet?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Vender al público"
+        },
+        {
+          "id": "b",
+          "texto": "Evitar que se pierda el conocimiento"
+        },
+        {
+          "id": "c",
+          "texto": "Imprimir más"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "También ayuda a localizar información.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t32-3-r3",
+      "tipo": "test",
+      "enunciado": "¿Qué significa que un ERP tenga una base de datos centralizada?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que no se guarda nada"
+        },
+        {
+          "id": "b",
+          "texto": "Que todos usan los mismos datos"
+        },
+        {
+          "id": "c",
+          "texto": "Que cada área tiene la suya"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Los datos son comunes y completos.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t32-3-r4",
+      "tipo": "test",
+      "enunciado": "¿Cuánto suponen los servicios de las consultoras sobre el valor del programa?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Nada"
+        },
+        {
+          "id": "b",
+          "texto": "Entre 3 y 7 veces"
+        },
+        {
+          "id": "c",
+          "texto": "La mitad"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Adaptarlo es lo caro.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t32-3-r5",
+      "tipo": "test",
+      "enunciado": "¿A quién beneficia más un ERP integrado?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "A las más pequeñas"
+        },
+        {
+          "id": "b",
+          "texto": "A las empresas grandes"
+        },
+        {
+          "id": "c",
+          "texto": "A ninguna"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Cuanto mayor es la empresa, más ventaja.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t32-3-r6",
+      "tipo": "test",
+      "enunciado": "¿Qué módulo lleva las nóminas?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Calidad"
+        },
+        {
+          "id": "b",
+          "texto": "Compras"
+        },
+        {
+          "id": "c",
+          "texto": "Recursos humanos"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "Junto con el personal y los tiempos.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t32-3-r7",
+      "tipo": "test",
+      "enunciado": "¿Qué diferencia principal hay entre ERP y CRM?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Son lo mismo"
+        },
+        {
+          "id": "b",
+          "texto": "El ERP gestiona recursos y el CRM, la relación con el cliente"
+        },
+        {
+          "id": "c",
+          "texto": "El CRM lleva la contabilidad"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Por eso se complementan.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t32-3-r8",
+      "tipo": "test",
+      "enunciado": "¿Qué son las tareas de la ruta crítica?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Las que se pueden quitar"
+        },
+        {
+          "id": "b",
+          "texto": "Las más baratas"
+        },
+        {
+          "id": "c",
+          "texto": "Las que retrasan todo el proyecto si se retrasan"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "Hay que vigilarlas más.",
+      "origen": "nexus"
+    }
+  ]
+}

@@ -604,5 +604,155 @@
     "termino": "Benchmarking",
     "definicion": "Compararse con otras empresas usando indicadores estándar.",
     "apareceEn": "t3-1"
+  },
+  {
+    "id": "lider-informal",
+    "termino": "Líder informal",
+    "definicion": "Alguien a quien se sigue aunque no tenga cargo.",
+    "apareceEn": "t3-2"
+  },
+  {
+    "id": "organigrama",
+    "termino": "Organigrama",
+    "definicion": "Esquema de los puestos de una empresa y de quién depende cada uno.",
+    "apareceEn": "t3-2"
+  },
+  {
+    "id": "encargado-de-almacen",
+    "termino": "Encargado de almacén",
+    "definicion": "A las órdenes del jefe; puede sustituirlo.",
+    "apareceEn": "t3-2"
+  },
+  {
+    "id": "pda-industrial",
+    "termino": "PDA industrial",
+    "definicion": "Ordenador de mano resistente para el almacén.",
+    "apareceEn": "t3-2"
+  },
+  {
+    "id": "consumerizacion",
+    "termino": "Consumerización",
+    "definicion": "La tecnología llega antes al consumidor que a la industria.",
+    "apareceEn": "t3-2"
+  },
+  {
+    "id": "intranet",
+    "termino": "Intranet",
+    "definicion": "Red privada de una empresa.",
+    "apareceEn": "t3-2"
+  },
+  {
+    "id": "erp",
+    "termino": "ERP",
+    "definicion": "Sistema único que integra todas las áreas de la empresa.",
+    "apareceEn": "t3-2"
+  },
+  {
+    "id": "crm",
+    "termino": "CRM",
+    "definicion": "Sistema que gestiona la relación con el cliente.",
+    "apareceEn": "t3-2"
+  },
+  {
+    "id": "best-of-breed",
+    "termino": "Best of Breed",
+    "definicion": "Elegir el mejor programa para cada actividad.",
+    "apareceEn": "t3-2"
+  },
+  {
+    "id": "software-libre",
+    "termino": "Software libre",
+    "definicion": "Programa con código abierto y, casi siempre, gratis.",
+    "apareceEn": "t3-2"
+  },
+  {
+    "id": "diagrama-de-gantt",
+    "termino": "Diagrama de Gantt",
+    "definicion": "Calendario en el que cada tarea es una barra.",
+    "apareceEn": "t3-2"
+  },
+  {
+    "id": "ruta-critica",
+    "termino": "Ruta crítica",
+    "definicion": "Tareas que, si se retrasan, retrasan todo el proyecto.",
+    "apareceEn": "t3-2"
+  },
+  {
+    "id": "cultura-preventiva",
+    "termino": "Cultura preventiva",
+    "definicion": "Trabajar seguro de verdad, gracias a la información y la formación.",
+    "apareceEn": "t3-3"
+  },
+  {
+    "id": "accidente-de-trabajo",
+    "termino": "Accidente de trabajo",
+    "definicion": "Lesión que se sufre por el trabajo o con ocasión de él.",
+    "apareceEn": "t3-3"
+  },
+  {
+    "id": "enfermedad-profesional",
+    "termino": "Enfermedad profesional",
+    "definicion": "Deterioro lento de la salud por el trabajo.",
+    "apareceEn": "t3-3"
+  },
+  {
+    "id": "acto-inseguro",
+    "termino": "Acto inseguro",
+    "definicion": "Lo que hace una persona y puede causar un accidente.",
+    "apareceEn": "t3-3"
+  },
+  {
+    "id": "condicion-insegura",
+    "termino": "Condición insegura",
+    "definicion": "Fallo del lugar o del equipo que puede causar un accidente.",
+    "apareceEn": "t3-3"
+  },
+  {
+    "id": "riesgo-grave-e-inminente",
+    "termino": "Riesgo grave e inminente",
+    "definicion": "El que permite parar el trabajo.",
+    "apareceEn": "t3-3"
+  },
+  {
+    "id": "manipulacion-manual-de-cargas",
+    "termino": "Manipulación manual de cargas",
+    "definicion": "Levantar, colocar, empujar, arrastrar o desplazar una carga con el cuerpo.",
+    "apareceEn": "t3-3"
+  },
+  {
+    "id": "ficha-de-seguridad",
+    "termino": "Ficha de seguridad",
+    "definicion": "Documento que explica los riesgos de un producto químico y cómo protegerse.",
+    "apareceEn": "t3-3"
+  },
+  {
+    "id": "plan-de-emergencia",
+    "termino": "Plan de emergencia",
+    "definicion": "Quién y con qué se actúa ante una emergencia.",
+    "apareceEn": "t3-3"
+  },
+  {
+    "id": "punto-de-reunion",
+    "termino": "Punto de reunión",
+    "definicion": "Sitio al que se va tras evacuar.",
+    "apareceEn": "t3-3"
+  },
+  {
+    "id": "jerarquia-de-residuos",
+    "termino": "Jerarquía de residuos",
+    "definicion": "Prevenir, reutilizar, reciclar, valorizar y eliminar.",
+    "apareceEn": "t3-3"
+  },
+  {
+    "id": "gestor-autorizado",
+    "termino": "Gestor autorizado",
+    "definicion": "Empresa con permiso para recoger y tratar residuos.",
+    "apareceEn": "t3-3"
+  },
+  {
+    "id": "economia-circular",
+    "termino": "Economía circular",
+    "definicion": "Alargar la vida de los materiales para no generar residuos.",
+    "apareceEn": "t3-3"
   }
 ]

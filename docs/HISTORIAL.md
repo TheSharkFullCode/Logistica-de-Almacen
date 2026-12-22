@@ -82,3 +82,7 @@
 | 2026-12-22 | — | Evaluación 2 de la plataforma (módulo 2, intento 6/10) en `/evaluacion`. |
 | 2026-12-22 | T-77 | Aula nueva para los módulos 2 y 3: pantalla despejada con paneles desplegables, ambiente por módulo, Consejo en post-it, Truco de cuaderno, pregunta rápida, marcador, nota propia y flechas con luz. Módulo 1 sin cambios. |
 | 2026-12-22 | T-78 | Tema 2.1 montado: 2 apartados, 16 secciones, 5 pausas, 19 preguntas, 16 términos, sigla S&OP y mapa. Escrito con palabras propias y página del PDF. Imágenes pendientes (14 lotes). |
+| 2026-12-22 | T-79 | Tema 2.2 montado: 3 apartados, 24 secciones, 6 pausas, 22 preguntas. |
+| 2026-12-22 | T-80 | Tema 3.1 montado: 5 apartados, 30 secciones, 5 pausas, 31 preguntas. Cuentas recalculadas y errores del PDF avisados. |
+| 2026-12-22 | T-81 | Tema 3.2 montado: 3 apartados, 20 secciones, 4 pausas, 17 preguntas. |
+| 2026-12-22 | T-82 | Tema 3.3 montado: 4 apartados, 17 secciones, 3 pausas, 22 preguntas. Temario completo. |

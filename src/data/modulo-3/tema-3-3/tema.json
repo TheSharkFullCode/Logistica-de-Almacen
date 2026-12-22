@@ -1,0 +1,22 @@
+{
+  "id": "t3-3",
+  "codigo": "3.3",
+  "titulo": "Descripción de la prevención de riesgos en el almacén",
+  "emoji": "🦺",
+  "estado": "completo",
+  "mapa": "ilu-mapa-t3-3",
+  "objetivos": [
+    "Definir accidente de trabajo, enfermedad profesional y salud, y reconocer las causas de los accidentes.",
+    "Conocer los derechos y obligaciones en prevención.",
+    "Levantar una carga de forma segura.",
+    "Aplicar medidas frente al ruido, la temperatura y los productos químicos, y saber evacuar.",
+    "Ordenar la jerarquía de residuos y proponer mejoras sostenibles."
+  ],
+  "cierre": {
+    "textoOficial": [],
+    "enCorto": [
+      "Has completado el tema 3.3 y, con él, todo el temario: 1️⃣ normativa, 2️⃣ manipulación, 3️⃣ higiene y emergencias y 4️⃣ medio ambiente.",
+      "Repasa las tarjetas, haz el test del tema y vuelve a la evaluación final para ver cuánto has mejorado."
+    ]
+  }
+}

@@ -1,0 +1,480 @@
+{
+  "id": "t3-2-l2",
+  "numero": 2,
+  "titulo": "Pautas para dimensionar los recursos humanos necesarios en el almacén: número de empleados y categorías",
+  "emoji": "📏",
+  "guia": {
+    "aprenderas": [
+      "Qué factores deciden cuánta gente hace falta.",
+      "Cuántas personas puede supervisar un mando.",
+      "Qué hace cada puesto del almacén."
+    ],
+    "orden": [
+      "1️⃣ Factores → número por mando → puestos → truco y test"
+    ],
+    "comoEstudiar": [
+      "Dibuja el organigrama: el jefe arriba y ve colocando los puestos debajo."
+    ]
+  },
+  "bloques": [
+    {
+      "id": "t3-2-l2-factores",
+      "tipo": "tarjetas",
+      "titulo": "Los factores que deciden la plantilla",
+      "emoji": "📐",
+      "estado": "completo",
+      "paginas": "7–8",
+      "examen": true,
+      "ideaClave": "No hay un número mágico: depende de qué almacén tienes y de cuánto se mueve.",
+      "textoOficial": [],
+      "enCorto": [
+        "Hay un quinto factor, el número de mandos por operario, que se ve en la siguiente sección."
+      ],
+      "concepto": {
+        "termino": "Dimensionar la plantilla",
+        "definicion": "Calcular cuántos trabajadores hacen falta y de qué tipo, según las características del almacén.",
+        "claves": [
+          "cuántos trabajadores",
+          "de qué tipo"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "🏭",
+          "titulo": "Tamaño, tipo y áreas",
+          "textoOficial": [],
+          "enCorto": [
+            "Uno de cross docking necesita menos gente para ubicar e inventariar."
+          ],
+          "escena": "t3-2/dim-tamano.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "🚛",
+          "titulo": "Tráfico",
+          "textoOficial": [],
+          "enCorto": [
+            "Cuanto más entra y sale, más gente en recepción y expedición."
+          ],
+          "escena": "t3-2/dim-trafico.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "🤖",
+          "titulo": "Automatización",
+          "textoOficial": [],
+          "enCorto": [
+            "Menos personas, pero más cualificadas."
+          ],
+          "escena": "t3-2/dim-automatizacion.jpg"
+        },
+        {
+          "id": "i4",
+          "emoji": "🎓",
+          "titulo": "Formación",
+          "textoOficial": [],
+          "enCorto": [
+            "Con menos formación hacen falta más mandos para seguir el trabajo."
+          ],
+          "escena": "t3-2/dim-formacion.jpg"
+        }
+      ],
+      "ejemplo": "Dos naves iguales: la que recibe 40 camiones al día necesita más gente en muelles que la que recibe 5.",
+      "ojo": "Con la automatización hay dos flechas: el número baja y la cualificación sube.",
+      "rapida": {
+        "pregunta": "¿Qué ocurre al automatizar el almacén?",
+        "opciones": [
+          "Hace falta menos personal",
+          "El personal debe estar más cualificado",
+          "Hace falta más gente en ubicación"
+        ],
+        "correctas": [
+          0,
+          1
+        ],
+        "explicacion": "Son las dos caras del mismo cambio."
+      },
+      "puente": "¿Y cuántas personas puede llevar un jefe?"
+    },
+    {
+      "id": "t3-2-l2-ratio",
+      "tipo": "tabla",
+      "titulo": "Cuántas personas por mando",
+      "emoji": "👔",
+      "estado": "completo",
+      "paginas": "8",
+      "examen": true,
+      "ideaClave": "Con pocas personas por mando sobra gasto; con demasiadas, falta control.",
+      "textoOficial": [],
+      "enCorto": [
+        "Las tareas se han complicado y hay menos gente cualificada, así que la idea de equipos que se dirigen solos ya no sirve siempre."
+      ],
+      "concepto": {
+        "termino": "Ratio de mandos y operarios",
+        "definicion": "Número de trabajadores que supervisa cada mando. El curso recomienda entre 13 y 18.",
+        "claves": [
+          "supervisa cada mando",
+          "entre 13 y 18"
+        ]
+      },
+      "escena": "t3-2/ratio-mando.jpg",
+      "tabla": {
+        "columnas": [
+          "Personas por mando",
+          "Qué pasa"
+        ],
+        "filas": [
+          [
+            "Menos de 13",
+            "Demasiados jefes en nómina: sale caro"
+          ],
+          [
+            "De 13 a 18",
+            "Equilibrio recomendado"
+          ],
+          [
+            "Más de 18",
+            "La supervisión no es suficiente"
+          ]
+        ]
+      },
+      "ejemplo": "Con 60 operarios harían falta 4 mandos: 60 / 4 = 15 personas cada uno.",
+      "ojo": "Quédate con los extremos: 13 como poco, 18 como mucho.",
+      "rapida": {
+        "pregunta": "Un almacén tiene 90 operarios. ¿Cuántos mandos encajan con el curso?",
+        "opciones": [
+          "15",
+          "2",
+          "6"
+        ],
+        "correctas": [
+          2
+        ],
+        "explicacion": "90 / 6 = 15 por mando. Con 2 serían 45, y con 15, solo 6."
+      },
+      "puente": "Pongamos nombre a los puestos."
+    },
+    {
+      "id": "t3-2-l2-mandos",
+      "tipo": "tarjetas",
+      "titulo": "Los puestos de mando y administración",
+      "emoji": "👑",
+      "estado": "completo",
+      "paginas": "9",
+      "examen": true,
+      "ideaClave": "Uno responde del almacén entero, otro lo sustituye y otros llevan los papeles.",
+      "textoOficial": [],
+      "enCorto": [
+        "En una oficina grande, administración tiene su propia escala, con jefe de oficina."
+      ],
+      "concepto": {
+        "termino": "Jefe de almacén",
+        "definicion": "Responsable del buen funcionamiento del almacén. Dirige, coordina y supervisa a todos los demás.",
+        "claves": [
+          "Responsable del buen funcionamiento",
+          "a todos los demás"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "👑",
+          "titulo": "Jefe de almacén",
+          "textoOficial": [],
+          "enCorto": [
+            "Responde ante el director comercial o el general."
+          ],
+          "escena": "t3-2/pue-jefe.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "🥈",
+          "titulo": "Encargado",
+          "textoOficial": [],
+          "enCorto": [
+            "A las órdenes del jefe. Dirige grupos por actividades y puede reemplazarlo."
+          ],
+          "escena": "t3-2/pue-encargado.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "🗄️",
+          "titulo": "Administrativo",
+          "textoOficial": [],
+          "enCorto": [
+            "Como mínimo, uno de recepción o contable."
+          ],
+          "escena": "t3-2/pue-administrativo.jpg"
+        }
+      ],
+      "ejemplo": "El jefe está de vacaciones: durante esas semanas manda el encargado.",
+      "ojo": "Si lees «puede reemplazar al jefe», es el encargado.",
+      "rapida": {
+        "pregunta": "¿Quién está a las órdenes directas del jefe y puede sustituirlo?",
+        "opciones": [
+          "El encargado de almacén",
+          "El carretillero",
+          "El expedidor"
+        ],
+        "correctas": [
+          0
+        ],
+        "explicacion": "Es su segundo."
+      },
+      "puente": "Y ahora, los que tocan la mercancía."
+    },
+    {
+      "id": "t3-2-l2-operativos",
+      "tipo": "tarjetas",
+      "titulo": "Los puestos operativos",
+      "emoji": "🚜",
+      "estado": "completo",
+      "paginas": "10–11",
+      "examen": true,
+      "ideaClave": "Cada puesto cuida un tramo del viaje de la mercancía.",
+      "textoOficial": [],
+      "enCorto": [
+        "En almacenes pequeños, una misma persona hace varios de estos trabajos."
+      ],
+      "concepto": {
+        "termino": "Personal operativo",
+        "definicion": "Trabajadores que reciben, clasifican, mueven, conservan y expiden la mercancía.",
+        "claves": [
+          "reciben, clasifican, mueven, conservan y expiden"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "🔎",
+          "titulo": "Controlador de recepción",
+          "textoOficial": [],
+          "enCorto": [
+            "Comprueba lo que llega con el albarán, da el visto bueno y le pone una referencia interna."
+          ],
+          "escena": "t3-2/ope-controlador.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "📤",
+          "titulo": "Expedidor o dependiente",
+          "textoOficial": [],
+          "enCorto": [
+            "Conoce los artículos: los expide o vende y orienta al cliente."
+          ],
+          "escena": "t3-2/ope-expedidor.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "↩️",
+          "titulo": "Operario de devoluciones",
+          "textoOficial": [],
+          "enCorto": [
+            "Lleva lo que vuelve. En almacenes pequeños lo hace otro."
+          ],
+          "escena": "t3-2/ope-devoluciones.jpg"
+        },
+        {
+          "id": "i4",
+          "emoji": "📦",
+          "titulo": "Auxiliar, reponedor o repartidor",
+          "textoOficial": [],
+          "enCorto": [
+            "Clasifica, cuenta, conserva y distribuye dentro."
+          ],
+          "escena": "t3-2/ope-auxiliar.jpg"
+        },
+        {
+          "id": "i5",
+          "emoji": "🚜",
+          "titulo": "Carretillero",
+          "textoOficial": [],
+          "enCorto": [
+            "Transporta y ubica, de acuerdo con los auxiliares."
+          ],
+          "escena": "t3-2/ope-carretillero.jpg"
+        },
+        {
+          "id": "i6",
+          "emoji": "🔧",
+          "titulo": "Mantenimiento",
+          "textoOficial": [],
+          "enCorto": [
+            "Casi siempre es una empresa externa."
+          ],
+          "escena": "t3-2/ope-mantenimiento.jpg"
+        }
+      ],
+      "ejemplo": "Un palé pasa por tres manos: el controlador lo acepta, el carretillero lo sube y el auxiliar repone de él.",
+      "ojo": "Sigue el camino de la caja: quien la acepta, quien la mueve y quien la entrega.",
+      "rapida": {
+        "pregunta": "¿Quién coteja los albaranes de entrega e identifica la mercancía?",
+        "opciones": [
+          "El carretillero",
+          "El personal de mantenimiento",
+          "El oficial controlador de recepción"
+        ],
+        "correctas": [
+          2
+        ],
+        "explicacion": "Y transmite la conformidad al administrativo."
+      }
+    }
+  ],
+  "resumen": [
+    "El número de trabajadores depende del tamaño, el tráfico, la automatización, la formación y el ratio de mandos.",
+    "Más automatización significa menos personal, pero mejor preparado.",
+    "Cada mando debería supervisar entre 13 y 18 personas.",
+    "El jefe de almacén dirige; el encargado está a sus órdenes y puede sustituirlo."
+  ],
+  "chuleta": [
+    {
+      "emoji": "📐",
+      "concepto": "5 factores",
+      "clave": "🏭 Tamaño · 🚛 tráfico · 🤖 automatización · 🎓 formación · 👔 ratio"
+    },
+    {
+      "emoji": "🤖",
+      "concepto": "Más máquinas",
+      "clave": "👥⬇️ Menos gente · 🎓⬆️ más cualificada"
+    },
+    {
+      "emoji": "🎓",
+      "concepto": "Menos formación",
+      "clave": "👀⬆️ Más supervisión"
+    },
+    {
+      "emoji": "👔",
+      "concepto": "Personas por mando",
+      "clave": "1️⃣3️⃣ ↔️ 1️⃣8️⃣"
+    },
+    {
+      "emoji": "👑",
+      "concepto": "Jefe de almacén",
+      "clave": "🎬 Dirige a todos"
+    },
+    {
+      "emoji": "🥈",
+      "concepto": "Encargado",
+      "clave": "🔁 Puede sustituir al jefe"
+    },
+    {
+      "emoji": "🚜",
+      "concepto": "Carretillero",
+      "clave": "📦 Transporta y ubica"
+    }
+  ],
+  "repaso": [
+    {
+      "id": "t32-2-r1",
+      "tipo": "test",
+      "enunciado": "¿Qué almacén necesita menos personal de ubicación?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Uno de cross docking"
+        },
+        {
+          "id": "b",
+          "texto": "Uno con muchas referencias"
+        },
+        {
+          "id": "c",
+          "texto": "Uno de larga duración"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Casi todo se envía según llega.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t32-2-r2",
+      "tipo": "test",
+      "enunciado": "¿Qué pasa si los trabajadores tienen poca formación?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "No cambia nada"
+        },
+        {
+          "id": "b",
+          "texto": "Hacen falta más mandos"
+        },
+        {
+          "id": "c",
+          "texto": "Hacen falta menos mandos"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Necesitan más seguimiento.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t32-2-r3",
+      "tipo": "test",
+      "enunciado": "¿Por qué no conviene que un mando lleve a 8 personas?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque se aburre"
+        },
+        {
+          "id": "b",
+          "texto": "Porque resulta caro"
+        },
+        {
+          "id": "c",
+          "texto": "Porque es ilegal"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Por debajo de 13 hay demasiados directivos en nómina.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t32-2-r4",
+      "tipo": "test",
+      "enunciado": "¿De quién depende el jefe de almacén?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Del encargado"
+        },
+        {
+          "id": "b",
+          "texto": "Del carretillero"
+        },
+        {
+          "id": "c",
+          "texto": "Del director comercial o del general"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "Responde ante ellos.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t32-2-r5",
+      "tipo": "test",
+      "enunciado": "¿Qué es lo más habitual con el mantenimiento?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Contratarlo a una empresa externa"
+        },
+        {
+          "id": "b",
+          "texto": "Que lo haga el jefe"
+        },
+        {
+          "id": "c",
+          "texto": "No hacerlo"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "También puede ser interno.",
+      "origen": "nexus"
+    }
+  ]
+}
