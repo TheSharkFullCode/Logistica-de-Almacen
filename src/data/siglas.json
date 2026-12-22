@@ -142,5 +142,23 @@
     "original": "Key Performance Indicator",
     "traduccion": "indicador clave de rendimiento",
     "queEs": "Un número que mide cómo va una parte del trabajo del almacén (por ejemplo, cuánto dura el inventario o cuánta mercancía está obsoleta) para saber si se cumple el objetivo."
+  },
+  {
+    "sigla": "ERP",
+    "original": "Enterprise Resource Planning",
+    "traduccion": "planificación de recursos empresariales",
+    "queEs": "El programa que une toda la gestión de la empresa (compras, ventas, contabilidad, almacén…) en un solo sistema."
+  },
+  {
+    "sigla": "TMS",
+    "original": "Transport Management System",
+    "traduccion": "sistema de gestión del transporte",
+    "queEs": "El programa que organiza los envíos: rutas, transportistas, cargas y seguimiento de los camiones."
+  },
+  {
+    "sigla": "PERT",
+    "original": "Program Evaluation and Review Technique",
+    "traduccion": "técnica de evaluación y revisión de programas",
+    "queEs": "Un diagrama que ordena las tareas de un proyecto y cuánto dura cada una, para ver el camino más largo y planificar los plazos."
   }
 ]

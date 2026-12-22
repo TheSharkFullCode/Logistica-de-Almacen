@@ -1415,7 +1415,8 @@
     {
       "concepto": "Canales de distribución",
       "clave": "Directo (0 intermediarios) · Indirecto: detallista (1), distribuidor (2) y bróker (el más largo, commodities).",
-      "emoji": "🔗"
+      "emoji": "🔗",
+      "test": "evaluacion-final"
     },
     {
       "concepto": "Centro de gravedad y media ponderada",

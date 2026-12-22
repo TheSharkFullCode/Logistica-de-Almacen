@@ -1,0 +1,422 @@
+{
+  "id": "evaluacion-final",
+  "tipo": "final",
+  "titulo": "Evaluación final (plataforma)",
+  "moduloId": null,
+  "preguntas": [
+    {
+      "id": "evf-p1",
+      "tipo": "test",
+      "enunciado": "¿Qué tipo de sistema de reposición de stocks realiza pedidos con cantidad constante pero periodos variables, esperando a que el stock llegue al punto de pedido?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "A nivel"
+        },
+        {
+          "id": "b",
+          "texto": "Por cobertura"
+        },
+        {
+          "id": "c",
+          "texto": "Mixto"
+        },
+        {
+          "id": "d",
+          "texto": "Just in time"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. El sistema a nivel realiza pedidos con cantidad constante para todos los pedidos, pero los periodos en los que se espacian los pedidos varían, esperando a que el stock llegue al punto de pedido.",
+      "origen": "curso"
+    },
+    {
+      "id": "evf-p2",
+      "tipo": "test",
+      "enunciado": "¿Qué sistema AS/RS está diseñado para el almacenaje de unidades de carga ligeras y de pequeñas dimensiones con alta rotación de referencias?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Miniload"
+        },
+        {
+          "id": "b",
+          "texto": "Transelevador de pallets"
+        },
+        {
+          "id": "c",
+          "texto": "Carrusel horizontal"
+        },
+        {
+          "id": "d",
+          "texto": "Push-back"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. El sistema miniload es un sistema AS/RS para el almacenaje de unidades de carga ligeras y de pequeñas dimensiones con alta rotación de referencias, utilizando equipos robotizados.",
+      "origen": "curso"
+    },
+    {
+      "id": "evf-p3",
+      "tipo": "test",
+      "enunciado": "¿Qué estrategia logística trata de retrasar ciertas actividades de la cadena de suministro hasta que se conoce la demanda exacta?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Postponement"
+        },
+        {
+          "id": "b",
+          "texto": "Cross docking"
+        },
+        {
+          "id": "c",
+          "texto": "Planificación del trabajo"
+        },
+        {
+          "id": "d",
+          "texto": "Rastreo de flujo"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "La respuesta correcta es «Postponement» (aplazamiento): retrasar ciertas actividades de la cadena de suministro hasta conocer la demanda exacta. Ojo: el cross docking no retrasa nada; es pasar la mercancía de la entrada a la salida sin almacenarla.",
+      "origen": "curso"
+    },
+    {
+      "id": "evf-p4",
+      "tipo": "test",
+      "enunciado": "¿Qué acrónimo define las unidades de almacenaje en la gestión de inventarios?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "SKU (Stock Keeping Units)"
+        },
+        {
+          "id": "b",
+          "texto": "ERP"
+        },
+        {
+          "id": "c",
+          "texto": "WMS"
+        },
+        {
+          "id": "d",
+          "texto": "TMS"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. SKU es el acrónimo inglés que define las unidades de almacenaje (Stock Keeping Units), pudiendo existir diferencias entre las SKU recepcionadas y las almacenadas.",
+      "origen": "curso"
+    },
+    {
+      "id": "evf-p5",
+      "tipo": "test",
+      "enunciado": "¿Qué tipo de coste de almacenamiento se deriva de la conservación de existencias, como alquileres, seguros y manipulación física?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Coste de posesión o almacenamiento"
+        },
+        {
+          "id": "b",
+          "texto": "Coste de rotura de stock"
+        },
+        {
+          "id": "c",
+          "texto": "Coste de renovación"
+        },
+        {
+          "id": "d",
+          "texto": "Coste de oportunidad"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. El coste de posesión o de almacenamiento es el derivado de la conservación de existencias, incluyendo alquileres, seguros, alumbrado, manipulación física y obsolescencia.",
+      "origen": "curso"
+    },
+    {
+      "id": "evf-p6",
+      "tipo": "test",
+      "enunciado": "¿Qué zona del almacén constituye el núcleo donde las mercancías se disponen de manera organizada en estanterías?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Zona de almacenaje"
+        },
+        {
+          "id": "b",
+          "texto": "Zona de expedición"
+        },
+        {
+          "id": "c",
+          "texto": "Zona de recepción"
+        },
+        {
+          "id": "d",
+          "texto": "Zona de carga"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. La zona de almacenaje constituye el núcleo del almacén, donde las mercancías se disponen de manera organizada en estanterías o sistemas de paletización.",
+      "origen": "curso"
+    },
+    {
+      "id": "evf-p7",
+      "tipo": "test",
+      "enunciado": "¿Qué tipo de canal de distribución tiene dos etapas, donde el fabricante vende directamente a los detallistas?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Canal detallista"
+        },
+        {
+          "id": "b",
+          "texto": "Canal distribuidor"
+        },
+        {
+          "id": "c",
+          "texto": "Canal bróker"
+        },
+        {
+          "id": "d",
+          "texto": "Canal directo"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "El canal detallista tiene dos etapas, con un único intermediario entre el fabricante y el consumidor: el fabricante vende directamente a los detallistas. (Explicación oficial de la plataforma en el test de práctica.) Ojo: el canal bróker es el más largo, con muchos intermediarios.",
+      "origen": "curso"
+    },
+    {
+      "id": "evf-p8",
+      "tipo": "test",
+      "enunciado": "¿Qué tipo de política para el inventario de artículos C consiste en tener solo una unidad disponible y reponer solo cuando se ha verificado la venta real?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Política de una unidad"
+        },
+        {
+          "id": "b",
+          "texto": "Política de stock de seguridad"
+        },
+        {
+          "id": "c",
+          "texto": "Política de pedido mínimo"
+        },
+        {
+          "id": "d",
+          "texto": "Política de reposición continua"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "La respuesta correcta es «Política de una unidad»: para artículos C, tener solo una unidad disponible y reponer únicamente cuando se ha verificado la venta real.",
+      "origen": "curso"
+    },
+    {
+      "id": "evf-p9",
+      "tipo": "test",
+      "enunciado": "¿Qué indicador KPI mide la proporción entre las mercancías no disponibles por obsolescencia, mal estado u otras causas y el total de unidades disponibles?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Vejez del inventario"
+        },
+        {
+          "id": "b",
+          "texto": "Rotación de la mercancía"
+        },
+        {
+          "id": "c",
+          "texto": "Duración del inventario"
+        },
+        {
+          "id": "d",
+          "texto": "Exactitud en inventario"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "La respuesta correcta es «Vejez del inventario»: relaciona las mercancías no disponibles (obsolescencia, mal estado u otras causas) con el total de unidades disponibles. Ojo: «Rotación de la mercancía» y «Duración del inventario» son otros KPI.",
+      "origen": "curso"
+    },
+    {
+      "id": "evf-p10",
+      "tipo": "test",
+      "enunciado": "¿Cuál de las siguientes NO es una zona física principal de un almacén?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Zona de producción de mercancías"
+        },
+        {
+          "id": "b",
+          "texto": "Zona de carga y descarga"
+        },
+        {
+          "id": "c",
+          "texto": "Zona de recepción y control"
+        },
+        {
+          "id": "d",
+          "texto": "Zona de almacenaje"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. Las zonas físicas principales del almacén son: zona de carga y descarga, zona de recepción y control, zona de almacenaje, zona de preparación de pedidos y zona de expedición. La producción no es una función del almacén.",
+      "origen": "curso"
+    },
+    {
+      "id": "evf-p11",
+      "tipo": "test",
+      "enunciado": "¿Qué tipo de demanda se genera cuando un cliente pide productos a un minorista, y este a su vez pide al mayorista, generando un efecto multiplicador de inventario de seguridad?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Demanda dependiente"
+        },
+        {
+          "id": "b",
+          "texto": "Demanda independiente"
+        },
+        {
+          "id": "c",
+          "texto": "Demanda inducida"
+        },
+        {
+          "id": "d",
+          "texto": "Demanda directa"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "La respuesta correcta es «Demanda dependiente»: la del minorista que pide al mayorista porque un cliente le pidió a él, y que multiplica el inventario de seguridad a lo largo de la cadena.",
+      "origen": "curso"
+    },
+    {
+      "id": "evf-p12",
+      "tipo": "test",
+      "enunciado": "¿Qué tipo de software de gestión de proyectos permite la creación, seguimiento y gestión de proyectos mediante diagramas de Gantt, calendarios o diagramas PERT?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Microsoft Project"
+        },
+        {
+          "id": "b",
+          "texto": "SAP Business One"
+        },
+        {
+          "id": "c",
+          "texto": "Oracle Procurement"
+        },
+        {
+          "id": "d",
+          "texto": "OpenBravo"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "La respuesta correcta es «Microsoft Project»: el software de gestión de proyectos con diagramas de Gantt, calendarios o diagramas PERT.",
+      "origen": "curso"
+    },
+    {
+      "id": "evf-p13",
+      "tipo": "test",
+      "enunciado": "¿Qué porcentaje del total de activos puede representar el inventario para un fabricante según el documento?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Entre el 5% y el 30%"
+        },
+        {
+          "id": "b",
+          "texto": "Entre el 1% y el 5%"
+        },
+        {
+          "id": "c",
+          "texto": "Entre el 30% y el 50%"
+        },
+        {
+          "id": "d",
+          "texto": "Entre el 50% y el 70%"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. El documento indica que el inventario representa por lo general entre el 5% y el 30% del total de activos de un fabricante, y puede llegar hasta la mitad de los activos de un distribuidor.",
+      "origen": "curso"
+    },
+    {
+      "id": "evf-p14",
+      "tipo": "test",
+      "enunciado": "¿Qué tipo de logística se encarga de las actividades previas a la incorporación de materiales al proceso productivo?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Logística interna"
+        },
+        {
+          "id": "b",
+          "texto": "Logística externa"
+        },
+        {
+          "id": "c",
+          "texto": "Logística de distribución"
+        },
+        {
+          "id": "d",
+          "texto": "Logística de postventa"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "La respuesta correcta es «Logística interna»: la que se encarga de las actividades previas a la incorporación de materiales al proceso productivo. Ojo: la logística de distribución actúa después, llevando el producto al cliente.",
+      "origen": "curso"
+    },
+    {
+      "id": "evf-p15",
+      "tipo": "test",
+      "enunciado": "¿Qué tipo de intranet basada en web se caracteriza por ser un sitio web interno diseñado para ser utilizado dentro de los límites de la compañía?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Intranet basada en Web"
+        },
+        {
+          "id": "b",
+          "texto": "Intranet de escritorio"
+        },
+        {
+          "id": "c",
+          "texto": "Extranet"
+        },
+        {
+          "id": "d",
+          "texto": "Portal corporativo"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. La Intranet basada en Web es un sitio web interno diseñado para ser utilizado dentro de los límites de la compañía, siendo privada y con información destinada a asistir a los trabajadores.",
+      "origen": "curso"
+    }
+  ],
+  "intentos": [
+    {
+      "fecha": "2026-12-22T18:59",
+      "nota": 5.33,
+      "sobre": 10,
+      "respuestasDadas": {
+        "evf-p1": "a",
+        "evf-p2": "a",
+        "evf-p3": "b",
+        "evf-p4": "a",
+        "evf-p5": "a",
+        "evf-p6": "a",
+        "evf-p7": "c",
+        "evf-p8": "b",
+        "evf-p9": "b",
+        "evf-p10": "a",
+        "evf-p11": "d",
+        "evf-p12": "b",
+        "evf-p13": "a",
+        "evf-p14": "c",
+        "evf-p15": "a"
+      }
+    }
+  ]
+}
