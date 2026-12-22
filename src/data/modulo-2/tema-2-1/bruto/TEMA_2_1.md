@@ -17,7 +17,7 @@ Apuntes escritos con palabras propias a partir del PDF del tema (68 págs.). Par
   - 💭 **Bienes intangibles:** tiempo, información, partículas y energía.
   - Con bienes físicos hay 3 trabajos: conectar la **información**, mover las **materias primas** y gestionar **todo lo demás** (producción, embalaje, inventario, transporte, almacén y, muchas veces, seguridad).
 - 🏭 **Ejemplo:** pides unas zapatillas. Se mueve la caja (físico) y también el aviso de «sale hoy a reparto» (información).
-- ⚠️ **Ojo:** el curso mete al **personal** entre los bienes físicos y al **tiempo** entre los intangibles.
+- 📌 **Consejo:** al clasificar, recuerda dos raros: el **personal** va con los físicos y el **tiempo** con los intangibles.
 - ⚡ **Pregunta rápida:** ¿la información es un bien físico? → No, es intangible.
 
 ## ↔️ 2. Logística interna y externa · 📄 4
@@ -30,7 +30,7 @@ Apuntes escritos con palabras propias a partir del PDF del tema (68 págs.). Par
 | Tareas | Recibir, guardar y repartir a fábrica, controlar inventario, devolver al proveedor | Guardar, manipular, llevar y entregar al comprador |
 
 - 🏭 **Ejemplo:** en una panadería industrial, recibir harina es interna; repartir el pan es externa.
-- ⚠️ **Ojo:** devolver algo **al proveedor** es logística **interna**.
+- 📌 **Consejo:** si lees «devolver **al proveedor**», piensa en logística **interna**.
 - ⚡ **Pregunta rápida:** cargar lavadoras terminadas en el camión, ¿qué es? → Externa.
 
 ## 🧩 3. Las seis logísticas de la empresa · 📄 6–13
@@ -50,7 +50,7 @@ Apuntes escritos con palabras propias a partir del PDF del tema (68 págs.). Par
 - 🗣️ **Un choque habitual en operaciones:** centrarse en lo que mejor haces y subcontratar el resto sin perder autonomía, o buscar comprar lo más barato posible.
 - 🌍 **Tendencia actual:** la verde y la inversa juntas llevan a la **economía circular**. La empujan tres fuerzas: el público, las empresas y el gobierno.
 - 🏭 **Ejemplo:** una tienda recoge tu móvil viejo al venderte uno nuevo y aprovecha sus piezas: logística inversa.
-- ⚠️ **Ojo:** **verde** = contaminar menos en todo el proceso. **Inversa** = el producto hace el camino al revés. Se ayudan, pero no son lo mismo.
+- 📌 **Consejo:** pregúntate si el producto vuelve. Si vuelve, es **inversa**; si se trata de contaminar menos, es **verde**.
 - ⚡ **Pregunta rápida:** gestionar una garantía, ¿en qué logística entra? → Postventa, en cambios.
 
 ## 🤝 4. El proceso logístico y sus 8 procesos clave · 📄 13–15
@@ -71,7 +71,7 @@ Apuntes escritos con palabras propias a partir del PDF del tema (68 págs.). Par
 | 8 | Devoluciones | Gestionar lo que vuelve |
 
 - 🏭 **Ejemplo:** el supermercado comparte sus ventas de cada día y el proveedor repone antes de que falte leche.
-- ⚠️ **Ojo:** lo primero es controlar la incertidumbre del **cliente**. Después cuentan la fábrica y el proveedor.
+- 📌 **Consejo:** empieza siempre por el **cliente**: primero se controla su incertidumbre y después cuentan la fábrica y el proveedor.
 - ⚡ **Pregunta rápida:** ¿en quién se basa la gestión de la cadena de suministro? → En el cliente.
 
 ## 🕸️ 5. La red logística · 📄 16–17
@@ -86,7 +86,7 @@ Apuntes escritos con palabras propias a partir del PDF del tema (68 págs.). Par
 
 - 🗺️ **El recorrido del dibujo:** proveedor de materia prima, fabricante de componentes y subcontratista → producción → **almacén** → transporte → venta → cliente. Logística, marketing y ventas acompañan desde dentro de la empresa.
 - 🏭 **Ejemplo:** un camión con 30 palés cuesta menos por palé que tres camiones con 10.
-- ⚠️ **Ojo:** el almacén no busca guardar mucho, sino que la mercancía **pase rápido**.
+- 📌 **Consejo:** no pienses en el almacén como un sitio para guardar mucho, sino para que la mercancía **pase rápido**.
 - ⚡ **Pregunta rápida:** ¿cuáles son las dos funciones de la red? → Almacenamiento y transporte.
 
 ## 🧭 6. Decisiones a largo y a corto plazo · 📄 18–19
@@ -105,14 +105,14 @@ Apuntes escritos con palabras propias a partir del PDF del tema (68 págs.). Par
 | Con intermediario | Todos pasan por un punto central | N + M = 3 + 5 | **8 rutas** |
 
 - 🏭 **Ejemplo:** un almacén central recibe de 3 fábricas y reparte a 5 tiendas: 8 rutas en vez de 15.
-- ⚠️ **Ojo:** sin intermediario se **multiplica**; con intermediario se **suma**.
+- 📌 **Consejo:** mira si hay alguien en medio: si no lo hay, **multiplica**; si lo hay, **suma**.
 - ⚡ **Pregunta rápida:** 4 fábricas y 10 clientes con intermediario, ¿cuántas conexiones? → 14 (sin él, 40).
 
 ## 🫀 7. El almacén y los demás departamentos · 📄 19–24
 - 💡 **Idea clave:** el almacén es el centro de la operación, porque por él pasan los materiales que la empresa gestiona para vender. Si no se comunica bien, falla todo.
 - 🗣️ **4 cosas para que la coordinación funcione:** analizar la **demanda**, prever y planificar las **ventas**, ordenar las **compras** y usar un **WMS**.
 - 🏭 **Ejemplo:** ventas lanza una oferta y no avisa. El almacén se queda sin producto y el cliente, sin pedido.
-- ⚠️ **Ojo:** la demanda no solo dice cuánto comprar; también cómo deben ser las **instalaciones**.
+- 📌 **Consejo:** cuando veas «analizar la demanda», piensa también en las **instalaciones**, no solo en cuánto comprar.
 - ⚡ **Pregunta rápida:** ¿qué programa coordina el almacén con los demás? → El WMS.
 
 ## 🔮 8. Previsión y planificación de ventas (S&OP) · 📄 24–31
@@ -124,7 +124,7 @@ Apuntes escritos con palabras propias a partir del PDF del tema (68 págs.). Par
   - 💰 **Financiero:** tiene que cuadrar con los otros dos.
 - ❓ **8 cosas que mirar antes de planificar:** tamaño de la base de clientes, características de los datos, productos nuevos, exactitud necesaria, diferencias entre regiones, estacionalidad, nivel del equipo y los sistemas, y presupuesto.
 - 🏭 **Ejemplo:** ventas prevé 1.000 helados y la fábrica llega a 800. En S&OP deciden qué sabores promocionar.
-- ⚠️ **Ojo:** la previsión de ventas nace en **Marketing y Ventas**, no en el almacén. Y es el dato más importante del S&OP.
+- 📌 **Consejo:** busca el origen de la previsión en **Marketing y Ventas**, nunca en el almacén. Es el dato más importante del S&OP.
 - ⚡ **Pregunta rápida:** ¿qué plan incluye los recursos humanos? → El operativo.
 
 ## 🛒 9. El proceso de compras · 📄 32–36
@@ -139,7 +139,7 @@ Apuntes escritos con palabras propias a partir del PDF del tema (68 págs.). Par
 
 - 🗣️ **Después de recibir:** se avisa a Compras, Compras avisa a Administración para que pague, y se archivan los papeles.
 - 🏭 **Ejemplo:** pediste 100 cajas y llegan 96. El parte de recepción lo recoge antes de pagar.
-- ⚠️ **Ojo:** el parte de recepción compara **cantidades** (lo comprado con lo llegado). La calidad va en su propio informe.
+- 📌 **Consejo:** separa los dos papeles: el parte de recepción cuenta **cantidades**; el informe de calidad mira el **estado**.
 - ⚡ **Pregunta rápida:** ¿quién actualiza el inventario? → El almacén.
 
 ## 🖥️ 10. El WMS y lo que informatiza · 📄 36–44
@@ -156,21 +156,26 @@ Apuntes escritos con palabras propias a partir del PDF del tema (68 págs.). Par
   - 📍 **Rastreo del flujo:** mide el trabajo y detecta atascos al momento. Ahorra entre un **20 y un 40 %** del coste de trabajo.
 - 🎯 **Acciones para mejorar el almacén:** ordenar bien el espacio, subir la productividad, aprovechar la altura, crear zonas especializadas, revisar cómo se preparan los pedidos, usar métodos ágiles y tecnología, recuperar piezas más rápido y evaluar el sistema de almacenaje.
 - 🏭 **Ejemplo:** la fruta llega a las 5:00 y sale a las tiendas a las 6:00 sin pisar estantería: cross docking.
-- ⚠️ **Ojo:** en el postponement no se guarda producto **acabado**, pero sí más **piezas intercambiables**.
+- 📌 **Consejo:** en el postponement no busques producto **acabado** guardado: lo que se guarda de más son **piezas intercambiables**.
 - 🔤 **Siglas:** **WMS** = Warehouse Management System, sistema de gestión de almacén · **TMS** = Transportation Management System, de transporte · **ERP** = Enterprise Resource Planning, de toda la empresa · **S&OP** = Sales & Operations Planning, planificación de ventas y operaciones.
 - ⚡ **Pregunta rápida:** ¿cuál evita guardar la mercancía? → El cross docking.
 
-### 📓 Chuleta del apartado 1
-| Si te preguntan… | Responde |
+### 🧠 Trucos para recordarlo · Apartado 1
+| Para acordarte de… | Truco |
 |---|---|
-| Interna o externa | Antes o después de producir |
-| Verde o inversa | Contaminar menos · Camino al revés |
-| Funciones de la red | Almacenamiento y transporte |
-| Conexiones | Sin intermediario N × M · Con intermediario N + M |
-| Planes del S&OP | Operativo, de demanda y financiero |
-| Dato clave del S&OP | Previsión de ventas, desde Marketing y Ventas |
-| Qué se mira en un proveedor | Precio, pago, plazo y calidad |
-| Ahorros | Cross docking 15–21 % picking · Postponement 5 % entregas · Rastreo 20–40 % trabajo |
+| Interna y externa | **IN** = entra · **EX** = sale |
+| Las 6 logísticas | 🍕 «**O**scar **P**ide **D**os **P**izzas **V**egetales **I**nmensas» |
+| Postventa | **C-D-R**: cambio, devuelvo, recambio |
+| Verde e inversa | 🍃 hoja · 🔙 marcha atrás |
+| Los 8 procesos | 🎬 «**2 clientes** **demandan** un **pedido**; la **fábrica** **compra**, saca el **producto**… y se lo **devuelven**» |
+| Red logística | **A + T** |
+| Largo plazo | 🚛 «**M**i **T**ío **U**sa **C**amiones» |
+| Rutas | Sin = ✖️ · Con = ➕ |
+| Planes del S&OP | **O-D-F** |
+| Elegir proveedor | **3 P + C** |
+| Pasos de compra | ⚡ e**NERG**ía: **N**ecesito, **E**lijo, **R**ecibo, **G**uardo |
+| TMS y ERP | **T** de transporte · **E** de empresa |
+| Ahorros | Posponer poco (**5**) · Cruzar medio (**15–21**) · Rastrear mucho (**20–40**) |
 
 ---
 
@@ -184,7 +189,7 @@ Apuntes escritos con palabras propias a partir del PDF del tema (68 págs.). Par
   - ⬆️ **Pasarse:** da buena imagen ante inversores o justifica ampliar, pero lo que sobra se vende rebajado o se queda viejo.
 - ✅ **Solución:** prever a **plazos más cortos**. Menos error, menos riesgo, compras más frecuentes, lotes pequeños y producto más fresco.
 - 🏭 **Ejemplo:** el turrón obliga a comprar y fabricar meses antes de Navidad.
-- ⚠️ **Ojo:** si la demanda es **muy estacional**, hay que planificar a **más** largo plazo. Es la excepción.
+- 📌 **Consejo:** fíjate en si la demanda es **muy estacional**: es la excepción en la que se planifica a **más** largo plazo.
 - ⚡ **Pregunta rápida:** ¿qué es lo único seguro de una previsión? → Que va a fallar.
 
 ## 🌊 2. El flujo de inventario · 📄 47–48
@@ -193,7 +198,7 @@ Apuntes escritos con palabras propias a partir del PDF del tema (68 págs.). Par
 - 🗣️ **En corto:** hay muchos nombres (estacional, especulativo…), pero o cubren la demanda o cubren imprevistos. Se gestiona de forma **proactiva**: revisar, planificar, medir y mejorar cada cierto tiempo.
 - 📈 **Toda demanda sigue un patrón**, aunque no sea fácil de prever. Si lo estudias, aciertas con los pedidos, los puntos de abastecimiento, la ubicación de almacenes y el transporte.
 - 🏭 **Ejemplo:** un bar gasta más hielo cada fin de semana. Cambia la cantidad, pero el patrón se repite.
-- ⚠️ **Ojo:** que siga un patrón **no** significa que sea estable ni predecible.
+- 📌 **Consejo:** no confundas «sigue un patrón» con «es estable»: la demanda puede cambiar mucho y aun así tener patrón.
 - ⚡ **Pregunta rápida:** ¿qué inventario atiende la demanda normal? → El cíclico.
 
 ## 🛟 3. El inventario de seguridad · 📄 48–50
@@ -207,7 +212,7 @@ Apuntes escritos con palabras propias a partir del PDF del tema (68 págs.). Par
 | 3 · La demanda sube de golpe | Lo que diga el modelo de previsión, para cubrir picos |
 
 - 🏭 **Ejemplo:** una farmacia tiene unas cajas extra por si el reparto se retrasa.
-- ⚠️ **Ojo:** tenerlo está bien; tenerlo **sin necesidad** es uno de los mayores despilfarros.
+- 📌 **Consejo:** fíjate en la palabra **innecesario**: tener reserva está bien; tenerla sin necesidad es despilfarro.
 - ⚡ **Pregunta rápida:** ¿cuánto inventario de seguridad hay que tener? → El mínimo que cubra la incertidumbre.
 
 ## ⚖️ 4. La gestión de inventarios · 📄 51–56
@@ -218,7 +223,7 @@ Apuntes escritos con palabras propias a partir del PDF del tema (68 págs.). Par
 - ❓ **Las 3 preguntas:** **¿cuánto** tengo? **¿dónde** lo guardo? **¿cómo** lo transporto?
 - 🏆 **Un sistema proactivo se nota en 2 cosas:** todo va sincronizado con lo que pide el cliente (**pull**) y se reduce la necesidad de logística **de raíz**.
 - 🏭 **Ejemplo:** en vez de alquilar otra nave, revisas por qué sobran tantos palés.
-- ⚠️ **Ojo:** Lean **no** es tener mejores camiones ni un almacén más moderno, sino **necesitarlos menos**.
+- 📌 **Consejo:** si la respuesta habla de mejores camiones o un almacén más moderno, no es Lean. Lean es **necesitarlos menos**.
 - 🔤 **ABC** = clasificar por importancia: A lo que más se mueve o vale, C lo que menos. **Lean** = trabajar sin desperdicio. **Pull** = se mueve solo lo que el cliente pide.
 - ⚡ **Pregunta rápida:** sin estrategia, ¿cómo se gestiona el inventario? → De forma reactiva.
 
@@ -246,21 +251,22 @@ Apuntes escritos con palabras propias a partir del PDF del tema (68 págs.). Par
 | **Almacén:** `Ca = [(A + P × i) × q] / 2` | A = resto de costes de almacén (por unidad, para que cuadre la cuenta) | A = 2 €, P = 10 €, i = 5 %, q = 100 → 2,50 € × 50 = **125 €** |
 
 - 🤔 **¿Por qué entre 2?** Porque el almacén empieza lleno (q) y acaba vacío (0): de media hay la mitad.
-- ⚠️ **Ojo:** pedir más cantidad cada vez **baja** la renovación (menos pedidos) y **sube** la posesión (más guardado). El PDF llama a Cp «coste unitario», pero la cuenta da el total de todos los pedidos.
+- 📌 **Consejo:** piensa en una balanza: si pides más cada vez, **baja** la renovación (menos pedidos) y **sube** la posesión (más guardado). El PDF llama a Cp «coste unitario», pero la cuenta da el total de todos los pedidos.
 - ⚡ **Pregunta rápida:** si q sube, ¿qué pasa con el coste de renovación? → Baja.
 
-### 📓 Chuleta del apartado 2
-| Si te preguntan… | Responde |
+### 🧠 Trucos para recordarlo · Apartado 2
+| Para acordarte de… | Truco |
 |---|---|
-| Dos grupos de inventario | Cíclico y de seguridad |
-| Cómo fallar menos al prever | Plazos más cortos (salvo demanda muy estacional) |
-| Circuito Lean | Aislar, clasificar, ABC, calcular, mínimo, purgar |
-| Las 3 preguntas | Cuánto, dónde y cómo |
-| Adquisición | Precio + gastos de aprovisionamiento |
-| Rotura | No hay stock para producir |
-| Posesión | Lo que cuesta guardarlo |
-| Renovación | Lo que cuesta pedirlo |
-| Oportunidad | Lo que cuesta el dinero parado |
+| Los 2 inventarios | 🚲 cíclico, da vueltas · 🛟 seguridad, salvavidas |
+| Previsión | Plazo corto, menos error · 🍬 turrón, con antelación |
+| Motivos de la reserva | Tarda el **pedido**, tarda el **camión**, se dispara el **cliente** |
+| Circuito Lean | 🍗 «**A**na **C**ome **A**rroz **C**on **M**ucho **P**ollo» |
+| Las 5 estrategias | **3** de producto + **dónde** + **cómo** |
+| Las 3 preguntas | **C-D-C**: cuánto, dónde, cómo |
+| Los 5 costes | 🎵 «**ARP**a **RO**ta» |
+| Cada coste, en una palabra | Comprar · Falta · Guardar · Pedir · Parado |
+| Fórmulas | Pedir: **¿cuántas veces?** · Guardar: **entre 2** |
+| Si q sube | Pedir ⬇️ · Guardar ⬆️ |
 
 ---
 
