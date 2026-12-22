@@ -135,7 +135,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 - **Para la web solo pasa el PDF de cada tema** (en `Gestión de almacen/`). Nada de capturas, vídeos ni audios.
 - **Temas nuevos en modo completo** (como el 1.1: misiones, pausas, guía, puentes, chuleta y tests). Texto e imágenes se piden a Gemini.
 - **Lo que sale en las actividades es lo importante** → sección «Actividades» en la web (pregunta + teoría corta + respuesta entregada + 2-3 preguntas de test) y marca 🎯 «Clave» en la chuleta. Actividades del módulo 1: 1.1 almacén y estrategia logística · 1.2 tipos de almacén · 1.3 zonas del almacén · 1.4 drive in o drive through.
-- **Pendiente:** módulo 2 (PDF de cada tema). *(Tema 1.2 montado y cerrado, sección Actividades creada y PDFs 1.3 y 1.4 copiados en `material-curso/` en T-75.)*
+- **Pendiente:** módulo 2 (PDF de cada tema). Imágenes e iconos del tema 2.1 descritos en `docs/PROMPTS_NANO_BANANA_TEMA_2_1.md` (12 lotes de 5), pendientes de generar. *(Tema 1.2 montado y cerrado, sección Actividades creada y PDFs 1.3 y 1.4 copiados en `material-curso/` en T-75.)*
 - **Forma de trabajar:** una sola parada al principio (resumen + OK de Oscar), luego de un tirón y solo lo pedido.
 
 ## 🎫 Tickets abiertos
