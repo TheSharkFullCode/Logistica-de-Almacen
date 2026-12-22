@@ -1,0 +1,22 @@
+{
+  "id": "t2-2",
+  "codigo": "2.2",
+  "titulo": "Diferenciación de los procesos del almacenamiento",
+  "emoji": "📦",
+  "estado": "completo",
+  "mapa": "ilu-mapa-t2-2",
+  "objetivos": [
+    "Diferenciar la recepción lógica de la física y los tres principios de ubicación.",
+    "Explicar por qué comprar bien mejora la rentabilidad y cómo se gestiona la demanda.",
+    "Decidir entre hacer y comprar con criterios claros.",
+    "Buscar, elegir, encargar y evaluar proveedores, y calcular su IRP.",
+    "Comparar las estrategias de preparación de pedidos y definir el picking."
+  ],
+  "cierre": {
+    "textoOficial": [],
+    "enCorto": [
+      "Has completado el tema 2.2: 1️⃣ recepción y ubicación, 2️⃣ compras, demanda y proveedores, y 3️⃣ preparación de pedidos.",
+      "Repasa las tarjetas y haz el test del tema para cerrar el módulo 2."
+    ]
+  }
+}

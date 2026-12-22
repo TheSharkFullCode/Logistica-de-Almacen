@@ -1,0 +1,705 @@
+{
+  "id": "t2-2-l1",
+  "numero": 1,
+  "titulo": "Procesos de recepción y distribución de mercancías",
+  "emoji": "🚛",
+  "guia": {
+    "aprenderas": [
+      "Qué es recibir y qué diferencia a la recepción lógica de la física.",
+      "Quién puede descargar y con qué medios.",
+      "Cómo se ubica la mercancía sin dar paseos de más."
+    ],
+    "orden": [
+      "1️⃣ Recepción lógica y física → pausa ☕",
+      "2️⃣ Ubicación: principios, órdenes y reparto de zonas → truco y test"
+    ],
+    "comoEstudiar": [
+      "Imagina que llega un camión y sigue el palé desde el muelle hasta su hueco."
+    ]
+  },
+  "bloques": [
+    {
+      "id": "t2-2-l1-recepcion",
+      "tipo": "tarjetas",
+      "titulo": "La recepción de mercancías",
+      "emoji": "📥",
+      "estado": "completo",
+      "paginas": "2–3",
+      "examen": true,
+      "ideaClave": "Todo empieza al recibir: un fallo aquí se arrastra hasta el pedido del cliente.",
+      "textoOficial": [],
+      "enCorto": [
+        "Se descarga, se comprueba la cantidad con el pedido, se revisa la calidad y se actualiza el inventario.",
+        "Tiene dos caras que van a la vez: los datos y la mercancía."
+      ],
+      "concepto": {
+        "termino": "Recepción",
+        "definicion": "Conjunto de tareas con las que la mercancía entra en el almacén: descargar, controlar cantidad y calidad, y registrar la entrada.",
+        "claves": [
+          "descargar",
+          "controlar cantidad y calidad",
+          "registrar la entrada"
+        ]
+      },
+      "escena": "t2-2/recepcion.jpg",
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "💻",
+          "titulo": "Recepción lógica",
+          "textoOficial": [],
+          "enCorto": [
+            "Mete los datos de lo que llega en el sistema."
+          ],
+          "escena": "t2-2/recepcion-logica.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "💪",
+          "titulo": "Recepción física",
+          "textoOficial": [],
+          "enCorto": [
+            "Baja la mercancía del camión y la deja en el almacén."
+          ],
+          "escena": "t2-2/recepcion-fisica.jpg"
+        }
+      ],
+      "ejemplo": "Llegan 50 cajas, pero en el sistema se anotan 60. El comercial vende 10 que no existen.",
+      "ojo": "Repasa los cuatro verbos en orden: descargar, contar, revisar y registrar.",
+      "rapida": {
+        "pregunta": "¿Qué tareas forman parte de la recepción?",
+        "opciones": [
+          "Fijar el precio de venta",
+          "Descargar el camión",
+          "Actualizar el inventario",
+          "Controlar la calidad"
+        ],
+        "correctas": [
+          1,
+          2,
+          3
+        ],
+        "explicacion": "Fijar precios no es tarea del almacén. Las otras tres sí."
+      },
+      "puente": "Primero, los datos: cuatro maneras de registrarlos."
+    },
+    {
+      "id": "t2-2-l1-logica",
+      "tipo": "tarjetas",
+      "titulo": "Recepción lógica: cuatro formas de registrar",
+      "emoji": "💻",
+      "estado": "completo",
+      "paginas": "3–4",
+      "siglas": [
+        "RFID"
+      ],
+      "ideaClave": "De teclear a mano a que los datos lleguen antes que el camión.",
+      "textoOficial": [],
+      "enCorto": [
+        "Cuanta más tecnología, menos errores y menos tiempo."
+      ],
+      "concepto": {
+        "termino": "Recepción lógica",
+        "definicion": "Dar entrada en el sistema a los datos de la mercancía que llega.",
+        "claves": [
+          "Dar entrada en el sistema",
+          "datos"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "⌨️",
+          "titulo": "Datos a mano",
+          "textoOficial": [],
+          "enCorto": [
+            "El operario teclea lo que llega mirando el packing list, la lista de contenido del envío."
+          ],
+          "escena": "t2-2/log-manual.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "🔫",
+          "titulo": "Lectura manual",
+          "textoOficial": [],
+          "enCorto": [
+            "El operario se ayuda de un lector para leer cada bulto."
+          ],
+          "escena": "t2-2/log-lector.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "🚪",
+          "titulo": "Lectura con arcos",
+          "textoOficial": [],
+          "enCorto": [
+            "La mercancía pasa por un arco con lectores RFID y los datos entran solos."
+          ],
+          "escena": "t2-2/log-arco.jpg"
+        },
+        {
+          "id": "i4",
+          "emoji": "📨",
+          "titulo": "Pre-recepción",
+          "textoOficial": [],
+          "enCorto": [
+            "El proveedor envía la documentación por vía electrónica junto con el material."
+          ],
+          "escena": "t2-2/log-pre.jpg"
+        }
+      ],
+      "ejemplo": "En una cadena de ropa, las cajas cruzan un arco y en segundos el sistema sabe cuántas camisetas han entrado.",
+      "ojo": "Para distinguir las dos lecturas, mira quién se mueve: en la manual, la persona; en la de arcos, la mercancía.",
+      "rapida": {
+        "pregunta": "El palé atraviesa un arco y se registra solo. ¿Qué forma es?",
+        "opciones": [
+          "Lectura mecanizada con arcos",
+          "Introducción manual",
+          "Pre-recepción"
+        ],
+        "correctas": [
+          0
+        ],
+        "explicacion": "Los arcos leen las etiquetas al pasar, sin que intervenga el operario."
+      },
+      "puente": "Los datos ya están dentro. Ahora hay que bajar la carga."
+    },
+    {
+      "id": "t2-2-l1-fisica",
+      "tipo": "tarjetas",
+      "titulo": "Recepción física: cómo se descarga y quién lo hace",
+      "emoji": "💪",
+      "estado": "completo",
+      "paginas": "4",
+      "examen": true,
+      "ideaClave": "Se descarga de tres formas, y no siempre lo hace alguien del almacén.",
+      "textoOficial": [],
+      "enCorto": [
+        "Puede descargar un operario externo subcontratado, el propio transportista del proveedor o un operario del almacén, con equipos propios o alquilados."
+      ],
+      "concepto": {
+        "termino": "Recepción física",
+        "definicion": "Forma en que se descarga el material del camión y se introduce en el almacén.",
+        "claves": [
+          "se descarga el material"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "🚪",
+          "titulo": "Descarga fácil",
+          "textoOficial": [],
+          "enCorto": [
+            "El muelle está a la misma altura que el camión."
+          ],
+          "escena": "t2-2/fis-facil.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "🚶",
+          "titulo": "Operario a producto",
+          "textoOficial": [],
+          "enCorto": [
+            "La persona va a por la carga con equipos de manutención."
+          ],
+          "escena": "t2-2/fis-operario.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "🤖",
+          "titulo": "Producto a operario",
+          "textoOficial": [],
+          "enCorto": [
+            "La carga llega sola por cintas o rodillos."
+          ],
+          "escena": "t2-2/fis-rodillos.jpg"
+        }
+      ],
+      "ejemplo": "Un supermercado pequeño no tiene muelle: el transportista baja los palés con la trampilla del camión.",
+      "ojo": "Lee el nombre tal cual: el primero es quien se mueve. En operario a producto, se mueve el operario.",
+      "rapida": {
+        "pregunta": "Las cajas llegan por una cinta hasta la persona. ¿Qué sistema es?",
+        "opciones": [
+          "Operario a producto",
+          "Producto a operario",
+          "Descarga fácil"
+        ],
+        "correctas": [
+          1
+        ],
+        "explicacion": "Se mueve el producto y la persona espera."
+      },
+      "puente": "La mercancía está dentro. Falta darle un sitio.",
+      "pausa": [
+        {
+          "id": "pz-t22-1-fisica-1",
+          "tipo": "test",
+          "enunciado": "¿Qué hace la recepción lógica?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Registrar los datos de la mercancía en el sistema"
+            },
+            {
+              "id": "b",
+              "texto": "Colocar la mercancía en su hueco"
+            },
+            {
+              "id": "c",
+              "texto": "Bajar los palés del camión"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Lo lógico son los datos; lo físico, la descarga.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t22-1-fisica-2",
+          "tipo": "test",
+          "enunciado": "¿Quién puede descargar la mercancía?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Solo el transportista"
+            },
+            {
+              "id": "b",
+              "texto": "Un operario externo, el transportista o personal del almacén"
+            },
+            {
+              "id": "c",
+              "texto": "Solo el jefe de almacén"
+            }
+          ],
+          "correcta": "b",
+          "explicacion": "Depende de lo que se haya subcontratado.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t22-1-fisica-3",
+          "tipo": "test",
+          "enunciado": "¿Qué pasa si la recepción se hace mal?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Nada, se corrige solo"
+            },
+            {
+              "id": "b",
+              "texto": "Solo afecta al proveedor"
+            },
+            {
+              "id": "c",
+              "texto": "El error se arrastra a los procesos siguientes"
+            }
+          ],
+          "correcta": "c",
+          "explicacion": "Es el primer proceso: su error llega hasta los pedidos.",
+          "origen": "nexus"
+        }
+      ]
+    },
+    {
+      "id": "t2-2-l1-ubicacion",
+      "tipo": "tarjetas",
+      "titulo": "La ubicación",
+      "emoji": "📍",
+      "estado": "completo",
+      "paginas": "5–6",
+      "examen": true,
+      "siglas": [
+        "SKU"
+      ],
+      "ideaClave": "Ubicar no es dejar la caja en un hueco libre: es dejarla en el correcto y comprobarlo.",
+      "textoOficial": [],
+      "enCorto": [
+        "Son cuatro tareas: trasladar, localizar el hueco, verificar y colocar.",
+        "Si se recibe en palés y se guarda en cajas, hay que preparar antes el producto, y eso gasta más recursos."
+      ],
+      "concepto": {
+        "termino": "Ubicación",
+        "definicion": "Llevar el producto desde la recepción hasta su hueco, comprobar que es el correcto y colocarlo.",
+        "claves": [
+          "hasta su hueco",
+          "comprobar que es el correcto"
+        ]
+      },
+      "escena": "t2-2/ubicacion.jpg",
+      "disposicion": "desplegable",
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "🗺️",
+          "titulo": "Definición de rutas",
+          "textoOficial": [],
+          "enCorto": [
+            "Hay varias maneras de recorrer el almacén para colocar. Son las mismas que se usan para preparar pedidos."
+          ]
+        },
+        {
+          "id": "i2",
+          "emoji": "🏷️",
+          "titulo": "SKU",
+          "textoOficial": [],
+          "enCorto": [
+            "Es la unidad de almacenaje. La que se recibe y la que se guarda pueden ser distintas."
+          ]
+        },
+        {
+          "id": "i3",
+          "emoji": "🚜",
+          "titulo": "Equipo de manutención",
+          "textoOficial": [],
+          "enCorto": [
+            "Lo que mueve la mercancía desde la recepción a su hueco y de ahí a la expedición. Ayuda a las personas o, en un almacén robotizado, trabaja solo."
+          ]
+        }
+      ],
+      "ejemplo": "Recibes un palé de 40 cajas, pero en tu estantería solo caben cajas sueltas: toca deshacerlo antes de ubicar.",
+      "ojo": "Cuando leas «acondicionamiento previo», piensa que la unidad que llega no es la que se guarda.",
+      "rapida": {
+        "pregunta": "¿Qué significa SKU?",
+        "opciones": [
+          "Unidad de almacenaje",
+          "Sistema de seguridad",
+          "Ruta de reparto"
+        ],
+        "correctas": [
+          0
+        ],
+        "explicacion": "Viene de Stock Keeping Unit."
+      },
+      "puente": "Hay tres formas de hacerlo bien."
+    },
+    {
+      "id": "t2-2-l1-principios",
+      "tipo": "tarjetas",
+      "titulo": "Los tres principios de ubicación",
+      "emoji": "🎯",
+      "estado": "completo",
+      "paginas": "6–10",
+      "examen": true,
+      "siglas": [
+        "SGA",
+        "WMS"
+      ],
+      "ideaClave": "Ubicar bien es simplificar: menos pasos, menos errores y menos tiempo.",
+      "textoOficial": [],
+      "enCorto": [
+        "Los tres buscan lo mismo por caminos distintos: quitar controles, usar criterios o juntar viajes."
+      ],
+      "concepto": {
+        "termino": "Principios de ubicación",
+        "definicion": "Buenas prácticas que simplifican el flujo de materiales y reducen trabajo, errores y tiempo.",
+        "claves": [
+          "simplifican el flujo",
+          "trabajo, errores y tiempo"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "⚡",
+          "titulo": "Directa",
+          "textoOficial": [],
+          "enCorto": [
+            "Del camión al hueco, sin inspección. Exige un acuerdo previo de calidad con el proveedor y suele apoyarse en tecnología de identificación."
+          ],
+          "escena": "t2-2/ubi-directa.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "🧠",
+          "titulo": "Dirigida",
+          "textoOficial": [],
+          "enCorto": [
+            "Un SGA o WMS decide el hueco con los criterios de la estrategia de almacenaje."
+          ],
+          "escena": "t2-2/ubi-dirigida.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "🧺",
+          "titulo": "Agrupada",
+          "textoOficial": [],
+          "enCorto": [
+            "Se juntan en un viaje los productos que van a la misma zona o a zonas cercanas."
+          ],
+          "escena": "t2-2/ubi-agrupada.jpg"
+        }
+      ],
+      "ejemplo": "Haces la compra y guardas de una vez todo lo que va a la nevera: ubicación agrupada.",
+      "ojo": "Busca la palabra que la delata: sin inspección, directa; sistema, dirigida; juntar, agrupada.",
+      "rapida": {
+        "pregunta": "Se elimina la inspección porque hay un acuerdo con el proveedor. ¿Qué ubicación es?",
+        "opciones": [
+          "Dirigida",
+          "Agrupada",
+          "Directa"
+        ],
+        "correctas": [
+          2
+        ],
+        "explicacion": "La directa pasa del camión al stock confiando en la calidad pactada."
+      },
+      "puente": "Falta decidir cuándo se coloca y quién lo hace."
+    },
+    {
+      "id": "t2-2-l1-ordenes",
+      "tipo": "tarjetas",
+      "titulo": "Órdenes de ubicación y reparto por zonas",
+      "emoji": "👥",
+      "estado": "completo",
+      "paginas": "10–13",
+      "ideaClave": "Dos decisiones: cuándo se coloca y cómo se reparten las personas.",
+      "textoOficial": [],
+      "enCorto": [
+        "Los códigos de barras y la radiofrecuencia ayudan a encontrar y validar el hueco.",
+        "Se reparte a la gente por zonas para que ande menos y no se estorbe."
+      ],
+      "concepto": {
+        "termino": "Orden de ubicación",
+        "definicion": "Instrucción para llevar un producto recibido a su hueco. Puede lanzarse de forma continua o discreta.",
+        "claves": [
+          "continua",
+          "discreta"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "🔁",
+          "titulo": "Continua",
+          "textoOficial": [],
+          "enCorto": [
+            "Según llegan los envíos, se van lanzando las órdenes."
+          ],
+          "escena": "t2-2/ord-continua.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "⏸️",
+          "titulo": "Discreta",
+          "textoOficial": [],
+          "enCorto": [
+            "La mercancía espera en la playa de recepción y se ubica toda junta."
+          ],
+          "escena": "t2-2/ord-discreta.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "🤝",
+          "titulo": "Sincronizada",
+          "textoOficial": [],
+          "enCorto": [
+            "Varios operarios colocan a la vez, cada uno en su área."
+          ],
+          "escena": "t2-2/zona-sincronizada.jpg"
+        },
+        {
+          "id": "i4",
+          "emoji": "🏃",
+          "titulo": "Progresiva",
+          "textoOficial": [],
+          "enCorto": [
+            "Uno empieza en su zona y, al acabar, sigue otro en la siguiente."
+          ],
+          "escena": "t2-2/zona-progresiva.jpg"
+        }
+      ],
+      "ejemplo": "En un equipo de dos, o coloca cada uno su pasillo a la vez, o uno empieza y el otro termina.",
+      "ojo": "No mezcles las parejas: continua y discreta hablan de cuándo; sincronizada y progresiva, de quién.",
+      "rapida": {
+        "pregunta": "Los productos esperan en la playa hasta que se ubica todo. ¿Qué orden es?",
+        "opciones": [
+          "Continua",
+          "Discreta",
+          "Progresiva"
+        ],
+        "correctas": [
+          1
+        ],
+        "explicacion": "La discreta acumula y ubica después."
+      }
+    }
+  ],
+  "resumen": [
+    "Recibir es descargar, controlar cantidades y calidad, y actualizar el inventario.",
+    "La recepción lógica registra los datos; la física mueve la mercancía.",
+    "Ubicar es llevar el producto a su hueco, verificarlo y colocarlo.",
+    "Hay tres principios de ubicación: directa, dirigida y agrupada.",
+    "Las órdenes de ubicación pueden ser continuas o discretas, y el reparto de operarios, sincronizado o progresivo."
+  ],
+  "chuleta": [
+    {
+      "emoji": "📥",
+      "concepto": "Qué incluye la recepción",
+      "clave": "🚚 Descarga ➜ 🔢 cantidad ➜ 💎 calidad ➜ 💻 inventario"
+    },
+    {
+      "emoji": "💻",
+      "concepto": "Lógica o física",
+      "clave": "⌨️ Lógica: datos · 💪 Física: mercancía"
+    },
+    {
+      "emoji": "🙌",
+      "concepto": "3 formas de descargar",
+      "clave": "🚪 Descarga fácil · 🚶 operario a producto · 🤖 producto a operario"
+    },
+    {
+      "emoji": "🎯",
+      "concepto": "3 principios de ubicación",
+      "clave": "⚡ Directa · 🧠 dirigida · 🧺 agrupada"
+    },
+    {
+      "emoji": "⏱️",
+      "concepto": "Continua o discreta",
+      "clave": "🔁 Según llega · ⏸️ Espera en la playa"
+    },
+    {
+      "emoji": "👥",
+      "concepto": "Sincronizada o progresiva",
+      "clave": "🤝 A la vez · 🏃 Uno detrás de otro"
+    },
+    {
+      "emoji": "🏷️",
+      "concepto": "SKU",
+      "clave": "📦 Unidad de almacenaje"
+    }
+  ],
+  "repaso": [
+    {
+      "id": "t22-1-r1",
+      "tipo": "test",
+      "enunciado": "¿Qué proceso va primero en el almacén?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El picking"
+        },
+        {
+          "id": "b",
+          "texto": "La expedición"
+        },
+        {
+          "id": "c",
+          "texto": "La recepción"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "Las actividades empiezan al recibir la mercancía.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t22-1-r2",
+      "tipo": "test",
+      "enunciado": "¿Qué lista usa el operario para introducir los datos a mano?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La nómina"
+        },
+        {
+          "id": "b",
+          "texto": "El plan de demanda"
+        },
+        {
+          "id": "c",
+          "texto": "El packing list"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "Recoge el contenido del envío.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t22-1-r3",
+      "tipo": "test",
+      "enunciado": "¿Qué exige la ubicación directa?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Un almacén refrigerado"
+        },
+        {
+          "id": "b",
+          "texto": "Un nivel de calidad pactado con el proveedor"
+        },
+        {
+          "id": "c",
+          "texto": "Dos inspecciones"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Sin ese acuerdo no se puede quitar la inspección.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t22-1-r4",
+      "tipo": "test",
+      "enunciado": "¿Qué ubicación se apoya en los criterios de un SGA?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La dirigida"
+        },
+        {
+          "id": "b",
+          "texto": "La directa"
+        },
+        {
+          "id": "c",
+          "texto": "La agrupada"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "El sistema aplica la estrategia de almacenaje.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t22-1-r5",
+      "tipo": "test",
+      "enunciado": "Varios operarios ubican en paralelo, cada uno en su zona. ¿Qué asignación es?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Sincronizada"
+        },
+        {
+          "id": "b",
+          "texto": "Progresiva"
+        },
+        {
+          "id": "c",
+          "texto": "Discreta"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "En paralelo es sincronizada.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t22-1-r6",
+      "tipo": "test",
+      "enunciado": "¿Para qué se asignan operarios a zonas?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Para reducir recorridos y congestión"
+        },
+        {
+          "id": "b",
+          "texto": "Para que trabajen más horas"
+        },
+        {
+          "id": "c",
+          "texto": "Para eliminar el inventario"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Cada uno se mueve en una superficie más pequeña.",
+      "origen": "nexus"
+    }
+  ]
+}

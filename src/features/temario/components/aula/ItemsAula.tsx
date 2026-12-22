@@ -6,8 +6,8 @@ import ConSiglas from '../ConSiglas';
 import Escena from './Escena';
 import estilos from './Aula.module.css';
 
-// Columnas en pantalla ancha: 6 en 3+3, 7 u 8 en filas de 4, y hasta 5 en una sola fila. Así no queda una tarjeta suelta.
-const columnas = (n: number) => (n === 6 ? 3 : n > 6 ? 4 : n);
+// Columnas en pantalla ancha: 6 en 3+3, 9 en 3+3+3, 7 u 8 en filas de 4, y hasta 5 en una sola fila. Así no queda una tarjeta suelta.
+const columnas = (n: number) => (n === 6 || n === 9 ? 3 : n > 6 ? 4 : n);
 
 const COLORES = ['naranja', 'azul', 'verde', 'rosa', 'morado', 'cian', 'ambar', 'rojo'];
 

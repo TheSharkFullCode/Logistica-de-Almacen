@@ -1,0 +1,1742 @@
+{
+  "id": "t2-2-l2",
+  "numero": 2,
+  "titulo": "Proceso de reaprovisionamiento y gestión de stocks",
+  "emoji": "🔄",
+  "guia": {
+    "aprenderas": [
+      "Por qué comprar bien hace ganar dinero.",
+      "Cómo se gestiona la demanda para no acumular stock.",
+      "Cuándo conviene hacer y cuándo comprar.",
+      "Cómo se busca, se elige y se evalúa a un proveedor."
+    ],
+    "orden": [
+      "1️⃣ Compras y demanda → pausa ☕",
+      "2️⃣ Gestión de la demanda, Dell y hacer o comprar → pausa ☕",
+      "3️⃣ Buscar proveedores → pausa ☕",
+      "4️⃣ Criterios y pedido → pausa ☕",
+      "5️⃣ Evaluarlos → truco y test"
+    ],
+    "comoEstudiar": [
+      "Es el apartado más largo: haz una misión por sesión. Las pausas marcan dónde parar."
+    ]
+  },
+  "bloques": [
+    {
+      "id": "t2-2-l2-rentabilidad",
+      "tipo": "tarjetas",
+      "titulo": "Las compras y la rentabilidad",
+      "emoji": "💰",
+      "estado": "completo",
+      "paginas": "14–17",
+      "examen": true,
+      "ideaClave": "Se gana dinero también al comprar, y no solo por el precio.",
+      "textoOficial": [],
+      "enCorto": [
+        "En conjunto: bajan los costes de los materiales, rota más el stock y se paga más tarde, así que hace falta menos dinero parado."
+      ],
+      "concepto": {
+        "termino": "Rentabilidad de las compras",
+        "definicion": "Beneficio que obtiene la empresa por comprar con buena calidad, poco inventario, entregas rápidas y buenos plazos de pago.",
+        "claves": [
+          "buena calidad",
+          "poco inventario",
+          "entregas rápidas",
+          "plazos de pago"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "💎",
+          "titulo": "Calidad de lo que compras",
+          "textoOficial": [],
+          "enCorto": [
+            "Mejor material, mejor producto: el cliente está dispuesto a pagar más."
+          ],
+          "escena": "t2-2/rent-calidad.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "🧲",
+          "titulo": "Sistemas pull",
+          "textoOficial": [],
+          "enCorto": [
+            "Con herramientas como just in time o kanban se guarda menos y baja la reserva."
+          ],
+          "escena": "t2-2/rent-pull.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "⚡",
+          "titulo": "Velocidad de entrega",
+          "textoOficial": [],
+          "enCorto": [
+            "Si no faltan piezas, la producción no se para y las horas de trabajo rinden."
+          ],
+          "escena": "t2-2/rent-velocidad.jpg"
+        },
+        {
+          "id": "i4",
+          "emoji": "📅",
+          "titulo": "Plazos de pago",
+          "textoOficial": [],
+          "enCorto": [
+            "Si pagas al proveedor después de cobrar al cliente, tienes más liquidez."
+          ],
+          "escena": "t2-2/rent-pago.jpg"
+        }
+      ],
+      "ejemplo": "Un bar cobra las cañas hoy y paga la cerveza dentro de 30 días: trabaja con el dinero del cliente.",
+      "ojo": "En los plazos, el orden bueno es cobrar antes y pagar después.",
+      "rapida": {
+        "pregunta": "¿Qué plazo mejora la liquidez de la empresa?",
+        "opciones": [
+          "Pagar el mismo día de la compra",
+          "Pagar antes de cobrar",
+          "Pagar al proveedor más tarde de lo que cobra al cliente"
+        ],
+        "correctas": [
+          2
+        ],
+        "explicacion": "Así dispone del dinero durante más tiempo."
+      },
+      "puente": "Para comprar justo lo necesario hay que conocer la demanda."
+    },
+    {
+      "id": "t2-2-l2-analisis",
+      "tipo": "texto",
+      "titulo": "Análisis de la demanda",
+      "emoji": "📊",
+      "estado": "completo",
+      "paginas": "17–19",
+      "ideaClave": "Cuanto más cerca del cliente final conoces la demanda, menos tienes que fabricar y guardar por si acaso.",
+      "textoOficial": [],
+      "enCorto": [
+        "Se analiza para responder rápido, usar bien los recursos y tener el mínimo inventario.",
+        "Tener menos existencias ahorra personal, planta, equipos, condiciones especiales de conservación y seguros, y evita que el producto se quede viejo."
+      ],
+      "concepto": {
+        "termino": "Punto de apoyo de la cadena",
+        "definicion": "Lugar de la cadena de suministro en el que se conoce la demanda. Si está cerca del cliente final, hacen falta menos capacidad y menos inventario.",
+        "claves": [
+          "se conoce la demanda",
+          "cerca del cliente final"
+        ]
+      },
+      "escena": "t2-2/demanda-balancin.jpg",
+      "ejemplo": "Una pizzería que hornea cuando le piden no tira pizzas. La que las hace por la mañana, sí.",
+      "ojo": "Recuerda el dibujo del balancín: apoyo cerca de la demanda, poca carga; apoyo lejos, mucha.",
+      "rapida": {
+        "pregunta": "¿Qué pasa si la demanda se conoce lejos del cliente final?",
+        "opciones": [
+          "Se elimina el inventario",
+          "Baja la obsolescencia",
+          "Hacen falta más capacidad y más inventario"
+        ],
+        "correctas": [
+          2
+        ],
+        "explicacion": "Con menos información hay que cubrirse más."
+      },
+      "puente": "Esa demanda es de dos tipos."
+    },
+    {
+      "id": "t2-2-l2-tipos-demanda",
+      "tipo": "tabla",
+      "titulo": "Demanda dependiente e independiente",
+      "emoji": "⛓️",
+      "estado": "completo",
+      "paginas": "19–21",
+      "examen": true,
+      "ideaClave": "Solo quien vende al consumidor final ve la demanda real; los demás ven la demanda de otros.",
+      "textoOficial": [],
+      "enCorto": [
+        "Si nadie comparte datos, cada eslabón añade su propia reserva sobre lo que le piden y el stock crece.",
+        "La tabla sigue el ejemplo del curso: 1.000 unidades y un 10 % de reserva."
+      ],
+      "concepto": {
+        "termino": "Demanda independiente",
+        "definicion": "La que genera el usuario final. La dependiente, en cambio, está condicionada por lo que piden los eslabones más cercanos al cliente.",
+        "claves": [
+          "usuario final",
+          "condicionada por lo que piden"
+        ]
+      },
+      "escena": "t2-2/demanda-cadena.jpg",
+      "tabla": {
+        "columnas": [
+          "Eslabón",
+          "Sin planificar juntos",
+          "Planificando juntos"
+        ],
+        "filas": [
+          [
+            "Consumidor final",
+            "1.000",
+            "1.000"
+          ],
+          [
+            "Minorista",
+            "1.100",
+            "1.100"
+          ],
+          [
+            "Mayorista",
+            "1.210",
+            "1.100"
+          ],
+          [
+            "Fabricante",
+            "1.331",
+            "1.100"
+          ],
+          [
+            "Proveedor",
+            "1.464",
+            "1.100"
+          ]
+        ]
+      },
+      "ejemplo": "Tu vecina compra un litro de leche: demanda independiente. El pedido del súper a la central lechera: dependiente.",
+      "ojo": "Si comparten la información, la reserva se suma una sola vez. Si no, se suma en cada paso.",
+      "rapida": {
+        "pregunta": "En el ejemplo, ¿a cuánto llega el proveedor si nadie planifica junto?",
+        "opciones": [
+          "1.100 unidades",
+          "1.000 unidades",
+          "1.464 unidades"
+        ],
+        "correctas": [
+          2
+        ],
+        "explicacion": "Cada eslabón añade un 10 % sobre el anterior."
+      },
+      "puente": "Veamos cómo se evita, paso a paso.",
+      "pausa": [
+        {
+          "id": "pz-t22-2-tipos-demanda-1",
+          "tipo": "test",
+          "enunciado": "¿Qué demanda genera el usuario final?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La dependiente"
+            },
+            {
+              "id": "b",
+              "texto": "La independiente"
+            },
+            {
+              "id": "c",
+              "texto": "La agregada"
+            }
+          ],
+          "correcta": "b",
+          "explicacion": "No depende de ningún otro eslabón.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t22-2-tipos-demanda-2",
+          "tipo": "test",
+          "enunciado": "¿Qué sistemas permiten reducir el inventario y la reserva?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Los sistemas pull, como just in time o kanban"
+            },
+            {
+              "id": "b",
+              "texto": "Los muelles a la altura del camión"
+            },
+            {
+              "id": "c",
+              "texto": "Los arcos de lectura"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Se repone solo según se consume.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t22-2-tipos-demanda-3",
+          "tipo": "test",
+          "enunciado": "¿Por qué se acumula stock en la cadena sin planificación conjunta?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque se paga más tarde"
+            },
+            {
+              "id": "b",
+              "texto": "Porque los clientes compran menos"
+            },
+            {
+              "id": "c",
+              "texto": "Porque cada eslabón añade su propia reserva"
+            }
+          ],
+          "correcta": "c",
+          "explicacion": "Las reservas se suman unas sobre otras.",
+          "origen": "nexus"
+        }
+      ]
+    },
+    {
+      "id": "t2-2-l2-gestion-demanda",
+      "tipo": "pasos",
+      "titulo": "El proceso de gestión de la demanda",
+      "emoji": "🪜",
+      "estado": "completo",
+      "paginas": "21–28",
+      "examen": true,
+      "ideaClave": "La demanda se prevé entre todos y se corrige con lo que pasa en el mercado.",
+      "textoOficial": [],
+      "enCorto": [
+        "La empresa influye en ella con lanzamientos, promociones o publicidad, pero también puede suavizar los vaivenes del mercado planificando."
+      ],
+      "concepto": {
+        "termino": "Gestión de la demanda",
+        "definicion": "Proceso para prever lo que se va a pedir, acordarlo entre departamentos y preparar los recursos para cumplirlo.",
+        "claves": [
+          "prever",
+          "acordarlo entre departamentos",
+          "preparar los recursos"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "👪",
+          "titulo": "Previsión agregada",
+          "textoOficial": [],
+          "enCorto": [
+            "Por familias de productos, no uno a uno."
+          ]
+        },
+        {
+          "id": "i2",
+          "emoji": "🕵️",
+          "titulo": "Ajustar con inteligencia",
+          "textoOficial": [],
+          "enCorto": [
+            "Se corrige con datos del mercado, como lo que hará la competencia."
+          ]
+        },
+        {
+          "id": "i3",
+          "emoji": "🤝",
+          "titulo": "Previsión consensuada",
+          "textoOficial": [],
+          "enCorto": [
+            "La acuerdan Marketing, Logística y Producción."
+          ]
+        },
+        {
+          "id": "i4",
+          "emoji": "📐",
+          "titulo": "Boceto de capacidad",
+          "textoOficial": [],
+          "enCorto": [
+            "Un plan de los recursos que harán falta."
+          ]
+        },
+        {
+          "id": "i5",
+          "emoji": "⏳",
+          "titulo": "Nivelar",
+          "textoOficial": [],
+          "enCorto": [
+            "Montar y preparar en el último momento, o lo más tarde posible."
+          ]
+        },
+        {
+          "id": "i6",
+          "emoji": "📏",
+          "titulo": "Medir el desempeño",
+          "textoOficial": [],
+          "enCorto": [
+            "Pedidos entregados con éxito frente a días en inventario y capacidad usada."
+          ]
+        }
+      ],
+      "ejemplo": "Una heladería prevé «polos» en general, mira el parte del tiempo, lo acuerda con el equipo y contrata a alguien para agosto.",
+      "ojo": "El primer paso es siempre lo general: familias. El detalle llega después.",
+      "rapida": {
+        "pregunta": "¿Quiénes acuerdan la previsión consensuada?",
+        "opciones": [
+          "Logística",
+          "Marketing",
+          "El cliente",
+          "Producción"
+        ],
+        "correctas": [
+          0,
+          1,
+          3
+        ],
+        "explicacion": "Es fruto de la colaboración entre esos tres departamentos."
+      },
+      "puente": "Una empresa lo hace especialmente bien: Dell."
+    },
+    {
+      "id": "t2-2-l2-dell",
+      "tipo": "tarjetas",
+      "titulo": "Caso de éxito: Dell",
+      "emoji": "💻",
+      "estado": "completo",
+      "paginas": "28–29",
+      "ideaClave": "Dell monta el ordenador cuando ya lo han pedido, y casi no guarda nada.",
+      "textoOficial": [],
+      "enCorto": [
+        "Entrega ordenadores a medida en días con un inventario mínimo.",
+        "Si un producto escasea, sube su precio y baja el del que puede sustituirlo: así dirige la demanda."
+      ],
+      "concepto": {
+        "termino": "Ensamblado en el último momento",
+        "definicion": "Montar el producto cuando ya hay pedido, gracias a un diseño por módulos y a una gran sincronización con los proveedores.",
+        "claves": [
+          "cuando ya hay pedido",
+          "diseño por módulos",
+          "sincronización con los proveedores"
+        ]
+      },
+      "escena": "t2-2/caso-montaje.jpg",
+      "disposicion": "desplegable",
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "🧩",
+          "titulo": "Diseño modular",
+          "textoOficial": [],
+          "enCorto": [
+            "Con pocas piezas comunes se montan muchos modelos."
+          ]
+        },
+        {
+          "id": "i2",
+          "emoji": "⏰",
+          "titulo": "Información cada dos horas",
+          "textoOficial": [],
+          "enCorto": [
+            "Los proveedores ven la cartera de pedidos cada dos horas y producen al ritmo real."
+          ]
+        },
+        {
+          "id": "i3",
+          "emoji": "🏬",
+          "titulo": "Centro de proveedores",
+          "textoOficial": [],
+          "enCorto": [
+            "Un operador externo guarda el colchón. El stock es del proveedor hasta que entra en la fábrica."
+          ]
+        },
+        {
+          "id": "i4",
+          "emoji": "🏷️",
+          "titulo": "Precio que guía",
+          "textoOficial": [],
+          "enCorto": [
+            "Sube o baja para mover la demanda hacia lo que hay."
+          ]
+        }
+      ],
+      "ejemplo": "Es como un bocadillo hecho al momento: los ingredientes esperan, el bocadillo no.",
+      "ojo": "Quédate con «en consignación»: la mercancía está cerca de ti, pero sigue siendo del proveedor.",
+      "rapida": {
+        "pregunta": "¿Cuándo pasa el inventario a ser propiedad de Dell?",
+        "opciones": [
+          "Cuando paga el cliente",
+          "Cuando se fabrica la pieza",
+          "Cuando llega a sus fábricas"
+        ],
+        "correctas": [
+          2
+        ],
+        "explicacion": "Hasta entonces está en consignación y es del proveedor."
+      },
+      "puente": "Dell compra muchas piezas. ¿Y si conviene hacerlas uno mismo?"
+    },
+    {
+      "id": "t2-2-l2-hacer-comprar",
+      "tipo": "tarjetas",
+      "titulo": "¿Hacer o comprar?",
+      "emoji": "🔨",
+      "estado": "completo",
+      "paginas": "30–33",
+      "examen": true,
+      "ideaClave": "No gana siempre lo más barato: hay cosas que conviene hacer en casa.",
+      "textoOficial": [],
+      "enCorto": [
+        "Al comprar se depende de una empresa externa, muchas veces con un contrato.",
+        "El esquema del curso va preguntando: ¿hay fuera quien lo haga mejor?, ¿hay problemas de coordinación?, ¿es caro el contrato? Según la respuesta, se compra, se hace o se busca una alianza."
+      ],
+      "concepto": {
+        "termino": "Hacer o comprar",
+        "definicion": "Decidir si la empresa desarrolla una actividad por sí misma o la encarga a otra.",
+        "claves": [
+          "por sí misma",
+          "la encarga a otra"
+        ]
+      },
+      "escena": "t2-2/hacer-comprar.jpg",
+      "disposicion": "desplegable",
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "💶",
+          "titulo": "Costes",
+          "textoOficial": [],
+          "enCorto": [
+            "Pesan mucho, pero puede haber una razón estratégica para elegir lo más caro."
+          ]
+        },
+        {
+          "id": "i2",
+          "emoji": "❤️",
+          "titulo": "Actividad nuclear",
+          "textoOficial": [],
+          "enCorto": [
+            "Si es lo que da valor al cliente, conviene pensarlo bien antes de encargarla fuera."
+          ]
+        },
+        {
+          "id": "i3",
+          "emoji": "🏢",
+          "titulo": "Concentración de proveedores",
+          "textoOficial": [],
+          "enCorto": [
+            "Si tienen mucho poder, imponen el precio: puede convenir hacerlo."
+          ]
+        },
+        {
+          "id": "i4",
+          "emoji": "💎",
+          "titulo": "Calidad mínima",
+          "textoOficial": [],
+          "enCorto": [
+            "El nivel que exiges marca qué opción es posible."
+          ]
+        },
+        {
+          "id": "i5",
+          "emoji": "🤫",
+          "titulo": "Innovación",
+          "textoOficial": [],
+          "enCorto": [
+            "Si hay un secreto que proteger, mejor hacerlo en casa."
+          ]
+        }
+      ],
+      "ejemplo": "Una marca de refrescos compra las latas, pero prepara ella misma su fórmula secreta.",
+      "ojo": "Si aparece «secreto» o «actividad nuclear», inclínate por hacer.",
+      "rapida": {
+        "pregunta": "¿Qué situaciones empujan a hacerlo en casa?",
+        "opciones": [
+          "Los proveedores tienen mucho poder",
+          "Es una actividad nuclear",
+          "Hay muchos que lo hacen mejor y más barato"
+        ],
+        "correctas": [
+          0,
+          1
+        ],
+        "explicacion": "Si fuera lo hacen mejor y más barato, lo lógico es comprar."
+      },
+      "puente": "Si compras, toca encontrar a quién.",
+      "pausa": [
+        {
+          "id": "pz-t22-2-hacer-comprar-1",
+          "tipo": "test",
+          "enunciado": "¿En qué se basa la primera previsión de demanda?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "En familias de productos"
+            },
+            {
+              "id": "b",
+              "texto": "En cada cliente por separado"
+            },
+            {
+              "id": "c",
+              "texto": "En el precio de la competencia"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "La previsión agregada trabaja por familias.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t22-2-hacer-comprar-2",
+          "tipo": "test",
+          "enunciado": "¿Qué permite a Dell montar a última hora?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El diseño modular y la sincronización con proveedores"
+            },
+            {
+              "id": "b",
+              "texto": "Fabricar todas las piezas"
+            },
+            {
+              "id": "c",
+              "texto": "Tener un gran inventario"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Son los dos pilares de su estrategia.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t22-2-hacer-comprar-3",
+          "tipo": "test",
+          "enunciado": "¿Qué es una actividad nuclear?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La que usa más energía"
+            },
+            {
+              "id": "b",
+              "texto": "La que siempre se subcontrata"
+            },
+            {
+              "id": "c",
+              "texto": "La que es propia de la empresa y crea valor para el cliente"
+            }
+          ],
+          "correcta": "c",
+          "explicacion": "Es la esencia del negocio.",
+          "origen": "nexus"
+        }
+      ]
+    },
+    {
+      "id": "t2-2-l2-buscar",
+      "tipo": "tarjetas",
+      "titulo": "Gestión de proveedores: dónde buscarlos",
+      "emoji": "🔍",
+      "estado": "completo",
+      "paginas": "33–47",
+      "ideaClave": "De tus proveedores depende que cumplas con tus clientes.",
+      "textoOficial": [],
+      "enCorto": [
+        "Son tres fases: seleccionar, emitir el pedido y hacer el seguimiento.",
+        "Una mala gestión encarece la fabricación, la retrasa y baja la calidad.",
+        "Cuanto más estratégica es la compra y menos capaces son los proveedores que ya tienes, más hay que buscar."
+      ],
+      "concepto": {
+        "termino": "Gestión de proveedores",
+        "definicion": "Seleccionar, encargar y controlar a quienes suministran lo que la empresa necesita.",
+        "claves": [
+          "Seleccionar, encargar y controlar"
+        ]
+      },
+      "escena": "t2-2/buscar-proveedor.jpg",
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "🤝",
+          "titulo": "Proveedores actuales",
+          "textoOficial": [],
+          "enCorto": [
+            "No hay que dar de alta a nadie, pero puedes perderte uno mejor."
+          ]
+        },
+        {
+          "id": "i2",
+          "emoji": "🧳",
+          "titulo": "Representantes",
+          "textoOficial": [],
+          "enCorto": [
+            "Sus visitas informan, aunque aún no necesites comprar."
+          ]
+        },
+        {
+          "id": "i3",
+          "emoji": "🗄️",
+          "titulo": "Bases de datos",
+          "textoOficial": [],
+          "enCorto": [
+            "Recogen proveedores de toda la industria."
+          ]
+        },
+        {
+          "id": "i4",
+          "emoji": "🧠",
+          "titulo": "Experiencia",
+          "textoOficial": [],
+          "enCorto": [
+            "Un comprador con años en el sector ya los conoce."
+          ]
+        },
+        {
+          "id": "i5",
+          "emoji": "🌍",
+          "titulo": "Internet",
+          "textoOficial": [],
+          "enCorto": [
+            "Se piden presupuestos a cualquier país."
+          ]
+        },
+        {
+          "id": "i6",
+          "emoji": "📰",
+          "titulo": "Revistas del sector",
+          "textoOficial": [],
+          "enCorto": [
+            "Los proveedores presentan ahí sus novedades."
+          ]
+        },
+        {
+          "id": "i7",
+          "emoji": "🎪",
+          "titulo": "Ferias",
+          "textoOficial": [],
+          "enCorto": [
+            "Muchos proveedores juntos en un día."
+          ]
+        },
+        {
+          "id": "i8",
+          "emoji": "🗣️",
+          "titulo": "Referencias y departamentos",
+          "textoOficial": [],
+          "enCorto": [
+            "Lo que cuentan otras empresas y tus propios compañeros."
+          ]
+        }
+      ],
+      "ejemplo": "Buscas fontanero: preguntas a un vecino, miras internet y repasas quién te vino la última vez.",
+      "ojo": "Trabajar solo con los de siempre es cómodo, pero a largo plazo no suele ser lo mejor.",
+      "rapida": {
+        "pregunta": "¿Qué pega tiene quedarse solo con los proveedores actuales?",
+        "opciones": [
+          "Hay que darlos de alta cada vez",
+          "No sabes si hay otros mejores",
+          "Son siempre más caros"
+        ],
+        "correctas": [
+          1
+        ],
+        "explicacion": "Sin mirar fuera no se puede comparar."
+      },
+      "puente": "Con la lista en la mano, hay cuatro dudas que resolver."
+    },
+    {
+      "id": "t2-2-l2-alternativas",
+      "tipo": "tarjetas",
+      "titulo": "Cuatro dilemas al elegir suministro",
+      "emoji": "🔀",
+      "estado": "completo",
+      "paginas": "47–52",
+      "examen": true,
+      "ideaClave": "No hay proveedor perfecto: cada opción gana en algo y pierde en algo.",
+      "textoOficial": [],
+      "enCorto": [
+        "La tendencia general es tener menos proveedores y colaborar más con ellos."
+      ],
+      "concepto": {
+        "termino": "Alternativas de suministro",
+        "definicion": "Opciones entre las que elige la empresa según su estrategia de aprovisionamiento.",
+        "claves": [
+          "según su estrategia"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "🏭",
+          "titulo": "¿Fabricante o distribuidor?",
+          "textoOficial": [],
+          "enCorto": [
+            "El fabricante suele ser más barato.",
+            "El distribuidor entrega antes y puede guardarte parte del inventario."
+          ],
+          "escena": "t2-2/alt-fabricante.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "🌍",
+          "titulo": "¿Cerca o lejos?",
+          "textoOficial": [],
+          "enCorto": [
+            "De fuera pueden venir mejores precios.",
+            "El cercano te entiende mejor, entrega antes y permite trabajar en just in time."
+          ],
+          "escena": "t2-2/alt-cerca.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "🐘",
+          "titulo": "¿Grande o pequeño?",
+          "textoOficial": [],
+          "enCorto": [
+            "Importa sobre todo que resuelva.",
+            "El tamaño cuenta cuando piensas crecer a otros productos o lugares."
+          ],
+          "escena": "t2-2/alt-tamano.jpg"
+        },
+        {
+          "id": "i4",
+          "emoji": "🧮",
+          "titulo": "¿Uno o varios?",
+          "textoOficial": [],
+          "enCorto": [
+            "Con uno tienes más control.",
+            "Con varios te aseguras de que no falte material."
+          ],
+          "escena": "t2-2/alt-varios.jpg"
+        }
+      ],
+      "ejemplo": "Un taller compra aceite a dos marcas: si una falla, la otra le salva la semana.",
+      "ojo": "Relaciona just in time con proveedor cercano: sin cercanía no hay entregas tan frecuentes.",
+      "rapida": {
+        "pregunta": "¿Qué ventaja da trabajar con varios proveedores?",
+        "opciones": [
+          "Eliminar los contratos",
+          "Tener más control sobre cada uno",
+          "Asegurar el suministro"
+        ],
+        "correctas": [
+          2
+        ],
+        "explicacion": "Si uno falla, quedan los demás."
+      },
+      "puente": "No hay tiempo de estudiar a todos: hay que recortar la lista."
+    },
+    {
+      "id": "t2-2-l2-filtrar",
+      "tipo": "tarjetas",
+      "titulo": "Recortar la lista y conocerlos mejor",
+      "emoji": "🧹",
+      "estado": "completo",
+      "paginas": "52–59",
+      "ideaClave": "Primero una criba rápida; después, un estudio a fondo de los que quedan.",
+      "textoOficial": [],
+      "enCorto": [
+        "La criba usa tres filtros: su salud financiera, cómo ha trabajado antes contigo y la información que él mismo te da.",
+        "El estudio a fondo combina varios métodos."
+      ],
+      "concepto": {
+        "termino": "Criba de proveedores",
+        "definicion": "Primera selección que reduce el número de candidatos para poder evaluarlos bien.",
+        "claves": [
+          "reduce el número de candidatos"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "📄",
+          "titulo": "Lo que entrega el proveedor",
+          "textoOficial": [],
+          "enCorto": [
+            "Presupuestos y propuestas. Antes era el método principal."
+          ],
+          "escena": "t2-2/met-informe.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "👀",
+          "titulo": "Visitarlo",
+          "textoOficial": [],
+          "enCorto": [
+            "Un equipo experto ve su gestión, calidad, finanzas, medio ambiente y tecnología, y contrasta lo que dijo."
+          ],
+          "escena": "t2-2/met-visita.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "⭐",
+          "titulo": "Lista de preferentes",
+          "textoOficial": [],
+          "enCorto": [
+            "Los que cumplen siempre pasan a una lista y te ahorras evaluarlos."
+          ],
+          "escena": "t2-2/met-lista.jpg"
+        },
+        {
+          "id": "i4",
+          "emoji": "🌐",
+          "titulo": "Fuentes externas",
+          "textoOficial": [],
+          "enCorto": [
+            "Internet, opiniones y redes sociales."
+          ],
+          "escena": "t2-2/met-externas.jpg"
+        }
+      ],
+      "ejemplo": "Para elegir guardería, miras opiniones, pides información y al final vas a verla.",
+      "ojo": "No te quedes solo con el papel: la visita sirve para contrastarlo.",
+      "rapida": {
+        "pregunta": "¿Para qué sirve visitar al proveedor?",
+        "opciones": [
+          "Para contrastar lo que ha contado",
+          "Para firmar sin leer",
+          "Para pagarle"
+        ],
+        "correctas": [
+          0
+        ],
+        "explicacion": "Completa y comprueba la información que entregó."
+      },
+      "puente": "¿Y en qué te fijas al evaluarlo?",
+      "pausa": [
+        {
+          "id": "pz-t22-2-filtrar-1",
+          "tipo": "test",
+          "enunciado": "¿Cuáles son las tres fases de la gestión de proveedores?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Selección, emisión de pedidos y seguimiento"
+            },
+            {
+              "id": "b",
+              "texto": "Previsión, fabricación y venta"
+            },
+            {
+              "id": "c",
+              "texto": "Recepción, ubicación y picking"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Ese es el recorrido completo.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t22-2-filtrar-2",
+          "tipo": "test",
+          "enunciado": "¿Qué ventaja suele tener comprar al fabricante?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Guarda tu inventario"
+            },
+            {
+              "id": "b",
+              "texto": "Entrega siempre antes"
+            },
+            {
+              "id": "c",
+              "texto": "Es más económico, sin el recargo del distribuidor"
+            }
+          ],
+          "correcta": "c",
+          "explicacion": "La rapidez y el inventario son ventajas del distribuidor.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t22-2-filtrar-3",
+          "tipo": "test",
+          "enunciado": "¿Qué es un proveedor preferente?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El que cumple de forma constante con lo exigido"
+            },
+            {
+              "id": "b",
+              "texto": "El más cercano"
+            },
+            {
+              "id": "c",
+              "texto": "El más barato"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Por eso entra en la lista y ahorra evaluaciones.",
+          "origen": "nexus"
+        }
+      ]
+    },
+    {
+      "id": "t2-2-l2-criterios",
+      "tipo": "tarjetas",
+      "titulo": "Criterios para evaluar a un proveedor",
+      "emoji": "⚖️",
+      "estado": "completo",
+      "paginas": "60–72",
+      "examen": true,
+      "siglas": [
+        "ISO",
+        "MRP",
+        "EDI"
+      ],
+      "ideaClave": "Precio, calidad y entrega son lo obvio; el resto dice si aguantará contigo.",
+      "textoOficial": [],
+      "enCorto": [
+        "Cada empresa da un peso a cada criterio según lo que necesita.",
+        "Un proveedor con apuros económicos es un riesgo: puede cerrar, no poder crecer o depender demasiado de ti."
+      ],
+      "concepto": {
+        "termino": "Criterio de evaluación",
+        "definicion": "Aspecto del proveedor que se puntúa, con un peso según su importancia para la empresa.",
+        "claves": [
+          "se puntúa",
+          "peso"
+        ]
+      },
+      "escena": "t2-2/criterios.jpg",
+      "disposicion": "desplegable",
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "👔",
+          "titulo": "Capacidad de gestión",
+          "textoOficial": [],
+          "enCorto": [
+            "Si la dirección planifica, invierte y piensa en el cliente."
+          ]
+        },
+        {
+          "id": "i2",
+          "emoji": "👷",
+          "titulo": "Empleados",
+          "textoOficial": [],
+          "enCorto": [
+            "Formados, estables, motivados y comprometidos con la calidad."
+          ]
+        },
+        {
+          "id": "i3",
+          "emoji": "🌱",
+          "titulo": "Medio ambiente",
+          "textoOficial": [],
+          "enCorto": [
+            "Residuos, reciclaje, emisiones y certificados ISO 14000."
+          ]
+        },
+        {
+          "id": "i4",
+          "emoji": "🧾",
+          "titulo": "Estructura de costes",
+          "textoOficial": [],
+          "enCorto": [
+            "Sus costes directos e indirectos. Cuesta que los enseñe."
+          ]
+        },
+        {
+          "id": "i5",
+          "emoji": "🏦",
+          "titulo": "Estabilidad financiera",
+          "textoOficial": [],
+          "enCorto": [
+            "Se mira desde el principio."
+          ]
+        },
+        {
+          "id": "i6",
+          "emoji": "🏅",
+          "titulo": "Gestión de calidad",
+          "textoOficial": [],
+          "enCorto": [
+            "Una pista rápida son los certificados ISO."
+          ]
+        },
+        {
+          "id": "i7",
+          "emoji": "🔬",
+          "titulo": "Tecnología",
+          "textoOficial": [],
+          "enCorto": [
+            "La que tiene hoy y la que piensa tener."
+          ]
+        },
+        {
+          "id": "i8",
+          "emoji": "🗓️",
+          "titulo": "Control de la producción",
+          "textoOficial": [],
+          "enCorto": [
+            "Si usa un MRP, sigue sus tiempos y aguanta el just in time."
+          ]
+        },
+        {
+          "id": "i9",
+          "emoji": "🛰️",
+          "titulo": "Comercio electrónico",
+          "textoOficial": [],
+          "enCorto": [
+            "Si puede intercambiar datos por EDI o por una web entre empresas (B2B)."
+          ]
+        },
+        {
+          "id": "i10",
+          "emoji": "💍",
+          "titulo": "Relación a largo plazo",
+          "textoOficial": [],
+          "enCorto": [
+            "Si comparte información, costes e innovaciones y resuelve problemas contigo."
+          ]
+        },
+        {
+          "id": "i11",
+          "emoji": "🔗",
+          "titulo": "Su forma de comprar",
+          "textoOficial": [],
+          "enCorto": [
+            "Cómo elige él a sus propios proveedores."
+          ]
+        }
+      ],
+      "ejemplo": "El más barato de tres talleres está a punto de quebrar. El segundo cuesta un 5 % más, pero seguirá abierto en un año.",
+      "ojo": "No hace falta recitar los once: asocia cada uno a una pregunta. ¿Quién manda?, ¿quién trabaja?, ¿contamina?…",
+      "rapida": {
+        "pregunta": "¿Cuáles son los criterios más obvios?",
+        "opciones": [
+          "Calidad",
+          "Tamaño del logotipo",
+          "Precio",
+          "Entrega"
+        ],
+        "correctas": [
+          0,
+          2,
+          3
+        ],
+        "explicacion": "Afectan a todas las empresas en mayor o menor grado."
+      },
+      "puente": "Proveedor elegido. Toca hacer el pedido."
+    },
+    {
+      "id": "t2-2-l2-emision",
+      "tipo": "pasos",
+      "titulo": "El recorrido de un pedido en 9 pasos",
+      "emoji": "🧾",
+      "estado": "completo",
+      "paginas": "72–82",
+      "examen": true,
+      "ideaClave": "Un pedido pasa por cinco manos: inventario, compras, proveedor, contabilidad y recepción.",
+      "textoOficial": [],
+      "enCorto": [
+        "De la orden de compra se sacan varias copias: la original va al proveedor y las demás, al comprador, contabilidad, recepción y control de inventario.",
+        "Si el pedido llega en varias entregas, los pasos del 5 al 9 se repiten en cada una."
+      ],
+      "concepto": {
+        "termino": "Emisión de un pedido",
+        "definicion": "Proceso que va desde que se detecta la falta de un producto hasta que se ordena el pago.",
+        "claves": [
+          "se detecta la falta",
+          "se ordena el pago"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "📉",
+          "titulo": "Inventario avisa",
+          "textoOficial": [],
+          "enCorto": [
+            "Comprueba que hace falta de verdad y que no hay ya una compra en camino."
+          ]
+        },
+        {
+          "id": "i2",
+          "emoji": "🖊️",
+          "titulo": "Compras emite la orden",
+          "textoOficial": [],
+          "enCorto": [
+            "Revisa sus proveedores y reparte las copias."
+          ]
+        },
+        {
+          "id": "i3",
+          "emoji": "📬",
+          "titulo": "El proveedor confirma",
+          "textoOficial": [],
+          "enCorto": [
+            "Envía un acuse de recibo."
+          ]
+        },
+        {
+          "id": "i4",
+          "emoji": "📆",
+          "titulo": "Compras fija la fecha",
+          "textoOficial": [],
+          "enCorto": [
+            "Confirma la entrega solicitada."
+          ]
+        },
+        {
+          "id": "i5",
+          "emoji": "🚚",
+          "titulo": "El proveedor envía",
+          "textoOficial": [],
+          "enCorto": [
+            "Con lista de empaque y factura."
+          ]
+        },
+        {
+          "id": "i6",
+          "emoji": "🔎",
+          "titulo": "Contabilidad compara",
+          "textoOficial": [],
+          "enCorto": [
+            "La factura con la orden. Si falta algo, avisa."
+          ]
+        },
+        {
+          "id": "i7",
+          "emoji": "📦",
+          "titulo": "Recepción revisa",
+          "textoOficial": [],
+          "enCorto": [
+            "Identidad, cantidad y calidad."
+          ]
+        },
+        {
+          "id": "i8",
+          "emoji": "🗃️",
+          "titulo": "Se registra",
+          "textoOficial": [],
+          "enCorto": [
+            "Fecha, ubicación y alta en inventario."
+          ]
+        },
+        {
+          "id": "i9",
+          "emoji": "💶",
+          "titulo": "Contabilidad paga",
+          "textoOficial": [],
+          "enCorto": [
+            "Prepara la orden de pago según contrato."
+          ]
+        }
+      ],
+      "ejemplo": "Es como pedir por internet: ves que falta café, compras, te confirman, llega, compruebas la caja y se cobra.",
+      "ojo": "Contabilidad sale dos veces: primero compara la factura y al final ordena el pago.",
+      "rapida": {
+        "pregunta": "¿Quién revisa la identidad, la cantidad y la calidad de lo recibido?",
+        "opciones": [
+          "El proveedor",
+          "Contabilidad",
+          "El personal de recepción"
+        ],
+        "correctas": [
+          2
+        ],
+        "explicacion": "Es el séptimo paso."
+      },
+      "puente": "¿Y qué pone en esa orden de compra?"
+    },
+    {
+      "id": "t2-2-l2-orden",
+      "tipo": "tarjetas",
+      "titulo": "La orden de compra",
+      "emoji": "📝",
+      "estado": "completo",
+      "paginas": "82–83",
+      "ideaClave": "Sin orden de compra no hay prueba de lo que pediste.",
+      "textoOficial": [],
+      "enCorto": [
+        "También se llama nota de compra."
+      ],
+      "concepto": {
+        "termino": "Orden de compra",
+        "definicion": "Comprobante con el que el comprador pide al vendedor los artículos que necesita.",
+        "claves": [
+          "Comprobante",
+          "pide al vendedor"
+        ]
+      },
+      "escena": "t2-2/orden-compra.jpg",
+      "disposicion": "desplegable",
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "🏢",
+          "titulo": "Quién",
+          "textoOficial": [],
+          "enCorto": [
+            "Membrete del comprador, nombre y domicilio del proveedor."
+          ]
+        },
+        {
+          "id": "i2",
+          "emoji": "🔢",
+          "titulo": "Identificación",
+          "textoOficial": [],
+          "enCorto": [
+            "Número de comprobante y fecha de emisión."
+          ]
+        },
+        {
+          "id": "i3",
+          "emoji": "📦",
+          "titulo": "Qué",
+          "textoOficial": [],
+          "enCorto": [
+            "Cantidad, descripción y precio de la mercancía."
+          ]
+        },
+        {
+          "id": "i4",
+          "emoji": "💳",
+          "titulo": "Cómo se paga",
+          "textoOficial": [],
+          "enCorto": [
+            "Efectivo o cuenta corriente."
+          ]
+        },
+        {
+          "id": "i5",
+          "emoji": "🚛",
+          "titulo": "Cuándo, cómo y dónde llega",
+          "textoOficial": [],
+          "enCorto": [
+            "Fecha de entrega, medio de transporte y lugar."
+          ]
+        },
+        {
+          "id": "i6",
+          "emoji": "✍️",
+          "titulo": "Firma",
+          "textoOficial": [],
+          "enCorto": [
+            "La del comprador o responsable de compras."
+          ]
+        }
+      ],
+      "ejemplo": "Pediste 20 sillas negras y llegan blancas. Enseñas la orden y las cambian.",
+      "ojo": "Repásala con preguntas: quién, qué, cuánto, cuándo, dónde, cómo se paga y quién firma.",
+      "rapida": {
+        "pregunta": "¿Qué debe llevar una orden de compra?",
+        "opciones": [
+          "Firma del comprador",
+          "Cantidad, descripción y precio",
+          "Condiciones de pago",
+          "El sueldo del transportista"
+        ],
+        "correctas": [
+          0,
+          1,
+          2
+        ],
+        "explicacion": "El sueldo del transportista no pinta nada ahí."
+      },
+      "puente": "Pedido hecho y pagado. ¿Volverías a comprarle?",
+      "pausa": [
+        {
+          "id": "pz-t22-2-orden-1",
+          "tipo": "test",
+          "enunciado": "¿Por qué se evita un proveedor con apuros financieros?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque no emite facturas"
+            },
+            {
+              "id": "b",
+              "texto": "Porque entrega demasiado rápido"
+            },
+            {
+              "id": "c",
+              "texto": "Puede cesar su actividad o no poder crecer contigo"
+            }
+          ],
+          "correcta": "c",
+          "explicacion": "Son los riesgos que señala el tema.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t22-2-orden-2",
+          "tipo": "test",
+          "enunciado": "¿Quién recibe la orden de compra original?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El almacén"
+            },
+            {
+              "id": "b",
+              "texto": "El proveedor"
+            },
+            {
+              "id": "c",
+              "texto": "Contabilidad"
+            }
+          ],
+          "correcta": "b",
+          "explicacion": "Los demás reciben copias.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t22-2-orden-3",
+          "tipo": "test",
+          "enunciado": "¿Qué pasos se repiten si hay varias entregas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Todos"
+            },
+            {
+              "id": "b",
+              "texto": "Del 5 al 9"
+            },
+            {
+              "id": "c",
+              "texto": "Del 1 al 4"
+            }
+          ],
+          "correcta": "b",
+          "explicacion": "Se repite desde el envío hasta el pago.",
+          "origen": "nexus"
+        }
+      ]
+    },
+    {
+      "id": "t2-2-l2-medir",
+      "tipo": "tabla",
+      "titulo": "Medir el rendimiento de los proveedores",
+      "emoji": "📏",
+      "estado": "completo",
+      "paginas": "83–97",
+      "examen": true,
+      "siglas": [
+        "IRP"
+      ],
+      "ideaClave": "Lo que no se mide no mejora: hay tres formas de medir, de la más fácil a la más exacta.",
+      "textoOficial": [],
+      "enCorto": [
+        "Primero se decide qué medir (entregas, calidad y reducción de costes), cada cuánto y para qué usar los datos.",
+        "Los datos sirven para detectar a los que no cumplen, reconocer a los mejores y ver qué mejorar dentro de tu empresa.",
+        "El sistema de costes usa el índice de rendimiento: IRP = (coste total de compras + costes por bajo rendimiento) / coste total de compras. El mejor valor es 1. Multiplicado por el precio unitario, da el coste real."
+      ],
+      "concepto": {
+        "termino": "Medición del rendimiento",
+        "definicion": "Comprobar con datos cómo cumple cada proveedor para que mejore de forma continua.",
+        "claves": [
+          "con datos",
+          "mejore de forma continua"
+        ]
+      },
+      "tabla": {
+        "columnas": [
+          "Sistema",
+          "Cómo funciona",
+          "A favor",
+          "En contra",
+          "Para quién"
+        ],
+        "filas": [
+          [
+            "Categórico",
+            "Nota de muy malo a muy bueno",
+            "Fácil y barato",
+            "El más subjetivo y menos fiable",
+            "Empresas pequeñas"
+          ],
+          [
+            "Media ponderada",
+            "Cada variable tiene un peso y una puntuación",
+            "Flexible y permite un ranking",
+            "Se centra en el precio unitario",
+            "Casi todas"
+          ],
+          [
+            "Basado en costes",
+            "Calcula el coste real con el IRP",
+            "El más objetivo",
+            "Exige una contabilidad muy exacta",
+            "Grandes o con muchos proveedores"
+          ]
+        ]
+      },
+      "ejemplo": "Compras por 10.000 € y los retrasos te cuestan 1.000 €. IRP = 11.000 / 10.000 = 1,1. Una pieza de 5 € te sale en realidad a 5,50 €.",
+      "ojo": "Cuanto más lejos de 1 está el IRP, peor. Por debajo de 1 no puede estar.",
+      "rapida": {
+        "pregunta": "Compras 20.000 € a un proveedor y sus fallos te cuestan 4.000 €. ¿Cuál es su IRP?",
+        "opciones": [
+          "0,8",
+          "1,2",
+          "5"
+        ],
+        "correctas": [
+          1
+        ],
+        "explicacion": "(20.000 + 4.000) / 20.000 = 1,2."
+      }
+    }
+  ],
+  "resumen": [
+    "Comprar bien mejora la rentabilidad: calidad, sistemas pull, entrega rápida y plazos de pago.",
+    "La demanda independiente es la del consumidor final; la dependiente, la de los demás eslabones.",
+    "Sin planificación conjunta, cada eslabón suma su reserva y el stock se dispara.",
+    "Hacer es desarrollarlo uno mismo; comprar es depender de una empresa externa.",
+    "La gestión de proveedores tiene tres fases: selección, emisión de pedidos y seguimiento.",
+    "Hay tres sistemas para medirlos: categórico, media ponderada y basado en costes."
+  ],
+  "chuleta": [
+    {
+      "emoji": "💰",
+      "concepto": "Comprar bien da dinero",
+      "clave": "💎 Calidad · 🧲 pull · ⚡ rapidez · 📅 pagar más tarde"
+    },
+    {
+      "emoji": "👤",
+      "concepto": "Demanda independiente",
+      "clave": "🛍️ La del consumidor final"
+    },
+    {
+      "emoji": "⛓️",
+      "concepto": "Demanda dependiente",
+      "clave": "🏭 La de los demás eslabones"
+    },
+    {
+      "emoji": "📈",
+      "concepto": "Sin planificar",
+      "clave": "1.000 ➜ 1.100 ➜ 1.210 ➜ 1.331 ➜ 1.464 😱"
+    },
+    {
+      "emoji": "🔨",
+      "concepto": "Hacer o comprar",
+      "clave": "🏠 Lo hago yo · 🛒 Dependo de otro"
+    },
+    {
+      "emoji": "3️⃣",
+      "concepto": "Fases con proveedores",
+      "clave": "🔍 Selección ➜ 🧾 pedido ➜ 📊 seguimiento"
+    },
+    {
+      "emoji": "⭐",
+      "concepto": "Criterios más obvios",
+      "clave": "🏷️ Precio · 💎 calidad · 🚚 entrega"
+    },
+    {
+      "emoji": "📏",
+      "concepto": "Medir proveedores",
+      "clave": "😀 Categórico · ⚖️ media ponderada · 💶 costes"
+    },
+    {
+      "emoji": "🧮",
+      "concepto": "IRP",
+      "clave": "(compras ➕ costes de fallos) ➗ compras · 1️⃣ es lo mejor"
+    }
+  ],
+  "repaso": [
+    {
+      "id": "t22-2-r1",
+      "tipo": "test",
+      "enunciado": "¿Qué hace que comprar bien aumente la rentabilidad?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Calidad, menos inventario, entrega rápida y mejores plazos de pago"
+        },
+        {
+          "id": "b",
+          "texto": "Comprar mucho y guardarlo"
+        },
+        {
+          "id": "c",
+          "texto": "Pagar siempre por adelantado"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Son las cuatro razones del tema.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t22-2-r2",
+      "tipo": "test",
+      "enunciado": "La demanda que depende de lo que piden otros eslabones es la…",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Dependiente"
+        },
+        {
+          "id": "b",
+          "texto": "Consensuada"
+        },
+        {
+          "id": "c",
+          "texto": "Independiente"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Está condicionada por los eslabones más cercanos al cliente.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t22-2-r3",
+      "tipo": "test",
+      "enunciado": "Con 1.000 unidades y un 10 % de reserva por eslabón, ¿a cuánto llega el mayorista sin planificar juntos?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1.100"
+        },
+        {
+          "id": "b",
+          "texto": "1.331"
+        },
+        {
+          "id": "c",
+          "texto": "1.210"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "1.000 × 1,1 × 1,1 = 1.210.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t22-2-r4",
+      "tipo": "test",
+      "enunciado": "¿Con qué se compara el porcentaje de pedidos entregados con éxito?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Con el número de camiones"
+        },
+        {
+          "id": "b",
+          "texto": "Con los días en inventario y la capacidad usada"
+        },
+        {
+          "id": "c",
+          "texto": "Con el precio de la competencia"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Así se mide la eficacia de la gestión de la demanda.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t22-2-r5",
+      "tipo": "test",
+      "enunciado": "Si la empresa quiere mantener un secreto, ¿qué le conviene?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Buscar al más barato"
+        },
+        {
+          "id": "b",
+          "texto": "Comprar"
+        },
+        {
+          "id": "c",
+          "texto": "Hacer"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "Protege su ventaja competitiva.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t22-2-r6",
+      "tipo": "test",
+      "enunciado": "¿Qué método permite contrastar lo que dice un proveedor?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Pagarle antes"
+        },
+        {
+          "id": "b",
+          "texto": "Visitarlo"
+        },
+        {
+          "id": "c",
+          "texto": "Leer su propia propuesta"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "La visita la hace un equipo experto.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t22-2-r7",
+      "tipo": "test",
+      "enunciado": "¿Qué certificados se relacionan con el medio ambiente?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El acuse de recibo"
+        },
+        {
+          "id": "b",
+          "texto": "La familia ISO 14000"
+        },
+        {
+          "id": "c",
+          "texto": "El packing list"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Es uno de los criterios medioambientales.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t22-2-r8",
+      "tipo": "test",
+      "enunciado": "¿Qué documento usa el comprador para pedir los artículos?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El parte de recepción"
+        },
+        {
+          "id": "b",
+          "texto": "La lista de empaque"
+        },
+        {
+          "id": "c",
+          "texto": "La orden de compra"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "Es el comprobante del pedido.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t22-2-r9",
+      "tipo": "test",
+      "enunciado": "¿Qué sistema de medición es el más subjetivo?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El basado en costes"
+        },
+        {
+          "id": "b",
+          "texto": "El categórico"
+        },
+        {
+          "id": "c",
+          "texto": "El de media ponderada"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Puntúa de muy malo a muy bueno.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t22-2-r10",
+      "tipo": "test",
+      "enunciado": "¿Qué indica un IRP igual a 1?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que el proveedor es el peor"
+        },
+        {
+          "id": "b",
+          "texto": "Que hay que cambiar de proveedor"
+        },
+        {
+          "id": "c",
+          "texto": "Que no hay costes por bajo rendimiento"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "Es el punto de partida del índice: sin costes añadidos.",
+      "origen": "nexus"
+    }
+  ]
+}

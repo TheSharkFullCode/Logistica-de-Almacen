@@ -8,7 +8,7 @@ Un commit por fase. El módulo 1 no cambia.
 |---|---|---|
 | 1 | 🎨 **Aula nueva:** pantalla despejada, ambiente por módulo y piezas nuevas | ✅ |
 | 2 | 🚚 **Tema 2.1** montado (16 secciones, 5 pausas, 19 preguntas de test) | ✅ |
-| 3 | 📦 **Tema 2.2** (PDF de 120 págs.): contenido, imágenes y montaje | ⬜ |
+| 3 | 📦 **Tema 2.2** (24 secciones, 6 pausas, 22 preguntas de test, 11 lotes de imágenes) | ✅ |
 | 4 | 📊 **Tema 3.1** (108 págs.) | ⬜ |
 | 5 | 🧑‍🤝‍🧑 **Tema 3.2** (64 págs.) | ⬜ |
 | 6 | 🦺 **Tema 3.3** (28 págs.) | ⬜ |

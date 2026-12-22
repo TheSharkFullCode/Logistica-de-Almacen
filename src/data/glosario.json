@@ -418,5 +418,95 @@
     "termino": "Coste de oportunidad",
     "definicion": "Lo que cuesta el dinero metido en mercancía.",
     "apareceEn": "t2-1"
+  },
+  {
+    "id": "recepcion-logica",
+    "termino": "Recepción lógica",
+    "definicion": "Dar entrada en el sistema a los datos de lo que llega.",
+    "apareceEn": "t2-2"
+  },
+  {
+    "id": "recepcion-fisica",
+    "termino": "Recepción física",
+    "definicion": "Descargar el material y meterlo en el almacén.",
+    "apareceEn": "t2-2"
+  },
+  {
+    "id": "packing-list",
+    "termino": "Packing list",
+    "definicion": "Lista con el contenido de un envío.",
+    "apareceEn": "t2-2"
+  },
+  {
+    "id": "ubicacion-directa",
+    "termino": "Ubicación directa",
+    "definicion": "Del camión al hueco, sin inspección, por acuerdo de calidad con el proveedor.",
+    "apareceEn": "t2-2"
+  },
+  {
+    "id": "ubicacion-dirigida",
+    "termino": "Ubicación dirigida",
+    "definicion": "El sistema decide el hueco según la estrategia de almacenaje.",
+    "apareceEn": "t2-2"
+  },
+  {
+    "id": "playa-de-recepcion",
+    "termino": "Playa de recepción",
+    "definicion": "Zona donde la mercancía espera antes de ubicarse.",
+    "apareceEn": "t2-2"
+  },
+  {
+    "id": "demanda-independiente",
+    "termino": "Demanda independiente",
+    "definicion": "La que genera el usuario final.",
+    "apareceEn": "t2-2"
+  },
+  {
+    "id": "demanda-dependiente",
+    "termino": "Demanda dependiente",
+    "definicion": "La condicionada por lo que piden los demás eslabones.",
+    "apareceEn": "t2-2"
+  },
+  {
+    "id": "kanban",
+    "termino": "Kanban",
+    "definicion": "Herramienta pull: se repone solo cuando se gasta.",
+    "apareceEn": "t2-2"
+  },
+  {
+    "id": "en-consignacion",
+    "termino": "En consignación",
+    "definicion": "Mercancía que ya está cerca del cliente pero sigue siendo del proveedor.",
+    "apareceEn": "t2-2"
+  },
+  {
+    "id": "actividad-nuclear",
+    "termino": "Actividad nuclear",
+    "definicion": "La esencia de la empresa, la que crea valor para el cliente.",
+    "apareceEn": "t2-2"
+  },
+  {
+    "id": "orden-de-compra",
+    "termino": "Orden de compra",
+    "definicion": "Comprobante con el que el comprador pide los artículos.",
+    "apareceEn": "t2-2"
+  },
+  {
+    "id": "preparacion-por-lotes",
+    "termino": "Preparación por lotes",
+    "definicion": "Varios pedidos en un mismo recorrido.",
+    "apareceEn": "t2-2"
+  },
+  {
+    "id": "preparacion-progresiva",
+    "termino": "Preparación progresiva",
+    "definicion": "El pedido pasa de zona en zona hasta completarse.",
+    "apareceEn": "t2-2"
+  },
+  {
+    "id": "punto-de-pedido",
+    "termino": "Punto de pedido",
+    "definicion": "Nivel de stock en el que se lanza un pedido de cantidad fija.",
+    "apareceEn": "t2-2"
   }
 ]

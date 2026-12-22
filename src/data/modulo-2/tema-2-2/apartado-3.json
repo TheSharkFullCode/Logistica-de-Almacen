@@ -1,0 +1,577 @@
+{
+  "id": "t2-2-l3",
+  "numero": 3,
+  "titulo": "Proceso de preparación de pedidos y distribución",
+  "emoji": "🛒",
+  "guia": {
+    "aprenderas": [
+      "Por qué preparar pedidos es lo más caro del almacén.",
+      "Cómo simplificar la tarea y elegir bien el tamaño del embalaje.",
+      "Qué diferencia a la preparación individual, por lotes y progresiva."
+    ],
+    "orden": [
+      "1️⃣ Por qué cuesta tanto → embalaje → tareas → estrategias → pausa ☕",
+      "2️⃣ El picking → truco y test"
+    ],
+    "comoEstudiar": [
+      "Compáralo con hacer la compra en el súper: un pedido, varios a la vez o en cadena."
+    ]
+  },
+  "bloques": [
+    {
+      "id": "t2-2-l3-complejidad",
+      "tipo": "tarjetas",
+      "titulo": "Por qué cuesta tanto preparar pedidos",
+      "emoji": "🧗",
+      "estado": "completo",
+      "paginas": "98–102",
+      "examen": true,
+      "ideaClave": "Es la tarea más cara del almacén y la que más errores produce.",
+      "textoOficial": [],
+      "enCorto": [
+        "Necesita más mano de obra que ninguna otra, aunque los robots lo están cambiando.",
+        "El PDF repite en los dos últimos motivos un texto sobre el punto de pedido: se pide siempre la misma cantidad cuando el stock baja a un nivel fijado, y lo que varía es el tiempo entre pedidos."
+      ],
+      "concepto": {
+        "termino": "Preparación de pedidos",
+        "definicion": "Reunir los artículos que ha pedido cada cliente y dejarlos listos para salir.",
+        "claves": [
+          "Reunir los artículos",
+          "listos para salir"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "💸",
+          "titulo": "Es la más cara",
+          "textoOficial": [],
+          "enCorto": [
+            "Mucha mano de obra y muchos fallos humanos."
+          ],
+          "escena": "t2-2/pre-cara.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "🤯",
+          "titulo": "Es difícil de gestionar",
+          "textoOficial": [],
+          "enCorto": [
+            "Pedidos más pequeños y frecuentes por el comercio electrónico y el just in time, con más referencias."
+          ],
+          "escena": "t2-2/pre-dificil.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "😊",
+          "titulo": "El cliente exige más",
+          "textoOficial": [],
+          "enCorto": [
+            "Más calidad y mejor servicio."
+          ],
+          "escena": "t2-2/pre-cliente.jpg"
+        },
+        {
+          "id": "i4",
+          "emoji": "🌫️",
+          "titulo": "El entorno es incierto",
+          "textoOficial": [],
+          "enCorto": [
+            "Cada vez cuesta más saber qué se pedirá."
+          ],
+          "escena": "t2-2/pre-incierto.jpg"
+        }
+      ],
+      "ejemplo": "Antes, una tienda pedía un palé al mes. Hoy, 200 clientes piden una camiseta cada uno.",
+      "ojo": "Si te hablan de punto de pedido, fíjate: la cantidad es fija y el tiempo cambia.",
+      "rapida": {
+        "pregunta": "¿Cuál es la actividad más costosa de un almacén típico?",
+        "opciones": [
+          "La recepción",
+          "La preparación de pedidos",
+          "La ubicación"
+        ],
+        "correctas": [
+          1
+        ],
+        "explicacion": "Es la más intensiva en mano de obra."
+      },
+      "puente": "Empecemos a mejorarla por el tamaño de lo que se mueve."
+    },
+    {
+      "id": "t2-2-l3-embalaje",
+      "tipo": "texto",
+      "titulo": "Optimizar la medida del embalaje",
+      "emoji": "📦",
+      "estado": "completo",
+      "paginas": "103–106",
+      "ideaClave": "Mover una caja llena da casi el mismo trabajo que mover una unidad: mejor cajas llenas.",
+      "textoOficial": [],
+      "enCorto": [
+        "Si el cliente pide palés completos, medios o cuartos, te ahorras contar y manipular.",
+        "Hay que buscar la cantidad que abarata a la vez la preparación, la gestión, la entrega y el inventario.",
+        "Las zonas de preparación anticipada son pequeñas y tienen equipo propio: rinden mucho más que ir a la reserva grande a por unas pocas cajas."
+      ],
+      "concepto": {
+        "termino": "Área de preparación anticipada",
+        "definicion": "Zona pequeña y compacta, dedicada solo a preparar pedidos, separada de la reserva grande.",
+        "claves": [
+          "pequeña y compacta",
+          "solo a preparar pedidos"
+        ]
+      },
+      "escena": "t2-2/embalaje.jpg",
+      "ejemplo": "Un bar pide 23 refrescos. Le propones una caja de 24: tú no abres la caja ni cuentas.",
+      "ojo": "Fraccionar es lo que encarece. Completo es la palabra buena.",
+      "rapida": {
+        "pregunta": "¿Qué conviene que pida el cliente?",
+        "opciones": [
+          "Una cantidad distinta cada vez",
+          "Palés completos o divididos entre 2 o 4",
+          "Unidades sueltas variadas"
+        ],
+        "correctas": [
+          1
+        ],
+        "explicacion": "Se evita contar y manipular cajas."
+      },
+      "puente": "Ahora, las tareas de la persona que prepara."
+    },
+    {
+      "id": "t2-2-l3-simplificar",
+      "tipo": "tarjetas",
+      "titulo": "Simplificar la tarea de preparación",
+      "emoji": "✂️",
+      "estado": "completo",
+      "paginas": "107–112",
+      "examen": true,
+      "ideaClave": "Si una tarea se puede quitar o hacer a la vez que otra, se gana tiempo sin correr más.",
+      "textoOficial": [],
+      "enCorto": [
+        "El desplazamiento aparece en casi todas las combinaciones: es lo primero que conviene aprovechar."
+      ],
+      "concepto": {
+        "termino": "Simplificar la preparación",
+        "definicion": "Eliminar tareas o combinarlas para gastar menos tiempo de mano de obra.",
+        "claves": [
+          "Eliminar tareas o combinarlas"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "🎠",
+          "titulo": "Andar y extraer",
+          "textoOficial": [],
+          "enCorto": [
+            "Con carruseles o miniload, la carga viene a la persona, que sigue extrayendo sin esperar."
+          ],
+          "escena": "t2-2/sim-extraer.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "📝",
+          "titulo": "Andar y documentar",
+          "textoOficial": [],
+          "enCorto": [
+            "Mientras la máquina trae la mercancía, la persona registra, separa y empaqueta."
+          ],
+          "escena": "t2-2/sim-documentar.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "🗂️",
+          "titulo": "Preparar y separar",
+          "textoOficial": [],
+          "enCorto": [
+            "Un carro con divisiones permite separar varios pedidos a la vez."
+          ],
+          "escena": "t2-2/sim-separar.jpg"
+        },
+        {
+          "id": "i4",
+          "emoji": "🎁",
+          "titulo": "Preparar, separar y embalar",
+          "textoOficial": [],
+          "enCorto": [
+            "La caja de envío va ya montada en el carro."
+          ],
+          "escena": "t2-2/sim-embalar.jpg"
+        }
+      ],
+      "ejemplo": "En casa pones la lavadora y, mientras funciona, doblas la ropa: dos tareas a la vez.",
+      "ojo": "Pregúntate qué hace la persona mientras se mueve la máquina. Si espera, el sistema está mal diseñado.",
+      "rapida": {
+        "pregunta": "¿Cómo se simplifica la preparación?",
+        "opciones": [
+          "Combinando tareas",
+          "Eliminando tareas",
+          "Añadiendo controles repetidos"
+        ],
+        "correctas": [
+          0,
+          1
+        ],
+        "explicacion": "Repetir controles alarga el trabajo."
+      },
+      "puente": "¿Y cuántos pedidos lleva cada persona en un viaje?"
+    },
+    {
+      "id": "t2-2-l3-estrategias",
+      "tipo": "tarjetas",
+      "titulo": "Tres estrategias para preparar",
+      "emoji": "🧺",
+      "estado": "completo",
+      "paginas": "113–117",
+      "examen": true,
+      "ideaClave": "La clave es cuántos pedidos salen de cada paseo.",
+      "textoOficial": [],
+      "enCorto": [
+        "Los lotes se hacen de dos maneras: una caja por pedido durante el recorrido, o todo junto y separarlo después."
+      ],
+      "concepto": {
+        "termino": "Estrategia de preparación",
+        "definicion": "Forma de repartir los pedidos entre los preparadores para reducir los recorridos.",
+        "claves": [
+          "repartir los pedidos",
+          "reducir los recorridos"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "👤",
+          "titulo": "Individual",
+          "textoOficial": [],
+          "enCorto": [
+            "Un pedido cada vez. No se mezcla nada, pero se anda más. Va bien con pedidos grandes."
+          ],
+          "escena": "t2-2/est-individual.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "🧺",
+          "titulo": "Por lotes o consolidada",
+          "textoOficial": [],
+          "enCorto": [
+            "Varios pedidos en un viaje. Más eficiente, pero hay que separar y puede haber errores."
+          ],
+          "escena": "t2-2/est-lotes.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "🏃",
+          "titulo": "Progresiva",
+          "textoOficial": [],
+          "enCorto": [
+            "El pedido pasa de zona en zona hasta completarse, por cinta, a mano o en palé."
+          ],
+          "escena": "t2-2/est-progresiva.jpg"
+        }
+      ],
+      "ejemplo": "En una cena, puedes servir plato a plato, llevar cuatro de una vez o pasarlos en cadena.",
+      "ojo": "Mira quién se mueve: en la progresiva viaja el pedido; en las otras dos, la persona.",
+      "rapida": {
+        "pregunta": "¿Qué riesgo tiene la preparación por lotes?",
+        "opciones": [
+          "No poder usarla con cajas",
+          "Andar más que con ninguna otra",
+          "Mezclar artículos entre pedidos"
+        ],
+        "correctas": [
+          2
+        ],
+        "explicacion": "Exige separar bien y puede haber errores."
+      },
+      "puente": "Todo esto tiene un nombre que oirás a diario: picking.",
+      "pausa": [
+        {
+          "id": "pz-t22-3-estrategias-1",
+          "tipo": "test",
+          "enunciado": "¿Por qué es mejor manejar cajas completas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Se evita contar y manipular unidades"
+            },
+            {
+              "id": "b",
+              "texto": "No necesitan etiqueta"
+            },
+            {
+              "id": "c",
+              "texto": "Pesan menos"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Cada unidad suelta añade trabajo.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t22-3-estrategias-2",
+          "tipo": "test",
+          "enunciado": "¿Qué estrategia prepara varios pedidos en un recorrido?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La individual"
+            },
+            {
+              "id": "b",
+              "texto": "La discreta"
+            },
+            {
+              "id": "c",
+              "texto": "La consolidada o por lotes"
+            }
+          ],
+          "correcta": "c",
+          "explicacion": "Aprovecha mejor el tiempo del preparador.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t22-3-estrategias-3",
+          "tipo": "test",
+          "enunciado": "¿Qué estrategia pasa el pedido de zona en zona?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La individual"
+            },
+            {
+              "id": "b",
+              "texto": "La progresiva"
+            },
+            {
+              "id": "c",
+              "texto": "La agregada"
+            }
+          ],
+          "correcta": "b",
+          "explicacion": "El pedido se va completando por el camino.",
+          "origen": "nexus"
+        }
+      ]
+    },
+    {
+      "id": "t2-2-l3-picking",
+      "tipo": "texto",
+      "titulo": "El picking",
+      "emoji": "🖐️",
+      "estado": "completo",
+      "paginas": "117–119",
+      "examen": true,
+      "siglas": [
+        "SKU"
+      ],
+      "ideaClave": "Picking es ir a por lo que ha pedido el cliente, y es donde se van más recursos.",
+      "textoOficial": [],
+      "enCorto": [
+        "Consume mucho personal si es manual, o mucha inversión si es automático.",
+        "Busca dar buen servicio, usar bien los recursos y tener a mano todas las referencias, andando lo mínimo.",
+        "A veces incluye agrupar y clasificar."
+      ],
+      "concepto": {
+        "termino": "Picking",
+        "definicion": "Extraer productos de la zona de almacenaje para responder al pedido concreto de un cliente.",
+        "claves": [
+          "Extraer productos",
+          "pedido concreto de un cliente"
+        ]
+      },
+      "escena": "t2-2/picking.jpg",
+      "ejemplo": "Pides tres libros: alguien recorre el almacén, coge esos tres y los deja en tu caja. Eso es hacer picking.",
+      "ojo": "Picking es la extracción. No lo confundas con ubicar, que es justo lo contrario: colocar.",
+      "rapida": {
+        "pregunta": "¿Qué se intenta minimizar en el picking?",
+        "opciones": [
+          "El nivel de servicio",
+          "El acceso a las referencias",
+          "Los recorridos"
+        ],
+        "correctas": [
+          2
+        ],
+        "explicacion": "Se maximiza el servicio y el acceso, andando lo menos posible."
+      }
+    }
+  ],
+  "resumen": [
+    "Preparar pedidos es la actividad más cara y con más errores del almacén.",
+    "Conviene mover palés y cajas completos en lugar de unidades sueltas.",
+    "Las tareas se simplifican eliminándolas o combinándolas.",
+    "Hay tres estrategias: individual, por lotes y progresiva.",
+    "El picking es extraer productos del almacén para servir un pedido."
+  ],
+  "chuleta": [
+    {
+      "emoji": "💸",
+      "concepto": "Lo más caro del almacén",
+      "clave": "🛒 Preparar pedidos"
+    },
+    {
+      "emoji": "📦",
+      "concepto": "Mejor mover",
+      "clave": "🟫 Palés y cajas completas · 🚫 sueltos"
+    },
+    {
+      "emoji": "✂️",
+      "concepto": "Simplificar",
+      "clave": "❌ Eliminar ➕ 🔗 combinar tareas"
+    },
+    {
+      "emoji": "👤",
+      "concepto": "Individual",
+      "clave": "🛒 Un pedido cada vez · ✅ sin mezclas · 🚶 más paseo"
+    },
+    {
+      "emoji": "🧺",
+      "concepto": "Por lotes",
+      "clave": "📋📋 Varios a la vez · ⚡ más rápido · ⚠️ más errores"
+    },
+    {
+      "emoji": "🏃",
+      "concepto": "Progresiva",
+      "clave": "➡️ Pasa de zona en zona hasta completarse"
+    },
+    {
+      "emoji": "🖐️",
+      "concepto": "Picking",
+      "clave": "📤 Sacar del almacén lo que pide un cliente"
+    }
+  ],
+  "repaso": [
+    {
+      "id": "t22-3-r1",
+      "tipo": "test",
+      "enunciado": "¿Por qué la preparación de pedidos genera tantos gastos por errores?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque no se registra"
+        },
+        {
+          "id": "b",
+          "texto": "Porque es el área más expuesta a fallos humanos"
+        },
+        {
+          "id": "c",
+          "texto": "Porque se hace de noche"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Es intensiva en mano de obra.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t22-3-r2",
+      "tipo": "test",
+      "enunciado": "¿Qué ha hecho más difícil administrar los pedidos?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Las ferias"
+        },
+        {
+          "id": "b",
+          "texto": "Los muelles nuevos"
+        },
+        {
+          "id": "c",
+          "texto": "El comercio electrónico y el just in time"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "Traen pedidos más pequeños y frecuentes.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t22-3-r3",
+      "tipo": "test",
+      "enunciado": "¿Cómo son las áreas de preparación anticipada?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Exteriores"
+        },
+        {
+          "id": "b",
+          "texto": "Pequeñas, compactas y con equipo especializado"
+        },
+        {
+          "id": "c",
+          "texto": "Muy grandes, con todo el inventario"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Por eso su productividad es mayor.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t22-3-r4",
+      "tipo": "test",
+      "enunciado": "¿Qué sistema acerca la carga al preparador?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Un carrusel"
+        },
+        {
+          "id": "b",
+          "texto": "Una orden de compra"
+        },
+        {
+          "id": "c",
+          "texto": "Un muelle"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Es un sistema de producto a operario.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t22-3-r5",
+      "tipo": "test",
+      "enunciado": "¿Qué ventaja tiene la preparación individual?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Se anda menos"
+        },
+        {
+          "id": "b",
+          "texto": "No se mezclan los artículos del pedido"
+        },
+        {
+          "id": "c",
+          "texto": "No necesita lista"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Mantiene siempre la integridad del pedido.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t22-3-r6",
+      "tipo": "test",
+      "enunciado": "Extraer productos para servir el pedido de un cliente es…",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Picking"
+        },
+        {
+          "id": "b",
+          "texto": "Pre-recepción"
+        },
+        {
+          "id": "c",
+          "texto": "Ubicación"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Es la definición de picking.",
+      "origen": "nexus"
+    }
+  ]
+}

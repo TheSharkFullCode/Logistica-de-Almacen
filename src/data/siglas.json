@@ -166,5 +166,29 @@
     "original": "Sales & Operations Planning",
     "traduccion": "planificación de ventas y operaciones",
     "queEs": "Un proceso que junta a quien vende con quien fabrica y entrega para que la demanda y la oferta cuadren."
+  },
+  {
+    "sigla": "MRP",
+    "original": "Material Requirements Planning",
+    "traduccion": "planificación de necesidades de materiales",
+    "queEs": "Un sistema que calcula qué materiales hacen falta, cuántos y cuándo, para poder fabricar."
+  },
+  {
+    "sigla": "EDI",
+    "original": "Electronic Data Interchange",
+    "traduccion": "intercambio electrónico de datos",
+    "queEs": "La forma en que dos empresas se envían pedidos y facturas de ordenador a ordenador, sin papeles."
+  },
+  {
+    "sigla": "ISO",
+    "original": "International Organization for Standardization",
+    "traduccion": "Organización Internacional de Normalización",
+    "queEs": "La entidad que publica normas para todo el mundo, como las de calidad o las de medio ambiente."
+  },
+  {
+    "sigla": "IRP",
+    "original": "Índice de rendimiento del proveedor",
+    "traduccion": "índice de rendimiento del proveedor",
+    "queEs": "Un número que dice cuánto te cuesta de verdad un proveedor. Lo mejor es 1."
   }
 ]

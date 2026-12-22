@@ -104,6 +104,12 @@
           "codigo": "2.1",
           "titulo": "Explicación del sistema logístico en el contexto del almacén",
           "estado": "completo"
+        },
+        {
+          "id": "t2-2",
+          "codigo": "2.2",
+          "titulo": "Diferenciación de los procesos del almacenamiento",
+          "estado": "completo"
         }
       ]
     },

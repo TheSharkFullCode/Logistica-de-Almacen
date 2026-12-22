@@ -1194,5 +1194,42 @@
         "color": "rosa"
       }
     ]
+  },
+  {
+    "id": "ilu-mapa-t2-2",
+    "tipo": "flujo",
+    "titulo": "Mapa del tema 2.2",
+    "nodos": [
+      {
+        "emoji": "📥",
+        "texto": "1. Recibir y ubicar",
+        "detalle": "Datos, descarga y el hueco correcto",
+        "color": "naranja"
+      },
+      {
+        "emoji": "📊",
+        "texto": "2. Demanda",
+        "detalle": "Comprar justo lo que hace falta",
+        "color": "azul"
+      },
+      {
+        "emoji": "🔍",
+        "texto": "3. Proveedores",
+        "detalle": "Buscar, elegir, pedir y medir",
+        "color": "morado"
+      },
+      {
+        "emoji": "🛒",
+        "texto": "4. Preparar",
+        "detalle": "Individual, por lotes o progresiva",
+        "color": "verde"
+      },
+      {
+        "emoji": "🖐️",
+        "texto": "5. Picking",
+        "detalle": "Sacar lo que pide el cliente",
+        "color": "rosa"
+      }
+    ]
   }
 ]
