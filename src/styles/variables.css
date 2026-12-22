@@ -33,6 +33,10 @@
   --texto-m1: #1d4ed8;
   --texto-m2: #c2410c;
   --texto-m3: #15803d;
+  /* Banda de cada módulo en el temario (texto blanco encima) */
+  --degradado-m1: linear-gradient(120deg, #1d4ed8, #4f46e5);
+  --degradado-m2: linear-gradient(120deg, #c2410c, #be185d);
+  --degradado-m3: linear-gradient(120deg, #15803d, #0e7490);
   --grosor-franja: 0.5rem;
 
   /* 🖼️ Colores de las ilustraciones: --ilu-X (borde y texto) y --ilu-X-fondo (relleno suave) */

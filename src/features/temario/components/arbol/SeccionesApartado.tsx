@@ -12,7 +12,7 @@ export default function SeccionesApartado({ temaId, apartado }: { temaId: string
   const abiertas = bloquesAbiertos(apartado.bloques, notas, fichaCurso.notaMinima, modoProfesor);
   return (
     <details className={estilos.secciones}>
-      <summary>📑 Ver sus {apartado.bloques.length} secciones</summary>
+      <summary>📑 Ver sus {apartado.bloques.length} secciones<span className={estilos.flecha} aria-hidden="true">›</span></summary>
       <ol>
         {apartado.bloques.map((bloque) => (
           <li key={bloque.id}>

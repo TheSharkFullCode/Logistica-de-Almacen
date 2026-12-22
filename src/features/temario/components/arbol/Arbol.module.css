@@ -2,51 +2,116 @@
 .apartados,
 .secciones {
   font-size: var(--texto-sm);
+  line-height: 1.4;
 }
 
 .apartados > summary,
 .secciones > summary {
+  display: flex;
+  align-items: center;
+  gap: var(--espacio-2);
   cursor: pointer;
+  list-style: none;
+  font-weight: var(--peso-medio);
+  color: var(--color-acento);
+  transition: background var(--transicion);
+}
+
+.apartados > summary::-webkit-details-marker,
+.secciones > summary::-webkit-details-marker {
+  display: none;
+}
+
+.apartados > summary {
+  padding: var(--espacio-3) var(--espacio-5);
+  background: color-mix(in srgb, var(--color-acento) 10%, var(--color-superficie));
+  border-top: var(--grosor-borde) solid color-mix(in srgb, var(--color-acento) 22%, transparent);
+}
+
+.secciones > summary {
   width: fit-content;
   padding: var(--espacio-1) var(--espacio-3);
   border-radius: var(--radio-pildora);
-  font-weight: var(--peso-medio);
-  color: var(--color-acento);
-  background: var(--color-superficie-alta);
-  transition: background var(--transicion);
+  background: color-mix(in srgb, var(--color-acento) 10%, var(--color-superficie));
 }
 
 .apartados > summary:hover,
 .secciones > summary:hover {
-  background: var(--color-indice-activo-fondo);
+  background: color-mix(in srgb, var(--color-acento) 20%, var(--color-superficie));
+}
+
+.flecha {
+  margin-left: auto;
+  font-size: 1.4rem;
+  line-height: 1;
+  transition: transform var(--transicion);
+}
+
+.apartados[open] > summary .flecha,
+.secciones[open] > summary .flecha {
+  transform: rotate(90deg);
 }
 
 .apartados ol,
 .secciones ol {
-  margin: var(--espacio-2) 0 0;
-  padding-left: var(--espacio-4);
   display: grid;
   gap: var(--espacio-2);
+  margin: 0;
+  padding: 0;
   list-style: none;
+}
+
+.apartados > ol {
+  gap: var(--espacio-4);
+  padding: var(--espacio-4);
 }
 
 .apartados > ol > li {
   display: grid;
-  gap: var(--espacio-1);
-  padding-left: var(--espacio-3);
-  border-left: var(--grosor-borde-fuerte) solid var(--color-acento);
+  gap: var(--espacio-2);
 }
 
 .apartado {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--espacio-3);
   font-weight: var(--peso-medio);
   color: var(--color-texto);
   text-decoration: none;
+  overflow-wrap: anywhere;
 }
 
-.apartado:hover,
+.apartado:not(.cerrada):hover,
 .secciones a:hover {
   color: var(--color-acento);
   text-decoration: underline;
+}
+
+.numero {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background: var(--degradado-boton);
+  color: #ffffff;
+  font-weight: var(--peso-fuerte);
+}
+
+.cerrada .numero {
+  background: #4b5563;
+}
+
+/* Las secciones cuelgan de su apartado, alineadas con el título */
+.apartados .secciones {
+  margin-left: 2.75rem;
+}
+
+.secciones ol {
+  margin-top: var(--espacio-2);
+  padding-left: var(--espacio-3);
+  border-left: var(--grosor-borde-fuerte) solid color-mix(in srgb, var(--color-acento) 40%, transparent);
 }
 
 .secciones a {

@@ -1,5 +1,5 @@
-// Anillo de progreso accesible: se llena al abrir la portada.
-import estilos from './Cabecera.module.css';
+// Anillo de progreso accesible: se llena al abrir la página.
+import estilos from './AnilloProgreso.module.css';
 
 const RADIO = 42;
 const VUELTA = 2 * Math.PI * RADIO;

@@ -3,6 +3,7 @@ import type { CSSProperties } from 'react';
 import { Link } from 'react-router';
 import BarraProgreso from '../../components/BarraProgreso';
 import type { Modulo } from '../../types/curso';
+import { ESTADOS_AVANCE } from '../../data/estados';
 import { temas } from '../../data/indice';
 import { IMAGEN_MODULO } from '../../data/portada';
 import { buscarTema } from '../../lib/curso';
@@ -15,12 +16,6 @@ interface Props {
   modulo: Modulo;
   vistos: ReadonlySet<string>;
 }
-
-const ESTADO = {
-  hecho: { emoji: '✅', texto: 'Terminado' },
-  empezado: { emoji: '🟡', texto: 'A medias' },
-  nuevo: { emoji: '⚪', texto: 'Sin empezar' },
-};
 
 export default function TarjetaModulo({ modulo, vistos }: Props) {
   const acceso = useAcceso();
@@ -50,7 +45,7 @@ export default function TarjetaModulo({ modulo, vistos }: Props) {
               </li>
             );
           }
-          const estado = ESTADO[estadoAvance(progresoTema(tema, vistos))];
+          const estado = ESTADOS_AVANCE[estadoAvance(progresoTema(tema, vistos))];
           return (
             <li key={resumen.id}>
               <Link to={rutaTema(tema.id)}>

@@ -1,10 +1,10 @@
 // Cabecera de la portada: título, anillo de progreso, botón para seguir y el profesor con su bocadillo.
 import { Link } from 'react-router';
+import AnilloProgreso from '../../components/AnilloProgreso';
 import type { Apartado, Tema } from '../../types/curso';
 import { fichaCurso } from '../../data/indice';
 import { PORTADA } from '../../data/portada';
 import { rutaApartado, rutaTema } from '../temario/rutas';
-import AnilloProgreso from './AnilloProgreso';
 import estilos from './Cabecera.module.css';
 
 interface Props {
