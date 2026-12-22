@@ -1372,6 +1372,12 @@
       "emoji": "📐"
     },
     {
+      "emoji": "🔁",
+      "concepto": "6 necesidades del diseño",
+      "clave": "Aprovechar el espacio · maximizar el índice de rotación (frecuencia de entradas y salidas) · flexibilidad de colocación · mínima manipulación · fácil acceso · fácil control de cantidades.",
+      "test": "test-modulo1-practica"
+    },
+    {
       "concepto": "Layout en U vs. flujo directo",
       "clave": "En U: comparte muelles, amplía en 3 direcciones y 1 acceso seguro. Flujo directo: solo cross docking, complica el ABC.",
       "emoji": "🔄"

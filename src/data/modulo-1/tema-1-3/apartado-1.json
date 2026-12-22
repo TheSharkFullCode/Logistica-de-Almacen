@@ -318,7 +318,8 @@
     {
       "emoji": "🤖",
       "concepto": "Miniload (mini-carga)",
-      "clave": "AS/RS con transelevadores para cargas ligeras y pequeñas de alta rotación; hueco simple o múltiple."
+      "clave": "AS/RS con transelevadores para cargas ligeras y pequeñas de alta rotación; hueco simple o múltiple.",
+      "test": "test-modulo1-practica"
     },
     {
       "emoji": "✅",

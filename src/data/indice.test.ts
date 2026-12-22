@@ -22,6 +22,11 @@ describe('datos del curso', () => {
   evaluaciones.forEach((ev) => it(`evaluación ${ev.id} válida y su nota cuadra`, () => expect(validarEvaluacion(ev)).toEqual([])));
   materiales.forEach((m) => it(`material ${m.id} válido`, () => expect(validarMaterial(m)).toEqual([])));
   it('actividades válidas y referencias de chuleta coherentes', () => expect(validarActividades(actividades, temas)).toEqual([]));
+  it('las marcas de test fallado en las chuletas apuntan a evaluaciones que existen', () => {
+    const ids = new Set(evaluaciones.map((ev) => ev.id));
+    const rotas = temas.flatMap((t) => t.apartados.flatMap((ap) => (ap.chuleta ?? []).filter((f) => f.test && !ids.has(f.test)).map((f) => `${ap.id}: ${f.concepto}`)));
+    expect(rotas).toEqual([]);
+  });
 
   it('ningún id de bloque se repite en todo el curso', () => {
     const ids = [...temas.flatMap((t) => t.apartados.flatMap((a) => a.bloques.map((b) => b.id))), ...materiales.flatMap((m) => m.bloques.map((b) => b.id))];

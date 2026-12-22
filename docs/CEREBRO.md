@@ -2,7 +2,7 @@
 <p align="center">🚀   🎓   🐸👑   🪝   🏆   ✨</p>
 
 ## 📍 Estado
-**Academia completa según `docs/ESTANDAR_ACADEMIA.md`** (léelo antes de tocar contenido): **Módulo 1 completo (Temas 1.1, 1.2 y 1.3 cerrados al estándar academia)** con guía, misiones, pausas, puentes, 🎯 examen, conceptos con claves, chuleta, mapa conceptual, cierre, glosario y tests; cuestionario único (una pregunta cada vez); cadena de desbloqueo misión → apartado → cierre → tema; botón 👨‍🏫 Modo profesor (T-71); **sección «✍️ Actividades» (`/actividades`)** siempre desbloqueada con las 4 actividades del módulo 1 y marca `🎯 Clave · Actividad X` en chuletas (T-75/T-76). Test anti-repetidos `imagenesUnicas.test.ts` cubriendo temas 1.2 y 1.3. 153 tests en verde. Siguiente: imágenes Nano Banana del tema 1.3 (pendientes por cuota), T-74 (test de práctica módulo 1), módulo 2 y Fase 9 (Vercel).
+**Academia completa según `docs/ESTANDAR_ACADEMIA.md`** (léelo antes de tocar contenido): **Módulo 1 completo (Temas 1.1, 1.2 y 1.3 cerrados al estándar academia)** con guía, misiones, pausas, puentes, 🎯 examen, conceptos con claves, chuleta, mapa conceptual, cierre, glosario y tests; cuestionario único (una pregunta cada vez); cadena de desbloqueo misión → apartado → cierre → tema; botón 👨‍🏫 Modo profesor (T-71); **sección «✍️ Actividades» (`/actividades`)** siempre desbloqueada con las 4 actividades del módulo 1 y marca `🎯 Clave · Actividad X` en chuletas (T-75/T-76). Test anti-repetidos `imagenesUnicas.test.ts` cubriendo temas 1.2 y 1.3. Test de práctica del módulo 1 de la plataforma en `/evaluacion` (T-74) con marca `🎯 Clave · Fallada en el test de práctica` en chuletas. 155 tests en verde. Siguiente: imágenes Nano Banana del tema 1.3 (pendientes por cuota), módulo 2 y Fase 9 (Vercel).
 
 ## ✨ Qué es
 Web-curso de «Organización del almacén» (COML0045): portada + interior estilo Moodle, temario explicado fácil, repasos y evaluaciones, y progreso real.
@@ -13,7 +13,8 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 |---|---|---|
 | datos del curso, horas, reparto de la nota, módulos | src/data/curso.json | indice.ts → toda la web |
 | plan semanal, tareas de la semana | src/data/plan-semanal.json | indice.ts → Mi curso |
-| test inicial, preguntas de evaluación | src/data/evaluaciones/*.json | indice.ts → Evaluación |
+| test inicial, test de práctica del módulo 1 (plataforma, intento 8/10), preguntas de evaluación | src/data/evaluaciones/*.json (inicial.json · practica-modulo-1.json) | indice.ts → Evaluación |
+| 🎯 marca «Fallada en el test de práctica» en una fila de chuleta | campo `test` de la fila (id de la evaluación) · profesor/Chuleta.tsx · el test de indice.test.ts exige que la evaluación exista | Apartado |
 | contenido de un tema: objetivos, cierre, mapa | src/data/modulo-N/tema-N-N/tema.json | indice.ts → portada y cierre del tema |
 | contenido de un apartado y sus secciones (idea clave, concepto, ejemplo, ojo) | src/data/modulo-N/tema-N-N/apartado-N.json | indice.ts → página del apartado |
 | resumen y repaso de un apartado | campos `resumen` y `repaso` del apartado-N.json | página del apartado, test del tema |
@@ -134,11 +135,10 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 - **Para la web solo pasa el PDF de cada tema** (en `Gestión de almacen/`). Nada de capturas, vídeos ni audios.
 - **Temas nuevos en modo completo** (como el 1.1: misiones, pausas, guía, puentes, chuleta y tests). Texto e imágenes se piden a Gemini.
 - **Lo que sale en las actividades es lo importante** → sección «Actividades» en la web (pregunta + teoría corta + respuesta entregada + 2-3 preguntas de test) y marca 🎯 «Clave» en la chuleta. Actividades del módulo 1: 1.1 almacén y estrategia logística · 1.2 tipos de almacén · 1.3 zonas del almacén · 1.4 drive in o drive through.
-- **Pendiente:** PDF del 1.3 · T-74 (test de práctica del módulo 1). *(Tema 1.2 montado y cerrado, sección Actividades creada y PDFs 1.3 y 1.4 copiados en `material-curso/` en T-75.)*
+- **Pendiente:** módulo 2 (PDF de cada tema). *(Tema 1.2 montado y cerrado, sección Actividades creada y PDFs 1.3 y 1.4 copiados en `material-curso/` en T-75.)*
 - **Forma de trabajar:** una sola parada al principio (resumen + OK de Oscar), luego de un tirón y solo lo pedido.
 
 ## 🎫 Tickets abiertos
-- **T-74** · Pasar a la web el test de práctica del módulo 1 que hizo Oscar en la plataforma (8/10): está en `src/data/evaluaciones/bruto/test-modulo1-practica.json`, sin conectar.
 
 ---- (a partir de aquí, solo si hace falta) ----
 
@@ -176,7 +176,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 Ninguna por ahora.
 
 ## 🧩 Contenido pendiente de recibir
-Módulo 1 (temas 1.1, 1.2 y 1.3): **montado y cerrado en la web** (vídeos, audios y enlaces descartados por Oscar; imágenes Nano Banana del tema 1.3 con prompts listos en `docs/INFORME_GEMINI_TEMA_1_3.md` por agotamiento temporal de cuota). Después: T-74, módulos 2 y 3, tests parciales y examen final. Del menú del curso también faltan el «Glosario» oficial y «Módulo 1. Texto para el módulo».
+Módulo 1 (temas 1.1, 1.2 y 1.3): **montado y cerrado en la web** (vídeos, audios y enlaces descartados por Oscar; imágenes Nano Banana del tema 1.3 con prompts listos en `docs/INFORME_GEMINI_TEMA_1_3.md` por agotamiento temporal de cuota). Después: módulos 2 y 3, tests parciales y examen final. Del menú del curso también faltan el «Glosario» oficial y «Módulo 1. Texto para el módulo».
 Lo que no se ha pasado del tema 1.1 y de manutención no se incluye por ahora.
 
 ## 🔔 Recordar a Oscar cuando haga el repaso (opcional)

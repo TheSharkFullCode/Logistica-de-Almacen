@@ -1,0 +1,287 @@
+{
+  "id": "test-modulo1-practica",
+  "tipo": "parcial",
+  "titulo": "Test de práctica · Módulo 1 (plataforma)",
+  "moduloId": "m1",
+  "preguntas": [
+    {
+      "id": "tm1-p1",
+      "tipo": "test",
+      "enunciado": "¿Qué tipo de almacén según el grado de automatización tiene una altura máxima de 10 metros y utiliza carretillas elevadoras convencionales?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Almacén convencional"
+        },
+        {
+          "id": "b",
+          "texto": "Almacén automatizado"
+        },
+        {
+          "id": "c",
+          "texto": "Almacén automático de alta densidad"
+        },
+        {
+          "id": "d",
+          "texto": "Almacén semiautomático"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. Los almacenes convencionales tienen una altura máxima de 10 metros, equipados con estanterías y medios sencillos de transporte interno, con manipulación manual o con carretillas convencionales.",
+      "origen": "curso"
+    },
+    {
+      "id": "tm1-p2",
+      "tipo": "test",
+      "enunciado": "¿Qué tipo de estanterías permiten el acceso directo a cada pallet con la única ayuda de una carretilla?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Estanterías convencionales"
+        },
+        {
+          "id": "b",
+          "texto": "Estanterías compactas"
+        },
+        {
+          "id": "c",
+          "texto": "Estanterías dinámicas"
+        },
+        {
+          "id": "d",
+          "texto": "Estanterías drive-in"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. Las estanterías convencionales permiten el acceso directo a cada pallet con la única ayuda de una carretilla, siendo ideales para productos paletizados con variedad de referencias.",
+      "origen": "curso"
+    },
+    {
+      "id": "tm1-p3",
+      "tipo": "test",
+      "enunciado": "¿Qué zona del almacén constituye el núcleo donde las mercancías se disponen de manera organizada en estanterías?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Zona de almacenaje"
+        },
+        {
+          "id": "b",
+          "texto": "Zona de expedición"
+        },
+        {
+          "id": "c",
+          "texto": "Zona de recepción"
+        },
+        {
+          "id": "d",
+          "texto": "Zona de carga"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. La zona de almacenaje constituye el núcleo del almacén, donde las mercancías se disponen de manera organizada en estanterías o sistemas de paletización.",
+      "origen": "curso"
+    },
+    {
+      "id": "tm1-p4",
+      "tipo": "test",
+      "enunciado": "¿Qué representa un almacén en el contexto logístico moderno según el documento?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Un elemento estratégico que regula el flujo de materiales y productos como el corazón del sistema circulatorio de la empresa"
+        },
+        {
+          "id": "b",
+          "texto": "Un lugar estático donde solo se guardan mercancías"
+        },
+        {
+          "id": "c",
+          "texto": "Un espacio exclusivo para la producción de bienes"
+        },
+        {
+          "id": "d",
+          "texto": "Una oficina administrativa para gestionar pedidos"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. El documento define el almacén como el corazón del sistema circulatorio de la empresa, que regula el flujo de materiales y productos, no como un simple lugar de almacenamiento pasivo.",
+      "origen": "curso"
+    },
+    {
+      "id": "tm1-p5",
+      "tipo": "test",
+      "enunciado": "¿Qué método de optimización de ubicación de instalaciones utiliza una fórmula matemática para elegir el punto que minimiza el esfuerzo de transportes a todos los puntos de demanda?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Centro de gravedad"
+        },
+        {
+          "id": "b",
+          "texto": "Método de media ponderada"
+        },
+        {
+          "id": "c",
+          "texto": "Método numérico analítico"
+        },
+        {
+          "id": "d",
+          "texto": "Método de la distancia menor"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. La teoría del centro de gravedad se basa en una fórmula matemática que elige el punto desde el que es necesario un menor esfuerzo de transportes a todos los puntos de demanda.",
+      "origen": "curso"
+    },
+    {
+      "id": "tm1-p6",
+      "tipo": "test",
+      "enunciado": "¿Qué objetivo de diseño de la distribución del almacén busca maximizar la frecuencia con la que los productos ingresan y salen?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Maximización del índice de rotación"
+        },
+        {
+          "id": "b",
+          "texto": "Alta eficiencia del aprovechamiento del espacio"
+        },
+        {
+          "id": "c",
+          "texto": "Reducción al mínimo de manipulación de materiales"
+        },
+        {
+          "id": "d",
+          "texto": "Facilidad de acceso al producto almacenado"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Es una de las 6 necesidades que debe cubrir la distribución del almacén: «Maximización del índice de rotación», es decir, que los productos entren y salgan con la mayor frecuencia. Ojo: «Alta eficiencia del aprovechamiento del espacio» también está en esa lista, pero habla del espacio, no de la frecuencia de entradas y salidas.",
+      "origen": "curso"
+    },
+    {
+      "id": "tm1-p7",
+      "tipo": "test",
+      "enunciado": "¿Qué tipo de canal de distribución tiene dos etapas, donde el fabricante vende directamente a los detallistas?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Canal detallista"
+        },
+        {
+          "id": "b",
+          "texto": "Canal distribuidor"
+        },
+        {
+          "id": "c",
+          "texto": "Canal bróker"
+        },
+        {
+          "id": "d",
+          "texto": "Canal directo"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. El canal detallista tiene dos etapas, con un único intermediario entre el fabricante y el consumidor: el fabricante vende directamente a los detallistas.",
+      "origen": "curso"
+    },
+    {
+      "id": "tm1-p8",
+      "tipo": "test",
+      "enunciado": "¿Qué sistema de almacenaje compacta el espacio ocupado por las estanterías convencionales creando calles interiores de carga dispuestas en paralelo?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Estanterías compactas"
+        },
+        {
+          "id": "b",
+          "texto": "Estanterías convencionales"
+        },
+        {
+          "id": "c",
+          "texto": "Estanterías dinámicas"
+        },
+        {
+          "id": "d",
+          "texto": "Estanterías de doble fondo"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. Las estanterías compactas son la solución que aparece compactando el espacio ocupado por las estanterías convencionales, creando calles interiores de carga dispuestas en paralelo.",
+      "origen": "curso"
+    },
+    {
+      "id": "tm1-p9",
+      "tipo": "test",
+      "enunciado": "¿Qué tipo de almacén según la titularidad permite tarifas de alquiler más bajas y control sobre el espacio, pero con penalización por abandono antes de tiempo?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Almacén en régimen de leasing"
+        },
+        {
+          "id": "b",
+          "texto": "Almacén en propiedad"
+        },
+        {
+          "id": "c",
+          "texto": "Almacén en alquiler"
+        },
+        {
+          "id": "d",
+          "texto": "Almacén compartido"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. El leasing es un sistema de alquiler a largo plazo con derecho a compra, que permite tarifas más bajas pero con penalización por abandono antes de tiempo, perdiendo flexibilidad.",
+      "origen": "curso"
+    },
+    {
+      "id": "tm1-p10",
+      "tipo": "test",
+      "enunciado": "¿Qué sistema AS/RS está diseñado para el almacenaje de unidades de carga ligeras y de pequeñas dimensiones con alta rotación de referencias?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Miniload"
+        },
+        {
+          "id": "b",
+          "texto": "Transelevador de pallets"
+        },
+        {
+          "id": "c",
+          "texto": "Carrusel horizontal"
+        },
+        {
+          "id": "d",
+          "texto": "Push-back"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "«El sistema miniload (en castellano mini-carga) es un sistema AS/RS para el almacenaje de unidades de carga ligeras y de pequeñas dimensiones con alta rotación de referencias.» Ojo: el carrusel horizontal es un sistema rotatorio específico para cajas, no un AS/RS.",
+      "origen": "curso"
+    }
+  ],
+  "intentos": [
+    {
+      "fecha": "2026-12-20T00:00",
+      "nota": 8,
+      "sobre": 10,
+      "respuestasDadas": {
+        "tm1-p1": "a",
+        "tm1-p2": "a",
+        "tm1-p3": "a",
+        "tm1-p4": "a",
+        "tm1-p5": "a",
+        "tm1-p6": "b",
+        "tm1-p7": "a",
+        "tm1-p8": "a",
+        "tm1-p9": "a",
+        "tm1-p10": "c"
+      }
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 {
   "id": "test-modulo1-practica",
   "titulo": "Test de práctica del módulo 1 (plataforma)",
-  "estado": "bruto",
+  "estado": "conectado",
   "fecha": "2026-12-20",
   "notaOscar": "8,00 de 10,00",
-  "nota": "Copiado de las capturas de Oscar. En todas la correcta es la «a». Falladas: 6 (marcó «Alta eficiencia del aprovechamiento del espacio») y 10 (marcó «Carrusel horizontal»); la plataforma no da explicación de esas dos. Pendiente: conectarlo a la web como test.",
+  "nota": "Copiado de las capturas de Oscar. En todas la correcta es la «a». Falladas: 6 (marcó «Alta eficiencia del aprovechamiento del espacio») y 10 (marcó «Carrusel horizontal»); la plataforma no da explicación de esas dos. Pendiente: conectarlo a la web como test. · 22-12-2026: conectado a la web en evaluaciones/practica-modulo-1.json (T-74).",
   "preguntas": [
     {
       "id": "tm1-p1",
