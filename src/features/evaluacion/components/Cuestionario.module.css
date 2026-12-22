@@ -156,6 +156,78 @@
   border: var(--grosor-borde) solid var(--color-borde-fuerte);
 }
 
+/* 🅰️ Versión grande: exámenes y actividades */
+.grande {
+  overflow: hidden;
+  padding: var(--espacio-6);
+  border-radius: calc(var(--radio-lg) * 1.2);
+  background: var(--color-superficie);
+  border: var(--grosor-borde-fuerte) solid var(--color-borde);
+  box-shadow: var(--sombra);
+}
+
+.avance {
+  height: 0.8rem;
+  margin-bottom: var(--espacio-4);
+  overflow: hidden;
+  border-radius: var(--radio-pildora);
+  background: var(--color-superficie-alta);
+}
+
+.avance span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--degradado-boton);
+  transition: width var(--transicion-lenta);
+}
+
+.grande .contador {
+  font-size: var(--texto-sm);
+  color: var(--color-acento);
+}
+
+.grande .enunciado {
+  margin: var(--espacio-2) 0 var(--espacio-5);
+  font-size: clamp(1.25rem, 2.4vw, 1.65rem);
+  line-height: 1.35;
+}
+
+.grande .opcion {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: var(--espacio-3);
+  padding: var(--espacio-4);
+  font-size: var(--texto-md);
+}
+
+.letra {
+  display: grid;
+  place-items: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 0.8rem;
+  background: var(--ilu-azul-fondo);
+  color: var(--ilu-azul);
+  font-weight: var(--peso-fuerte);
+}
+
+.opcion:nth-child(2) .letra { background: var(--ilu-rosa-fondo); color: var(--ilu-rosa); }
+.opcion:nth-child(3) .letra { background: var(--ilu-ambar-fondo); color: var(--ilu-ambar); }
+.opcion:nth-child(4) .letra { background: var(--ilu-verde-fondo); color: var(--ilu-verde); }
+
+.grande .boton,
+.grande .botonSecundario {
+  padding: var(--espacio-3) var(--espacio-5);
+}
+
+@media (max-width: 40rem) {
+  .grande {
+    padding: var(--espacio-4);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .opcion {
     transition: none;

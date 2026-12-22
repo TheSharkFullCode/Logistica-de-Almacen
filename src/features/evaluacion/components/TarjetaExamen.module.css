@@ -1,0 +1,93 @@
+/* Tarjeta de examen: cada una con el color de su módulo. */
+.examen {
+  --exa: linear-gradient(135deg, #6d28d9, #a21caf);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: calc(var(--radio-lg) * 1.2);
+  background: var(--color-superficie);
+  border: var(--grosor-borde) solid var(--color-borde);
+  color: var(--color-texto);
+  text-decoration: none;
+  box-shadow: var(--sombra);
+  transition: transform var(--transicion), box-shadow var(--transicion);
+}
+
+.examen:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 38px rgba(17, 24, 39, 0.2);
+}
+
+.m1 { --exa: var(--degradado-m1); }
+.m2 { --exa: var(--degradado-m2); }
+.m3 { --exa: var(--degradado-m3); }
+.final { --exa: linear-gradient(135deg, #111827, #6d28d9); }
+
+.cabecera {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  min-height: 6.5rem;
+  padding: var(--espacio-4) var(--espacio-5);
+  background: var(--exa);
+  color: #ffffff;
+}
+
+.preguntas {
+  font-weight: var(--peso-medio);
+}
+
+.preguntas strong {
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.emoji {
+  position: absolute;
+  right: 0.5rem;
+  bottom: -0.6rem;
+  font-size: 5.5rem;
+  line-height: 1;
+  transform: rotate(-8deg);
+  transition: transform var(--transicion-lenta);
+}
+
+.examen:hover .emoji {
+  transform: rotate(6deg) scale(1.08);
+}
+
+.cuerpo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-2);
+  padding: var(--espacio-4) var(--espacio-5) var(--espacio-5);
+}
+
+.cuerpo h3 {
+  margin: 0;
+  font-size: var(--texto-xl);
+}
+
+.tema {
+  color: var(--color-texto-suave);
+}
+
+.pie {
+  display: grid;
+  gap: var(--espacio-3);
+  justify-items: start;
+  margin-top: auto;
+  padding-top: var(--espacio-3);
+}
+
+.boton {
+  width: 100%;
+  padding: var(--espacio-3) var(--espacio-4);
+  border-radius: var(--radio-pildora);
+  background: var(--exa);
+  color: #ffffff;
+  font-weight: var(--peso-fuerte);
+  text-align: center;
+}

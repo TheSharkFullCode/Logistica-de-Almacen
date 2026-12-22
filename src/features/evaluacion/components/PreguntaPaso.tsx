@@ -11,9 +11,11 @@ interface Props {
   elegida?: string;
   onElegir: (opcionId: string) => void;
   onSiguiente: () => void;
+  /** Pone A, B, C, D delante de cada opción. */
+  letras?: boolean;
 }
 
-export default function PreguntaPaso({ numero, total, pregunta, orden, elegida, onElegir, onSiguiente }: Props) {
+export default function PreguntaPaso({ numero, total, pregunta, orden, elegida, onElegir, onSiguiente, letras }: Props) {
   const acertada = elegida === pregunta.correcta;
   const correcta = pregunta.opciones.find((o) => o.id === pregunta.correcta);
   const clase = (id: string) => {
@@ -26,10 +28,11 @@ export default function PreguntaPaso({ numero, total, pregunta, orden, elegida, 
       <p className={estilos.contador}>Pregunta {numero} de {total}</p>
       <p id={`pp-${pregunta.id}`} className={estilos.enunciado}><ConSiglas texto={pregunta.enunciado} /></p>
       <div className={pregunta.opciones.length === 2 ? `${estilos.opciones} ${estilos.dos}` : estilos.opciones}>
-        {orden.map((opcionId) => {
+        {orden.map((opcionId, i) => {
           const opcion = pregunta.opciones.find((o) => o.id === opcionId);
           return opcion ? (
             <button key={opcion.id} type="button" className={clase(opcion.id)} disabled={Boolean(elegida)} aria-pressed={opcion.id === elegida} onClick={() => onElegir(opcion.id)}>
+              {letras ? <span className={estilos.letra} aria-hidden="true">{'ABCDEF'[i]}</span> : null}
               {opcion.texto}
             </button>
           ) : null;

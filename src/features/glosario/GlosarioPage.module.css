@@ -1,26 +1,114 @@
-/* Estilos del glosario. */
+/* Estilos del glosario: mazos, controles, filtro por tema y rejilla de tarjetas. */
+.mazos,
+.temas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espacio-3);
+}
+
+.mazos button,
+.temas button,
+.boton,
+.estudiar {
+  padding: var(--espacio-2) var(--espacio-4);
+  border: var(--grosor-borde-fuerte) solid transparent;
+  border-radius: var(--radio-pildora);
+  font: inherit;
+  font-weight: var(--peso-medio);
+  cursor: pointer;
+  transition: transform var(--transicion), background var(--transicion);
+}
+
+.mazos button:hover,
+.temas button:hover,
+.boton:hover,
+.estudiar:not(:disabled):hover {
+  transform: translateY(-2px);
+}
+
+.mazos button {
+  padding: var(--espacio-3) var(--espacio-5);
+  border-color: rgba(255, 255, 255, 0.6);
+  background: rgba(17, 24, 39, 0.25);
+  color: #ffffff;
+}
+
+.mazos button[aria-pressed='true'] {
+  background: #ffffff;
+  color: #111827;
+}
+
+.controles {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--espacio-3);
+  margin: var(--espacio-5) 0 var(--espacio-4);
+}
+
 .buscador {
-  display: block;
-  margin: var(--espacio-5) 0;
+  flex: 1 1 16rem;
 }
 
 .buscador input {
   width: 100%;
-  font: inherit;
-  color: var(--color-texto);
-  background: var(--color-superficie);
-  border: var(--grosor-borde) solid var(--color-borde-fuerte);
-  border-radius: var(--radio-pildora);
   padding: var(--espacio-3) var(--espacio-5);
+  border: var(--grosor-borde-fuerte) solid var(--color-borde-fuerte);
+  border-radius: var(--radio-pildora);
+  background: var(--color-superficie);
+  color: var(--color-texto);
+  font: inherit;
 }
 
-.termino {
+.boton,
+.temas button {
+  background: var(--color-superficie-alta);
+  color: var(--color-texto);
+}
+
+.estudiar {
+  padding: var(--espacio-3) var(--espacio-5);
+  background: linear-gradient(135deg, #7c3aed, #be185d);
+  color: #ffffff;
   font-weight: var(--peso-fuerte);
-  color: var(--color-acento);
-  margin-bottom: var(--espacio-2);
+  box-shadow: 0 8px 18px rgba(124, 58, 237, 0.3);
 }
 
-.definicion {
-  margin: 0;
-  color: var(--color-texto-suave);
+.estudiar:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
 }
+
+.temas {
+  gap: var(--espacio-2);
+  font-size: var(--texto-sm);
+}
+
+.temas button[aria-pressed='true'] {
+  background: #0369a1;
+  color: #ffffff;
+}
+
+.vacio {
+  margin: var(--espacio-6) 0;
+  text-align: center;
+  font-size: var(--texto-lg);
+}
+
+.rejilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(15.5rem, 100%), 1fr));
+  gap: var(--espacio-4);
+  margin: var(--espacio-5) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* 🌈 Siete colores que se van turnando: dos vecinas nunca salen iguales (texto blanco encima) */
+.rejilla > li { --giro-degradado: linear-gradient(135deg, #1d4ed8, #4f46e5); --giro-color: #4f46e5; --giro-texto: var(--ilu-azul); }
+.rejilla > li:nth-child(7n + 2) { --giro-degradado: linear-gradient(135deg, #be185d, #9d174d); --giro-color: #be185d; --giro-texto: var(--ilu-rosa); }
+.rejilla > li:nth-child(7n + 3) { --giro-degradado: linear-gradient(135deg, #0f766e, #0e7490); --giro-color: #0f766e; --giro-texto: var(--ilu-cian); }
+.rejilla > li:nth-child(7n + 4) { --giro-degradado: linear-gradient(135deg, #c2410c, #b91c1c); --giro-color: #c2410c; --giro-texto: var(--ilu-naranja); }
+.rejilla > li:nth-child(7n + 5) { --giro-degradado: linear-gradient(135deg, #7c3aed, #6d28d9); --giro-color: #7c3aed; --giro-texto: var(--ilu-morado); }
+.rejilla > li:nth-child(7n + 6) { --giro-degradado: linear-gradient(135deg, #15803d, #166534); --giro-color: #15803d; --giro-texto: var(--ilu-verde); }
+.rejilla > li:nth-child(7n) { --giro-degradado: linear-gradient(135deg, #b45309, #92400e); --giro-color: #b45309; --giro-texto: var(--ilu-ambar); }

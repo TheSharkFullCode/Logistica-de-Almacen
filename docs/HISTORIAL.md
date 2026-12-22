@@ -88,3 +88,6 @@
 | 2026-12-22 | T-82 | Tema 3.3 montado: 4 apartados, 17 secciones, 3 pausas, 22 preguntas. Temario completo. |
 | 2026-12-22 | T-83 | Portada rediseñada: cabecera con foto, anillo de progreso y profesor; datos en color; módulos con ilustración y sus temas; pasos con flechas. |
 | 2026-12-22 | T-84 | Temario rediseñado: cabecera con foto y saltos, banda de color por módulo con anillo, tarjetas de tema con ilustración (provisional en los módulos 2 y 3, `src/data/temario.ts`) e índice desplegable nuevo. |
+| 2026-12-22 | T-85 | Evaluación rediseñada: siguiente reto, medallas (`src/lib/medallas.ts`), exámenes en tarjetas y tests agrupados por tema; cuestionario en versión grande para exámenes y actividades. |
+| 2026-12-22 | T-86 | Glosario en tarjetas que giran, filtro por tema, siglas y modo estudio (`src/lib/mazo.ts`). |
+| 2026-12-22 | T-87 | Actividades como misiones con pestañas: lo esencial, mi respuesta y práctica. |

@@ -1,0 +1,29 @@
+/* Etiqueta de medalla: un color por estado. */
+.medalla {
+  display: inline-block;
+  padding: var(--espacio-1) var(--espacio-3);
+  border-radius: var(--radio-pildora);
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-fuerte);
+  white-space: nowrap;
+}
+
+.nueva {
+  background: var(--color-superficie-alta);
+  color: var(--color-texto-suave);
+}
+
+.repetir {
+  background: var(--ilu-naranja-fondo);
+  color: var(--ilu-naranja);
+}
+
+.aprobada {
+  background: var(--ilu-verde-fondo);
+  color: var(--ilu-verde);
+}
+
+.perfecta {
+  background: linear-gradient(135deg, #fde047, #fbbf24);
+  color: #422006;
+}

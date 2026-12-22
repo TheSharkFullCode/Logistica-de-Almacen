@@ -2,6 +2,7 @@
 import type { CSSProperties } from 'react';
 import { Link } from 'react-router';
 import AnilloProgreso from '../../components/AnilloProgreso';
+import CabeceraViva from '../../components/CabeceraViva';
 import { fichaCurso, temas } from '../../data/indice';
 import { FONDO_TEMARIO } from '../../data/temario';
 import { progresoCurso } from '../../lib/progreso';
@@ -14,16 +15,13 @@ export default function TemarioPage() {
 
   return (
     <>
-      <header className={estilos.cabecera}>
-        <img src={FONDO_TEMARIO} alt="" aria-hidden="true" />
-        <h1>📚 Temario</h1>
-        <p>Cada tema se abre al aprobar el test del anterior. El progreso solo sube con lo que estudias de verdad.</p>
+      <CabeceraViva titulo="📚 Temario" texto="Cada tema se abre al aprobar el test del anterior. El progreso solo sube con lo que estudias de verdad." foto={FONDO_TEMARIO}>
         <nav aria-label="Ir a un módulo" className={estilos.saltos}>
           {fichaCurso.modulos.map((modulo) => (
             <Link key={modulo.id} to={{ hash: modulo.id }}>{modulo.emoji} Módulo {modulo.numero}</Link>
           ))}
         </nav>
-      </header>
+      </CabeceraViva>
 
       {fichaCurso.modulos.map((modulo) => (
         <section key={modulo.id} id={modulo.id} className={estilos.modulo} style={{ '--degradado-modulo': `var(--degradado-m${modulo.numero})` } as CSSProperties}>

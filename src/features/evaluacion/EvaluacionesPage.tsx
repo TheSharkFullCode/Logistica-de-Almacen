@@ -1,81 +1,55 @@
-// Evaluación: tests del curso, test de cada tema y repasos de cada apartado, con tu mejor resultado.
+// Evaluación: tu siguiente reto, los exámenes del curso y los tests de cada tema (sus repasos y el final) con su medalla.
 // Los tests de tema y los repasos siguen la cadena de desbloqueo (🔒 con lo que falta).
 import { Link } from 'react-router';
-import Hero from '../../components/Hero';
-import { rutaApartado, rutaCierre } from '../temario/rutas';
-import { preguntasTema } from '../../lib/curso';
-import comun from '../../components/comun.module.css';
-import { evaluaciones, temas } from '../../data/indice';
-import { useProgreso } from '../../store/progresoStore';
-import { aciertosDeNota } from '../../lib/corregir';
-import { useAcceso } from '../temario/hooks/useAcceso';
-import { idRepaso, idTestTema } from '../../lib/desbloqueo';
+import CabeceraViva from '../../components/CabeceraViva';
+import { fichaCurso } from '../../data/indice';
+import { MEDALLAS } from '../../data/medallas';
+import TarjetaExamen from './components/TarjetaExamen';
+import TarjetaRetosTema from './components/TarjetaRetosTema';
+import { useRetos } from './useRetos';
+import estilos from './EvaluacionesPage.module.css';
 
 export default function EvaluacionesPage() {
-  const { notas } = useProgreso();
-  const acceso = useAcceso();
-  const nota = (id: string, total: number) => (notas[id] === undefined ? 'Sin hacer' : `Mejor resultado: ${aciertosDeNota(notas[id], total)} de ${total}`);
-
+  const { porTema, examenes, total, superados, perfectos, siguiente } = useRetos();
   return (
     <>
-      <Hero titulo="📝 Evaluación" subtitulo="Practica los tests del curso todas las veces que quieras. Cuenta tu mejor nota." />
-      <section className={comun.seccion}>
-        <p><strong>Sin presión:</strong> aquí practicas a tu ritmo. Siempre se guarda tu mejor nota y puedes repetir cada test todas las veces que quieras.</p>
-      </section>
-      <section className={comun.seccion}>
-        <h2>🎯 Tests del curso</h2>
-        <div className={comun.rejilla}>
-          {evaluaciones.map((ev) => (
-            <Link key={ev.id} to={`/evaluacion/${ev.id}`} className={comun.tarjeta}>
-              <h3>{ev.titulo}</h3>
-              <p className={comun.suave}>{ev.preguntas.length} preguntas</p>
-              <span className={comun.insignia}>{nota(ev.id, ev.preguntas.length)}</span>
-            </Link>
-          ))}
+      <CabeceraViva titulo="📝 Evaluación" texto="Practica sin presión: repite cada test cuantas veces quieras. Siempre cuenta tu mejor nota." color="violeta" profesor="examen">
+        <ul className={estilos.marcadores}>
+          <li><strong>{superados}<small>/{total}</small></strong> tests superados</li>
+          <li><strong>{perfectos}</strong> 🏆 perfectos</li>
+        </ul>
+        {siguiente ? (
+          <Link to={siguiente.to} className={estilos.siguiente}>
+            <span aria-hidden="true">🎯</span>
+            <span><small>Tu siguiente reto</small><strong>{siguiente.titulo}</strong></span>
+            <span className={estilos.flecha} aria-hidden="true">➜</span>
+          </Link>
+        ) : <p>🎉 ¡Lo tienes todo aprobado! Ahora, a por los perfectos.</p>}
+      </CabeceraViva>
+
+      <ul className={estilos.leyenda} aria-label="Qué significa cada medalla">
+        {Object.values(MEDALLAS).map((m) => <li key={m.texto}>{m.emoji} {m.texto}</li>)}
+      </ul>
+
+      <section className={estilos.seccion}>
+        <h2>🎯 Exámenes del curso</h2>
+        <p>Los mismos tests que en la plataforma.</p>
+        <div className={estilos.examenes}>
+          {examenes.map((examen) => <TarjetaExamen key={examen.id} examen={examen} />)}
         </div>
       </section>
-      <section className={comun.seccion}>
-        <h2>🏁 Tests de tema</h2>
-        <div className={comun.rejilla}>
-          {temas.map((tema) => {
-            const permiso = acceso.cierre(tema);
-            const contenido = (
-              <>
-                <span className={comun.insignia}>Tema {tema.codigo}</span>
-                <h3>{permiso.abierto ? '' : '🔒 '}{tema.emoji} {tema.titulo}</h3>
-                <p className={comun.suave}>{permiso.abierto ? `${preguntasTema(tema).length} preguntas de todos sus apartados` : permiso.motivo}</p>
-                {permiso.abierto ? <span className={comun.insignia}>{nota(idTestTema(tema.id), preguntasTema(tema).length)}</span> : null}
-              </>
-            );
-            return permiso.abierto ? (
-              <Link key={tema.id} to={{ pathname: rutaCierre(tema.id), hash: 'test' }} className={comun.tarjeta}>{contenido}</Link>
-            ) : (
-              <div key={tema.id} className={`${comun.tarjeta} ${comun.cerrada}`}>{contenido}</div>
-            );
-          })}
-        </div>
-      </section>
-      <section className={comun.seccion}>
-        <h2>🧩 Repasos por apartado</h2>
-        <div className={comun.rejilla}>
-          {temas.flatMap((tema) =>
-            tema.apartados.filter((a) => a.repaso.length > 0).map((apartado) => {
-              const permiso = acceso.apartado(tema, apartado.id);
-              const contenido = (
-                <>
-                  <span className={comun.insignia}>Tema {tema.codigo} · Apartado {apartado.numero}</span>
-                  <h3>{permiso.abierto ? '' : '🔒 '}{apartado.emoji} {apartado.titulo}</h3>
-                  <p className={comun.tenue}>{permiso.abierto ? nota(idRepaso(apartado.id), apartado.repaso.length) : permiso.motivo}</p>
-                </>
-              );
-              return permiso.abierto ? (
-                <Link key={apartado.id} to={{ pathname: rutaApartado(tema.id, apartado.id), hash: 'repaso' }} className={comun.tarjeta}>{contenido}</Link>
-              ) : (
-                <div key={apartado.id} className={`${comun.tarjeta} ${comun.cerrada}`}>{contenido}</div>
-              );
-            }),
-          )}
-        </div>
+
+      <section className={estilos.seccion}>
+        <h2>🧩 Tests de cada tema</h2>
+        <p>Haz el repaso de cada apartado y remata con el ★ test del tema.</p>
+        {fichaCurso.modulos.map((modulo) => (
+          <div key={modulo.id} className={estilos.modulo}>
+            <h3 style={{ background: `var(--degradado-m${modulo.numero})` }}>{modulo.emoji} Módulo {modulo.numero} · {modulo.titulo}</h3>
+            <div className={estilos.temas}>
+              {porTema.filter((t) => modulo.temas.some((m) => m.id === t.tema.id)).map((t) => <TarjetaRetosTema key={t.tema.id} {...t} />)}
+            </div>
+          </div>
+        ))}
       </section>
     </>
   );

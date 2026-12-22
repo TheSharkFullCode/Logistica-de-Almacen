@@ -19,11 +19,13 @@ interface Props {
   titulo?: string;
   /** Qué se consigue al aprobar, p. ej. «¡Misión superada! Abajo tienes el botón para seguir 👇». */
   alAprobar?: string;
+  /** Versión grande (exámenes y actividades): barra de avance, pregunta en grande y opciones A, B, C, D. */
+  grande?: boolean;
 }
 
 const ordenar = (preguntas: Pregunta[]) => Object.fromEntries(preguntas.map((p) => [p.id, barajar(p.opciones.map((o) => o.id))]));
 
-export default function Cuestionario({ id, preguntas, titulo, alAprobar = '¡Aprobado! 🎉' }: Props) {
+export default function Cuestionario({ id, preguntas, titulo, alAprobar = '¡Aprobado! 🎉', grande }: Props) {
   const mejor = useProgreso().notas[id];
   const superado = mejor !== undefined && aprobado(mejor, fichaCurso.notaMinima);
   const [enJuego, setEnJuego] = useState(!superado);
@@ -50,7 +52,10 @@ export default function Cuestionario({ id, preguntas, titulo, alAprobar = '¡Apr
   };
 
   return (
-    <div className={estilos.cuestionario}>
+    <div className={grande ? `${estilos.cuestionario} ${estilos.grande}` : estilos.cuestionario}>
+      {grande && enJuego && !terminado ? (
+        <div className={estilos.avance} aria-hidden="true"><span style={{ width: `${(Object.keys(respuestas).length / preguntas.length) * 100}%` }} /></div>
+      ) : null}
       <div className={estilos.cabecera}>
         {titulo ? <p className={estilos.titulo}>{titulo}</p> : <span />}
         {enJuego && !terminado ? (
@@ -81,6 +86,7 @@ export default function Cuestionario({ id, preguntas, titulo, alAprobar = '¡Apr
           elegida={respuestas[pregunta.id]}
           onElegir={elegir}
           onSiguiente={avanzar}
+          letras={grande}
         />
       )}
     </div>

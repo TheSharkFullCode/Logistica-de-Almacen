@@ -1,0 +1,172 @@
+/* Tests de un tema. El color llega de data-unidad. */
+.tarjeta {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: calc(var(--radio-lg) * 1.2);
+  background: var(--color-superficie);
+  border: var(--grosor-borde-fuerte) solid color-mix(in srgb, var(--color-acento) 30%, var(--color-borde));
+  box-shadow: 0 10px 26px color-mix(in srgb, var(--color-acento) 14%, transparent);
+}
+
+.cabecera {
+  display: grid;
+  grid-template-columns: 7rem minmax(0, 1fr);
+  align-items: center;
+  gap: var(--espacio-4);
+  padding: var(--espacio-4);
+  background: color-mix(in srgb, var(--color-acento) 10%, var(--color-superficie));
+}
+
+.imagen {
+  display: block;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: var(--radio-lg);
+  background: linear-gradient(160deg, #ffffff 15%, color-mix(in srgb, var(--color-acento) 32%, #ffffff));
+}
+
+.imagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  mix-blend-mode: multiply;
+}
+
+.codigo {
+  display: inline-block;
+  padding: 0.15rem var(--espacio-3);
+  border-radius: var(--radio-pildora);
+  background: var(--degradado-boton);
+  color: #ffffff;
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-fuerte);
+}
+
+.cabecera h3 {
+  margin: var(--espacio-2) 0;
+  font-size: var(--texto-lg);
+  line-height: 1.3;
+}
+
+.avance {
+  display: flex;
+  align-items: center;
+  gap: var(--espacio-3);
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-medio);
+}
+
+.pista {
+  flex: 1;
+  max-width: 9rem;
+  height: 0.6rem;
+  overflow: hidden;
+  border-radius: var(--radio-pildora);
+  background: color-mix(in srgb, var(--color-acento) 20%, var(--color-superficie));
+}
+
+.pista span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--degradado-boton);
+}
+
+.motivo {
+  margin: var(--espacio-4) var(--espacio-4) 0;
+  padding: var(--espacio-3) var(--espacio-4);
+  border-radius: var(--radio-md);
+  background: var(--color-aviso-fondo);
+  color: var(--color-aviso);
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-medio);
+}
+
+.filas {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-2);
+  margin: 0;
+  padding: var(--espacio-4);
+  list-style: none;
+}
+
+.fila {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--espacio-3);
+  padding: var(--espacio-3);
+  border-radius: var(--radio-md);
+  background: var(--color-superficie-alta);
+  color: var(--color-texto);
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-medio);
+  line-height: 1.35;
+  text-decoration: none;
+  transition: transform var(--transicion), background var(--transicion);
+}
+
+a.fila:hover {
+  transform: translateX(5px);
+  background: color-mix(in srgb, var(--color-acento) 16%, var(--color-superficie));
+}
+
+.marca {
+  display: grid;
+  place-items: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 50%;
+  background: var(--degradado-boton);
+  color: #ffffff;
+  font-weight: var(--peso-fuerte);
+}
+
+.titulo {
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+.titulo small {
+  display: block;
+  font-weight: var(--peso-normal);
+  color: var(--color-texto-tenue);
+}
+
+.final {
+  margin-top: auto;
+}
+
+.final a.fila {
+  background: color-mix(in srgb, var(--color-acento) 12%, var(--color-superficie));
+  outline: 2px dashed color-mix(in srgb, var(--color-acento) 45%, transparent);
+  outline-offset: -2px;
+}
+
+.cerrada {
+  color: var(--color-texto-tenue);
+}
+
+.cerrada .marca {
+  background: #6b7280;
+}
+
+@media (max-width: 30rem) {
+  .cabecera {
+    grid-template-columns: 5rem minmax(0, 1fr);
+    gap: var(--espacio-3);
+  }
+
+  .fila {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  /* La medalla baja a su propia línea */
+  .fila > :last-child {
+    grid-column: 2;
+    justify-self: start;
+  }
+}

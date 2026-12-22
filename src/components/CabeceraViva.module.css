@@ -1,0 +1,146 @@
+/* Cabecera viva (temario, evaluación, glosario y actividades). Texto blanco con contraste ≥ 4,5 en los cuatro colores. */
+.cabecera {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: var(--espacio-7) var(--espacio-6);
+  border-radius: calc(var(--radio-lg) * 1.4);
+  color: #ffffff;
+  box-shadow: 0 18px 40px rgba(17, 24, 39, 0.2);
+}
+
+.azul {
+  background: linear-gradient(120deg, #1d4ed8 0%, #4f46e5 45%, #9333ea 100%);
+}
+
+.violeta {
+  background: linear-gradient(120deg, #6d28d9 0%, #a21caf 55%, #db2777 100%);
+}
+
+.cian {
+  background: linear-gradient(120deg, #1e40af 0%, #0369a1 50%, #0d9488 100%);
+}
+
+.naranja {
+  background: linear-gradient(120deg, #9f1239 0%, #c2410c 60%, #ea580c 100%);
+}
+
+/* Círculos de luz decorativos */
+.cabecera::before,
+.cabecera::after {
+  content: '';
+  position: absolute;
+  z-index: -2;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.cabecera::before {
+  right: -4rem;
+  top: -6rem;
+  width: 26rem;
+  height: 26rem;
+}
+
+.cabecera::after {
+  right: 16rem;
+  bottom: -9rem;
+  width: 16rem;
+  height: 16rem;
+}
+
+.contenido {
+  max-width: 38rem;
+}
+
+.contenido h1 {
+  margin: 0;
+  font-size: clamp(2.1rem, 4.6vw, 3.25rem);
+  line-height: 1.1;
+}
+
+.contenido p {
+  margin: var(--espacio-3) 0 var(--espacio-5);
+  font-size: var(--texto-lg);
+}
+
+.contenido > :last-child {
+  margin-bottom: 0;
+}
+
+.foto {
+  position: absolute;
+  z-index: -1;
+  right: 0;
+  top: 0;
+  width: 55%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 60%;
+  -webkit-mask-image: linear-gradient(to right, transparent 15%, #000 75%);
+  mask-image: linear-gradient(to right, transparent 15%, #000 75%);
+}
+
+.profesor {
+  position: absolute;
+  z-index: -1;
+  right: 2rem;
+  bottom: -0.5rem;
+  height: min(20rem, 96%);
+  filter: drop-shadow(0 10px 16px rgba(17, 24, 39, 0.35));
+}
+
+.compacta {
+  padding: var(--espacio-5) var(--espacio-6);
+}
+
+.compacta .contenido h1 {
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+}
+
+.compacta .contenido {
+  padding-right: 1rem;
+}
+
+.compacta .profesor {
+  height: 11rem;
+}
+
+@media (max-width: 60rem) {
+  .profesor {
+    right: -1rem;
+    height: 14rem;
+  }
+
+  .contenido {
+    max-width: 30rem;
+  }
+}
+
+@media (max-width: 48rem) {
+  .cabecera {
+    padding: var(--espacio-5) var(--espacio-4) 11rem;
+  }
+
+  .foto {
+    top: auto;
+    bottom: 0;
+    width: 100%;
+    height: 12rem;
+    -webkit-mask-image: linear-gradient(to bottom, transparent, #000 45%);
+    mask-image: linear-gradient(to bottom, transparent, #000 45%);
+  }
+
+  .profesor {
+    height: 11.5rem;
+  }
+
+  /* En la compacta no hay sitio debajo para el profesor */
+  .compacta {
+    padding: var(--espacio-4);
+  }
+
+  .compacta .profesor {
+    display: none;
+  }
+}

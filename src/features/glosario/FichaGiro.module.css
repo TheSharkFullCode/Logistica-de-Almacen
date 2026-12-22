@@ -1,0 +1,56 @@
+/* Contenido de las dos caras de una ficha. */
+.etiqueta {
+  align-self: flex-start;
+  padding: 0.15rem var(--espacio-3);
+  border-radius: var(--radio-pildora);
+  background: rgba(255, 255, 255, 0.22);
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-fuerte);
+}
+
+.termino,
+.terminoGrande {
+  margin: auto 0;
+  font-size: var(--texto-xl);
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+.terminoGrande {
+  font-size: clamp(1.9rem, 5vw, 3rem);
+}
+
+.pista {
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-medio);
+}
+
+.marca {
+  position: absolute;
+  right: -0.5rem;
+  bottom: -0.8rem;
+  font-size: 5rem;
+  line-height: 1;
+  opacity: 0.28;
+  transform: rotate(-12deg);
+}
+
+.repite {
+  color: var(--giro-texto, var(--color-acento));
+  font-size: var(--texto-md);
+}
+
+.definicion {
+  font-size: var(--texto-sm);
+  line-height: 1.5;
+}
+
+.definicionGrande {
+  font-size: var(--texto-xl);
+  line-height: 1.45;
+}
+
+.resaltado {
+  font-weight: var(--peso-medio);
+}
