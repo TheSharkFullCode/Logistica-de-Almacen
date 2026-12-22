@@ -98,7 +98,14 @@
         3,
         4
       ],
-      "temas": []
+      "temas": [
+        {
+          "id": "t2-1",
+          "codigo": "2.1",
+          "titulo": "Explicación del sistema logístico en el contexto del almacén",
+          "estado": "completo"
+        }
+      ]
     },
     {
       "id": "m3",

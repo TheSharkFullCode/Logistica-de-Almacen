@@ -1,0 +1,810 @@
+{
+  "id": "t2-1-l2",
+  "numero": 2,
+  "titulo": "Los principales costes durante el almacenamiento, los stocks y los envíos",
+  "emoji": "💶",
+  "guia": {
+    "aprenderas": [
+      "Por qué el exceso de inventario es un despilfarro.",
+      "Qué separa al inventario cíclico del de seguridad.",
+      "El circuito Lean en seis pasos.",
+      "Los cinco costes y sus tres fórmulas, con números."
+    ],
+    "orden": [
+      "1️⃣ Despilfarro y tipos de inventario → pausa ☕",
+      "2️⃣ Seguridad y gestión → pausa ☕",
+      "3️⃣ Costes y fórmulas → truco y test"
+    ],
+    "comoEstudiar": [
+      "Haz las cuentas de las fórmulas con papel y boli, y comprueba después el resultado."
+    ]
+  },
+  "bloques": [
+    {
+      "id": "t2-1-l2-despilfarro",
+      "tipo": "tarjetas",
+      "titulo": "El despilfarro del inventario",
+      "emoji": "🗑️",
+      "estado": "completo",
+      "paginas": "45–47",
+      "ideaClave": "Tener de más es tirar dinero.",
+      "textoOficial": [],
+      "enCorto": [
+        "Hay inventario porque no se puede fabricar y entregar al instante, y el cliente lo quiere casi ya. Se guarda por adelantado según una previsión.",
+        "Toda previsión falla: lo que importa es cuánto y hacia qué lado.",
+        "La solución es prever a plazos más cortos: menos error, compras más frecuentes, lotes pequeños y producto más fresco."
+      ],
+      "escena": "t2-1/inv-exceso.jpg",
+      "items": [
+        {
+          "id": "corto",
+          "emoji": "⬇️",
+          "titulo": "Quedarse corto",
+          "textoOficial": [],
+          "enCorto": [
+            "Al superar la previsión, la empresa parece eficiente."
+          ]
+        },
+        {
+          "id": "pasarse",
+          "emoji": "⬆️",
+          "titulo": "Pasarse",
+          "textoOficial": [],
+          "enCorto": [
+            "Da buena imagen ante inversores o justifica ampliar, pero lo que sobra se vende rebajado o se queda viejo."
+          ]
+        },
+        {
+          "id": "plazos",
+          "emoji": "⏱️",
+          "titulo": "Prever a menos plazo",
+          "textoOficial": [],
+          "enCorto": [
+            "Se compra más a menudo y en lotes pequeños."
+          ],
+          "escena": "t2-1/inv-prevision-corta.jpg"
+        }
+      ],
+      "ejemplo": "El turrón obliga a comprar y fabricar meses antes de Navidad.",
+      "ojo": "Fíjate en si la demanda es muy estacional: es la excepción en la que se planifica a más largo plazo.",
+      "rapida": {
+        "pregunta": "¿Qué es lo único seguro de una previsión de demanda?",
+        "opciones": [
+          "Que va a acertar",
+          "Que va a fallar",
+          "Que siempre se queda corta"
+        ],
+        "correctas": [
+          1
+        ],
+        "explicacion": "Siempre falla. La pregunta útil es por cuánto y en qué dirección."
+      },
+      "puente": "Si algo hay que tener, conviene saber qué tipos hay."
+    },
+    {
+      "id": "t2-1-l2-flujo",
+      "tipo": "texto",
+      "titulo": "El flujo de inventario",
+      "emoji": "🌊",
+      "estado": "completo",
+      "paginas": "47–48",
+      "examen": true,
+      "ideaClave": "Todos los inventarios se reducen a dos: cíclico y de seguridad.",
+      "textoOficial": [],
+      "enCorto": [
+        "Hay muchos nombres (estacional, especulativo…), pero o cubren la demanda o cubren imprevistos.",
+        "Se gestiona de forma proactiva: revisar, planificar, medir y mejorar cada cierto tiempo.",
+        "Toda demanda sigue un patrón. Si lo estudias, aciertas con los pedidos, los puntos de abastecimiento, la ubicación de los almacenes y el transporte."
+      ],
+      "concepto": {
+        "termino": "Inventario cíclico",
+        "definicion": "El que se tiene para atender la demanda normal: se gasta y se repone.",
+        "claves": [
+          "demanda normal",
+          "se gasta y se repone"
+        ]
+      },
+      "escena": "t2-1/inv-ciclico.jpg",
+      "ejemplo": "Un bar gasta más hielo cada fin de semana. Cambia la cantidad, pero el patrón se repite.",
+      "ojo": "No confundas «sigue un patrón» con «es estable»: la demanda puede cambiar mucho y aun así tener patrón.",
+      "rapida": {
+        "pregunta": "¿Qué inventario atiende la demanda normal?",
+        "opciones": [
+          "El especulativo",
+          "El de seguridad",
+          "El cíclico"
+        ],
+        "correctas": [
+          2
+        ],
+        "explicacion": "El cíclico se gasta y se repone con la demanda de siempre."
+      },
+      "puente": "Falta el otro: el colchón para imprevistos.",
+      "pausa": [
+        {
+          "id": "pz-t21-2-1",
+          "tipo": "test",
+          "enunciado": "¿Cómo se reduce el error de las previsiones?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Trabajando con periodos más cortos"
+            },
+            {
+              "id": "b",
+              "texto": "Comprando el doble"
+            },
+            {
+              "id": "c",
+              "texto": "Dejando de medir"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Con plazos más cortos hay menos diferencia entre lo previsto y lo real.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t21-2-2",
+          "tipo": "test",
+          "enunciado": "¿En qué dos grupos se resumen todos los inventarios?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Grande y pequeño"
+            },
+            {
+              "id": "b",
+              "texto": "Cíclico y de seguridad"
+            },
+            {
+              "id": "c",
+              "texto": "Interno y externo"
+            }
+          ],
+          "correcta": "b",
+          "explicacion": "Uno cubre la demanda y el otro, las variaciones.",
+          "origen": "nexus"
+        }
+      ]
+    },
+    {
+      "id": "t2-1-l2-seguridad",
+      "tipo": "tarjetas",
+      "titulo": "El inventario de seguridad",
+      "emoji": "🛟",
+      "estado": "completo",
+      "paginas": "48–50",
+      "examen": true,
+      "ideaClave": "Es un colchón: el justo para imprevistos, ni una caja más.",
+      "textoOficial": [],
+      "enCorto": [
+        "Existe porque hay cosas que varían y no se controlan.",
+        "La clave es tener el nivel mínimo que cubra esa incertidumbre."
+      ],
+      "concepto": {
+        "termino": "Inventario de seguridad",
+        "definicion": "Reserva para cubrir lo que varía y no se controla.",
+        "claves": [
+          "Reserva",
+          "lo que varía"
+        ]
+      },
+      "escena": "t2-1/seg-colchon.jpg",
+      "items": [
+        {
+          "id": "expedicion",
+          "emoji": "📞",
+          "titulo": "El plazo del pedido no es seguro",
+          "textoOficial": [],
+          "enCorto": [
+            "No se sabe cuánto pasará entre pedir y expedir: se guardan materias primas."
+          ],
+          "escena": "t2-1/seg-entrega.jpg"
+        },
+        {
+          "id": "transporte",
+          "emoji": "🏔️",
+          "titulo": "El transporte varía",
+          "textoOficial": [],
+          "enCorto": [
+            "Se guardan materias primas o producto acabado."
+          ],
+          "escena": "t2-1/seg-transporte.jpg"
+        },
+        {
+          "id": "picos",
+          "emoji": "☔",
+          "titulo": "La demanda da picos",
+          "textoOficial": [],
+          "enCorto": [
+            "Un modelo de previsión dice cuánto guardar para cubrirlos."
+          ],
+          "escena": "t2-1/seg-demanda.jpg"
+        }
+      ],
+      "ejemplo": "Una farmacia tiene unas cajas extra por si el reparto se retrasa.",
+      "ojo": "Fíjate en la palabra innecesario: tener reserva está bien; tenerla sin necesidad es despilfarro.",
+      "rapida": {
+        "pregunta": "¿Qué motivos justifican tener inventario de seguridad?",
+        "opciones": [
+          "El transporte tarda más o menos",
+          "La demanda puede subir de golpe",
+          "Sobra sitio en la nave"
+        ],
+        "correctas": [
+          0,
+          1
+        ],
+        "explicacion": "Se justifica por lo que varía: plazos, transporte y demanda. Que sobre sitio no es un motivo."
+      },
+      "puente": "Ahora, a gestionarlo todo junto y sin que sobre."
+    },
+    {
+      "id": "t2-1-l2-gestion",
+      "tipo": "pasos",
+      "titulo": "La gestión de inventarios",
+      "emoji": "⚖️",
+      "estado": "completo",
+      "paginas": "51–56",
+      "examen": true,
+      "siglas": [
+        "ABC"
+      ],
+      "ideaClave": "El exceso no lo crea el almacén solo: lo crea toda la empresa al decidir sin hablarse.",
+      "textoOficial": [],
+      "enCorto": [
+        "Compras, marketing, producción y atención al cliente cambian el inventario con cada decisión, y eso afecta también a proveedores y clientes.",
+        "Hay cinco estrategias: materias primas, producto acabado, producto en curso, colocación y transporte.",
+        "Las tres preguntas básicas: ¿cuánto tengo?, ¿dónde lo guardo? y ¿cómo lo transporto?",
+        "Un sistema proactivo se nota en dos cosas: todo va sincronizado con lo que pide el cliente (enfoque pull) y se reduce la necesidad de logística de raíz.",
+        "Lean es trabajar sin desperdicio. Su circuito tiene seis pasos y vuelve a empezar."
+      ],
+      "escena": "t2-1/gestion-coordinada.jpg",
+      "items": [
+        {
+          "id": "l1",
+          "emoji": "🚧",
+          "titulo": "Aislar",
+          "textoOficial": [],
+          "enCorto": [
+            "Separar el inventario que hay ahora."
+          ],
+          "escena": "iconos/ico-lean-1-aislar.png"
+        },
+        {
+          "id": "l2",
+          "emoji": "🗂️",
+          "titulo": "Clasificar",
+          "textoOficial": [],
+          "enCorto": [
+            "Ordenarlo por tipo."
+          ],
+          "escena": "iconos/ico-lean-2-clasificar.png"
+        },
+        {
+          "id": "l3",
+          "emoji": "🔠",
+          "titulo": "ABC",
+          "textoOficial": [],
+          "enCorto": [
+            "Ordenarlo por demanda: A lo que más se mueve o vale, C lo que menos."
+          ],
+          "escena": "iconos/ico-lean-3-abc.png"
+        },
+        {
+          "id": "l4",
+          "emoji": "🧮",
+          "titulo": "Calcular",
+          "textoOficial": [],
+          "enCorto": [
+            "Ver cuánta reserva hay ahora."
+          ],
+          "escena": "iconos/ico-lean-4-calcular.png"
+        },
+        {
+          "id": "l5",
+          "emoji": "📏",
+          "titulo": "Mínimo",
+          "textoOficial": [],
+          "enCorto": [
+            "Fijar la reserva mínima."
+          ],
+          "escena": "iconos/ico-lean-5-minimo.png"
+        },
+        {
+          "id": "l6",
+          "emoji": "🧹",
+          "titulo": "Purgar",
+          "textoOficial": [],
+          "enCorto": [
+            "Quitar lo que sobra hasta llegar al mínimo. Y vuelta a empezar."
+          ],
+          "escena": "iconos/ico-lean-6-purgar.png"
+        }
+      ],
+      "ejemplo": "En vez de alquilar otra nave, revisas por qué sobran tantos palés.",
+      "ojo": "Si la respuesta habla de mejores camiones o un almacén más moderno, no es Lean. Lean es necesitarlos menos.",
+      "rapida": {
+        "pregunta": "Sin una estrategia de inventario, ¿cómo se acaba gestionando?",
+        "opciones": [
+          "De forma reactiva",
+          "De forma proactiva",
+          "De forma automática"
+        ],
+        "correctas": [
+          0
+        ],
+        "explicacion": "Sin plan, se va reaccionando a los problemas según llegan."
+      },
+      "puente": "Tener inventario cuesta dinero. Vamos a ponerle nombre a cada coste.",
+      "pausa": [
+        {
+          "id": "pz-t21-2-3",
+          "tipo": "test",
+          "enunciado": "¿Cuál es el nivel correcto de inventario de seguridad?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El máximo que quepa"
+            },
+            {
+              "id": "b",
+              "texto": "El mínimo que cubra la incertidumbre"
+            },
+            {
+              "id": "c",
+              "texto": "Cero en todos los casos"
+            }
+          ],
+          "correcta": "b",
+          "explicacion": "Suficiente para cubrirse, sin pasarse.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t21-2-4",
+          "tipo": "test",
+          "enunciado": "¿Qué paso va después de clasificar el inventario por tipo en el circuito Lean?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Purgar"
+            },
+            {
+              "id": "b",
+              "texto": "Calcular la reserva actual"
+            },
+            {
+              "id": "c",
+              "texto": "Ordenarlo por demanda siguiendo ABC"
+            }
+          ],
+          "correcta": "c",
+          "explicacion": "El orden es aislar, clasificar, ABC, calcular, mínimo y purgar.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t21-2-5",
+          "tipo": "test",
+          "enunciado": "En un enfoque pull, ¿quién marca lo que se compra?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El cliente con su demanda"
+            },
+            {
+              "id": "b",
+              "texto": "El proveedor"
+            },
+            {
+              "id": "c",
+              "texto": "El transportista"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "En el sistema pull es la demanda del cliente la que tira.",
+          "origen": "nexus"
+        }
+      ]
+    },
+    {
+      "id": "t2-1-l2-costes",
+      "tipo": "tarjetas",
+      "titulo": "Los costes",
+      "emoji": "💶",
+      "estado": "completo",
+      "paginas": "56–65",
+      "examen": true,
+      "ideaClave": "El precio de compra es solo el principio.",
+      "textoOficial": [],
+      "enCorto": [
+        "El coste total suma cuatro elementos: precio de compra, costes financieros, gastos de aprovisionamiento y gastos de almacén.",
+        "Si lo fabricas tú, el coste es la suma de los directos (materiales y mano de obra) y los indirectos de fabricación.",
+        "La posesión reúne siete gastos: alquiler o amortización, conservación y climatización, seguro, alumbrado, manipulación, deterioro y obsolescencia."
+      ],
+      "items": [
+        {
+          "id": "adquisicion",
+          "emoji": "🛍️",
+          "titulo": "Adquisición",
+          "textoOficial": [],
+          "enCorto": [
+            "Precio más gastos de aprovisionamiento: transporte si lo pagas tú, seguro, recepción, inspección y manejo."
+          ],
+          "escena": "t2-1/coste-adquisicion.jpg"
+        },
+        {
+          "id": "rotura",
+          "emoji": "🚫",
+          "titulo": "Rotura de stock",
+          "textoOficial": [],
+          "enCorto": [
+            "No hay existencias suficientes para lo que necesita el proceso productivo."
+          ],
+          "escena": "t2-1/coste-rotura.jpg"
+        },
+        {
+          "id": "posesion",
+          "emoji": "🏢",
+          "titulo": "Posesión o almacenamiento",
+          "textoOficial": [],
+          "enCorto": [
+            "Lo que cuesta tenerlo guardado."
+          ],
+          "escena": "t2-1/coste-posesion.jpg"
+        },
+        {
+          "id": "renovacion",
+          "emoji": "🔁",
+          "titulo": "Renovación",
+          "textoOficial": [],
+          "enCorto": [
+            "Lo que cuesta hacer cada pedido. Una parte es fija (prepararlo) y otra variable (el transporte, según el volumen)."
+          ],
+          "escena": "t2-1/coste-renovacion.jpg"
+        },
+        {
+          "id": "oportunidad",
+          "emoji": "💸",
+          "titulo": "Oportunidad",
+          "textoOficial": [],
+          "enCorto": [
+            "Lo que cuesta el dinero metido en mercancía."
+          ],
+          "escena": "t2-1/coste-oportunidad.jpg"
+        }
+      ],
+      "ejemplo": "Una silla de 40 € con 6 € de portes que pagas tú tiene un coste de adquisición de 46 €.",
+      "ojo": "Quédate con un verbo por coste: adquirir, faltar, guardar, pedir y tener el dinero parado.",
+      "rapida": {
+        "pregunta": "Alquiler, luz y seguro del almacén, ¿qué coste son?",
+        "opciones": [
+          "De renovación",
+          "De posesión",
+          "De rotura"
+        ],
+        "correctas": [
+          1
+        ],
+        "explicacion": "Es lo que cuesta tener la mercancía guardada: coste de posesión."
+      },
+      "puente": "Tres de esos costes tienen fórmula. Con números se entienden enseguida."
+    },
+    {
+      "id": "t2-1-l2-formulas",
+      "tipo": "tarjetas",
+      "titulo": "Las tres fórmulas de costes",
+      "emoji": "🧮",
+      "estado": "completo",
+      "paginas": "65–67",
+      "examen": true,
+      "ideaClave": "Pedir se cuenta por número de pedidos; guardar, por la mitad de lo que pides.",
+      "textoOficial": [],
+      "enCorto": [
+        "¿Por qué se divide entre 2? Porque el almacén empieza lleno y acaba vacío: de media hay la mitad.",
+        "Letras: E, coste de preparar un pedido; D, unidades compradas; q, unidades por pedido; P, precio por unidad; i, tipo de interés; A, resto de costes de almacén, aquí por unidad para que cuadre la cuenta.",
+        "El PDF llama a Cp «coste unitario», pero la cuenta da el total de todos los pedidos."
+      ],
+      "items": [
+        {
+          "id": "cp",
+          "emoji": "📞",
+          "titulo": "Renovación: Cp = E × (D / q)",
+          "textoOficial": [],
+          "enCorto": [
+            "E = 50 €, D = 1.200 y q = 100.",
+            "1.200 / 100 = 12 pedidos. 12 × 50 € = 600 €."
+          ]
+        },
+        {
+          "id": "cf",
+          "emoji": "💸",
+          "titulo": "Oportunidad: Cf = [(P × q) / 2] × i",
+          "textoOficial": [],
+          "enCorto": [
+            "P = 10 €, q = 100 e i = 5 %.",
+            "(10 × 100) / 2 = 500 €. 500 € × 0,05 = 25 €."
+          ]
+        },
+        {
+          "id": "ca",
+          "emoji": "🏢",
+          "titulo": "Almacén: Ca = [(A + P × i) × q] / 2",
+          "textoOficial": [],
+          "enCorto": [
+            "A = 2 €, P = 10 €, i = 5 % y q = 100.",
+            "2 + 0,50 = 2,50 €. (2,50 × 100) / 2 = 125 €."
+          ]
+        }
+      ],
+      "ejemplo": "Si pasas de pedir 100 unidades a pedir 200, haces la mitad de pedidos, pero guardas el doble de media.",
+      "ojo": "Piensa en una balanza: si pides más cada vez, baja la renovación y sube la posesión.",
+      "rapida": {
+        "pregunta": "E = 30 €, D = 600 unidades y q = 200. ¿Cuánto vale Cp?",
+        "opciones": [
+          "90 €",
+          "60 €",
+          "180 €"
+        ],
+        "correctas": [
+          0
+        ],
+        "explicacion": "600 / 200 = 3 pedidos; 3 × 30 € = 90 €."
+      }
+    }
+  ],
+  "resumen": [
+    "El inventario de más es un despilfarro; se reduce con previsiones a plazos más cortos, salvo si la demanda es muy estacional.",
+    "Todos los inventarios se agrupan en cíclico y de seguridad.",
+    "El inventario de seguridad debe ser el mínimo que cubra la incertidumbre de plazos, transporte y demanda.",
+    "Circuito Lean: aislar, clasificar, ABC, calcular, mínimo y purgar.",
+    "Costes: adquisición, rotura, posesión, renovación y oportunidad.",
+    "Si se pide más cantidad cada vez, baja la renovación y sube la posesión."
+  ],
+  "chuleta": [
+    {
+      "emoji": "📦",
+      "concepto": "Dos grupos de inventario",
+      "clave": "🔄 Cíclico · 🛟 De seguridad"
+    },
+    {
+      "emoji": "🎲",
+      "concepto": "Cómo fallar menos al prever",
+      "clave": "⏱️ Plazos más cortos · 🎄 salvo demanda muy estacional"
+    },
+    {
+      "emoji": "🔁",
+      "concepto": "Circuito Lean",
+      "clave": "1️⃣ Aislar ➜ 2️⃣ clasificar ➜ 3️⃣ ABC ➜ 4️⃣ calcular ➜ 5️⃣ mínimo ➜ 6️⃣ purgar 🔄"
+    },
+    {
+      "emoji": "❓",
+      "concepto": "Las 3 preguntas",
+      "clave": "🔢 Cuánto · 📍 Dónde · 🚚 Cómo"
+    },
+    {
+      "emoji": "🛍️",
+      "concepto": "Adquisición",
+      "clave": "🏷️ Precio ➕ 🧾 gastos de aprovisionamiento"
+    },
+    {
+      "emoji": "🚫",
+      "concepto": "Rotura",
+      "clave": "😱 No hay stock para producir"
+    },
+    {
+      "emoji": "🏢",
+      "concepto": "Posesión",
+      "clave": "🔐 Lo que cuesta guardarlo"
+    },
+    {
+      "emoji": "📝",
+      "concepto": "Renovación",
+      "clave": "📞 Lo que cuesta pedirlo"
+    },
+    {
+      "emoji": "💸",
+      "concepto": "Oportunidad",
+      "clave": "💤 Lo que cuesta el dinero parado"
+    }
+  ],
+  "repaso": [
+    {
+      "id": "t21-2-r1",
+      "tipo": "test",
+      "enunciado": "¿Por qué las empresas tienen inventario?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque es obligatorio"
+        },
+        {
+          "id": "b",
+          "texto": "Porque no se puede fabricar y entregar al instante"
+        },
+        {
+          "id": "c",
+          "texto": "Porque guardar es gratis"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "El cliente quiere el producto casi ya y no hay fabricación instantánea.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t21-2-r2",
+      "tipo": "test",
+      "enunciado": "¿Qué ocurre si la demanda es muy estacional?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Hay que planificar a más largo plazo"
+        },
+        {
+          "id": "b",
+          "texto": "Se deja de hacer previsión"
+        },
+        {
+          "id": "c",
+          "texto": "Se elimina el inventario"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Se compra y se produce antes del pico.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t21-2-r3",
+      "tipo": "test",
+      "enunciado": "La variación en los tiempos de transporte obliga a tener…",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Más proveedores"
+        },
+        {
+          "id": "b",
+          "texto": "Inventario cíclico"
+        },
+        {
+          "id": "c",
+          "texto": "Inventario de seguridad"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "Cubre los retrasos con materias primas o producto acabado.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t21-2-r4",
+      "tipo": "test",
+      "enunciado": "¿Cuáles son las tres preguntas básicas de la gestión de inventarios?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Cuánto tener, dónde guardarlo y cómo transportarlo"
+        },
+        {
+          "id": "b",
+          "texto": "Quién, cuándo y por qué"
+        },
+        {
+          "id": "c",
+          "texto": "Precio, pago y plazo"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Cuánto, dónde y cómo.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t21-2-r5",
+      "tipo": "test",
+      "enunciado": "¿Qué busca el entorno Lean?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La mejor flota de camiones"
+        },
+        {
+          "id": "b",
+          "texto": "Reducir la necesidad de transporte y almacenes"
+        },
+        {
+          "id": "c",
+          "texto": "Llenar el almacén"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "No busca medios mejores, sino necesitarlos menos.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t21-2-r6",
+      "tipo": "test",
+      "enunciado": "El precio de compra más los gastos de aprovisionamiento forman el coste de…",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Posesión"
+        },
+        {
+          "id": "b",
+          "texto": "Oportunidad"
+        },
+        {
+          "id": "c",
+          "texto": "Adquisición"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "Es el precio o coste de adquisición.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t21-2-r7",
+      "tipo": "test",
+      "enunciado": "Una línea de producción se para por falta de piezas. ¿Qué coste aparece?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "De rotura de stock"
+        },
+        {
+          "id": "b",
+          "texto": "De renovación"
+        },
+        {
+          "id": "c",
+          "texto": "De posesión"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "No hay existencias suficientes para el proceso productivo.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t21-2-r8",
+      "tipo": "test",
+      "enunciado": "E = 40 €, D = 1.000 y q = 250. ¿Cuánto es el coste de renovación?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "100 €"
+        },
+        {
+          "id": "b",
+          "texto": "160 €"
+        },
+        {
+          "id": "c",
+          "texto": "250 €"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "1.000 / 250 = 4 pedidos; 4 × 40 € = 160 €.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t21-2-r9",
+      "tipo": "test",
+      "enunciado": "¿Qué coste mide el dinero inmovilizado en mercancía?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El de rotura"
+        },
+        {
+          "id": "b",
+          "texto": "El de renovación"
+        },
+        {
+          "id": "c",
+          "texto": "El de oportunidad"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "Es un coste financiero según el volumen y el tiempo medio guardado.",
+      "origen": "nexus"
+    }
+  ]
+}

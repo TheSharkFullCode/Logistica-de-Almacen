@@ -9,6 +9,8 @@
 2. Pega el **lote 1** y descarga sus 5 imágenes. Luego el lote 2, y así.
 3. Guarda cada una con el **nombre que lleva en el lote**, todas en `public/fotos/t2-1/` (los iconos, en `public/fotos/iconos/`).
 
+> ✨ La web ya las espera: en cuanto un archivo está en su carpeta con su nombre, aparece solo. Mientras tanto se ve un emoji.
+>
 > 📏 Descarga siempre la **imagen original**, no la miniatura: mínimo **1152 × 864**, el tamaño de las mejores del tema 1.2.
 
 ## 🖌️ ESTILO BASE (se pega una vez)
@@ -353,10 +355,10 @@ Un depósito transparente con cajas hasta una marca baja de color rojo.
 | Archivo | Dónde va |
 |---|---|
 | `ico-lean-6-purgar.png` | La gestión de inventarios · Lean 6: purgar hasta el mínimo |
-| `ico-postventa-cambios.png` | Las seis logísticas · Postventa: cambios |
-| `ico-postventa-devoluciones.png` | Las seis logísticas · Postventa: devoluciones y reparación |
-| `ico-postventa-recambios.png` | Las seis logísticas · Postventa: recambios |
-| `ico-wms-integrado.png` | El WMS · Conectado con ERP y TMS |
+| `ico-dep-demanda.png` | El almacén y los demás departamentos · Analizar la demanda |
+| `ico-dep-ventas.png` | El almacén y los demás departamentos · Prever las ventas |
+| `ico-dep-compras.png` | El almacén y los demás departamentos · Ordenar las compras |
+| `ico-wms-integrado.png` | El almacén y los demás departamentos · Usar un WMS |
 
 ```
 LOTE 12. Cinco iconos separados. Cuadrados 1:1, un solo objeto isométrico 3D centrado, bordes nítidos, sin suelo ni sombra larga, fondo blanco puro liso, sin texto:
@@ -364,14 +366,14 @@ LOTE 12. Cinco iconos separados. Cuadrados 1:1, un solo objeto isométrico 3D ce
 1) ico-lean-6-purgar.png
 Un embudo del que salen cajas sobrantes hacia un carro.
 
-2) ico-postventa-cambios.png
-Dos cajas iguales, una abierta y otra cerrada, unidas por dos flechas curvas.
+2) ico-dep-demanda.png
+Una lupa sobre tres columnas de cajas de distinta altura.
 
-3) ico-postventa-devoluciones.png
-Una caja abierta con un secador y una llave inglesa.
+3) ico-dep-ventas.png
+Una bola de cristal con una bolsa de la compra dentro.
 
-4) ico-postventa-recambios.png
-Un cajón organizador con engranajes y tornillos.
+4) ico-dep-compras.png
+Un carro de almacén con una caja y un sobre de pedido encima.
 
 5) ico-wms-integrado.png
 Un monitor en el centro enchufado con cables a un camión pequeño y a un archivador.
@@ -436,22 +438,6 @@ Vista desde arriba: tres fábricas arriba y cinco tiendas abajo. De cada fábric
 5) red-con-intermediario.jpg
 Vista desde arriba: tres fábricas arriba, un gran almacén en el centro y cinco tiendas abajo. Tres carreteras llegan al almacén y cinco salen de él, limpias y sin cruces.
 ```
-
-## ♻️ Iconos que ya tienes y se reutilizan
-No hay que generarlos: ya están en `public/fotos/iconos/`, a 256 × 256.
-
-| Icono | Dónde va en el 2.1 |
-|---|---|
-| `ico-almacen-transito.png` | El WMS · Cross docking |
-| `ico-altura-almacenaje.png` | El WMS · Aprovechar el espacio vertical |
-| `ico-productividad.png` | El WMS · Productividad del trabajo |
-| `ico-sistemas-informacion.png` | El proceso logístico |
-| `ico-politica-compras.png` | El proceso de compras |
-| `ico-estacionalidad.png` | Previsión de ventas · ¿Hay estacionalidad? |
-| `ico-precios-mercado.png` | Los costes · Precio de compra |
-| `ico-alquiler.png` | Coste de posesión · Alquiler del local |
-| `ico-seguridad.png` | Coste de posesión · Seguro |
-| `ico-obsolescencia.png` | Coste de posesión · Obsolescencia |
 
 ## 😀 Emoji de cada sección (ninguno se repite)
 

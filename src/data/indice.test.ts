@@ -12,6 +12,8 @@ const PALABRAS_EN_MAYUSCULAS = new Set([
   'DENTRO', 'VALOR', 'POCO', 'PARA', 'DE', 'PREPARA', 'GESTIONA', 'RECOGEN', 'CONTROLA',
   // Secuencias y rótulos en mayúsculas del tema 1.3 (no son siglas).
   'ABCD', 'DCBA', 'ABCD/DCBA', 'ABCD/ABCD', 'DRIVE', 'IN', 'THROUGH', 'OPERARIO', 'PRODUCTO', 'SOLO',
+  // Trozo de «S&OP», que sí está explicada entera en siglas.json.
+  'OP',
   // Nombres de empresas (marcas), no siglas que haya que estudiar.
   'SEUR', 'DHL', 'SAP', 'LEGO',
 ]);

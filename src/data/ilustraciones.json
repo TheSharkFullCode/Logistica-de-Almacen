@@ -1157,5 +1157,42 @@
         "color": "verde"
       }
     ]
+  },
+  {
+    "id": "ilu-mapa-t2-1",
+    "tipo": "flujo",
+    "titulo": "Mapa del tema 2.1 · Del sistema logístico a sus costes",
+    "nodos": [
+      {
+        "emoji": "🚚",
+        "texto": "1. Logística",
+        "detalle": "Qué es, interna y externa, y sus seis tipos",
+        "color": "naranja"
+      },
+      {
+        "emoji": "🕸️",
+        "texto": "2. Red",
+        "detalle": "Almacenar y transportar, a largo y corto plazo",
+        "color": "azul"
+      },
+      {
+        "emoji": "🖥️",
+        "texto": "3. Coordinación",
+        "detalle": "S&OP, compras y WMS",
+        "color": "morado"
+      },
+      {
+        "emoji": "📦",
+        "texto": "4. Inventario",
+        "detalle": "Cíclico y de seguridad, sin que sobre",
+        "color": "verde"
+      },
+      {
+        "emoji": "💶",
+        "texto": "5. Costes",
+        "detalle": "Adquirir, faltar, guardar, pedir y dinero parado",
+        "color": "rosa"
+      }
+    ]
   }
 ]

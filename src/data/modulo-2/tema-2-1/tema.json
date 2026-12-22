@@ -1,0 +1,22 @@
+{
+  "id": "t2-1",
+  "codigo": "2.1",
+  "titulo": "Explicación del sistema logístico en el contexto del almacén",
+  "emoji": "🚚",
+  "estado": "completo",
+  "mapa": "ilu-mapa-t2-1",
+  "objetivos": [
+    "Explicar qué es la logística y distinguir la interna de la externa.",
+    "Reconocer las seis logísticas de la empresa y los ocho procesos de la cadena de suministro.",
+    "Calcular las conexiones de una red con y sin intermediario.",
+    "Entender cómo se coordina el almacén con el S&OP, las compras y el WMS.",
+    "Diferenciar los tipos de inventario y calcular los costes de renovación, oportunidad y almacén."
+  ],
+  "cierre": {
+    "textoOficial": [],
+    "enCorto": [
+      "Has completado el tema 2.1: 1️⃣ el sistema logístico, su red y su coordinación, y 2️⃣ los inventarios y sus costes.",
+      "Repasa las tarjetas y haz el test del tema para seguir."
+    ]
+  }
+}

@@ -322,5 +322,101 @@
     "termino": "Estanterías dinámicas",
     "definicion": "Estanterías compactas inclinadas un 3–4 % con rodillos por gravedad que garantizan el flujo FIFO estricto.",
     "apareceEn": "t1-3"
+  },
+  {
+    "id": "logistica-interna",
+    "termino": "Logística interna",
+    "definicion": "La de antes de producir: recibe, guarda y reparte materiales a la fábrica.",
+    "apareceEn": "t2-1"
+  },
+  {
+    "id": "logistica-externa",
+    "termino": "Logística externa",
+    "definicion": "La de después de producir: guarda y entrega el producto acabado al comprador.",
+    "apareceEn": "t2-1"
+  },
+  {
+    "id": "logistica-inversa",
+    "termino": "Logística inversa",
+    "definicion": "Lleva el producto desde el consumo de vuelta al origen para reutilizarlo o desecharlo bien.",
+    "apareceEn": "t2-1"
+  },
+  {
+    "id": "logistica-verde",
+    "termino": "Logística verde",
+    "definicion": "Rediseña los procesos para usar mejor los recursos y contaminar menos.",
+    "apareceEn": "t2-1"
+  },
+  {
+    "id": "red-logistica",
+    "termino": "Red logística",
+    "definicion": "Medios y procesos que ponen el producto al alcance del cliente: sobre todo, almacenar y transportar.",
+    "apareceEn": "t2-1"
+  },
+  {
+    "id": "sop",
+    "termino": "S&OP",
+    "definicion": "Proceso que ajusta la demanda del mercado a lo que la empresa puede dar.",
+    "apareceEn": "t2-1"
+  },
+  {
+    "id": "postponement",
+    "termino": "Postponement",
+    "definicion": "Retrasar el final del producto hasta que hay pedido.",
+    "apareceEn": "t2-1"
+  },
+  {
+    "id": "economia-de-escala",
+    "termino": "Economía de escala",
+    "definicion": "Más unidades por envío, menos coste por unidad.",
+    "apareceEn": "t2-1"
+  },
+  {
+    "id": "inventario-ciclico",
+    "termino": "Inventario cíclico",
+    "definicion": "El que atiende la demanda normal: se gasta y se repone.",
+    "apareceEn": "t2-1"
+  },
+  {
+    "id": "inventario-de-seguridad",
+    "termino": "Inventario de seguridad",
+    "definicion": "Reserva mínima para cubrir lo que varía y no se controla.",
+    "apareceEn": "t2-1"
+  },
+  {
+    "id": "lean",
+    "termino": "Lean",
+    "definicion": "Forma de trabajar que elimina lo que sobra y reduce la necesidad de medios.",
+    "apareceEn": "t2-1"
+  },
+  {
+    "id": "pull",
+    "termino": "Sistema pull",
+    "definicion": "Solo se mueve o se compra lo que el cliente va pidiendo.",
+    "apareceEn": "t2-1"
+  },
+  {
+    "id": "coste-de-adquisicion",
+    "termino": "Coste de adquisición",
+    "definicion": "Precio de compra más los gastos de aprovisionamiento.",
+    "apareceEn": "t2-1"
+  },
+  {
+    "id": "coste-de-posesion",
+    "termino": "Coste de posesión",
+    "definicion": "Lo que cuesta tener la mercancía guardada.",
+    "apareceEn": "t2-1"
+  },
+  {
+    "id": "coste-de-renovacion",
+    "termino": "Coste de renovación",
+    "definicion": "Lo que cuesta hacer los pedidos: Cp = E × (D / q).",
+    "apareceEn": "t2-1"
+  },
+  {
+    "id": "coste-de-oportunidad",
+    "termino": "Coste de oportunidad",
+    "definicion": "Lo que cuesta el dinero metido en mercancía.",
+    "apareceEn": "t2-1"
   }
 ]

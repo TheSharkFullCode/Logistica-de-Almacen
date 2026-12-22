@@ -160,5 +160,11 @@
     "original": "Program Evaluation and Review Technique",
     "traduccion": "técnica de evaluación y revisión de programas",
     "queEs": "Un diagrama que ordena las tareas de un proyecto y cuánto dura cada una, para ver el camino más largo y planificar los plazos."
+  },
+  {
+    "sigla": "S&OP",
+    "original": "Sales & Operations Planning",
+    "traduccion": "planificación de ventas y operaciones",
+    "queEs": "Un proceso que junta a quien vende con quien fabrica y entrega para que la demanda y la oferta cuadren."
   }
 ]

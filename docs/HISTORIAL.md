@@ -80,3 +80,5 @@
 | 2026-12-22 | — | Evaluación 3 de la plataforma (Test 3, módulo 3, intento 7/10) en `/evaluacion`; sigla KPI añadida. |
 | 2026-12-22 | — | Evaluación final de la plataforma (15 preguntas, intento 8/15 = 5,33) en `/evaluacion`; 🎯 en la chuleta «Canales de distribución» (1.2-2); siglas ERP, TMS y PERT. |
 | 2026-12-22 | — | Evaluación 2 de la plataforma (módulo 2, intento 6/10) en `/evaluacion`. |
+| 2026-12-22 | T-77 | Aula nueva para los módulos 2 y 3: pantalla despejada con paneles desplegables, ambiente por módulo, Consejo en post-it, Truco de cuaderno, pregunta rápida, marcador, nota propia y flechas con luz. Módulo 1 sin cambios. |
+| 2026-12-22 | T-78 | Tema 2.1 montado: 2 apartados, 16 secciones, 5 pausas, 19 preguntas, 16 términos, sigla S&OP y mapa. Escrito con palabras propias y página del PDF. Imágenes pendientes (14 lotes). |

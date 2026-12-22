@@ -15,7 +15,7 @@ describe('barajar', () => {
 });
 
 describe('consultas del curso', () => {
-  it('lista todos los temas del temario', () => expect(idsTemasCurso(fichaCurso)).toEqual(['t1-1', 't1-2', 't1-3']));
+  it('lista todos los temas del temario', () => expect(idsTemasCurso(fichaCurso)).toEqual(['t1-1', 't1-2', 't1-3', 't2-1']));
   it('encuentra el módulo de un tema', () => expect(moduloDeTema(fichaCurso, 't1-1')?.id).toBe('m1'));
   it('busca un tema por id', () => expect(buscarTema(temas, 't1-1')?.codigo).toBe('1.1'));
   it('tema para continuar: el primero con bloques sin ver', () => expect(temaParaContinuar(temas, new Set())?.id).toBe('t1-1'));

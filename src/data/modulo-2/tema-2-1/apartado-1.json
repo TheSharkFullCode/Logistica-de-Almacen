@@ -1,0 +1,1296 @@
+{
+  "id": "t2-1-l1",
+  "numero": 1,
+  "titulo": "El sistema logístico y sus características",
+  "emoji": "🚚",
+  "guia": {
+    "aprenderas": [
+      "Qué es la logística y qué diferencia a la interna de la externa.",
+      "Las seis logísticas de la empresa y los ocho procesos de la cadena.",
+      "Cómo se diseña una red y cuántas rutas ahorra un intermediario.",
+      "Cómo se coordina el almacén: S&OP, compras y WMS."
+    ],
+    "orden": [
+      "1️⃣ Qué es y qué tipos hay → pausa ☕",
+      "2️⃣ El proceso, la red y las decisiones → pausa ☕",
+      "3️⃣ El almacén con los demás y la previsión de ventas → pausa ☕",
+      "4️⃣ Compras y WMS → truco y test"
+    ],
+    "comoEstudiar": [
+      "Lee la idea clave, abre las viñetas y responde la pregunta rápida sin mirar. Pasa de sección con las flechas ← → del teclado."
+    ]
+  },
+  "bloques": [
+    {
+      "id": "t2-1-l1-que-es",
+      "tipo": "tarjetas",
+      "titulo": "Qué es la logística",
+      "emoji": "🔄",
+      "estado": "completo",
+      "paginas": "2–3",
+      "examen": true,
+      "ideaClave": "Llevar lo que hace falta de A a B, cumpliendo lo que pide el cliente.",
+      "textoOficial": [],
+      "enCorto": [
+        "No solo se mueven cajas: también se gestionan cosas que no se tocan.",
+        "Con los bienes físicos hay tres trabajos: conectar la información, mover las materias primas y gestionar todo lo demás (producción, embalaje, inventario, transporte, almacén y, muchas veces, seguridad)."
+      ],
+      "concepto": {
+        "termino": "Logística",
+        "definicion": "Organizar el movimiento de recursos desde donde salen hasta donde se necesitan, respetando unos requisitos de plazo, cantidad y estado.",
+        "claves": [
+          "movimiento de recursos",
+          "requisitos"
+        ]
+      },
+      "escena": "t2-1/logistica-origen-destino.jpg",
+      "items": [
+        {
+          "id": "fisicos",
+          "emoji": "📦",
+          "titulo": "Bienes físicos",
+          "textoOficial": [],
+          "enCorto": [
+            "Comida, materias primas, bienes de equipo, líquidos y personal."
+          ],
+          "escena": "t2-1/bienes-fisicos.jpg"
+        },
+        {
+          "id": "intangibles",
+          "emoji": "💭",
+          "titulo": "Bienes intangibles",
+          "textoOficial": [],
+          "enCorto": [
+            "Tiempo, información, partículas y energía."
+          ],
+          "escena": "t2-1/bienes-intangibles.jpg"
+        }
+      ],
+      "ejemplo": "Pides unas zapatillas. Se mueve la caja, que es física, y también el aviso de «sale hoy a reparto», que es información.",
+      "ojo": "Al clasificar, recuerda dos raros: el curso pone al personal con los físicos y al tiempo con los intangibles.",
+      "rapida": {
+        "pregunta": "¿Cuáles de estos son bienes intangibles?",
+        "opciones": [
+          "Información",
+          "Líquidos",
+          "Tiempo",
+          "Materias primas"
+        ],
+        "correctas": [
+          0,
+          2
+        ],
+        "explicacion": "Información y tiempo no se tocan. Los líquidos y las materias primas son bienes físicos."
+      },
+      "puente": "Ya sabes qué se mueve. Ahora mira en qué momento: antes o después de fabricar."
+    },
+    {
+      "id": "t2-1-l1-interna-externa",
+      "tipo": "tarjetas",
+      "titulo": "Logística interna y externa",
+      "emoji": "↔️",
+      "estado": "completo",
+      "paginas": "4",
+      "examen": true,
+      "ideaClave": "La frontera es la producción: antes, interna; después, externa.",
+      "textoOficial": [],
+      "enCorto": [
+        "La interna alimenta a la fábrica y trabaja con materiales.",
+        "La externa parte del producto acabado y termina en el comprador."
+      ],
+      "items": [
+        {
+          "id": "interna",
+          "emoji": "⬅️",
+          "titulo": "Interna: antes de producir",
+          "textoOficial": [],
+          "enCorto": [
+            "Trabaja con materias primas y materiales.",
+            "Recibir, guardar y repartir a fábrica, controlar el inventario y devolver al proveedor."
+          ],
+          "escena": "t2-1/logistica-interna.jpg"
+        },
+        {
+          "id": "externa",
+          "emoji": "➡️",
+          "titulo": "Externa: después de producir",
+          "textoOficial": [],
+          "enCorto": [
+            "Trabaja con el producto acabado.",
+            "Guardar, manipular, llevar y entregar al comprador."
+          ],
+          "escena": "t2-1/logistica-externa.jpg"
+        }
+      ],
+      "ejemplo": "En una panadería industrial, recibir la harina es interna y repartir el pan es externa.",
+      "ojo": "Si lees «devolver al proveedor», piensa en logística interna.",
+      "rapida": {
+        "pregunta": "Cargar lavadoras terminadas en el camión, ¿qué es?",
+        "opciones": [
+          "Logística interna",
+          "Logística externa"
+        ],
+        "correctas": [
+          1
+        ],
+        "explicacion": "El producto ya está acabado, así que es externa."
+      },
+      "puente": "Dentro de esas dos hay seis logísticas con nombre propio."
+    },
+    {
+      "id": "t2-1-l1-seis-logisticas",
+      "tipo": "tarjetas",
+      "titulo": "Las seis logísticas de la empresa",
+      "emoji": "🧩",
+      "estado": "completo",
+      "paginas": "6–13",
+      "examen": true,
+      "ideaClave": "El producto se compra, se fabrica, se entrega, se cuida y vuelve: cada etapa tiene su logística.",
+      "textoOficial": [],
+      "enCorto": [
+        "La distribución existe porque se fabrica en un sitio, momento y cantidad, y se consume en otros.",
+        "La verde y la inversa son la tendencia actual: juntas llevan a la economía circular. Las empujan el público, las empresas y el gobierno."
+      ],
+      "disposicion": "desplegable",
+      "items": [
+        {
+          "id": "operaciones",
+          "emoji": "🛒",
+          "titulo": "1 · Operaciones: ¿hacer o comprar?",
+          "textoOficial": [],
+          "enCorto": [
+            "Estudia el mercado, planifica qué hace falta, elige proveedores y controla los pedidos.",
+            "Tiene un choque habitual: centrarse en lo que mejor haces y subcontratar sin perder autonomía, o comprar lo más barato posible."
+          ],
+          "escena": "t2-1/act-operaciones.jpg"
+        },
+        {
+          "id": "producto",
+          "emoji": "🏭",
+          "titulo": "2 · Producto: capacidad productiva",
+          "textoOficial": [],
+          "enCorto": [
+            "Une las compras con la distribución: usa la capacidad de la planta para fabricar lo que hay que entregar."
+          ],
+          "escena": "t2-1/act-producto.jpg"
+        },
+        {
+          "id": "distribucion",
+          "emoji": "🚛",
+          "titulo": "3 · Distribución: entrega",
+          "textoOficial": [],
+          "enCorto": [
+            "Procesa pedidos, almacena y transporta el producto terminado hasta el cliente."
+          ],
+          "escena": "t2-1/act-distribucion.jpg"
+        },
+        {
+          "id": "postventa",
+          "emoji": "🔧",
+          "titulo": "4 · Postventa: fidelizar",
+          "textoOficial": [],
+          "enCorto": [
+            "Cuida al cliente después de vender, para que repita.",
+            "Tiene tres partes: cambios (garantías y números de serie), devoluciones (servicio técnico y reparación) y recambios (red de puntos con piezas para entregas urgentes o previstas)."
+          ],
+          "escena": "t2-1/act-postventa.jpg"
+        },
+        {
+          "id": "verde",
+          "emoji": "🌱",
+          "titulo": "5 · Verde: equilibrio económico y ecológico",
+          "textoOficial": [],
+          "enCorto": [
+            "Rediseña los procesos para usar mejor los recursos y contaminar menos, mirando a medio y largo plazo."
+          ],
+          "escena": "t2-1/act-verde.jpg"
+        },
+        {
+          "id": "inversa",
+          "emoji": "♻️",
+          "titulo": "6 · Inversa: reutilizar",
+          "textoOficial": [],
+          "enCorto": [
+            "Lleva el producto desde el consumo de vuelta al origen, para recuperar valor o desecharlo bien."
+          ],
+          "escena": "t2-1/act-inversa.jpg"
+        }
+      ],
+      "ejemplo": "Una tienda recoge tu móvil viejo al venderte uno nuevo y aprovecha sus piezas: es logística inversa.",
+      "ojo": "Pregúntate si el producto vuelve. Si vuelve, es inversa; si se trata de contaminar menos, es verde.",
+      "rapida": {
+        "pregunta": "Gestionar una garantía y cambiar el producto, ¿en qué logística entra?",
+        "opciones": [
+          "De operaciones",
+          "De distribución",
+          "De postventa"
+        ],
+        "correctas": [
+          2
+        ],
+        "explicacion": "Es postventa, en la parte de cambios."
+      },
+      "puente": "Seis logísticas, pero un solo proceso. Mira qué las mantiene unidas.",
+      "pausa": [
+        {
+          "id": "pz-t21-1-1",
+          "tipo": "test",
+          "enunciado": "Una fábrica recibe madera y la lleva a la línea de montaje. ¿Qué logística es?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Externa"
+            },
+            {
+              "id": "b",
+              "texto": "Interna"
+            },
+            {
+              "id": "c",
+              "texto": "Inversa"
+            }
+          ],
+          "correcta": "b",
+          "explicacion": "Todo ocurre antes de producir: es logística interna.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t21-1-2",
+          "tipo": "test",
+          "enunciado": "¿Qué tres partes tiene la logística de postventa?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Cambios, devoluciones y recambios"
+            },
+            {
+              "id": "b",
+              "texto": "Compras, producción y ventas"
+            },
+            {
+              "id": "c",
+              "texto": "Recepción, almacenaje y expedición"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "La postventa se divide en cambios, devoluciones y recambios.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t21-1-3",
+          "tipo": "test",
+          "enunciado": "¿Por qué es necesaria la logística de distribución?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque los productos siempre se estropean"
+            },
+            {
+              "id": "b",
+              "texto": "Porque la ley obliga a almacenar"
+            },
+            {
+              "id": "c",
+              "texto": "Porque se produce y se consume en distinto lugar, momento y cantidad"
+            }
+          ],
+          "correcta": "c",
+          "explicacion": "Salva la diferencia entre dónde, cuándo y cuánto se fabrica y se consume.",
+          "origen": "nexus"
+        }
+      ]
+    },
+    {
+      "id": "t2-1-l1-proceso",
+      "tipo": "tarjetas",
+      "titulo": "El proceso logístico y sus 8 procesos clave",
+      "emoji": "🤝",
+      "estado": "completo",
+      "paginas": "13–15",
+      "ideaClave": "Si la información no para de circular, la mercancía llega como debe.",
+      "textoOficial": [],
+      "enCorto": [
+        "Antes, proveedor, empresa y cliente se avisaban solo de vez en cuando.",
+        "Hoy la cadena parte del cliente: hacen falta datos exactos y a tiempo para responder a los cambios de la demanda.",
+        "El PDF solo nombra los ocho procesos en un dibujo; la frase de cada uno es una explicación añadida."
+      ],
+      "concepto": {
+        "termino": "Proceso logístico integrado",
+        "definicion": "Los departamentos dejan de trabajar cada uno por su cuenta y gestionan juntos los procesos importantes de la cadena de suministro.",
+        "claves": [
+          "gestionan juntos",
+          "procesos importantes"
+        ]
+      },
+      "escena": "t2-1/proceso-info-fluye.jpg",
+      "items": [
+        {
+          "id": "p1",
+          "emoji": "🧑‍🤝‍🧑",
+          "titulo": "Relaciones con el cliente",
+          "textoOficial": [],
+          "enCorto": [
+            "Conocerlo y mantenerlo."
+          ],
+          "escena": "t2-1/proc-1-relacion-cliente.jpg"
+        },
+        {
+          "id": "p2",
+          "emoji": "🎧",
+          "titulo": "Servicio al cliente",
+          "textoOficial": [],
+          "enCorto": [
+            "Atenderlo e informarle."
+          ],
+          "escena": "t2-1/proc-2-servicio-cliente.jpg"
+        },
+        {
+          "id": "p3",
+          "emoji": "📈",
+          "titulo": "Gestión de la demanda",
+          "textoOficial": [],
+          "enCorto": [
+            "Saber cuánto van a pedir."
+          ],
+          "escena": "t2-1/proc-3-demanda.jpg"
+        },
+        {
+          "id": "p4",
+          "emoji": "✅",
+          "titulo": "Cumplimiento de los pedidos",
+          "textoOficial": [],
+          "enCorto": [
+            "Entregar lo pedido, bien y a tiempo."
+          ],
+          "escena": "t2-1/proc-4-cumplimiento.jpg"
+        },
+        {
+          "id": "p5",
+          "emoji": "⚙️",
+          "titulo": "Flujo de fabricación",
+          "textoOficial": [],
+          "enCorto": [
+            "Que la fábrica no pare ni se atasque."
+          ],
+          "escena": "t2-1/proc-5-fabricacion.jpg"
+        },
+        {
+          "id": "p6",
+          "emoji": "🥛",
+          "titulo": "Aprovisionamiento o compras",
+          "textoOficial": [],
+          "enCorto": [
+            "Tener los materiales a tiempo."
+          ],
+          "escena": "t2-1/proc-6-aprovisionamiento.jpg"
+        },
+        {
+          "id": "p7",
+          "emoji": "🎒",
+          "titulo": "Desarrollo y comercialización",
+          "textoOficial": [],
+          "enCorto": [
+            "Crear productos y ponerlos a la venta."
+          ],
+          "escena": "t2-1/proc-7-desarrollo.jpg"
+        },
+        {
+          "id": "p8",
+          "emoji": "↩️",
+          "titulo": "Devoluciones",
+          "textoOficial": [],
+          "enCorto": [
+            "Gestionar lo que vuelve."
+          ],
+          "escena": "t2-1/proc-8-devoluciones.jpg"
+        }
+      ],
+      "ejemplo": "El supermercado comparte sus ventas de cada día y el proveedor repone antes de que falte leche.",
+      "ojo": "Empieza siempre por el cliente: primero se controla su incertidumbre y después cuentan la fábrica y el proveedor.",
+      "rapida": {
+        "pregunta": "¿En quién se basa la gestión de la cadena de suministro?",
+        "opciones": [
+          "En el proveedor",
+          "En el cliente",
+          "En el transportista"
+        ],
+        "correctas": [
+          1
+        ],
+        "explicacion": "El cliente es la base: de él sale la demanda a la que hay que responder."
+      },
+      "puente": "Para que todo eso funcione hace falta una red de sitios y caminos."
+    },
+    {
+      "id": "t2-1-l1-red",
+      "tipo": "tarjetas",
+      "titulo": "La red logística",
+      "emoji": "🕸️",
+      "estado": "completo",
+      "paginas": "16–17",
+      "examen": true,
+      "ideaClave": "Una red logística se resume en dos funciones: almacenar y transportar.",
+      "textoOficial": [],
+      "enCorto": [
+        "Diseñarla es decidir fábricas, almacenes y puntos de venta buscando el equilibrio entre vender y lo que cuesta vender.",
+        "Su forma depende de tres cosas: el inventario, el transporte y los sistemas de información.",
+        "El recorrido habitual: proveedor y fabricante de componentes, producción, almacén, transporte, venta y cliente."
+      ],
+      "concepto": {
+        "termino": "Red logística",
+        "definicion": "Conjunto de medios y procesos que ponen el producto al alcance del cliente en su propia instalación.",
+        "claves": [
+          "medios y procesos",
+          "al alcance del cliente"
+        ]
+      },
+      "escena": "t2-1/red-logistica.jpg",
+      "items": [
+        {
+          "id": "obj-almacen",
+          "emoji": "📦",
+          "titulo": "Objetivos del almacenamiento",
+          "textoOficial": [],
+          "enCorto": [
+            "Que la mercancía esté dentro el menor tiempo posible.",
+            "Que pase por los menos almacenes posibles."
+          ],
+          "escena": "t2-1/red-objetivo-almacen.jpg"
+        },
+        {
+          "id": "obj-transporte",
+          "emoji": "🚛",
+          "titulo": "Objetivos del transporte",
+          "textoOficial": [],
+          "enCorto": [
+            "Economía de escala: más unidades por envío, menos coste por unidad.",
+            "Combinar distintos modos y tipos de transporte."
+          ],
+          "escena": "t2-1/red-objetivo-transporte.jpg"
+        }
+      ],
+      "ejemplo": "Un camión con 30 palés cuesta menos por palé que tres camiones con 10.",
+      "ojo": "No pienses en el almacén como un sitio para guardar mucho, sino para que la mercancía pase rápido.",
+      "rapida": {
+        "pregunta": "¿Qué busca el almacenamiento dentro de la red?",
+        "opciones": [
+          "Que la mercancía pase el menor tiempo posible en el almacén",
+          "Tener cuantos más almacenes mejor",
+          "Que cada envío lleve pocas unidades"
+        ],
+        "correctas": [
+          0
+        ],
+        "explicacion": "Se busca poco tiempo dentro y pasar por pocos almacenes."
+      },
+      "puente": "Montar una red cuesta mucho dinero, así que hay que decidir a largo y a corto plazo."
+    },
+    {
+      "id": "t2-1-l1-plazos",
+      "tipo": "tarjetas",
+      "titulo": "Decisiones a largo y a corto plazo",
+      "emoji": "🧭",
+      "estado": "completo",
+      "paginas": "18–19",
+      "examen": true,
+      "ideaClave": "Lo caro y difícil de cambiar es largo plazo; el flujo del día a día es corto plazo.",
+      "textoOficial": [],
+      "enCorto": [
+        "A corto plazo se estudia el flujo de materiales y de trabajo con un mapa sencillo de la red.",
+        "El mapa del curso compara 3 fábricas y 5 clientes. Cada uno con cada uno son 3 × 5 = 15 rutas; con un intermediario en el centro son 3 + 5 = 8."
+      ],
+      "escena": "t2-1/dec-corto-plazo.jpg",
+      "items": [
+        {
+          "id": "maquinaria",
+          "emoji": "🏗️",
+          "titulo": "Largo plazo · Maquinaria",
+          "textoOficial": [],
+          "enCorto": [
+            "Para producir, conservar, envasar y embalar."
+          ],
+          "escena": "t2-1/dec-maquinaria.jpg"
+        },
+        {
+          "id": "transporte",
+          "emoji": "🚂",
+          "titulo": "Largo plazo · Transporte",
+          "textoOficial": [],
+          "enCorto": [
+            "Qué medios y qué rutas, según coste, tiempo, disponibilidad, fiabilidad y capacidad."
+          ],
+          "escena": "t2-1/dec-transporte.jpg"
+        },
+        {
+          "id": "ubicacion",
+          "emoji": "📍",
+          "titulo": "Largo plazo · Ubicación",
+          "textoOficial": [],
+          "enCorto": [
+            "Almacenes y tiendas cerca de donde más se pide; influye también en su tamaño."
+          ],
+          "escena": "t2-1/dec-ubicacion.jpg"
+        },
+        {
+          "id": "canales",
+          "emoji": "🔀",
+          "titulo": "Largo plazo · Canales",
+          "textoOficial": [],
+          "enCorto": [
+            "Desde muy cortos, como la venta online, hasta largos: fábrica, mayorista, minorista, tienda y consumidor."
+          ],
+          "escena": "t2-1/dec-canales.jpg"
+        },
+        {
+          "id": "sin",
+          "emoji": "🙅",
+          "titulo": "Corto plazo · Sin intermediario",
+          "textoOficial": [],
+          "enCorto": [
+            "N × M: cada fábrica se conecta con cada cliente."
+          ],
+          "escena": "t2-1/red-sin-intermediario.jpg"
+        },
+        {
+          "id": "con",
+          "emoji": "🙋",
+          "titulo": "Corto plazo · Con intermediario",
+          "textoOficial": [],
+          "enCorto": [
+            "N + M: todos pasan por un punto central."
+          ],
+          "escena": "t2-1/red-con-intermediario.jpg"
+        }
+      ],
+      "ejemplo": "Un almacén central recibe de 3 fábricas y reparte a 5 tiendas: 8 rutas en vez de 15.",
+      "ojo": "Mira si hay alguien en medio: si no lo hay, multiplica; si lo hay, suma.",
+      "rapida": {
+        "pregunta": "4 fábricas y 10 clientes con un intermediario: ¿cuántas conexiones hay?",
+        "opciones": [
+          "40",
+          "14",
+          "6"
+        ],
+        "correctas": [
+          1
+        ],
+        "explicacion": "Con intermediario se suma: 4 + 10 = 14. Sin él serían 4 × 10 = 40."
+      },
+      "puente": "En el centro de esa red está el almacén. Veamos con quién tiene que hablar.",
+      "pausa": [
+        {
+          "id": "pz-t21-1-4",
+          "tipo": "test",
+          "enunciado": "¿Cuáles son las dos funciones clave de la red logística?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Comprar y vender"
+            },
+            {
+              "id": "b",
+              "texto": "Almacenamiento y transporte"
+            },
+            {
+              "id": "c",
+              "texto": "Marketing y producción"
+            }
+          ],
+          "correcta": "b",
+          "explicacion": "La red articula sobre todo almacenar y transportar.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t21-1-5",
+          "tipo": "test",
+          "enunciado": "Elegir dónde construir un almacén es una decisión…",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "A largo plazo"
+            },
+            {
+              "id": "b",
+              "texto": "A corto plazo"
+            },
+            {
+              "id": "c",
+              "texto": "De postventa"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "La ubicación es cara y difícil de cambiar: largo plazo.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t21-1-6",
+          "tipo": "test",
+          "enunciado": "2 fábricas y 6 clientes sin intermediario: ¿cuántas conexiones hay?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "8"
+            },
+            {
+              "id": "b",
+              "texto": "4"
+            },
+            {
+              "id": "c",
+              "texto": "12"
+            }
+          ],
+          "correcta": "c",
+          "explicacion": "Sin intermediario se multiplica: 2 × 6 = 12.",
+          "origen": "nexus"
+        }
+      ]
+    },
+    {
+      "id": "t2-1-l1-departamentos",
+      "tipo": "tarjetas",
+      "titulo": "El almacén y los demás departamentos",
+      "emoji": "🫀",
+      "estado": "completo",
+      "paginas": "19–24",
+      "siglas": [
+        "WMS"
+      ],
+      "ideaClave": "El almacén es el centro de la operación: si no se comunica bien, falla todo.",
+      "textoOficial": [],
+      "enCorto": [
+        "Por él pasan los materiales que la empresa gestiona para vender.",
+        "Ventas, compras, producción y administración dependen de lo que ocurre dentro."
+      ],
+      "escena": "t2-1/almacen-departamentos.jpg",
+      "disposicion": "desplegable",
+      "items": [
+        {
+          "id": "demanda",
+          "emoji": "📊",
+          "titulo": "Analizar la demanda",
+          "textoOficial": [],
+          "enCorto": [
+            "Dice cómo abastecer el almacén y cómo deben ser sus instalaciones."
+          ],
+          "escena": "iconos/ico-dep-demanda.png"
+        },
+        {
+          "id": "ventas",
+          "emoji": "🔮",
+          "titulo": "Prever y planificar las ventas",
+          "textoOficial": [],
+          "enCorto": [
+            "Permite preparar producto, gente y espacio antes de que lleguen los pedidos."
+          ],
+          "escena": "iconos/ico-dep-ventas.png"
+        },
+        {
+          "id": "compras",
+          "emoji": "🛒",
+          "titulo": "Ordenar el proceso de compras",
+          "textoOficial": [],
+          "enCorto": [
+            "Repone a tiempo lo que falta, sin comprar de más."
+          ],
+          "escena": "iconos/ico-dep-compras.png"
+        },
+        {
+          "id": "wms",
+          "emoji": "🖥️",
+          "titulo": "Usar un WMS",
+          "textoOficial": [],
+          "enCorto": [
+            "Coordina las tareas y al personal del almacén con el resto de la empresa."
+          ],
+          "escena": "iconos/ico-wms-integrado.png"
+        }
+      ],
+      "ejemplo": "Ventas lanza una oferta y no avisa. El almacén se queda sin producto y el cliente, sin pedido.",
+      "ojo": "Cuando veas «analizar la demanda», piensa también en las instalaciones, no solo en cuánto comprar.",
+      "rapida": {
+        "pregunta": "¿Qué programa ayuda a coordinar el almacén con los demás departamentos?",
+        "opciones": [
+          "El WMS",
+          "El PERT",
+          "El LPN"
+        ],
+        "correctas": [
+          0
+        ],
+        "explicacion": "El WMS, el sistema de gestión de almacén."
+      },
+      "puente": "De esas cuatro cosas, empezamos por la que mira al futuro: la previsión de ventas."
+    },
+    {
+      "id": "t2-1-l1-sop",
+      "tipo": "tarjetas",
+      "titulo": "Previsión y planificación de ventas (S&OP)",
+      "emoji": "🔮",
+      "estado": "completo",
+      "paginas": "24–31",
+      "examen": true,
+      "siglas": [
+        "S&OP"
+      ],
+      "ideaClave": "El S&OP sienta en la misma mesa a quien vende y a quien fabrica y entrega.",
+      "textoOficial": [],
+      "enCorto": [
+        "Por el lado de la demanda (marketing y ventas) entra la previsión de demanda.",
+        "Por el lado de la oferta (producción, logística…) entra la previsión de capacidad.",
+        "Antes de planificar se miran ocho cosas: tamaño de la base de clientes, características de los datos, productos nuevos, exactitud necesaria, diferencias entre regiones, estacionalidad, nivel del equipo y los sistemas, y presupuesto."
+      ],
+      "concepto": {
+        "termino": "S&OP · Planificación de ventas y operaciones",
+        "definicion": "Proceso que ajusta lo que el mercado va a pedir a lo que la empresa puede dar. El curso lo compara con una caja de conexiones.",
+        "claves": [
+          "lo que el mercado va a pedir",
+          "lo que la empresa puede dar"
+        ]
+      },
+      "escena": "t2-1/sop-caja-conexiones.jpg",
+      "items": [
+        {
+          "id": "operativo",
+          "emoji": "⚙️",
+          "titulo": "Plan operativo",
+          "textoOficial": [],
+          "enCorto": [
+            "Agrupa producción, compras, distribución y recursos humanos."
+          ],
+          "escena": "t2-1/sop-plan-operativo.jpg"
+        },
+        {
+          "id": "plan-demanda",
+          "emoji": "📣",
+          "titulo": "Plan de demanda (o de ventas)",
+          "textoOficial": [],
+          "enCorto": [
+            "Qué vender según lo que se puede suministrar: frenar lo que satura la capacidad o empujar lo que deja más margen."
+          ],
+          "escena": "t2-1/sop-plan-demanda.jpg"
+        },
+        {
+          "id": "financiero",
+          "emoji": "💰",
+          "titulo": "Plan financiero",
+          "textoOficial": [],
+          "enCorto": [
+            "Tiene que cuadrar con los otros dos."
+          ],
+          "escena": "t2-1/sop-plan-financiero.jpg"
+        }
+      ],
+      "ejemplo": "Ventas prevé 1.000 helados y la fábrica llega a 800. En el S&OP deciden qué sabores promocionar.",
+      "ojo": "Busca el origen de la previsión en Marketing y Ventas, nunca en el almacén. Es el dato más importante del S&OP.",
+      "rapida": {
+        "pregunta": "¿Qué planes salen del S&OP?",
+        "opciones": [
+          "Operativo",
+          "De demanda",
+          "De limpieza",
+          "Financiero"
+        ],
+        "correctas": [
+          0,
+          1,
+          3
+        ],
+        "explicacion": "Salen tres: el operativo, el de demanda y el financiero."
+      },
+      "puente": "Ya sabes cuánto vas a vender. Ahora toca comprar lo que falta.",
+      "pausa": [
+        {
+          "id": "pz-t21-1-7",
+          "tipo": "test",
+          "enunciado": "¿Qué departamento debería originar el pronóstico de ventas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El almacén"
+            },
+            {
+              "id": "b",
+              "texto": "Contabilidad"
+            },
+            {
+              "id": "c",
+              "texto": "Marketing y Ventas"
+            }
+          ],
+          "correcta": "c",
+          "explicacion": "Es quien genera la demanda y quien mejor la ve venir.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t21-1-8",
+          "tipo": "test",
+          "enunciado": "¿En qué plan del S&OP están los recursos humanos?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "En el operativo"
+            },
+            {
+              "id": "b",
+              "texto": "En el financiero"
+            },
+            {
+              "id": "c",
+              "texto": "En el de demanda"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "El plan operativo agrupa producción, adquisiciones, distribución y recursos humanos.",
+          "origen": "nexus"
+        }
+      ]
+    },
+    {
+      "id": "t2-1-l1-compras",
+      "tipo": "pasos",
+      "titulo": "El proceso de compras",
+      "emoji": "🛒",
+      "estado": "completo",
+      "paginas": "32–36",
+      "examen": true,
+      "ideaClave": "Comprar tiene cuatro pasos: necesito, elijo, sigo y recibo, guardo y registro.",
+      "textoOficial": [],
+      "enCorto": [
+        "Compras prepara un plan que va de lo anual a lo diario, dentro del presupuesto.",
+        "Al recibir, se avisa a Compras; Compras avisa a Administración para que pague, y se archivan los papeles."
+      ],
+      "items": [
+        {
+          "id": "necesidad",
+          "emoji": "🔍",
+          "titulo": "Detectar la necesidad",
+          "textoOficial": [],
+          "enCorto": [
+            "Cualquier área consulta al almacén. Si no hay existencias, se repone."
+          ],
+          "escena": "t2-1/compra-1-necesidad.jpg"
+        },
+        {
+          "id": "proveedor",
+          "emoji": "⚖️",
+          "titulo": "Elegir proveedor",
+          "textoOficial": [],
+          "enCorto": [
+            "Compras compara precio, forma de pago, plazo y calidad. Se hace siempre, no una vez."
+          ],
+          "escena": "t2-1/compra-2-proveedores.jpg"
+        },
+        {
+          "id": "recepcion",
+          "emoji": "🚚",
+          "titulo": "Seguir y recibir",
+          "textoOficial": [],
+          "enCorto": [
+            "Se vigilan plazo, cantidad y calidad. Quien recibe debe saber cuándo y cómo llega."
+          ],
+          "escena": "t2-1/compra-3-recepcion.jpg"
+        },
+        {
+          "id": "registro",
+          "emoji": "📝",
+          "titulo": "Guardar y registrar",
+          "textoOficial": [],
+          "enCorto": [
+            "Entra con informe de calidad y parte de recepción. El almacén lo coloca y actualiza el inventario."
+          ],
+          "escena": "t2-1/compra-4-registro.jpg"
+        }
+      ],
+      "ejemplo": "Pediste 100 cajas y llegan 96. El parte de recepción lo recoge antes de pagar.",
+      "ojo": "Separa los dos papeles: el parte de recepción cuenta cantidades; el informe de calidad mira el estado.",
+      "rapida": {
+        "pregunta": "¿Qué se compara al elegir proveedor?",
+        "opciones": [
+          "Precio",
+          "Plazo de entrega",
+          "Color de sus camiones",
+          "Calidad"
+        ],
+        "correctas": [
+          0,
+          1,
+          3
+        ],
+        "explicacion": "Se miran precio, condiciones de pago, plazo y calidad."
+      },
+      "puente": "Todo lo que entra se registra en un sistema. Vamos con el protagonista: el WMS."
+    },
+    {
+      "id": "t2-1-l1-wms",
+      "tipo": "tarjetas",
+      "titulo": "El WMS y lo que informatiza",
+      "emoji": "🖥️",
+      "estado": "completo",
+      "paginas": "36–44",
+      "examen": true,
+      "siglas": [
+        "WMS",
+        "TMS",
+        "ERP"
+      ],
+      "ideaClave": "El WMS hace que cada tarea del almacén se haga mejor y en menos tiempo.",
+      "textoOficial": [],
+      "enCorto": [
+        "Dice a cada trabajador qué hacer, cómo y en cuánto tiempo; avisa al proveedor de una devolución y mide el rendimiento.",
+        "Se conecta con el TMS (avisa al transportista de que la carga está lista), con el ERP (finanzas y control) y con la gestión de inventario (registra cada movimiento al momento).",
+        "Cuanto más cerca del tiempo real se trabaja, menos inventario hace falta: si el plazo de entrega baja un porcentaje, el inventario medio baja más o menos lo mismo.",
+        "Para mejorar el almacén: ordenar el espacio, aprovechar la altura, crear zonas especializadas, revisar la preparación de pedidos, usar métodos ágiles y tecnología, recuperar piezas más rápido y evaluar el sistema de almacenaje."
+      ],
+      "concepto": {
+        "termino": "WMS",
+        "definicion": "Programa que controla cómo se mueve y se guarda el material, y que gestiona la recepción, el almacenamiento, el picking y los envíos.",
+        "claves": [
+          "cómo se mueve y se guarda el material",
+          "picking"
+        ]
+      },
+      "escena": "t2-1/wms-guia.jpg",
+      "disposicion": "desplegable",
+      "items": [
+        {
+          "id": "cross",
+          "emoji": "🔁",
+          "titulo": "Cross docking: ahorra un 15–21 % del coste de picking",
+          "textoOficial": [],
+          "enCorto": [
+            "Se descarga de un camión y se carga en otro, casi sin guardar."
+          ],
+          "escena": "t2-1/wms-cross-docking.jpg"
+        },
+        {
+          "id": "postponement",
+          "emoji": "⏳",
+          "titulo": "Postponement: baja un 5 % el coste total de entrega",
+          "textoOficial": [],
+          "enCorto": [
+            "No se termina el producto hasta que hay pedido: es el sistema pull, en el que tira el cliente.",
+            "El curso pone de ejemplo a Dell, la marca de ordenadores."
+          ],
+          "escena": "t2-1/wms-postponement.jpg"
+        },
+        {
+          "id": "planificacion",
+          "emoji": "📋",
+          "titulo": "Planificación del trabajo",
+          "textoOficial": [],
+          "enCorto": [
+            "Cruza las entregas con los horarios del personal para usar bien los recursos."
+          ],
+          "escena": "t2-1/wms-planificacion.jpg"
+        },
+        {
+          "id": "pedidos",
+          "emoji": "🧾",
+          "titulo": "Procesamiento de pedidos",
+          "textoOficial": [],
+          "enCorto": [
+            "Preparar el pedido desde que entra hasta que sale. El PDF solo pone el título: la explicación es añadida."
+          ],
+          "escena": "t2-1/wms-pedidos.jpg"
+        },
+        {
+          "id": "rastreo",
+          "emoji": "📍",
+          "titulo": "Rastreo del flujo: ahorra un 20–40 % del coste de trabajo",
+          "textoOficial": [],
+          "enCorto": [
+            "Mide el trabajo y detecta los atascos en cuanto aparecen."
+          ],
+          "escena": "t2-1/wms-rastreo.jpg"
+        }
+      ],
+      "ejemplo": "La fruta llega a las 5:00 y sale a las tiendas a las 6:00 sin pisar estantería: cross docking.",
+      "ojo": "En el postponement no busques producto acabado guardado: lo que se guarda de más son piezas intercambiables.",
+      "rapida": {
+        "pregunta": "¿Qué práctica pasa la mercancía de un camión a otro casi sin almacenarla?",
+        "opciones": [
+          "Postponement",
+          "Cross docking",
+          "Rastreo del flujo"
+        ],
+        "correctas": [
+          1
+        ],
+        "explicacion": "Es el cross docking: descargar y expedir directamente."
+      }
+    }
+  ],
+  "resumen": [
+    "La logística lleva recursos del origen al destino cumpliendo unos requisitos; es interna antes de producir y externa después.",
+    "Hay seis: operaciones, producto, distribución, postventa, verde e inversa.",
+    "La red logística se basa en almacenar y transportar. Sin intermediario hay N × M rutas; con él, N + M.",
+    "El S&OP une demanda y oferta y da tres planes: operativo, de demanda y financiero.",
+    "Comprar es detectar la necesidad, elegir proveedor, seguir y recibir, y guardar y registrar.",
+    "El WMS controla el almacén y se conecta con TMS, ERP y gestión de inventario."
+  ],
+  "chuleta": [
+    {
+      "emoji": "↔️",
+      "concepto": "Interna o externa",
+      "clave": "⬅️ Antes de producir · Después de producir ➡️"
+    },
+    {
+      "emoji": "🌱",
+      "concepto": "Verde o inversa",
+      "clave": "🍃 Contaminar menos · 🔙 Camino al revés"
+    },
+    {
+      "emoji": "🕸️",
+      "concepto": "Funciones de la red",
+      "clave": "📦 Almacenamiento ➕ 🚛 transporte"
+    },
+    {
+      "emoji": "🔗",
+      "concepto": "Conexiones",
+      "clave": "🙅 Sin intermediario N ✖️ M · 🙋 Con intermediario N ➕ M"
+    },
+    {
+      "emoji": "🔮",
+      "concepto": "Planes del S&OP",
+      "clave": "⚙️ Operativo · 📣 De demanda · 💰 Financiero"
+    },
+    {
+      "emoji": "⭐",
+      "concepto": "Dato clave del S&OP",
+      "clave": "📈 Previsión de ventas ⬅️ sale de Marketing y Ventas"
+    },
+    {
+      "emoji": "🤝",
+      "concepto": "Qué se mira en un proveedor",
+      "clave": "🏷️ Precio · 💳 Pago · ⏰ Plazo · 💎 Calidad"
+    },
+    {
+      "emoji": "💸",
+      "concepto": "Ahorros",
+      "clave": "🔁 Cross docking ⬇️ 15–21 % picking · ⏳ Postponement ⬇️ 5 % entregas · 📍 Rastreo ⬇️ 20–40 % trabajo"
+    }
+  ],
+  "repaso": [
+    {
+      "id": "t21-1-r1",
+      "tipo": "test",
+      "enunciado": "¿Cuál de estos recursos es intangible según el curso?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Los bienes de equipo"
+        },
+        {
+          "id": "b",
+          "texto": "La energía"
+        },
+        {
+          "id": "c",
+          "texto": "El personal"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "La energía va con los intangibles, junto al tiempo, la información y las partículas.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t21-1-r2",
+      "tipo": "test",
+      "enunciado": "Llevar el producto acabado hasta el comprador pertenece a la logística…",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Externa"
+        },
+        {
+          "id": "b",
+          "texto": "Interna"
+        },
+        {
+          "id": "c",
+          "texto": "De operaciones"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Todo lo que va después de producir es logística externa.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t21-1-r3",
+      "tipo": "test",
+      "enunciado": "¿Qué logística recupera valor llevando el producto del consumo al origen?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La verde"
+        },
+        {
+          "id": "b",
+          "texto": "La de producto"
+        },
+        {
+          "id": "c",
+          "texto": "La inversa"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "La inversa hace el camino al revés para reutilizar o desechar bien.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t21-1-r4",
+      "tipo": "test",
+      "enunciado": "¿Qué necesita la cadena de suministro para que los bienes fluyan bien?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que la información fluya de forma continua"
+        },
+        {
+          "id": "b",
+          "texto": "Que cada empresa trabaje por su cuenta"
+        },
+        {
+          "id": "c",
+          "texto": "Que haya muchos almacenes"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Sin información continua no hay un buen flujo de bienes.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t21-1-r5",
+      "tipo": "test",
+      "enunciado": "¿Qué objetivo del transporte abarata cada unidad al juntar más carga en un envío?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La fidelización"
+        },
+        {
+          "id": "b",
+          "texto": "La economía de escala"
+        },
+        {
+          "id": "c",
+          "texto": "El postponement"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Cuantas más unidades por envío, menor es el coste de cada una.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t21-1-r6",
+      "tipo": "test",
+      "enunciado": "3 fábricas y 5 clientes. ¿Cuántas rutas se ahorran con un intermediario?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "8"
+        },
+        {
+          "id": "b",
+          "texto": "15"
+        },
+        {
+          "id": "c",
+          "texto": "7"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "Sin intermediario son 15 y con él, 8: se ahorran 7.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t21-1-r7",
+      "tipo": "test",
+      "enunciado": "¿Cuál es el dato fundamental del proceso S&OP?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La previsión de ventas"
+        },
+        {
+          "id": "b",
+          "texto": "El inventario de seguridad"
+        },
+        {
+          "id": "c",
+          "texto": "El precio de compra"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Todo parte de la proyección de la demanda futura.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t21-1-r8",
+      "tipo": "test",
+      "enunciado": "¿Qué recoge el parte de recepción?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El sueldo del transportista"
+        },
+        {
+          "id": "b",
+          "texto": "Si lo que llegó coincide con lo comprado"
+        },
+        {
+          "id": "c",
+          "texto": "La previsión de ventas"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Es un control de cantidades: lo comprado frente a lo recibido.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t21-1-r9",
+      "tipo": "test",
+      "enunciado": "¿Con qué sistema se comunica el WMS para avisar a los transportistas?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Con el TMS"
+        },
+        {
+          "id": "b",
+          "texto": "Con el RFID"
+        },
+        {
+          "id": "c",
+          "texto": "Con el QR"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "El TMS es el sistema de gestión de transporte.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t21-1-r10",
+      "tipo": "test",
+      "enunciado": "Esperar a tener el pedido para terminar el producto se llama…",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Cross docking"
+        },
+        {
+          "id": "b",
+          "texto": "Picking"
+        },
+        {
+          "id": "c",
+          "texto": "Postponement"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "El postponement retrasa actividades hasta conocer la demanda exacta.",
+      "origen": "nexus"
+    }
+  ]
+}
