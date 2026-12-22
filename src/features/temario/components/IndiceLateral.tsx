@@ -20,6 +20,8 @@ interface Props {
   onElegirSeccion?: (id: string) => void;
   /** Secciones de misiones aún cerradas: salen con 🔒 y no se pueden abrir. */
   bloqueadas?: ReadonlySet<string>;
+  /** true = siempre empieza abierto (aula nueva: ya lo abre su botón). */
+  abierto?: boolean;
 }
 
 // Si la sección resaltada se sale de la caja del índice, el índice se desplaza para enseñarla.
@@ -36,14 +38,14 @@ function useVerSeccionActual(caja: React.RefObject<HTMLDetailsElement | null>, s
   }, [caja, seccionActual]);
 }
 
-export default function IndiceLateral({ tema, vistos, apartadoId, seccionActual, onElegirSeccion, bloqueadas }: Props) {
+export default function IndiceLateral({ tema, vistos, apartadoId, seccionActual, onElegirSeccion, bloqueadas, abierto = false }: Props) {
   const abiertoAlEmpezar = usePantallaAncha();
   const caja = useRef<HTMLDetailsElement>(null);
   useVerSeccionActual(caja, seccionActual);
   const acceso = useAcceso();
   const cierre = acceso.cierre(tema);
   return (
-    <details ref={caja} open={abiertoAlEmpezar} className={estilos.indice}>
+    <details ref={caja} open={abierto || abiertoAlEmpezar} className={estilos.indice}>
       <summary className={estilos.indiceTitulo}>📋 Índice del tema {tema.codigo}</summary>
       <Link to={rutaTema(tema.id)} className={estilos.enlace}>🏠 Inicio del tema</Link>
       <ol className={estilos.lista}>

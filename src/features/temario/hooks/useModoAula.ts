@@ -1,37 +1,39 @@
-// Modo aula: esconde el menú de la web para aprovechar la pantalla y recuerda qué paneles dejaste abiertos.
+// Modo aula: esconde la cabecera de la web y controla qué panel está desplegado bajo la barra.
+// En pantalla ancha el índice es una columna fija y se recuerda si la dejaste abierta; lo demás se abre y se cierra al momento.
 import { useLayoutEffect, useState } from 'react';
+import { usePantallaAncha } from './usePantallaAncha';
 
 const CLAVE = 'logistica-de-almacen:aula';
 export type PanelAula = 'menu' | 'indice' | 'progreso';
-type Paneles = Record<PanelAula, boolean>;
-const CERRADOS: Paneles = { menu: false, indice: false, progreso: false };
 
-function leer(): Paneles {
+function leerIndice(): boolean {
   try {
-    const d = JSON.parse(window.localStorage.getItem(CLAVE) ?? '{}') as Partial<Paneles>;
-    return { menu: d.menu === true, indice: d.indice === true, progreso: d.progreso === true };
+    return (JSON.parse(window.localStorage.getItem(CLAVE) ?? '{}') as { indice?: unknown }).indice === true;
   } catch {
-    return CERRADOS;
+    return false;
   }
 }
 
 export function useModoAula() {
-  const [paneles, setPaneles] = useState<Paneles>(leer);
+  const ancha = usePantallaAncha();
+  const [indiceFijo, setIndiceFijo] = useState(() => ancha && leerIndice());
+  const [desplegado, setDesplegado] = useState<PanelAula | null>(null);
 
-  // El menú vive en Layout: se avisa con un atributo en <html> y se quita al salir del aula.
+  // La cabecera vive en Layout: se avisa con un atributo en <html> y se quita al salir del aula.
   useLayoutEffect(() => {
-    document.documentElement.dataset.aula = paneles.menu ? 'menu' : 'limpia';
+    document.documentElement.dataset.aula = 'limpia';
     return () => { delete document.documentElement.dataset.aula; };
-  }, [paneles.menu]);
+  }, []);
 
   const alternar = (panel: PanelAula) => {
-    const nuevo = { ...paneles, [panel]: !paneles[panel] };
-    setPaneles(nuevo);
+    if (panel !== 'indice' || !ancha) return setDesplegado(desplegado === panel ? null : panel);
+    setIndiceFijo(!indiceFijo);
     try {
-      window.localStorage.setItem(CLAVE, JSON.stringify(nuevo));
+      window.localStorage.setItem(CLAVE, JSON.stringify({ indice: !indiceFijo }));
     } catch {
       // Sin almacenamiento: se recuerda solo mientras la página está abierta.
     }
   };
-  return { paneles, alternar };
+  const abierto = (panel: PanelAula) => desplegado === panel || (panel === 'indice' && indiceFijo);
+  return { indiceFijo, desplegado, abierto, alternar, cerrar: () => setDesplegado(null) };
 }

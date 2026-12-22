@@ -21,6 +21,7 @@ import MapaMisiones from '../misiones/MapaMisiones';
 import GuiaEstudio from '../profesor/GuiaEstudio';
 import BarraAula from './BarraAula';
 import BloqueAula from './BloqueAula';
+import MenuAula from './MenuAula';
 import FlechasSeccion, { type DestinoSeccion } from './FlechasSeccion';
 import estilos from './Marco.module.css';
 
@@ -37,7 +38,7 @@ interface Props {
 export default function AulaApartado({ ambiente, tema, apartado, misiones, bloque, vistos, vecinos }: Props) {
   const { notas, modoProfesor } = useProgreso();
   const { marcadas } = useApuntes();
-  const { paneles, alternar } = useModoAula();
+  const aula = useModoAula();
   const ruta = rutaApartado(tema.id, apartado.id);
   const mision = misiones.lista[misiones.visible];
   const siguienteMision = misiones.lista[misiones.visible + 1];
@@ -54,28 +55,27 @@ export default function AulaApartado({ ambiente, tema, apartado, misiones, bloqu
   const numero = apartado.bloques.indexOf(bloque) + 1;
   const ultimaDeMision = mision.bloques[mision.bloques.length - 1] === bloque;
   const guardadas = apartado.bloques.filter((b) => marcadas.includes(b.id));
+  const indiceTema = <IndiceLateral abierto tema={tema} vistos={vistos} apartadoId={apartado.id} seccionActual={bloque.id} bloqueadas={misiones.bloqueadas} />;
 
   return (
     <div className={estilos.aula} data-unidad={tema.id} data-apartado={apartado.numero}>
-      <BarraAula donde={`Tema ${tema.codigo} · Apartado ${apartado.numero} · Sección ${numero} de ${apartado.bloques.length}`} progreso={progreso} paneles={paneles} alternar={alternar} />
-
-      {paneles.progreso ? (
-        <div id="aula-progreso" className={estilos.panel}>
-          <p className={estilos.panelTitulo}><strong>{apartado.emoji} {apartado.titulo}</strong> · ⏱️ {minutosApartado(apartado)} min</p>
-          <BarraProgreso valor={progreso} etiqueta="Visto de este apartado" />
-          <MapaMisiones misiones={misiones.lista} abiertas={misiones.abiertas} aprobadas={misionesAbiertas(misiones.lista, notas, fichaCurso.notaMinima)} modoProfesor={modoProfesor} visible={misiones.visible} ruta={ruta} />
-          {guardadas.length ? (
-            <p className={estilos.guardadas}>🔖 Marcadas: {guardadas.map((b) => <Link key={b.id} to={{ pathname: ruta, hash: b.id }}>{b.emoji} {b.titulo}</Link>)}</p>
-          ) : null}
-        </div>
-      ) : null}
-
-      <div className={paneles.indice ? `${estilos.cuerpo} ${estilos.conIndice}` : estilos.cuerpo}>
-        {paneles.indice ? (
-          <div id="aula-indice" className={estilos.indice}>
-            <IndiceLateral tema={tema} vistos={vistos} apartadoId={apartado.id} seccionActual={bloque.id} bloqueadas={misiones.bloqueadas} />
-          </div>
+      <BarraAula donde={`Tema ${tema.codigo} · Apartado ${apartado.numero} · Sección ${numero} de ${apartado.bloques.length}`} progreso={progreso} abierto={aula.abierto} alternar={aula.alternar} cerrar={aula.cerrar} desplegado={aula.desplegado !== null}>
+        {aula.desplegado === 'menu' ? <MenuAula /> : null}
+        {aula.desplegado === 'indice' ? indiceTema : null}
+        {aula.desplegado === 'progreso' ? (
+          <>
+            <p className={estilos.panelTitulo}><strong>{apartado.emoji} {apartado.titulo}</strong> · ⏱️ {minutosApartado(apartado)} min</p>
+            <BarraProgreso valor={progreso} etiqueta="Visto de este apartado" />
+            <MapaMisiones misiones={misiones.lista} abiertas={misiones.abiertas} aprobadas={misionesAbiertas(misiones.lista, notas, fichaCurso.notaMinima)} modoProfesor={modoProfesor} visible={misiones.visible} ruta={ruta} />
+            {guardadas.length ? (
+              <p className={estilos.guardadas}>🔖 Marcadas: {guardadas.map((b) => <Link key={b.id} to={{ pathname: ruta, hash: b.id }}>{b.emoji} {b.titulo}</Link>)}</p>
+            ) : null}
+          </>
         ) : null}
+      </BarraAula>
+
+      <div className={aula.indiceFijo ? `${estilos.cuerpo} ${estilos.conIndice}` : estilos.cuerpo}>
+        {aula.indiceFijo ? <div className={estilos.indice}>{indiceTema}</div> : null}
         <div className={estilos.contenido}>
           {numero === 1 ? <h1 className={estilos.titulo}>{apartado.emoji} {apartado.titulo}</h1> : <h1 className="sr-only">{apartado.titulo}</h1>}
           {apartado.guia && numero === 1 ? <GuiaEstudio guia={apartado.guia} aula /> : null}
