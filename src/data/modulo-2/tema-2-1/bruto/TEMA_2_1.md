@@ -160,22 +160,19 @@ Apuntes escritos con palabras propias a partir del PDF del tema (68 págs.). Par
 - 🔤 **Siglas:** **WMS** = Warehouse Management System, sistema de gestión de almacén · **TMS** = Transportation Management System, de transporte · **ERP** = Enterprise Resource Planning, de toda la empresa · **S&OP** = Sales & Operations Planning, planificación de ventas y operaciones.
 - ⚡ **Pregunta rápida:** ¿cuál evita guardar la mercancía? → El cross docking.
 
-### 🧠 Trucos para recordarlo · Apartado 1
-| Para acordarte de… | Truco |
-|---|---|
-| Interna y externa | **IN** = entra · **EX** = sale |
-| Las 6 logísticas | 🍕 «**O**scar **P**ide **D**os **P**izzas **V**egetales **I**nmensas» |
-| Postventa | **C-D-R**: cambio, devuelvo, recambio |
-| Verde e inversa | 🍃 hoja · 🔙 marcha atrás |
-| Los 8 procesos | 🎬 «**2 clientes** **demandan** un **pedido**; la **fábrica** **compra**, saca el **producto**… y se lo **devuelven**» |
-| Red logística | **A + T** |
-| Largo plazo | 🚛 «**M**i **T**ío **U**sa **C**amiones» |
-| Rutas | Sin = ✖️ · Con = ➕ |
-| Planes del S&OP | **O-D-F** |
-| Elegir proveedor | **3 P + C** |
-| Pasos de compra | ⚡ e**NERG**ía: **N**ecesito, **E**lijo, **R**ecibo, **G**uardo |
-| TMS y ERP | **T** de transporte · **E** de empresa |
-| Ahorros | Posponer poco (**5**) · Cruzar medio (**15–21**) · Rastrear mucho (**20–40**) |
+### 🧠✨ Truco · Apartado 1
+| 👀 Si te preguntan… | | 🎯 Responde |
+|---|:---:|---|
+| ↔️ Interna o externa | ➜ | ⬅️ **Antes** de producir · **Después** de producir ➡️ |
+| 🌱 Verde o inversa | ➜ | 🍃 Contaminar **menos** · 🔙 Camino **al revés** |
+| 🕸️ Funciones de la red | ➜ | 📦 **Almacenamiento** ➕ 🚛 **transporte** |
+| 🔗 Conexiones | ➜ | 🙅 Sin intermediario **N ✖️ M** · 🙋 Con intermediario **N ➕ M** |
+| 🔮 Planes del S&OP | ➜ | ⚙️ **Operativo** · 📣 **De demanda** · 💰 **Financiero** |
+| ⭐ Dato clave del S&OP | ➜ | 📈 **Previsión de ventas** ⬅️ sale de Marketing y Ventas |
+| 🤝 Qué se mira en un proveedor | ➜ | 🏷️ **Precio** · 💳 **Pago** · ⏰ **Plazo** · 💎 **Calidad** |
+| 💸 Ahorros | ➜ | 🔁 Cross docking ⬇️ **15–21 %** picking · ⏳ Postponement ⬇️ **5 %** entregas · 📍 Rastreo ⬇️ **20–40 %** trabajo |
+
+🏁 ¿Los sabes todos sin mirar? 🎉 ➜ ¡Al apartado 2! 🚀
 
 ---
 
@@ -254,19 +251,20 @@ Apuntes escritos con palabras propias a partir del PDF del tema (68 págs.). Par
 - 📌 **Consejo:** piensa en una balanza: si pides más cada vez, **baja** la renovación (menos pedidos) y **sube** la posesión (más guardado). El PDF llama a Cp «coste unitario», pero la cuenta da el total de todos los pedidos.
 - ⚡ **Pregunta rápida:** si q sube, ¿qué pasa con el coste de renovación? → Baja.
 
-### 🧠 Trucos para recordarlo · Apartado 2
-| Para acordarte de… | Truco |
-|---|---|
-| Los 2 inventarios | 🚲 cíclico, da vueltas · 🛟 seguridad, salvavidas |
-| Previsión | Plazo corto, menos error · 🍬 turrón, con antelación |
-| Motivos de la reserva | Tarda el **pedido**, tarda el **camión**, se dispara el **cliente** |
-| Circuito Lean | 🍗 «**A**na **C**ome **A**rroz **C**on **M**ucho **P**ollo» |
-| Las 5 estrategias | **3** de producto + **dónde** + **cómo** |
-| Las 3 preguntas | **C-D-C**: cuánto, dónde, cómo |
-| Los 5 costes | 🎵 «**ARP**a **RO**ta» |
-| Cada coste, en una palabra | Comprar · Falta · Guardar · Pedir · Parado |
-| Fórmulas | Pedir: **¿cuántas veces?** · Guardar: **entre 2** |
-| Si q sube | Pedir ⬇️ · Guardar ⬆️ |
+### 🧠✨ Truco · Apartado 2
+| 👀 Si te preguntan… | | 🎯 Responde |
+|---|:---:|---|
+| 📦 Dos grupos de inventario | ➜ | 🔄 **Cíclico** · 🛟 **De seguridad** |
+| 🎲 Cómo fallar menos al prever | ➜ | ⏱️ Plazos **más cortos** · 🎄 salvo demanda **muy estacional** |
+| 🔁 Circuito Lean | ➜ | 1️⃣ Aislar ➜ 2️⃣ clasificar ➜ 3️⃣ ABC ➜ 4️⃣ calcular ➜ 5️⃣ mínimo ➜ 6️⃣ purgar 🔄 |
+| ❓ Las 3 preguntas | ➜ | 🔢 **Cuánto** · 📍 **Dónde** · 🚚 **Cómo** |
+| 🛍️ Adquisición | ➜ | 🏷️ **Precio** ➕ 🧾 gastos de **aprovisionamiento** |
+| 🚫 Rotura | ➜ | 😱 **No hay stock** para producir |
+| 🏢 Posesión | ➜ | 🔐 Lo que cuesta **guardarlo** |
+| 📝 Renovación | ➜ | 📞 Lo que cuesta **pedirlo** |
+| 💸 Oportunidad | ➜ | 💤 Lo que cuesta el **dinero parado** |
+
+🏁 ¿Los sabes todos sin mirar? 🏆 ➜ ¡A por el test del tema! 🎯
 
 ---
 
