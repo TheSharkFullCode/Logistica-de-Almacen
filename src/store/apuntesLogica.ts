@@ -27,3 +27,8 @@ export function conNotaPropia(a: Apuntes, id: string, texto: string): Apuntes {
   else delete notas[id];
   return { ...a, notas };
 }
+
+/** Junta los apuntes de este navegador con los de la nube. Si una nota está en los dos sitios, manda la de aquí. */
+export function fusionarApuntes(aqui: Apuntes, nube: Apuntes): Apuntes {
+  return { marcadas: [...new Set([...nube.marcadas, ...aqui.marcadas])], notas: { ...nube.notas, ...aqui.notas } };
+}

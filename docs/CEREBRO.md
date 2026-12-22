@@ -2,7 +2,7 @@
 <p align="center">🚀   🎓   🐸👑   🪝   🏆   ✨</p>
 
 ## 📍 Estado
-**Academia completa según `docs/ESTANDAR_ACADEMIA.md`** (léelo antes de tocar contenido): **Módulo 1 completo (Temas 1.1, 1.2 y 1.3 cerrados al estándar academia)** con guía, misiones, pausas, puentes, 🎯 examen, conceptos con claves, chuleta, mapa conceptual, cierre, glosario y tests; cuestionario único (una pregunta cada vez); cadena de desbloqueo misión → apartado → cierre → tema; botón 👨‍🏫 Modo profesor (T-71); **sección «✍️ Actividades» (`/actividades`)** siempre desbloqueada con las 4 actividades del módulo 1 y marca `🎯 Clave · Actividad X` en chuletas (T-75/T-76). Test anti-repetidos `imagenesUnicas.test.ts` cubriendo temas 1.2 y 1.3. Test de práctica del módulo 1 de la plataforma en `/evaluacion` (T-74) con marca `🎯 Clave · Fallada en el test de práctica` en chuletas. 180 tests en verde. **Módulos 2 y 3 montados con el aula nueva** (temas 2.1, 2.2, 3.1, 3.2 y 3.3; T-77 a T-82): todo el temario está en la web. Faltan sus imágenes (`docs/PROMPTS_NANO_BANANA_TEMA_*.md`). Siguiente: ver `docs/HOJA_DE_RUTA_MODULOS_2_3.md`.
+**Academia completa según `docs/ESTANDAR_ACADEMIA.md`** (léelo antes de tocar contenido): **Módulo 1 completo (Temas 1.1, 1.2 y 1.3 cerrados al estándar academia)** con guía, misiones, pausas, puentes, 🎯 examen, conceptos con claves, chuleta, mapa conceptual, cierre, glosario y tests; cuestionario único (una pregunta cada vez); cadena de desbloqueo misión → apartado → cierre → tema; botón 👨‍🏫 Modo profesor (T-71); **sección «✍️ Actividades» (`/actividades`)** siempre desbloqueada con las 4 actividades del módulo 1 y marca `🎯 Clave · Actividad X` en chuletas (T-75/T-76). Test anti-repetidos `imagenesUnicas.test.ts` cubriendo temas 1.2 y 1.3. Test de práctica del módulo 1 de la plataforma en `/evaluacion` (T-74) con marca `🎯 Clave · Fallada en el test de práctica` en chuletas. 186 tests en verde. **Módulos 2 y 3 montados con el aula nueva** (temas 2.1, 2.2, 3.1, 3.2 y 3.3; T-77 a T-82): todo el temario está en la web. Faltan sus imágenes (`docs/PROMPTS_NANO_BANANA_TEMA_*.md`). Siguiente: ver `docs/HOJA_DE_RUTA_MODULOS_2_3.md`.
 
 ## ✨ Qué es
 Web-curso de «Organización del almacén» (COML0045): portada + interior estilo Moodle, temario explicado fácil, repasos y evaluaciones, y progreso real.
@@ -12,7 +12,6 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | Si Oscar habla de… | Archivo(s) | Lo usan (impacto) |
 |---|---|---|
 | datos del curso, horas, reparto de la nota, módulos | src/data/curso.json | indice.ts → toda la web |
-| plan semanal, tareas de la semana | src/data/plan-semanal.json | indice.ts → Mi curso |
 | test inicial, test de práctica del módulo 1 (plataforma, intento 8/10), preguntas de evaluación | src/data/evaluaciones/*.json (inicial.json · practica-modulo-1.json) | indice.ts → Evaluación |
 | 🎯 marca «Fallada en el test de práctica» en una fila de chuleta | campo `test` de la fila (id de la evaluación) · profesor/Chuleta.tsx · el test de indice.test.ts exige que la evaluación exista | Apartado |
 | contenido de un tema: objetivos, cierre, mapa | src/data/modulo-N/tema-N-N/tema.json | indice.ts → portada y cierre del tema |
@@ -34,7 +33,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | tarjetas, botones, insignias, rejillas | src/components/comun.module.css | todas las páginas |
 | cabecera con degradado / barra de progreso | src/components/Hero.tsx · BarraProgreso.tsx | todas las páginas |
 | portada, textos de bienvenida | src/features/portada/ · src/data/portada.ts | Inicio |
-| cómo se aprueba, plan semanal, mis notas | src/features/mi-curso/MiCursoPage.tsx | Mi curso |
+| progreso del alumno, su camino, qué repasar y trucos (`src/data/trucos.ts`) | src/features/mi-curso/MiCursoPage.tsx | Mi curso |
 | lista de módulos y temas | src/features/temario/TemarioPage.tsx | Temario |
 | portada de un tema (objetivos, minutos, lista de apartados, mapa) | src/features/temario/PortadaTemaPage.tsx | Tema |
 | página de un apartado (secciones, resumen, repaso, ← →) | src/features/temario/ApartadoPage.tsx | Apartado |
@@ -51,7 +50,7 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 | 🗺️ misiones: el apartado por etapas que acaban en una pausa; solo se ve una y la siguiente se abre al aprobar la pausa | lógica en src/lib/misiones.ts (partirEnMisiones · misionesAbiertas · misionVisible) · hook features/temario/hooks/useMisiones.ts · components/misiones/MapaMisiones.tsx + FinMision.tsx · final del apartado en components/FinApartado.tsx | Apartado, índice (🔒) |
 | 🔓 cadena de desbloqueo y pantallas 🔒 | src/lib/desbloqueo.ts (accesoTema · accesoApartado · accesoCierre · apartadoParaSeguir) · hook features/temario/hooks/useAcceso.ts · components/Bloqueado.tsx · candados en Temario, Portada del tema, Índice, NavApartados, Cierre, Evaluación e Inicio | toda la navegación del temario |
 | 🎨 acento de color por apartado (guía, camino de misiones y chuleta) | `data-apartado` en ApartadoPage · variables `--acento-apartado(-fondo)` en src/styles/variables.css (1 azul · 2 morado · 3 cian · 4 verde) | Apartado |
-| 👨‍🏫 modo profesor: botón en la cabecera que abre toda la web (temas, apartados, cierres y misiones) + aviso «Modo profesor activo» | campo `modoProfesor` del progreso (progresoLogica.ts · acción `alternarModoProfesor`) · regla en src/lib/modoProfesor.ts · se aplica en hooks useAcceso.ts y useMisiones.ts · botón y aviso en src/app/Layout.tsx | toda la navegación del temario, Evaluación, Inicio |
+| 🎓 modo alumno / 🔓 modo desbloqueado (antes «modo profesor»): selector en la cabecera; el desbloqueado abre toda la web | campo `modoProfesor` del progreso (progresoLogica.ts · acción `alternarModoProfesor`) · regla en src/lib/modoProfesor.ts · se aplica en hooks useAcceso.ts y useMisiones.ts · botón y aviso en src/app/Layout.tsx | toda la navegación del temario, Evaluación, Inicio |
 | 🖼️ iconos y escenas de Nano Banana | public/fotos/iconos/ico-*.png (256 px, transparentes) · public/fotos/escenas/esc-*.jpg (1200×900) · lista y prompts en docs/IMAGENES_NANO_BANANA.md · el test comprueba que toda imagen usada existe | Tema |
 | icono de una tarjeta, fila de iconos, pasos en pareja, pie de foto | campos `icono`, `iconos`, `pareja` del item y `pie` de la foto (types/curso.ts) · Items.tsx + Items.module.css · FilaIconos.tsx · TarjetasHorizontales.tsx (insignia con icono, foto al lado salvo tiras > 2,4:1) · Galeria.tsx (lupa 🔍 en la esquina) | Tema, Materiales |
 | columnas de una rejilla (nunca una suelta) | lib/disposicionAuto.ts → columnasRejilla (2→2 · 3→3 · 4→2×2 · 5+→3) · variable --columnas en Bloque.module.css | Tema, Materiales |
@@ -162,9 +161,9 @@ Web-curso de «Organización del almacén» (COML0045): portada + interior estil
 1. **Qué es:** web-curso de Organización del almacén para estudiar y aprobar COML0045 y convertirse en experto.
 2. **Para quién:** Oscar (alumno).
 3. **Quién escribe el código:** NEXUS; Oscar revisa y hace `git push`.
-4. **Pantallas:** Portada · Mi curso (progreso, plan semanal, nota) · Temario → portada del tema → apartado → cierre del tema · Evaluación · Glosario · Materiales del tutor.
+4. **Pantallas:** Portada · Mi curso (progreso real) · Resumen (`src/data/resumen.ts`) · Cuenta · Temario → portada del tema → apartado → cierre del tema · Evaluación · Glosario · Materiales del tutor.
 5. **Datos:** contenido en JSON (`src/data/`); progreso del alumno en el store (fase 3).
-6. **Login/backend:** no en la v1; Supabase para guardar el progreso se decide en la fase 3.
+6. **Login/backend:** Supabase, cuentas con código de invitación (`docs/NUBE.md`).
 7. **Stack:** React + TypeScript + Vite.
 8. **Estilo:** divertido, degradados, color por módulo/tema, emojis e ilustraciones propias.
 9. **v1 terminada:** Módulo 1 completo con repasos y test, portada y progreso funcionando.
@@ -210,7 +209,7 @@ Todas en `src/data/ilustraciones.json`. Para añadir una: crearla ahí (tipo flu
 - [x] **Fase 5 · Visor de temas** con desbloqueo por scroll y salto libre.
 - [x] **Fase 6 · Repasos y evaluaciones** (opciones barajadas, corrección explicada, mejor nota).
 - [x] **Fase 7 · Glosario y materiales del tutor.**
-- [ ] **Decidir:** guardar el progreso en Supabase (nube) o seguir en el navegador.
+- [x] Progreso en Supabase con cuentas por invitación (`docs/NUBE.md`).
 - [x] **Fase 8 · Ilustraciones propias:** 18 diagramas (flujo, rueda, comparar) y 2 dibujos SVG (palé, alturas).
 - [x] **Fase 10 · Estructura Tema → Apartado → Sección** con idea clave, concepto oficial, ejemplo, ojo, resumen, objetivos y minutos.
 - [x] **Fase 11 · Componentes de sección** reutilizables.

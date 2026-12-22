@@ -1,0 +1,104 @@
+/* Estilos de la cuenta. */
+.panel {
+  max-width: 30rem;
+  margin: var(--espacio-6) auto 0;
+}
+
+.formulario {
+  display: grid;
+  gap: var(--espacio-4);
+  padding: var(--espacio-5);
+  border-radius: calc(var(--radio-lg) * 1.2);
+  background: var(--color-superficie);
+  border: var(--grosor-borde-fuerte) solid var(--color-borde);
+  box-shadow: var(--sombra);
+}
+
+.formulario p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.formulario label {
+  display: grid;
+  gap: var(--espacio-1);
+  font-weight: var(--peso-medio);
+}
+
+.formulario input {
+  width: 100%;
+  padding: var(--espacio-3) var(--espacio-4);
+  border: var(--grosor-borde-fuerte) solid var(--color-borde-fuerte);
+  border-radius: var(--radio-md);
+  background: var(--color-fondo);
+  color: var(--color-texto);
+  font: inherit;
+}
+
+.pestanas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 0.25rem;
+  border-radius: var(--radio-pildora);
+  background: var(--color-superficie-alta);
+}
+
+.pestanas button {
+  padding: var(--espacio-2);
+  border: 0;
+  border-radius: var(--radio-pildora);
+  background: transparent;
+  color: var(--color-texto);
+  font: inherit;
+  font-weight: var(--peso-fuerte);
+  cursor: pointer;
+}
+
+.pestanas button[aria-pressed='true'] {
+  background: linear-gradient(135deg, #6d28d9, #a21caf);
+  color: #ffffff;
+}
+
+.principal,
+.secundario {
+  padding: var(--espacio-3) var(--espacio-5);
+  border: 0;
+  border-radius: var(--radio-pildora);
+  background: linear-gradient(135deg, #6d28d9, #a21caf);
+  color: #ffffff;
+  font: inherit;
+  font-weight: var(--peso-fuerte);
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.secundario {
+  background: var(--color-superficie-alta);
+  color: var(--color-texto);
+}
+
+.principal:disabled,
+.secundario:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.formulario .ayuda {
+  font-size: var(--texto-sm);
+  color: var(--color-texto-tenue);
+}
+
+.error,
+.bien {
+  padding: var(--espacio-3) var(--espacio-4);
+  border-radius: var(--radio-md);
+  background: var(--color-error-fondo);
+  color: var(--color-error);
+  font-weight: var(--peso-medio);
+}
+
+.bien {
+  background: var(--color-exito-fondo);
+  color: var(--color-exito);
+}

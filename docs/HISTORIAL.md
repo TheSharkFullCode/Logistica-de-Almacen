@@ -91,3 +91,6 @@
 | 2026-12-22 | T-85 | Evaluación rediseñada: siguiente reto, medallas (`src/lib/medallas.ts`), exámenes en tarjetas y tests agrupados por tema; cuestionario en versión grande para exámenes y actividades. |
 | 2026-12-22 | T-86 | Glosario en tarjetas que giran, filtro por tema, siglas y modo estudio (`src/lib/mazo.ts`). |
 | 2026-12-22 | T-87 | Actividades como misiones con pestañas: lo esencial, mi respuesta y práctica. |
+| 2026-12-22 | T-88 | El curso empieza de cero (progreso v3, limpia lo guardado por versiones viejas), 🎓 modo alumno y 🔓 modo desbloqueado; fuera notas de la plataforma y plan semanal. |
+| 2026-12-22 | T-89 | Mi curso con el progreso real, qué repasar y trucos; resumen completo (`/resumen`), accesos en la portada y materiales rediseñados. |
+| 2026-12-22 | T-90 | ☁️ Supabase: cuentas con código de invitación, progreso y apuntes en la nube (`docs/NUBE.md`). |

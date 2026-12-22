@@ -50,6 +50,7 @@
 }
 
 .origen {
+  overflow-wrap: anywhere;
   font-size: var(--texto-sm);
   color: var(--color-texto-tenue);
 }

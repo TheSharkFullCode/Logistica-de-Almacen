@@ -112,6 +112,26 @@
   background: linear-gradient(135deg, #c2410c, #be185d);
 }
 
+.cuenta {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--espacio-1);
+  padding: var(--espacio-2) var(--espacio-3);
+  border: var(--grosor-borde) solid var(--color-borde);
+  border-radius: var(--radio-pildora);
+  color: var(--color-texto);
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-fuerte);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.cuenta span {
+  max-width: 7rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
 .avisoModo {
   margin: 0;
   padding: var(--espacio-2) var(--espacio-4);
@@ -143,16 +163,30 @@
     padding: var(--espacio-3) var(--espacio-4);
   }
 
+  .cabecera {
+    gap: var(--espacio-2);
+  }
+
   .marca {
-    flex: 1;
+    flex: 1 0 100%;
+  }
+
+  .modos {
+    margin-right: auto;
+  }
+
+  .modos button {
+    padding: var(--espacio-1) var(--espacio-2);
   }
 
   .menu {
     order: 3;
     flex: 1 0 100%;
-    flex-wrap: wrap;
+    /* Una sola fila que se desliza con el dedo */
+    flex-wrap: nowrap;
     gap: var(--espacio-1);
-    overflow-x: visible;
+    overflow-x: auto;
+    scrollbar-width: none;
   }
 
   .enlace {
@@ -166,6 +200,23 @@
   .botonTema,
   .modos button {
     min-height: 2.75rem;
+  }
+}
+
+/* 💻 En portátil, el menú va sin emojis y más junto para que quepa en una fila */
+@media (min-width: 48.01rem) and (max-width: 100rem) {
+  .cabecera {
+    gap: var(--espacio-2);
+  }
+
+  .emojiNav,
+  .activo .emojiNav {
+    display: none;
+  }
+
+  .enlace {
+    font-size: var(--texto-xs);
+    padding: var(--espacio-1) var(--espacio-2);
   }
 }
 

@@ -2,7 +2,8 @@
 const PREFIJO = 'almacen:';
 const PREFIJO_VIEJO = 'logistica-de-almacen:';
 
-export type Cajon = 'progreso' | 'apuntes' | 'alumno';
+/** alumno = de quién son los datos guardados aquí (vacío si aún no ha entrado nadie); pendiente = hay cambios sin subir. */
+export type Cajon = 'progreso' | 'apuntes' | 'alumno' | 'pendiente';
 
 /** Borra lo guardado por versiones anteriores de esta web. Las demás webs del mismo navegador no se tocan. */
 function limpiarViejo(): void {

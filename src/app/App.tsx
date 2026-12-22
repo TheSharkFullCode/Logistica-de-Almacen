@@ -14,6 +14,7 @@ import MaterialesPage from '../features/materiales/MaterialesPage';
 import MaterialPage from '../features/materiales/MaterialPage';
 import ActividadesPage from '../features/actividades/ActividadesPage';
 import ResumenPage from '../features/resumen/ResumenPage';
+import CuentaPage from '../features/cuenta/CuentaPage';
 import NoEncontradaPage from './NoEncontradaPage';
 
 export default function App() {
@@ -34,6 +35,7 @@ export default function App() {
           <Route path="glosario" element={<GlosarioPage />} />
           <Route path="materiales" element={<MaterialesPage />} />
           <Route path="materiales/:materialId" element={<MaterialPage />} />
+          <Route path="cuenta" element={<CuentaPage />} />
           <Route path="*" element={<NoEncontradaPage />} />
         </Route>
       </Routes>

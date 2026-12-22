@@ -2,11 +2,13 @@
 import { useEffect } from 'react';
 import { NavLink, Outlet, useLocation } from 'react-router';
 import { acciones, useProgreso } from '../store/progresoStore';
+import { useNube } from '../store/nubeStore';
 import { MENU } from '../data/menu';
 import estilos from './Layout.module.css';
 
 export default function Layout() {
   const { tema, modoProfesor } = useProgreso();
+  const nube = useNube();
   const { pathname, hash, key } = useLocation();
 
   // Al cambiar de página: arriba del todo, o a la sección del enlace (#apartado, #modulo).
@@ -37,6 +39,9 @@ export default function Layout() {
           <button type="button" aria-pressed={!modoProfesor} onClick={() => acciones.ponerModoProfesor(false)} title="Modo alumno: cada paso se abre al aprobar el anterior">🎓 Alumno</button>
           <button type="button" aria-pressed={modoProfesor} onClick={() => acciones.ponerModoProfesor(true)} title="Modo desbloqueado: todo abierto, sin restricción">🔓 Desbloqueado</button>
         </div>
+        <NavLink to="/cuenta" className={estilos.cuenta} title={nube.fase === 'dentro' ? 'Tu cuenta' : 'Entra para guardar tu progreso'}>
+          👤 <span>{nube.fase === 'dentro' ? nube.nombre : 'Entrar'}</span>
+        </NavLink>
         <button
           type="button"
           className={estilos.botonTema}
