@@ -1,0 +1,287 @@
+{
+  "id": "evaluacion-3",
+  "tipo": "parcial",
+  "titulo": "Evaluación 3 · Organización y gestión del almacén (plataforma)",
+  "moduloId": "m3",
+  "preguntas": [
+    {
+      "id": "ev3-p1",
+      "tipo": "test",
+      "enunciado": "¿Qué método de valoración de inventarios significa \"Last In First Out\" (el último en entrar es el primero en salir)?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "LIFO"
+        },
+        {
+          "id": "b",
+          "texto": "FIFO"
+        },
+        {
+          "id": "c",
+          "texto": "Precio medio ponderado"
+        },
+        {
+          "id": "d",
+          "texto": "ABC"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. LIFO significa \"Last In First Out\", es decir, el último en entrar es el primero en salir, siendo útil si los precios de compra han sido ascendentes durante el ejercicio fiscal.",
+      "origen": "curso"
+    },
+    {
+      "id": "ev3-p2",
+      "tipo": "test",
+      "enunciado": "¿Qué tipo de productos son aquellos que apenas registran entradas y salidas, correspondiéndose con materias primas de uso marginal o bienes que se venden muy ocasionalmente?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Productos de rotación baja"
+        },
+        {
+          "id": "b",
+          "texto": "Productos de rotación alta"
+        },
+        {
+          "id": "c",
+          "texto": "Productos de rotación media"
+        },
+        {
+          "id": "d",
+          "texto": "Productos de rotación nula"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. Los productos de rotación baja son aquellos que apenas registran entradas y salidas, correspondiéndose con materias primas cuyo uso en el proceso productivo es marginal o bienes que muy ocasionalmente se venden.",
+      "origen": "curso"
+    },
+    {
+      "id": "ev3-p3",
+      "tipo": "test",
+      "enunciado": "¿Qué tipo de productos se deben almacenar en cámaras frigoríficas a una temperatura inferior a -18°C?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Congelados"
+        },
+        {
+          "id": "b",
+          "texto": "Refrigerados"
+        },
+        {
+          "id": "c",
+          "texto": "Frescos"
+        },
+        {
+          "id": "d",
+          "texto": "Temperatura ambiente"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. Los productos congelados se deben almacenar en cámaras frigoríficas a una temperatura inferior a -18°C, como carnes, verduras, pescados y postres helados.",
+      "origen": "curso"
+    },
+    {
+      "id": "ev3-p4",
+      "tipo": "test",
+      "enunciado": "¿Qué tipo de productos son aquellos que debido a su composición química cambian su estado físico, como la nitroglicerina o el ácido nítrico?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Líquidos inestables"
+        },
+        {
+          "id": "b",
+          "texto": "Líquidos estables"
+        },
+        {
+          "id": "c",
+          "texto": "Gases a alta presión"
+        },
+        {
+          "id": "d",
+          "texto": "Sólidos elaborados"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. Los líquidos inestables son aquellos que debido a su composición química cambian su estado físico, como la nitroglicerina o el ácido nítrico, a diferencia de los líquidos estables como zumos, leche o gasolina.",
+      "origen": "curso"
+    },
+    {
+      "id": "ev3-p5",
+      "tipo": "test",
+      "enunciado": "¿Qué tipo de intranet basada en web se caracteriza por ser un sitio web interno diseñado para ser utilizado dentro de los límites de la compañía?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Intranet basada en Web"
+        },
+        {
+          "id": "b",
+          "texto": "Intranet de escritorio"
+        },
+        {
+          "id": "c",
+          "texto": "Extranet"
+        },
+        {
+          "id": "d",
+          "texto": "Portal corporativo"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. La Intranet basada en Web es un sitio web interno diseñado para ser utilizado dentro de los límites de la compañía, siendo privada y con información destinada a asistir a los trabajadores.",
+      "origen": "curso"
+    },
+    {
+      "id": "ev3-p6",
+      "tipo": "test",
+      "enunciado": "¿Cuál es el peso máximo recomendado en trabajos habituales de manipulación manual de cargas?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "25 kg"
+        },
+        {
+          "id": "b",
+          "texto": "15 kg"
+        },
+        {
+          "id": "c",
+          "texto": "20 kg"
+        },
+        {
+          "id": "d",
+          "texto": "30 kg"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. El peso máximo recomendado en trabajos habituales de manipulación manual de cargas es de 25 kg, según las medidas preventivas del documento.",
+      "origen": "curso"
+    },
+    {
+      "id": "ev3-p7",
+      "tipo": "test",
+      "enunciado": "¿Qué indicador KPI mide la proporción entre el inventario final y las ventas promedio del último periodo, indicando cuántas veces dura el inventario?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Duración del inventario"
+        },
+        {
+          "id": "b",
+          "texto": "Rotación de la mercancía"
+        },
+        {
+          "id": "c",
+          "texto": "Vejez del inventario"
+        },
+        {
+          "id": "d",
+          "texto": "Exactitud en inventario"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "La respuesta correcta es «Duración del inventario»: es el KPI que relaciona el inventario final con las ventas promedio del último periodo e indica cuántas veces dura el inventario. Ojo: «Exactitud en inventario» es otro KPI distinto.",
+      "origen": "curso"
+    },
+    {
+      "id": "ev3-p8",
+      "tipo": "test",
+      "enunciado": "¿Qué tipo de estantería móvil carga los pallets desde el mismo punto en el que se recogen, donde la siguiente carga empuja la anterior hacia atrás?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Push back"
+        },
+        {
+          "id": "b",
+          "texto": "Drive in"
+        },
+        {
+          "id": "c",
+          "texto": "Drive through"
+        },
+        {
+          "id": "d",
+          "texto": "Estanterías fijas"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. La estantería push back carga los pallets desde el mismo punto en el que se recogen, donde la siguiente carga empuja el pallet anterior hacia atrás, pero solo permite almacenamiento LIFO.",
+      "origen": "curso"
+    },
+    {
+      "id": "ev3-p9",
+      "tipo": "test",
+      "enunciado": "¿Qué tipo de sistema de reposición de stocks realiza pedidos con cantidad constante pero periodos variables, esperando a que el stock llegue al punto de pedido?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "A nivel"
+        },
+        {
+          "id": "b",
+          "texto": "Por cobertura"
+        },
+        {
+          "id": "c",
+          "texto": "Mixto"
+        },
+        {
+          "id": "d",
+          "texto": "Just in time"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "El sistema a nivel realiza pedidos con cantidad constante para todos los pedidos, pero los periodos en los que se espacian los pedidos varían, esperando a que el stock llegue al punto de pedido. (Explicación oficial de la plataforma en la Evaluación final.)",
+      "origen": "curso"
+    },
+    {
+      "id": "ev3-p10",
+      "tipo": "test",
+      "enunciado": "¿Qué porcentaje del volumen de inventario representa aproximadamente la zona \"A\" en el sistema ABC?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "15%"
+        },
+        {
+          "id": "b",
+          "texto": "60%"
+        },
+        {
+          "id": "c",
+          "texto": "25%"
+        },
+        {
+          "id": "d",
+          "texto": "40%"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "La respuesta correcta es «15%»: en el sistema ABC la zona A representa aproximadamente el 15% del volumen de inventario. Ojo: no confundas volumen (pocas unidades) con valor.",
+      "origen": "curso"
+    }
+  ],
+  "intentos": [
+    {
+      "fecha": "2026-12-22T18:53",
+      "nota": 7,
+      "sobre": 10,
+      "respuestasDadas": {
+        "ev3-p1": "a",
+        "ev3-p2": "a",
+        "ev3-p3": "a",
+        "ev3-p4": "a",
+        "ev3-p5": "a",
+        "ev3-p6": "a",
+        "ev3-p7": "d",
+        "ev3-p8": "a",
+        "ev3-p9": "d",
+        "ev3-p10": "b"
+      }
+    }
+  ]
+}

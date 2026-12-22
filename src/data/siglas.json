@@ -136,5 +136,11 @@
     "original": "Return-on-Investment",
     "traduccion": "retorno de la inversión",
     "queEs": "Indicador que mide si el beneficio o ahorro que produce una inversión (como automatizar un equipo) compensa lo que ha costado."
+  },
+  {
+    "sigla": "KPI",
+    "original": "Key Performance Indicator",
+    "traduccion": "indicador clave de rendimiento",
+    "queEs": "Un número que mide cómo va una parte del trabajo del almacén (por ejemplo, cuánto dura el inventario o cuánta mercancía está obsoleta) para saber si se cumple el objetivo."
   }
 ]
