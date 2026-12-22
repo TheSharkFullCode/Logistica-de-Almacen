@@ -2,7 +2,7 @@
 
 <p align="center">🚀   🎓   📦   🚚   🏆   ✨</p>
 
-**50 imágenes + 10 iconos = 12 lotes de 5.** Cada una es de un concepto distinto y tiene su sitio en la web.
+**60 imágenes + 10 iconos = 14 lotes de 5.** Cada una es de un concepto distinto y tiene su sitio en la web.
 
 ## ✨ Cómo usarlo
 1. Pega el **ESTILO BASE** una vez.
@@ -25,9 +25,9 @@ Te pasaré lotes de 5. Genera CADA imagen POR SEPARADO, una detrás de otra: nun
 No repitas escena, encuadre ni personajes de una imagen a otra. Confirma y espera el lote 1.
 ```
 
-## 🖼️ Las 50 imágenes
+## 🖼️ Las primeras 50 imágenes
 
-### 📦 Lote 1 de 12
+### 📦 Lote 1 de 14
 
 | Archivo | Apartado | Sección | Concepto |
 |---|---|---|---|
@@ -56,7 +56,7 @@ Una plataforma de almacén con cosas que se pueden tocar, bien separadas: caja d
 Una mesa de control de un almacén con objetos que evocan lo que no se toca: un reloj de pared grande (tiempo), una pantalla con gráficas sin texto (información) y una bombilla encendida junto a una placa solar (energía). Ninguna caja en la escena.
 ```
 
-### 📦 Lote 2 de 12
+### 📦 Lote 2 de 14
 
 | Archivo | Apartado | Sección | Concepto |
 |---|---|---|---|
@@ -85,7 +85,7 @@ Planta de producción en plena marcha: por un lado entran piezas sueltas y por e
 Tres momentos seguidos en una misma escena: un operario prepara un pedido en una estantería, el paquete espera en el muelle y una repartidora lo entrega a una clienta en su puerta.
 ```
 
-### 📦 Lote 3 de 12
+### 📦 Lote 3 de 14
 
 | Archivo | Apartado | Sección | Concepto |
 |---|---|---|---|
@@ -114,7 +114,7 @@ Proveedor, almacén y tienda, cada uno en su plataforma y con una persona mirand
 Territorio isométrico visto desde arriba con dos fábricas, un almacén central y varias tiendas pequeñas repartidas, unidos por carreteras con camiones. El almacén central destaca por tamaño y por su tejado naranja.
 ```
 
-### 📦 Lote 4 de 12
+### 📦 Lote 4 de 14
 
 | Archivo | Apartado | Sección | Concepto |
 |---|---|---|---|
@@ -143,7 +143,7 @@ Una planificadora de pie ante una maqueta de región sobre una mesa: coloca un c
 Solar vacío con grúa y las primeras columnas de una nave en construcción, justo al lado de una autovía y con una ciudad llena de casas cerca. Una arquitecta con plano señala el terreno.
 ```
 
-### 📦 Lote 5 de 12
+### 📦 Lote 5 de 14
 
 | Archivo | Apartado | Sección | Concepto |
 |---|---|---|---|
@@ -172,7 +172,7 @@ Mesa redonda dentro de una empresa: a un lado el equipo de ventas con muestras d
 Cuatro zonas pequeñas en una misma plataforma, cada una con su persona: máquina de producción, descarga de compras, camión de reparto y una responsable de personal que entrega chalecos.
 ```
 
-### 📦 Lote 6 de 12
+### 📦 Lote 6 de 14
 
 | Archivo | Apartado | Sección | Concepto |
 |---|---|---|---|
@@ -201,7 +201,7 @@ Una compradora sentada frente a tres cajas de muestra de tres proveedores, de tr
 Un camión llega marcha atrás al muelle y dos personas ya lo esperan preparadas: una mira el reloj de su muñeca y la otra cuenta los palés mientras bajan.
 ```
 
-### 📦 Lote 7 de 12
+### 📦 Lote 7 de 14
 
 | Archivo | Apartado | Sección | Concepto |
 |---|---|---|---|
@@ -230,7 +230,7 @@ Taller con estantes de ordenadores a medio montar, todos iguales y sin terminar.
 Una jefa de equipo ante un gran tablero de fichas de colores sin texto reparte tareas a cuatro operarios; detrás, tres camiones esperan en sus muelles en orden.
 ```
 
-### 📦 Lote 8 de 12
+### 📦 Lote 8 de 14
 
 | Archivo | Apartado | Sección | Concepto |
 |---|---|---|---|
@@ -259,7 +259,7 @@ Panadería con su pequeño almacén: llega una furgoneta con pocos sacos de hari
 Una estantería de supermercado en tres momentos seguidos, de izquierda a derecha: llena, medio vacía con clientes cogiendo producto, y llena otra vez mientras un reponedor la rellena.
 ```
 
-### 📦 Lote 9 de 12
+### 📦 Lote 9 de 14
 
 | Archivo | Apartado | Sección | Concepto |
 |---|---|---|---|
@@ -288,7 +288,7 @@ Una tienda de paraguas un día de tormenta: cola inesperada de gente mojada en l
 Una gran pila de cajas en equilibrio sobre una plataforma sujeta por cuatro cuerdas; de cada cuerda tira una persona distinta: compras, marketing, producción y atención al cliente. La plataforma se inclina porque tiran sin coordinarse.
 ```
 
-### 📦 Lote 10 de 12
+### 📦 Lote 10 de 14
 
 | Archivo | Apartado | Sección | Concepto |
 |---|---|---|---|
@@ -319,7 +319,7 @@ Dos caminos ante un empresario: a la izquierda, un palé con monedas atrapadas d
 
 ## 🧩 Los 10 iconos nuevos
 
-### 📦 Lote 11 de 12
+### 📦 Lote 11 de 14
 
 | Archivo | Dónde va |
 |---|---|
@@ -348,7 +348,7 @@ Una calculadora sin números apoyada en una caja con un salvavidas.
 Un depósito transparente con cajas hasta una marca baja de color rojo.
 ```
 
-### 📦 Lote 12 de 12
+### 📦 Lote 12 de 14
 
 | Archivo | Dónde va |
 |---|---|
@@ -375,6 +375,66 @@ Un cajón organizador con engranajes y tornillos.
 
 5) ico-wms-integrado.png
 Un monitor en el centro enchufado con cables a un camión pequeño y a un archivador.
+```
+
+## 🧱 Las 10 imágenes de lo que en el PDF solo sale dibujado
+
+### 📦 Lote 13 de 14
+
+| Archivo | Apartado | Sección | Concepto |
+|---|---|---|---|
+| `proc-1-relacion-cliente.jpg` | 1 | 🤝 El proceso logístico | Proceso 1: relaciones con el cliente |
+| `proc-2-servicio-cliente.jpg` | 1 | 🤝 El proceso logístico | Proceso 2: servicio al cliente |
+| `proc-3-demanda.jpg` | 1 | 🤝 El proceso logístico | Proceso 3: gestión de la demanda |
+| `proc-4-cumplimiento.jpg` | 1 | 🤝 El proceso logístico | Proceso 4: cumplimiento de los pedidos |
+| `proc-5-fabricacion.jpg` | 1 | 🤝 El proceso logístico | Proceso 5: flujo de fabricación |
+
+```
+LOTE 13. Cinco imágenes separadas, con el ESTILO BASE (horizontal 4:3):
+
+1) proc-1-relacion-cliente.jpg
+Una comercial visita a un tendero en su propia tienda y toman café junto al mostrador, con confianza, mientras él le enseña sus estantes.
+
+2) proc-2-servicio-cliente.jpg
+Un agente con auriculares atiende sonriente en su puesto; a través de un cristal se ve el almacén y a un compañero que le levanta el pulgar con una caja en la mano.
+
+3) proc-3-demanda.jpg
+Una analista observa desde una ventana alta una calle comercial llena de gente con bolsas y prepara a su lado filas de cajas de distinta altura.
+
+4) proc-4-cumplimiento.jpg
+Un operario entrega en el muelle un palé perfecto y completo a un transportista, que comprueba la carga; al lado, el camión vacío y listo.
+
+5) proc-5-fabricacion.jpg
+Línea circular de montaje de sillas de madera con cuatro puestos y un operario en cada uno; las sillas avanzan sin huecos ni montones.
+```
+
+### 📦 Lote 14 de 14
+
+| Archivo | Apartado | Sección | Concepto |
+|---|---|---|---|
+| `proc-6-aprovisionamiento.jpg` | 1 | 🤝 El proceso logístico | Proceso 6: aprovisionamiento |
+| `proc-7-desarrollo.jpg` | 1 | 🤝 El proceso logístico | Proceso 7: desarrollo y comercialización del producto |
+| `proc-8-devoluciones.jpg` | 1 | 🤝 El proceso logístico | Proceso 8: devoluciones |
+| `red-sin-intermediario.jpg` | 1 | 🧭 Decisiones a largo y a corto plazo | Sin intermediario: todos con todos (N × M) |
+| `red-con-intermediario.jpg` | 1 | 🧭 Decisiones a largo y a corto plazo | Con intermediario: un punto central (N + M) |
+
+```
+LOTE 14. Cinco imágenes separadas, con el ESTILO BASE (horizontal 4:3):
+
+1) proc-6-aprovisionamiento.jpg
+Una granja entrega bidones de leche en la puerta de una quesería y la responsable de compras los recibe con el delantal puesto.
+
+2) proc-7-desarrollo.jpg
+Taller de diseño con tres versiones de una misma mochila sobre la mesa, de boceto en tela a acabada; una diseñadora coloca la última en un expositor de tienda.
+
+3) proc-8-devoluciones.jpg
+Mostrador de paquetería donde un cliente deja una caja abierta con unos zapatos; la empleada la pone en una estantería separada de color naranja, con otras cajas ya abiertas.
+
+4) red-sin-intermediario.jpg
+Vista desde arriba: tres fábricas arriba y cinco tiendas abajo. De cada fábrica sale una carretera hacia cada una de las cinco tiendas, y se cruzan formando una maraña llena de camiones.
+
+5) red-con-intermediario.jpg
+Vista desde arriba: tres fábricas arriba, un gran almacén en el centro y cinco tiendas abajo. Tres carreteras llegan al almacén y cinco salen de él, limpias y sin cruces.
 ```
 
 ## ♻️ Iconos que ya tienes y se reutilizan
