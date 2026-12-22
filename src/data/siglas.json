@@ -190,5 +190,23 @@
     "original": "Índice de rendimiento del proveedor",
     "traduccion": "índice de rendimiento del proveedor",
     "queEs": "Un número que dice cuánto te cuesta de verdad un proveedor. Lo mejor es 1."
+  },
+  {
+    "sigla": "PMP",
+    "original": "Precio medio ponderado",
+    "traduccion": "precio medio ponderado",
+    "queEs": "Un precio medio de todo lo comprado, teniendo en cuenta cuántas unidades se compraron a cada precio."
+  },
+  {
+    "sigla": "VOP",
+    "original": "Volumen óptimo de pedido",
+    "traduccion": "volumen óptimo de pedido",
+    "queEs": "La cantidad que conviene pedir cada vez para gastar lo mínimo entre pedir y guardar."
+  },
+  {
+    "sigla": "PVC",
+    "original": "Polyvinyl chloride",
+    "traduccion": "policloruro de vinilo",
+    "queEs": "Un plástico muy usado en tuberías. Los tubos ocupan mucho y pesan poco."
   }
 ]

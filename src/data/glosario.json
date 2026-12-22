@@ -508,5 +508,101 @@
     "termino": "Punto de pedido",
     "definicion": "Nivel de stock en el que se lanza un pedido de cantidad fija.",
     "apareceEn": "t2-2"
+  },
+  {
+    "id": "perecedero",
+    "termino": "Perecedero",
+    "definicion": "Producto con fecha de caducidad.",
+    "apareceEn": "t3-1"
+  },
+  {
+    "id": "obsolescencia-t3-1",
+    "termino": "Obsolescencia",
+    "definicion": "Pérdida de valor porque el producto se queda anticuado.",
+    "apareceEn": "t3-1"
+  },
+  {
+    "id": "sistema-abc",
+    "termino": "Sistema ABC",
+    "definicion": "Divide los productos en tres clases según su importancia.",
+    "apareceEn": "t3-1"
+  },
+  {
+    "id": "principio-de-pareto",
+    "termino": "Principio de Pareto",
+    "definicion": "La regla del 80/20: unos pocos concentran casi todo.",
+    "apareceEn": "t3-1"
+  },
+  {
+    "id": "almacenaje-en-bloque",
+    "termino": "Almacenaje en bloque",
+    "definicion": "Cargas apiladas unas sobre otras, sin estanterías.",
+    "apareceEn": "t3-1"
+  },
+  {
+    "id": "estanteria-dinamica",
+    "termino": "Estantería dinámica",
+    "definicion": "Con rodillos inclinados: entra por un lado y sale por el otro.",
+    "apareceEn": "t3-1"
+  },
+  {
+    "id": "productividad",
+    "termino": "Productividad",
+    "definicion": "Lo que se obtiene entre lo que se gasta.",
+    "apareceEn": "t3-1"
+  },
+  {
+    "id": "trazabilidad-t3-1",
+    "termino": "Trazabilidad",
+    "definicion": "Poder seguir el rastro de un producto por su lote.",
+    "apareceEn": "t3-1"
+  },
+  {
+    "id": "precio-medio-ponderado",
+    "termino": "Precio medio ponderado",
+    "definicion": "Valor total de las existencias entre las unidades totales.",
+    "apareceEn": "t3-1"
+  },
+  {
+    "id": "volumen-optimo-de-pedido",
+    "termino": "Volumen óptimo de pedido",
+    "definicion": "Cantidad que hace mínimo el gasto de pedir y guardar.",
+    "apareceEn": "t3-1"
+  },
+  {
+    "id": "stock-de-seguridad",
+    "termino": "Stock de seguridad",
+    "definicion": "(Consumo máximo − medio) × días de entrega.",
+    "apareceEn": "t3-1"
+  },
+  {
+    "id": "coste-de-rotura",
+    "termino": "Coste de rotura",
+    "definicion": "Lo que se pierde por no tener existencias.",
+    "apareceEn": "t3-1"
+  },
+  {
+    "id": "desviacion-tipica",
+    "termino": "Desviación típica",
+    "definicion": "Cuánto se alejan los datos de la media.",
+    "apareceEn": "t3-1"
+  },
+  {
+    "id": "nivel-de-servicio",
+    "termino": "Nivel de servicio",
+    "definicion": "Probabilidad de atender al cliente sin quedarse sin stock.",
+    "apareceEn": "t3-1"
+  },
+  {
+    "id": "cuadro-de-mando",
+    "termino": "Cuadro de mando",
+    "definicion": "Panel con los indicadores clave, a la vista.",
+    "apareceEn": "t3-1"
+  },
+  {
+    "id": "benchmarking",
+    "termino": "Benchmarking",
+    "definicion": "Compararse con otras empresas usando indicadores estándar.",
+    "apareceEn": "t3-1"
   }
 ]

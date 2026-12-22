@@ -1,0 +1,1278 @@
+{
+  "id": "t3-1-l4",
+  "numero": 4,
+  "titulo": "Control y gestión de existencias y costes",
+  "emoji": "🧮",
+  "guia": {
+    "aprenderas": [
+      "Cómo se valoran las existencias con FIFO, LIFO y precio medio ponderado.",
+      "Cuándo y cuánto pedir: punto de pedido y fórmula de Wilson.",
+      "Cómo se calcula el stock de seguridad.",
+      "Qué probabilidad hay de quedarse sin producto."
+    ],
+    "orden": [
+      "1️⃣ Organizar y valorar → pausa ☕",
+      "2️⃣ Cuándo y cuánto pedir → pausa ☕",
+      "3️⃣ Seguridad y costes de rotura → pausa ☕",
+      "4️⃣ Campana de Gauss → truco y test"
+    ],
+    "comoEstudiar": [
+      "Haz cada cuenta con calculadora antes de mirar el resultado. Es el apartado con más números."
+    ]
+  },
+  "bloques": [
+    {
+      "id": "t3-1-l4-organizar",
+      "tipo": "tarjetas",
+      "titulo": "Organizar y controlar las existencias",
+      "emoji": "🗂️",
+      "estado": "completo",
+      "paginas": "33–35",
+      "ideaClave": "Ubicar bien es un arte con tres metas: gastar poco, aprovechar el sitio y no estropear nada.",
+      "textoOficial": [],
+      "enCorto": [
+        "Influyen el número de referencias, su rotación y lo automatizado e informatizado que esté el almacén.",
+        "Las cuatro bases: buen reparto de las existencias, un sistema de extracción que las toque poco, trazabilidad por lotes y saber qué stock hace falta en cada momento."
+      ],
+      "concepto": {
+        "termino": "Trazabilidad por lotes",
+        "definicion": "Registrar el etiquetado y la información de cada lote para saber de dónde viene y dónde está.",
+        "claves": [
+          "de dónde viene y dónde está"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "💶",
+          "titulo": "Gastar poco al manejar",
+          "textoOficial": [],
+          "enCorto": [
+            "Sobre todo al extraer y preparar pedidos."
+          ],
+          "escena": "t3-1/org-manejo.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "📐",
+          "titulo": "Aprovechar el espacio",
+          "textoOficial": [],
+          "enCorto": [
+            "Usar toda la superficie y la altura."
+          ],
+          "escena": "t3-1/org-espacio.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "🌡️",
+          "titulo": "Respetar condiciones",
+          "textoOficial": [],
+          "enCorto": [
+            "Seguridad, productos incompatibles y temperatura."
+          ],
+          "escena": "t3-1/org-condiciones.jpg"
+        }
+      ],
+      "ejemplo": "Retiran un lote de yogures. Gracias a la trazabilidad, sabes en qué tiendas está en minutos.",
+      "ojo": "Trazabilidad = seguir el rastro. Si no hay lote registrado, no hay rastro.",
+      "rapida": {
+        "pregunta": "¿Qué permite la trazabilidad por lotes?",
+        "opciones": [
+          "Vender más caro",
+          "Eliminar los pasillos",
+          "Averiguar el origen del stock"
+        ],
+        "correctas": [
+          2
+        ],
+        "explicacion": "El registro sigue al producto por toda la cadena."
+      },
+      "puente": "Ya está ordenado. ¿Cuánto vale lo que tienes?"
+    },
+    {
+      "id": "t3-1-l4-metodos",
+      "tipo": "tarjetas",
+      "titulo": "FIFO, LIFO y precio medio ponderado",
+      "emoji": "⚖️",
+      "estado": "completo",
+      "paginas": "35–47",
+      "examen": true,
+      "siglas": [
+        "FIFO",
+        "LIFO",
+        "PMP"
+      ],
+      "ideaClave": "El mismo almacén vale distinto según qué unidades digas que han salido.",
+      "textoOficial": [],
+      "enCorto": [
+        "Ninguno es el mejor siempre: depende de la empresa.",
+        "El LIFO refleja menos beneficio cuando los precios suben, y en algunos países no se admite para los impuestos."
+      ],
+      "concepto": {
+        "termino": "Valoración de existencias",
+        "definicion": "Dar un precio a lo que sale y a lo que queda en el almacén, siguiendo un criterio fijo.",
+        "claves": [
+          "a lo que sale y a lo que queda"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "🥇",
+          "titulo": "FIFO",
+          "textoOficial": [],
+          "enCorto": [
+            "Primero en entrar, primero en salir. Ideal para lo que caduca o se queda viejo."
+          ],
+          "escena": "t3-1/val-fifo.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "🥈",
+          "titulo": "LIFO",
+          "textoOficial": [],
+          "enCorto": [
+            "Último en entrar, primero en salir. Interesa si los precios suben. No sirve para perecederos."
+          ],
+          "escena": "t3-1/val-lifo.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "⚖️",
+          "titulo": "Precio medio ponderado",
+          "textoOficial": [],
+          "enCorto": [
+            "Un único precio medio para todo. Va bien con productos iguales y duraderos, como los metales."
+          ],
+          "escena": "t3-1/val-pmp.jpg"
+        }
+      ],
+      "ejemplo": "En tu nevera usas FIFO: primero el yogur más viejo. Con la leña usas LIFO: coges la de arriba.",
+      "ojo": "Traduce la sigla y ya tienes la definición: First In, First Out y Last In, First Out.",
+      "rapida": {
+        "pregunta": "¿Qué método conviene a los productos perecederos?",
+        "opciones": [
+          "LIFO",
+          "FIFO",
+          "Cualquiera de los tres"
+        ],
+        "correctas": [
+          1
+        ],
+        "explicacion": "Sale antes lo que más tiempo lleva."
+      },
+      "puente": "Con números se ve la diferencia."
+    },
+    {
+      "id": "t3-1-l4-caso-valoracion",
+      "tipo": "tabla",
+      "titulo": "Caso resuelto: los jerséis",
+      "emoji": "👕",
+      "estado": "completo",
+      "paginas": "47–49",
+      "examen": true,
+      "siglas": [
+        "FIFO",
+        "LIFO",
+        "PMP"
+      ],
+      "ideaClave": "Las mismas compras y la misma venta dan tres resultados distintos.",
+      "textoOficial": [],
+      "enCorto": [
+        "Una empresa tiene 300 jerséis a 10 €, compra 150 a 9,50 € y luego 250 a 10,50 €. En total, 700 jerséis que valen 7.050 €. Vende 500 y le quedan 200.",
+        "FIFO: salen los 300 de 10 €, los 150 de 9,50 € y 50 de 10,50 €. Quedan 200 de 10,50 €.",
+        "LIFO: salen los 250 de 10,50 €, los 150 de 9,50 € y 100 de 10 €. Quedan 200 de 10 €.",
+        "PMP: 7.050 / 700 = 10,07 € por jersey, y quedan 200 a ese precio."
+      ],
+      "concepto": {
+        "termino": "Existencias finales",
+        "definicion": "Lo que queda en el almacén después de las ventas, valorado con el método elegido.",
+        "claves": [
+          "queda en el almacén",
+          "método elegido"
+        ]
+      },
+      "escena": "t3-1/jerseis.jpg",
+      "tabla": {
+        "columnas": [
+          "Método",
+          "Coste de los 500 vendidos",
+          "Valor de los 200 que quedan"
+        ],
+        "filas": [
+          [
+            "FIFO",
+            "4.950 €",
+            "2.100 €"
+          ],
+          [
+            "LIFO",
+            "5.050 €",
+            "2.000 €"
+          ],
+          [
+            "PMP",
+            "5.035,71 €",
+            "2.014,29 €"
+          ]
+        ]
+      },
+      "ejemplo": "Comprueba siempre la suma: vendido más lo que queda tiene que dar 7.050 € en los tres.",
+      "ojo": "Empieza por las unidades que quedan. En FIFO, las últimas compradas; en LIFO, las primeras.",
+      "rapida": {
+        "pregunta": "Compras 100 unidades a 2 € y 100 a 3 €. ¿Cuál es el precio medio ponderado?",
+        "opciones": [
+          "5 €",
+          "2,50 €",
+          "2 €"
+        ],
+        "correctas": [
+          1
+        ],
+        "explicacion": "(200 + 300) / 200 = 2,50 €."
+      },
+      "puente": "Ya sabes cuánto vale. Ahora, cuándo reponer.",
+      "pausa": [
+        {
+          "id": "pz-t31-4-caso-valoracion-1",
+          "tipo": "test",
+          "enunciado": "¿Qué significa LIFO?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Primero en entrar, primero en salir"
+            },
+            {
+              "id": "b",
+              "texto": "Precio medio de todo"
+            },
+            {
+              "id": "c",
+              "texto": "Último en entrar, primero en salir"
+            }
+          ],
+          "correcta": "c",
+          "explicacion": "Last In, First Out.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t31-4-caso-valoracion-2",
+          "tipo": "test",
+          "enunciado": "Tienes 10 unidades a 5 € y compras 10 a 7 €. Vendes 10 con FIFO. ¿Cuánto cuestan las vendidas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "50 €"
+            },
+            {
+              "id": "b",
+              "texto": "70 €"
+            },
+            {
+              "id": "c",
+              "texto": "60 €"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Salen las primeras: 10 × 5 €.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t31-4-caso-valoracion-3",
+          "tipo": "test",
+          "enunciado": "¿Para qué productos va bien el precio medio ponderado?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Homogéneos y de larga vida, como los metales"
+            },
+            {
+              "id": "b",
+              "texto": "Pescado fresco"
+            },
+            {
+              "id": "c",
+              "texto": "Moda de temporada"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Son iguales y cambian poco.",
+          "origen": "nexus"
+        }
+      ]
+    },
+    {
+      "id": "t3-1-l4-punto-pedido",
+      "tipo": "texto",
+      "titulo": "El punto de pedido",
+      "emoji": "🔔",
+      "estado": "completo",
+      "paginas": "49–50",
+      "examen": true,
+      "ideaClave": "Es la alarma del almacén: cuando el stock baja hasta ahí, se pide.",
+      "textoOficial": [],
+      "enCorto": [
+        "Se pide cuando las existencias son iguales o menores que ese nivel.",
+        "Si esperas más, puedes quedarte sin producto antes de que llegue el camión."
+      ],
+      "concepto": {
+        "termino": "Punto de pedido",
+        "definicion": "Nivel de existencias en el que hay que lanzar un pedido para no quedarse sin stock. Es el consumo durante la entrega más el stock mínimo.",
+        "claves": [
+          "lanzar un pedido",
+          "consumo durante la entrega más el stock mínimo"
+        ]
+      },
+      "escena": "t3-1/punto-pedido.jpg",
+      "ejemplo": "Gastas 10 cápsulas de café al día y el pedido tarda 3 días. Con 5 de reserva, pides cuando te quedan 35.",
+      "ojo": "Son dos sumandos: lo que gastarás mientras esperas y lo que guardas por si acaso.",
+      "rapida": {
+        "pregunta": "Gastas 20 unidades al día, el proveedor tarda 4 días y tu reserva es 30. ¿Cuándo pides?",
+        "opciones": [
+          "Al llegar a 110",
+          "Al llegar a 80",
+          "Al llegar a 30"
+        ],
+        "correctas": [
+          0
+        ],
+        "explicacion": "20 × 4 + 30 = 110."
+      },
+      "puente": "Hay tres sistemas para reponer."
+    },
+    {
+      "id": "t3-1-l4-sistemas",
+      "tipo": "tarjetas",
+      "titulo": "Tres sistemas de reposición",
+      "emoji": "🔁",
+      "estado": "completo",
+      "paginas": "50–58",
+      "examen": true,
+      "ideaClave": "O fijas la cantidad, o fijas la fecha, o no fijas ninguna de las dos.",
+      "textoOficial": [],
+      "enCorto": [
+        "En el sistema por cobertura se pide lo que falta para llegar al nivel máximo deseado."
+      ],
+      "concepto": {
+        "termino": "Sistema de reposición",
+        "definicion": "Regla que dice cuándo pedir y cuánto.",
+        "claves": [
+          "cuándo pedir y cuánto"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "📏",
+          "titulo": "A nivel",
+          "textoOficial": [],
+          "enCorto": [
+            "Pides al llegar al punto de pedido. La cantidad es siempre igual; el tiempo entre pedidos cambia."
+          ],
+          "escena": "t3-1/rep-nivel.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "🗓️",
+          "titulo": "Por cobertura",
+          "textoOficial": [],
+          "enCorto": [
+            "Pides cada cierto tiempo fijo. La cantidad cambia: lo que falte para llenar."
+          ],
+          "escena": "t3-1/rep-cobertura.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "🔀",
+          "titulo": "Mixto",
+          "textoOficial": [],
+          "enCorto": [
+            "Tiene en cuenta el máximo deseado y el consumo previsto. Cambian la cantidad y el momento."
+          ],
+          "escena": "t3-1/rep-mixto.jpg"
+        }
+      ],
+      "ejemplo": "Echar gasolina cuando se enciende la luz es a nivel. Llenar el depósito cada viernes es por cobertura.",
+      "ojo": "Nivel fija la cantidad. Cobertura fija el calendario.",
+      "rapida": {
+        "pregunta": "Pides cada 15 días lo que falte para llenar. ¿Qué sistema usas?",
+        "opciones": [
+          "Por cobertura",
+          "A nivel",
+          "Mixto"
+        ],
+        "correctas": [
+          0
+        ],
+        "explicacion": "El tiempo es fijo y la cantidad varía."
+      },
+      "puente": "¿Y cuál es la cantidad ideal?"
+    },
+    {
+      "id": "t3-1-l4-wilson",
+      "tipo": "pasos",
+      "titulo": "La fórmula de Wilson",
+      "emoji": "📐",
+      "estado": "completo",
+      "paginas": "54–56",
+      "examen": true,
+      "siglas": [
+        "VOP"
+      ],
+      "ideaClave": "El mejor pedido es el que iguala lo que cuesta pedir con lo que cuesta guardar.",
+      "textoOficial": [],
+      "enCorto": [
+        "Se llama volumen óptimo de pedido.",
+        "El caso del curso: se venden 20.000 sacos al año, cada pedido cuesta 32 €, guardar un saco cuesta 2 €, el proveedor tarda 5 días y la reserva son 100 sacos.",
+        "En el PDF, dentro de la raíz pone 200.000, pero es una errata: son 20.000."
+      ],
+      "concepto": {
+        "termino": "Volumen óptimo de pedido (VOP)",
+        "definicion": "Cantidad que hace mínimo el gasto total de pedir y guardar: raíz de (2 × demanda × coste de pedir / coste de guardar).",
+        "claves": [
+          "mínimo el gasto total de pedir y guardar"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "1️⃣",
+          "titulo": "Cuánto pedir",
+          "textoOficial": [],
+          "enCorto": [
+            "√(2 × 20.000 × 32 / 2) = √640.000 = 800 sacos."
+          ]
+        },
+        {
+          "id": "i2",
+          "emoji": "2️⃣",
+          "titulo": "Consumo en la entrega",
+          "textoOficial": [],
+          "enCorto": [
+            "20.000 / 365 × 5 = 274 sacos."
+          ]
+        },
+        {
+          "id": "i3",
+          "emoji": "3️⃣",
+          "titulo": "Punto de pedido",
+          "textoOficial": [],
+          "enCorto": [
+            "274 + 100 = 374 sacos."
+          ]
+        },
+        {
+          "id": "i4",
+          "emoji": "4️⃣",
+          "titulo": "Comprobar",
+          "textoOficial": [],
+          "enCorto": [
+            "Pedir: 25 pedidos × 32 € = 800 €. Guardar: 400 de media × 2 € = 800 €. Total: 1.600 €."
+          ]
+        }
+      ],
+      "ejemplo": "Si pidieras 400 cada vez, pedir te costaría 1.600 € y guardar 400 €: 2.000 € en total. Peor que con 800.",
+      "ojo": "Recuerda el orden: arriba, 2 por demanda por coste de pedir; abajo, coste de guardar. Y al final, la raíz.",
+      "rapida": {
+        "pregunta": "Demanda 1.000, pedir cuesta 20 € y guardar 4 €. ¿Cuál es el volumen óptimo?",
+        "opciones": [
+          "200",
+          "10.000",
+          "100"
+        ],
+        "correctas": [
+          2
+        ],
+        "explicacion": "√(2 × 1.000 × 20 / 4) = √10.000 = 100."
+      },
+      "puente": "Esa reserva de 100 tiene nombre: stock de seguridad.",
+      "pausa": [
+        {
+          "id": "pz-t31-4-wilson-1",
+          "tipo": "test",
+          "enunciado": "¿Qué dos partes suma el punto de pedido?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El consumo durante la entrega y el stock de seguridad"
+            },
+            {
+              "id": "b",
+              "texto": "La demanda anual y el beneficio"
+            },
+            {
+              "id": "c",
+              "texto": "El precio y el transporte"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Así aguantas hasta que llega el pedido.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t31-4-wilson-2",
+          "tipo": "test",
+          "enunciado": "¿Qué permanece constante en el sistema a nivel?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La cantidad pedida"
+            },
+            {
+              "id": "b",
+              "texto": "El precio"
+            },
+            {
+              "id": "c",
+              "texto": "El tiempo entre pedidos"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Lo que varía es el tiempo.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t31-4-wilson-3",
+          "tipo": "test",
+          "enunciado": "En el volumen óptimo de pedido, ¿qué dos costes se igualan?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El de comprar y el de vender"
+            },
+            {
+              "id": "b",
+              "texto": "El de luz y el de personal"
+            },
+            {
+              "id": "c",
+              "texto": "El de pedir y el de guardar"
+            }
+          ],
+          "correcta": "c",
+          "explicacion": "Ahí el total es mínimo.",
+          "origen": "nexus"
+        }
+      ]
+    },
+    {
+      "id": "t3-1-l4-seguridad",
+      "tipo": "tarjetas",
+      "titulo": "El stock de seguridad",
+      "emoji": "🛟",
+      "estado": "completo",
+      "paginas": "58–61",
+      "examen": true,
+      "ideaClave": "La demanda real nunca es exacta: el stock de seguridad cubre la diferencia.",
+      "textoOficial": [],
+      "enCorto": [
+        "Cubre dos cosas: retrasos del proveedor y ventas más altas de lo normal.",
+        "Tiene un precio: sube el stock medio, se adelanta el punto de pedido y crece el coste total.",
+        "Fórmula: (consumo máximo diario − consumo medio diario) × días de entrega."
+      ],
+      "concepto": {
+        "termino": "Stock de seguridad",
+        "definicion": "Parte del stock que se tiene por encima de lo normal para cubrir retrasos en las entregas y demandas más altas de lo habitual.",
+        "claves": [
+          "por encima de lo normal",
+          "retrasos",
+          "demandas más altas"
+        ]
+      },
+      "escena": "t3-1/stock-seguridad.jpg",
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "🛒",
+          "titulo": "Compras aporta",
+          "textoOficial": [],
+          "enCorto": [
+            "El tiempo para almacenar, transportar y entregar los materiales."
+          ]
+        },
+        {
+          "id": "i2",
+          "emoji": "🏭",
+          "titulo": "Producción aporta",
+          "textoOficial": [],
+          "enCorto": [
+            "El tiempo mínimo para fabricar."
+          ]
+        },
+        {
+          "id": "i3",
+          "emoji": "📈",
+          "titulo": "Ventas aporta",
+          "textoOficial": [],
+          "enCorto": [
+            "Los hábitos de los clientes y las previsiones."
+          ]
+        }
+      ],
+      "ejemplo": "Sueles gastar 10 al día, pero algún día 16. El proveedor tarda 5 días: (16 − 10) × 5 = 30 unidades.",
+      "ojo": "Máximo menos medio: es la sorpresa de un día. Multiplícala por los días que esperas.",
+      "rapida": {
+        "pregunta": "Consumo máximo 50, medio 40, entrega en 6 días. ¿Cuál es el stock de seguridad?",
+        "opciones": [
+          "240",
+          "300",
+          "60"
+        ],
+        "correctas": [
+          2
+        ],
+        "explicacion": "(50 − 40) × 6 = 60."
+      },
+      "puente": "¿Y qué pasa si aun así te quedas sin nada?"
+    },
+    {
+      "id": "t3-1-l4-rotura",
+      "tipo": "tarjetas",
+      "titulo": "Los costes de rotura",
+      "emoji": "💥",
+      "estado": "completo",
+      "paginas": "59–60",
+      "examen": true,
+      "ideaClave": "Quedarse sin producto cuesta mucho más que esa venta.",
+      "textoOficial": [],
+      "enCorto": [
+        "Se cuentan desde que se acaba el stock hasta que el proveedor vuelve a servir."
+      ],
+      "concepto": {
+        "termino": "Coste de rotura",
+        "definicion": "Lo que pierde la empresa cuando no puede atender la demanda por falta de existencias.",
+        "claves": [
+          "no puede atender la demanda"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "🏪",
+          "titulo": "Empresa comercial",
+          "textoOficial": [],
+          "enCorto": [
+            "Suma el margen que deja de ganar, los gastos que paga igual (personal, local) y lo más grave: perder al cliente."
+          ],
+          "escena": "t3-1/rot-comercial.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "🏭",
+          "titulo": "Empresa industrial",
+          "textoOficial": [],
+          "enCorto": [
+            "Suma el margen perdido y todo el sistema productivo parado: máquinas, operarios y electricidad."
+          ],
+          "escena": "t3-1/rot-industrial.jpg"
+        }
+      ],
+      "ejemplo": "No tienes el juguete de moda en diciembre. El niño lo compra en otra tienda y su madre ya no vuelve.",
+      "ojo": "En la comercial, lo peor es el cliente perdido. En la industrial, la fábrica parada.",
+      "rapida": {
+        "pregunta": "¿Cuál es el coste de rotura más grave en una empresa comercial?",
+        "opciones": [
+          "La luz de la tienda",
+          "Perder al cliente",
+          "El margen de una venta"
+        ],
+        "correctas": [
+          1
+        ],
+        "explicacion": "Un cliente que se va puede no volver."
+      },
+      "puente": "Juntemos todo en un caso completo."
+    },
+    {
+      "id": "t3-1-l4-caso-caucho",
+      "tipo": "pasos",
+      "titulo": "Caso completo: las bolas de golf",
+      "emoji": "⛳",
+      "estado": "completo",
+      "paginas": "62–67",
+      "examen": true,
+      "ideaClave": "Con cuatro datos se calcula todo: cuánto pedir, cuándo y con qué reserva.",
+      "textoOficial": [],
+      "enCorto": [
+        "Una fábrica necesita 30.000 kg de caucho al año. Cada pedido cuesta 150 €, guardar un kilo cuesta 0,50 € al año y el proveedor tarda 3 días. El consumo máximo diario es 190 kg y el medio, 100 kg."
+      ],
+      "concepto": {
+        "termino": "Periodo de revisión",
+        "definicion": "Días que pasan entre un pedido y el siguiente, cuando toca comprobar el stock.",
+        "claves": [
+          "entre un pedido y el siguiente"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "1️⃣",
+          "titulo": "Volumen óptimo",
+          "textoOficial": [],
+          "enCorto": [
+            "√(2 × 30.000 × 150 / 0,5) = 4.243 kg."
+          ]
+        },
+        {
+          "id": "i2",
+          "emoji": "2️⃣",
+          "titulo": "Pedidos al año",
+          "textoOficial": [],
+          "enCorto": [
+            "30.000 / 4.243 = 7 pedidos."
+          ]
+        },
+        {
+          "id": "i3",
+          "emoji": "3️⃣",
+          "titulo": "Cada cuánto",
+          "textoOficial": [],
+          "enCorto": [
+            "365 / 7 = 52 días."
+          ]
+        },
+        {
+          "id": "i4",
+          "emoji": "4️⃣",
+          "titulo": "Stock de seguridad",
+          "textoOficial": [],
+          "enCorto": [
+            "(190 − 100) × 3 = 270 kg."
+          ]
+        },
+        {
+          "id": "i5",
+          "emoji": "5️⃣",
+          "titulo": "Punto de pedido",
+          "textoOficial": [],
+          "enCorto": [
+            "30.000 / 365 × 3 + 270 = 516 kg."
+          ]
+        },
+        {
+          "id": "i6",
+          "emoji": "6️⃣",
+          "titulo": "Cuánto pedir si quedan 600 kg",
+          "textoOficial": [],
+          "enCorto": [
+            "Máximo: 516 + 4.243 = 4.759 kg. Pedido: 4.759 − 600 = 4.159 kg."
+          ]
+        }
+      ],
+      "ejemplo": "Es la misma receta para una panadería con su harina: cambia los datos y sigue los seis pasos.",
+      "ojo": "Sigue siempre el mismo orden: cantidad, número de pedidos, días, seguridad, punto de pedido y lo que falta.",
+      "rapida": {
+        "pregunta": "Si el nivel máximo es 4.759 kg y quedan 1.000 kg, ¿cuánto se pide?",
+        "opciones": [
+          "3.759 kg",
+          "4.759 kg",
+          "5.759 kg"
+        ],
+        "correctas": [
+          0
+        ],
+        "explicacion": "Se pide la diferencia: 4.759 − 1.000."
+      },
+      "puente": "Queda una pregunta: ¿qué riesgo hay de quedarse corto?",
+      "pausa": [
+        {
+          "id": "pz-t31-4-caso-caucho-1",
+          "tipo": "test",
+          "enunciado": "¿Qué dato aporta Ventas para calcular el stock de seguridad?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Los hábitos de los clientes y la previsión de demanda"
+            },
+            {
+              "id": "b",
+              "texto": "El tiempo de fabricación"
+            },
+            {
+              "id": "c",
+              "texto": "El tiempo de transporte"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Compras y Producción aportan los tiempos.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t31-4-caso-caucho-2",
+          "tipo": "test",
+          "enunciado": "¿Qué provoca tener más stock de seguridad?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Más coste de almacenamiento"
+            },
+            {
+              "id": "b",
+              "texto": "Menos inventario medio"
+            },
+            {
+              "id": "c",
+              "texto": "Que desaparezca el punto de pedido"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Es el precio de estar cubierto.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t31-4-caso-caucho-3",
+          "tipo": "test",
+          "enunciado": "Si haces 5 pedidos al año, ¿cada cuántos días pides?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "73"
+            },
+            {
+              "id": "b",
+              "texto": "365"
+            },
+            {
+              "id": "c",
+              "texto": "52"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "365 / 5 = 73.",
+          "origen": "nexus"
+        }
+      ]
+    },
+    {
+      "id": "t3-1-l4-gauss",
+      "tipo": "tabla",
+      "titulo": "La campana de Gauss",
+      "emoji": "🔔",
+      "estado": "completo",
+      "paginas": "67–72",
+      "ideaClave": "Lo normal pasa casi siempre y lo raro, casi nunca: la campana le pone números.",
+      "textoOficial": [],
+      "enCorto": [
+        "Es simétrica: a cada lado de la media queda la mitad de los casos.",
+        "Para comparar cualquier caso se convierte en Z: (valor − media) / desviación típica.",
+        "Las probabilidades se miran en una tabla o en una hoja de cálculo."
+      ],
+      "concepto": {
+        "termino": "Distribución normal",
+        "definicion": "Curva con forma de campana en la que la mayoría de los casos está cerca de la media. Se define con dos valores: la media y la desviación típica.",
+        "claves": [
+          "cerca de la media",
+          "la media y la desviación típica"
+        ]
+      },
+      "escena": "t3-1/gauss.jpg",
+      "tabla": {
+        "columnas": [
+          "Distancia a la media",
+          "Casos que caben dentro"
+        ],
+        "filas": [
+          [
+            "1 desviación típica",
+            "68 %"
+          ],
+          [
+            "2 desviaciones típicas",
+            "95 %"
+          ],
+          [
+            "3 desviaciones típicas",
+            "99 %"
+          ]
+        ]
+      },
+      "ejemplo": "Si una tienda vende de media 100 panes con una desviación de 10, 95 de cada 100 días venderá entre 80 y 120.",
+      "ojo": "La media dice dónde está el centro; la desviación, cuánto se abre la campana.",
+      "rapida": {
+        "pregunta": "¿Qué dos valores definen una distribución normal?",
+        "opciones": [
+          "La media y la desviación típica",
+          "El máximo y el mínimo",
+          "El precio y la cantidad"
+        ],
+        "correctas": [
+          0
+        ],
+        "explicacion": "Con esos dos queda dibujada la curva."
+      },
+      "puente": "Y ahora, el riesgo de rotura."
+    },
+    {
+      "id": "t3-1-l4-riesgo",
+      "tipo": "pasos",
+      "titulo": "Calcular el riesgo de rotura",
+      "emoji": "🎲",
+      "estado": "completo",
+      "paginas": "72–80",
+      "examen": true,
+      "ideaClave": "Hay rotura cuando se pide más de lo que hay en el punto de pedido.",
+      "textoOficial": [],
+      "enCorto": [
+        "El caso: la demanda de 10 periodos suma 1.670 unidades, así que la media es 167. La desviación típica es 27,59. El punto de pedido es 190.",
+        "⚠️ El PDF da aquí un resultado que no cuadra. La tabla del curso dice 0,2967, pero ese número es la parte entre la media y Z, no el riesgo. El riesgo es lo que queda a la derecha: 0,5 − 0,2967 = 0,2033.",
+        "Lo que pone el curso: riesgo del 29,67 %, nivel de servicio del 70,33 % y, para un riesgo del 5 %, Z = 0,12 y un punto de pedido de 170. No puede ser: con 170 tendrías menos reserva que con 190 y más riesgo, no menos.",
+        "Si te lo preguntan en la plataforma, recuerda qué cifras usa el PDF."
+      ],
+      "concepto": {
+        "termino": "Nivel de servicio",
+        "definicion": "Probabilidad de atender al cliente sin quedarse sin stock. Es 1 menos el riesgo de rotura.",
+        "claves": [
+          "atender al cliente",
+          "1 menos el riesgo de rotura"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "1️⃣",
+          "titulo": "Media",
+          "textoOficial": [],
+          "enCorto": [
+            "1.670 / 10 = 167 unidades."
+          ]
+        },
+        {
+          "id": "i2",
+          "emoji": "2️⃣",
+          "titulo": "Desviación típica",
+          "textoOficial": [],
+          "enCorto": [
+            "√(286.500 / 10 − 167²) = √761 = 27,59."
+          ]
+        },
+        {
+          "id": "i3",
+          "emoji": "3️⃣",
+          "titulo": "Pasar a Z",
+          "textoOficial": [],
+          "enCorto": [
+            "(190 − 167) / 27,59 = 0,83."
+          ]
+        },
+        {
+          "id": "i4",
+          "emoji": "4️⃣",
+          "titulo": "Riesgo de rotura",
+          "textoOficial": [],
+          "enCorto": [
+            "0,5 − 0,2967 = 0,2033, es decir, un 20,33 %."
+          ]
+        },
+        {
+          "id": "i5",
+          "emoji": "5️⃣",
+          "titulo": "Nivel de servicio",
+          "textoOficial": [],
+          "enCorto": [
+            "1 − 0,2033 = 0,7967: un 79,67 %."
+          ]
+        },
+        {
+          "id": "i6",
+          "emoji": "6️⃣",
+          "titulo": "Si solo aceptas un 5 % de riesgo",
+          "textoOficial": [],
+          "enCorto": [
+            "Z = 1,645. Punto de pedido: 167 + 1,645 × 27,59 = 212 unidades."
+          ]
+        }
+      ],
+      "ejemplo": "Subir la alarma de 190 a 212 unidades baja el riesgo de 1 de cada 5 veces a 1 de cada 20.",
+      "ojo": "Comprueba siempre el sentido: para tener menos riesgo, el punto de pedido tiene que subir.",
+      "rapida": {
+        "pregunta": "Si el riesgo de rotura es del 10 %, ¿cuál es el nivel de servicio?",
+        "opciones": [
+          "10 %",
+          "90 %",
+          "50 %"
+        ],
+        "correctas": [
+          1
+        ],
+        "explicacion": "1 − 0,10 = 0,90."
+      }
+    }
+  ],
+  "resumen": [
+    "Organizar bien es gastar poco en manejar, aprovechar el espacio y respetar las condiciones de cada producto.",
+    "FIFO saca lo más antiguo, LIFO lo más reciente y el PMP usa un precio medio.",
+    "El punto de pedido es el consumo durante el plazo de entrega más el stock de seguridad.",
+    "La fórmula de Wilson da la cantidad óptima de cada pedido.",
+    "El stock de seguridad es la diferencia entre el consumo máximo y el medio, por los días de entrega.",
+    "La campana de Gauss permite calcular el riesgo de rotura."
+  ],
+  "chuleta": [
+    {
+      "emoji": "🥇",
+      "concepto": "FIFO",
+      "clave": "⏳ Sale lo más antiguo"
+    },
+    {
+      "emoji": "🥈",
+      "concepto": "LIFO",
+      "clave": "🆕 Sale lo más nuevo"
+    },
+    {
+      "emoji": "⚖️",
+      "concepto": "PMP",
+      "clave": "➕ Valor total ➗ unidades totales"
+    },
+    {
+      "emoji": "🔔",
+      "concepto": "Punto de pedido",
+      "clave": "🚚 Consumo en la entrega ➕ 🛟 seguridad"
+    },
+    {
+      "emoji": "📐",
+      "concepto": "Wilson",
+      "clave": "√ (2 ✖️ demanda ✖️ coste de pedir ➗ coste de guardar)"
+    },
+    {
+      "emoji": "🛟",
+      "concepto": "Stock de seguridad",
+      "clave": "(máximo ➖ medio) ✖️ días de entrega"
+    },
+    {
+      "emoji": "📏",
+      "concepto": "A nivel",
+      "clave": "📦 Misma cantidad · 📅 distinta fecha"
+    },
+    {
+      "emoji": "🗓️",
+      "concepto": "Por cobertura",
+      "clave": "📅 Misma fecha · 📦 distinta cantidad"
+    },
+    {
+      "emoji": "🔔",
+      "concepto": "Campana",
+      "clave": "68 % ➜ 95 % ➜ 99 %"
+    }
+  ],
+  "repaso": [
+    {
+      "id": "t31-4-r1",
+      "tipo": "test",
+      "enunciado": "¿Qué método saca primero lo que lleva más tiempo?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "FIFO"
+        },
+        {
+          "id": "b",
+          "texto": "PMP"
+        },
+        {
+          "id": "c",
+          "texto": "LIFO"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Primero en entrar, primero en salir.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t31-4-r2",
+      "tipo": "test",
+      "enunciado": "¿Cuándo interesa el LIFO?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Cuando los precios de compra van subiendo"
+        },
+        {
+          "id": "b",
+          "texto": "Cuando la ley lo exige siempre"
+        },
+        {
+          "id": "c",
+          "texto": "Cuando los productos caducan"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Reduce el valor del inventario que queda. No sirve para perecederos.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t31-4-r3",
+      "tipo": "test",
+      "enunciado": "100 unidades a 4 € y 300 a 6 €. ¿Cuál es el precio medio ponderado?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5 €"
+        },
+        {
+          "id": "b",
+          "texto": "6 €"
+        },
+        {
+          "id": "c",
+          "texto": "5,50 €"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "(400 + 1.800) / 400 = 5,50 €.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t31-4-r4",
+      "tipo": "test",
+      "enunciado": "Gastas 15 al día, el proveedor tarda 6 días y tu reserva es 40. ¿Cuál es el punto de pedido?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "90"
+        },
+        {
+          "id": "b",
+          "texto": "55"
+        },
+        {
+          "id": "c",
+          "texto": "130"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "15 × 6 + 40 = 130.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t31-4-r5",
+      "tipo": "test",
+      "enunciado": "¿Qué cambia entre pedidos en el sistema por cobertura?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El tiempo"
+        },
+        {
+          "id": "b",
+          "texto": "La cantidad"
+        },
+        {
+          "id": "c",
+          "texto": "Nada"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "El tiempo es fijo y se pide lo que falta.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t31-4-r6",
+      "tipo": "test",
+      "enunciado": "Demanda 800, pedir cuesta 25 € y guardar 4 €. ¿Volumen óptimo?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "200"
+        },
+        {
+          "id": "b",
+          "texto": "100"
+        },
+        {
+          "id": "c",
+          "texto": "50"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "√(2 × 800 × 25 / 4) = √10.000 = 100.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t31-4-r7",
+      "tipo": "test",
+      "enunciado": "Consumo máximo 30, medio 22, entrega en 5 días. ¿Stock de seguridad?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "150"
+        },
+        {
+          "id": "b",
+          "texto": "110"
+        },
+        {
+          "id": "c",
+          "texto": "40"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "(30 − 22) × 5 = 40.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t31-4-r8",
+      "tipo": "test",
+      "enunciado": "¿Qué añade la rotura en una empresa industrial?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Menos gastos de personal"
+        },
+        {
+          "id": "b",
+          "texto": "Más clientes"
+        },
+        {
+          "id": "c",
+          "texto": "El coste de todo el sistema productivo parado"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "Máquinas, operarios y electricidad siguen costando.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t31-4-r9",
+      "tipo": "test",
+      "enunciado": "¿Qué parte de los casos queda a menos de una desviación típica de la media?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El 99 %"
+        },
+        {
+          "id": "b",
+          "texto": "El 68 %"
+        },
+        {
+          "id": "c",
+          "texto": "El 95 %"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Con dos es el 95 % y con tres, el 99 %.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t31-4-r10",
+      "tipo": "test",
+      "enunciado": "Para reducir el riesgo de rotura, el punto de pedido debe…",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Quedarse igual"
+        },
+        {
+          "id": "b",
+          "texto": "Subir"
+        },
+        {
+          "id": "c",
+          "texto": "Bajar"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Más reserva, menos riesgo.",
+      "origen": "nexus"
+    }
+  ]
+}

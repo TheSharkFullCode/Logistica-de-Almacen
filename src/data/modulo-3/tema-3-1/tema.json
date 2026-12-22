@@ -1,0 +1,23 @@
+{
+  "id": "t3-1",
+  "codigo": "3.1",
+  "titulo": "Organización y gestión general del almacén",
+  "emoji": "📊",
+  "estado": "completo",
+  "mapa": "ilu-mapa-t3-1",
+  "objetivos": [
+    "Clasificar los productos y aplicar el sistema ABC.",
+    "Elegir técnicas para aprovechar el espacio: sin pasillos, dinámicas, push-back o automáticas.",
+    "Explicar cómo se aumenta la productividad.",
+    "Valorar existencias con FIFO, LIFO y PMP.",
+    "Calcular punto de pedido, volumen óptimo, stock de seguridad y riesgo de rotura.",
+    "Interpretar un cuadro de mando y sus diez métricas."
+  ],
+  "cierre": {
+    "textoOficial": [],
+    "enCorto": [
+      "Has completado el tema 3.1: 1️⃣ clasificar, 2️⃣ aprovechar el espacio, 3️⃣ ser productivo, 4️⃣ controlar existencias y 5️⃣ medir con indicadores.",
+      "Repasa las tarjetas y haz el test del tema para seguir."
+    ]
+  }
+}

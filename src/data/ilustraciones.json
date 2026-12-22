@@ -1231,5 +1231,42 @@
         "color": "rosa"
       }
     ]
+  },
+  {
+    "id": "ilu-mapa-t3-1",
+    "tipo": "flujo",
+    "titulo": "Mapa del tema 3.1",
+    "nodos": [
+      {
+        "emoji": "🏷️",
+        "texto": "1. Clasificar",
+        "detalle": "Estado, durabilidad, medida, rotación y ABC",
+        "color": "verde"
+      },
+      {
+        "emoji": "📐",
+        "texto": "2. Espacio",
+        "detalle": "Menos pasillos, más capacidad",
+        "color": "cian"
+      },
+      {
+        "emoji": "🚀",
+        "texto": "3. Productividad",
+        "detalle": "Más salida con menos entrada",
+        "color": "naranja"
+      },
+      {
+        "emoji": "🧮",
+        "texto": "4. Existencias",
+        "detalle": "Valorar, pedir a tiempo y tener reserva",
+        "color": "morado"
+      },
+      {
+        "emoji": "🎛️",
+        "texto": "5. Indicadores",
+        "detalle": "Medir para mejorar",
+        "color": "azul"
+      }
+    ]
   }
 ]

@@ -125,7 +125,14 @@
       "semanasTest": [
         5
       ],
-      "temas": []
+      "temas": [
+        {
+          "id": "t3-1",
+          "codigo": "3.1",
+          "titulo": "Organización y gestión general del almacén",
+          "estado": "completo"
+        }
+      ]
     }
   ]
 }

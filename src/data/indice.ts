@@ -31,6 +31,12 @@ import tema22Json from './modulo-2/tema-2-2/tema.json';
 import t22a1 from './modulo-2/tema-2-2/apartado-1.json';
 import t22a2 from './modulo-2/tema-2-2/apartado-2.json';
 import t22a3 from './modulo-2/tema-2-2/apartado-3.json';
+import tema31Json from './modulo-3/tema-3-1/tema.json';
+import t31a1 from './modulo-3/tema-3-1/apartado-1.json';
+import t31a2 from './modulo-3/tema-3-1/apartado-2.json';
+import t31a3 from './modulo-3/tema-3-1/apartado-3.json';
+import t31a4 from './modulo-3/tema-3-1/apartado-4.json';
+import t31a5 from './modulo-3/tema-3-1/apartado-5.json';
 import operacionesJson from './materiales/operaciones-almacen.json';
 import sgaJson from './materiales/sga-datatec.json';
 import manutencionJson from './materiales/equipos-manutencion.json';
@@ -51,6 +57,7 @@ export const temas: Tema[] = [
   { ...(tema13Json as Omit<Tema, 'apartados'>), apartados: [t13a1, t13a2] as Apartado[] },
   { ...(tema21Json as Omit<Tema, 'apartados'>), apartados: [t21a1, t21a2] as Apartado[] },
   { ...(tema22Json as Omit<Tema, 'apartados'>), apartados: [t22a1, t22a2, t22a3] as Apartado[] },
+  { ...(tema31Json as Omit<Tema, 'apartados'>), apartados: [t31a1, t31a2, t31a3, t31a4, t31a5] as Apartado[] },
 ];
 
 export const materiales = [operacionesJson, sgaJson, manutencionJson, codificacionJson] as MaterialExtra[];

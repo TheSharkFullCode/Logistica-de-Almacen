@@ -9,7 +9,7 @@ Un commit por fase. El módulo 1 no cambia.
 | 1 | 🎨 **Aula nueva:** pantalla despejada, ambiente por módulo y piezas nuevas | ✅ |
 | 2 | 🚚 **Tema 2.1** montado (16 secciones, 5 pausas, 19 preguntas de test) | ✅ |
 | 3 | 📦 **Tema 2.2** (24 secciones, 6 pausas, 22 preguntas de test, 11 lotes de imágenes) | ✅ |
-| 4 | 📊 **Tema 3.1** (108 págs.) | ⬜ |
+| 4 | 📊 **Tema 3.1** (30 secciones, 5 pausas, 31 preguntas de test, 12 lotes de imágenes) | ✅ |
 | 5 | 🧑‍🤝‍🧑 **Tema 3.2** (64 págs.) | ⬜ |
 | 6 | 🦺 **Tema 3.3** (28 págs.) | ⬜ |
 | 7 | 🖼️ Imágenes en su carpeta: 2.1 (`PROMPTS_NANO_BANANA_TEMA_2_1.md`) y 1.3 (`INFORME_GEMINI_TEMA_1_3.md`) | ⬜ |

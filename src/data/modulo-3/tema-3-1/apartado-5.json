@@ -1,0 +1,696 @@
+{
+  "id": "t3-1-l5",
+  "numero": 5,
+  "titulo": "El cuadro de mando del almacén y el uso de indicadores para la gestión",
+  "emoji": "🎛️",
+  "guia": {
+    "aprenderas": [
+      "Qué es un cuadro de mando y para qué sirve.",
+      "Qué hace bueno a un indicador.",
+      "Las diez métricas del almacén, con su fórmula."
+    ],
+    "orden": [
+      "1️⃣ Cuadro de mando, objetivos e indicadores → pausa ☕",
+      "2️⃣ Las 10 métricas → truco y test"
+    ],
+    "comoEstudiar": [
+      "No memorices las fórmulas: casi todas son una división. Piensa qué va arriba y qué va abajo."
+    ]
+  },
+  "bloques": [
+    {
+      "id": "t3-1-l5-cuadro",
+      "tipo": "texto",
+      "titulo": "Qué es un cuadro de mando",
+      "emoji": "🎛️",
+      "estado": "completo",
+      "paginas": "81–83",
+      "examen": true,
+      "siglas": [
+        "KPI"
+      ],
+      "ideaClave": "Lo que no se puede medir no se puede controlar.",
+      "textoOficial": [],
+      "enCorto": [
+        "Medir también cambia cómo trabaja la gente, porque sabe qué se valora.",
+        "Mirar solo el dinero se queda corto: no enseña qué habilidades hay que mejorar."
+      ],
+      "concepto": {
+        "termino": "Cuadro de mando",
+        "definicion": "Herramienta que muestra de un vistazo cómo va el negocio en un momento dado, con indicadores y gráficos.",
+        "claves": [
+          "de un vistazo",
+          "indicadores y gráficos"
+        ]
+      },
+      "escena": "t3-1/cuadro-mando.jpg",
+      "ejemplo": "El salpicadero del coche: velocidad, gasolina y temperatura. No ves el motor, pero sabes cómo va.",
+      "ojo": "Piensa en el salpicadero: pocos datos, los importantes y a la vista.",
+      "rapida": {
+        "pregunta": "¿De qué se compone un cuadro de mando?",
+        "opciones": [
+          "Indicadores clave",
+          "Representación gráfica",
+          "La lista de todas las facturas"
+        ],
+        "correctas": [
+          0,
+          1
+        ],
+        "explicacion": "Tiene que entenderse de un vistazo."
+      },
+      "puente": "Antes de montarlo, hay que saber qué se quiere conseguir."
+    },
+    {
+      "id": "t3-1-l5-objetivos",
+      "tipo": "tarjetas",
+      "titulo": "Los objetivos más comunes",
+      "emoji": "🎯",
+      "estado": "completo",
+      "paginas": "83–88",
+      "examen": true,
+      "ideaClave": "Primero el objetivo y después el indicador, nunca al revés.",
+      "textoOficial": [],
+      "enCorto": [
+        "En el PDF, el primer objetivo se titula «Almacenaje sin pasillos», pero el texto habla de reducir desperdicios. Aquí lleva el nombre que le corresponde."
+      ],
+      "concepto": {
+        "termino": "Objetivo del cuadro de mando",
+        "definicion": "Mejora concreta que se quiere lograr en el almacén y que se comprueba con indicadores.",
+        "claves": [
+          "Mejora concreta",
+          "se comprueba con indicadores"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "🗑️",
+          "titulo": "Reducir el desperdicio",
+          "textoOficial": [],
+          "enCorto": [
+            "Daños, trabajo repetido, mal uso de los equipos y errores al enviar o recibir."
+          ],
+          "escena": "t3-1/obj-desperdicio.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "⏱️",
+          "titulo": "Reducir los tiempos",
+          "textoOficial": [],
+          "enCorto": [
+            "Fabricar y entregar antes. Los almacenes regionales ayudan, si de verdad salen pedidos de ellos."
+          ],
+          "escena": "t3-1/obj-tiempos.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "🤸",
+          "titulo": "Responder con flexibilidad",
+          "textoOficial": [],
+          "enCorto": [
+            "Hacer más que enviar, recibir y guardar: etiquetar, montar o embalar a última hora, y dar información al momento."
+          ],
+          "escena": "t3-1/obj-flexible.jpg"
+        },
+        {
+          "id": "i4",
+          "emoji": "💶",
+          "titulo": "Bajar el coste por unidad",
+          "textoOficial": [],
+          "enCorto": [
+            "Mover más en cada viaje y acercar lo más vendido a la zona de picking."
+          ],
+          "escena": "t3-1/obj-coste.jpg"
+        }
+      ],
+      "ejemplo": "Si mueves 4 palés en 4 viajes y pasas a 2 viajes, el coste de cada palé baja casi a la mitad.",
+      "ojo": "Acuérdate de los cuatro con esta idea: menos basura, menos espera, más cintura y menos gasto.",
+      "rapida": {
+        "pregunta": "¿Cómo se reduce el coste de mover cada unidad?",
+        "opciones": [
+          "Acercando lo más demandado al picking",
+          "Haciendo más viajes con menos carga",
+          "Llevando más carga en cada viaje"
+        ],
+        "correctas": [
+          0,
+          2
+        ],
+        "explicacion": "Más viajes encarecen cada unidad."
+      },
+      "puente": "Eso se mide con los KPI."
+    },
+    {
+      "id": "t3-1-l5-kpi",
+      "tipo": "tarjetas",
+      "titulo": "Cómo es un buen KPI",
+      "emoji": "🔑",
+      "estado": "completo",
+      "paginas": "88–93",
+      "examen": true,
+      "siglas": [
+        "KPI"
+      ],
+      "ideaClave": "Un buen indicador no solo informa: te dice qué hacer.",
+      "textoOficial": [],
+      "enCorto": [
+        "Miden todos los procesos: recepción, almacenaje, inventario, despacho, distribución, entrega, facturación e información."
+      ],
+      "concepto": {
+        "termino": "KPI",
+        "definicion": "Medida de rendimiento que se puede contar y que permite evaluar cómo va un proceso logístico.",
+        "claves": [
+          "se puede contar",
+          "evaluar cómo va un proceso"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "🧭",
+          "titulo": "Ligado a la estrategia",
+          "textoOficial": [],
+          "enCorto": [
+            "A la misión, la visión y lo que hace competitiva a la empresa."
+          ],
+          "escena": "t3-1/kpi-estrategia.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "🛠️",
+          "titulo": "Centrado en el método",
+          "textoOficial": [],
+          "enCorto": [
+            "Mira cómo se consigue el resultado, más que el resultado."
+          ],
+          "escena": "t3-1/kpi-metodo.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "🏃",
+          "titulo": "Que lleve a actuar",
+          "textoOficial": [],
+          "enCorto": [
+            "La gente puede mejorarlo con su trabajo."
+          ],
+          "escena": "t3-1/kpi-accion.jpg"
+        },
+        {
+          "id": "i4",
+          "emoji": "📊",
+          "titulo": "Comparable",
+          "textoOficial": [],
+          "enCorto": [
+            "Coherente y estándar, para compararse con otras empresas: eso es el benchmarking."
+          ],
+          "escena": "t3-1/kpi-comparar.jpg"
+        }
+      ],
+      "ejemplo": "«Mejorar» no es un KPI. «Pedidos entregados a tiempo, en porcentaje» sí.",
+      "ojo": "Pregúntate dos cosas: ¿se puede contar?, ¿puedo hacer algo para cambiarlo?",
+      "rapida": {
+        "pregunta": "¿Para qué conviene que los indicadores sean estándar?",
+        "opciones": [
+          "Para que nadie los entienda",
+          "Para no tener que medir",
+          "Para compararse con otras organizaciones"
+        ],
+        "correctas": [
+          2
+        ],
+        "explicacion": "Esa comparación se llama benchmarking."
+      },
+      "puente": "¿Y cómo se usan para mejorar?"
+    },
+    {
+      "id": "t3-1-l5-mejora",
+      "tipo": "pasos",
+      "titulo": "Los KPI y la mejora continua",
+      "emoji": "🔄",
+      "estado": "completo",
+      "paginas": "93–96",
+      "examen": true,
+      "ideaClave": "Medir una vez no sirve: hay que repetir el ciclo.",
+      "textoOficial": [],
+      "enCorto": [
+        "Según el curso, almacenar y distribuir cuesta de media el 2,3 % de las ventas.",
+        "Lo ideal es fijar objetivos y compararlos cada mes con los datos reales."
+      ],
+      "concepto": {
+        "termino": "Mejora continua",
+        "definicion": "Ciclo que se repite: fijar un estándar, medir, comparar y corregir.",
+        "claves": [
+          "se repite",
+          "fijar un estándar, medir, comparar y corregir"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "🎯",
+          "titulo": "Fijar el estándar",
+          "textoOficial": [],
+          "enCorto": [
+            "Qué se considera un buen resultado."
+          ]
+        },
+        {
+          "id": "i2",
+          "emoji": "👀",
+          "titulo": "Seguir el proceso",
+          "textoOficial": [],
+          "enCorto": [
+            "Medir lo que pasa de verdad."
+          ]
+        },
+        {
+          "id": "i3",
+          "emoji": "⚖️",
+          "titulo": "Comparar",
+          "textoOficial": [],
+          "enCorto": [
+            "El resultado con el estándar."
+          ]
+        },
+        {
+          "id": "i4",
+          "emoji": "🔧",
+          "titulo": "Corregir",
+          "textoOficial": [],
+          "enCorto": [
+            "Buscar la causa de la desviación y actuar."
+          ]
+        }
+      ],
+      "ejemplo": "Quieres servir el 98 % a tiempo. En enero haces el 94 %. Descubres que falla la ruta sur y la cambias.",
+      "ojo": "Si no hay estándar, no hay con qué comparar: por eso es el primer paso.",
+      "rapida": {
+        "pregunta": "¿Qué se hace si el resultado se desvía del estándar?",
+        "opciones": [
+          "Buscar las causas y corregir",
+          "Dejar de medir",
+          "Cambiar de almacén"
+        ],
+        "correctas": [
+          0
+        ],
+        "explicacion": "Es el cuarto paso del ciclo."
+      },
+      "puente": "Vamos con las diez métricas.",
+      "pausa": [
+        {
+          "id": "pz-t31-5-mejora-1",
+          "tipo": "test",
+          "enunciado": "¿Qué es un cuadro de mando?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Una herramienta que muestra de un vistazo cómo va el negocio"
+            },
+            {
+              "id": "b",
+              "texto": "Un listado de proveedores"
+            },
+            {
+              "id": "c",
+              "texto": "Un panel eléctrico"
+            }
+          ],
+          "correcta": "a",
+          "explicacion": "Usa indicadores y gráficos.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t31-5-mejora-2",
+          "tipo": "test",
+          "enunciado": "¿Cuál es el primer paso al implantar un cuadro de mando?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Contratar a un auditor"
+            },
+            {
+              "id": "b",
+              "texto": "Identificar los objetivos"
+            },
+            {
+              "id": "c",
+              "texto": "Comprar pantallas"
+            }
+          ],
+          "correcta": "b",
+          "explicacion": "Sin objetivo no se sabe qué medir.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t31-5-mejora-3",
+          "tipo": "test",
+          "enunciado": "¿En qué debe centrarse más un KPI, según el curso?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Solo en el beneficio"
+            },
+            {
+              "id": "b",
+              "texto": "En el método para lograr los resultados"
+            },
+            {
+              "id": "c",
+              "texto": "En los colores del gráfico"
+            }
+          ],
+          "correcta": "b",
+          "explicacion": "Más en el cómo que en el resultado.",
+          "origen": "nexus"
+        }
+      ]
+    },
+    {
+      "id": "t3-1-l5-metricas-inventario",
+      "tipo": "tabla",
+      "titulo": "Métricas de entregas e inventario",
+      "emoji": "📦",
+      "estado": "completo",
+      "paginas": "97–102",
+      "examen": true,
+      "ideaClave": "Cinco divisiones para saber si lo que entra y lo que guardas está bien.",
+      "textoOficial": [],
+      "enCorto": [
+        "Dos nombres del curso despistan: «entregas perfectamente recibidas» y «exactitud» se calculan con lo que falla, así que cuanto más bajas, mejor.",
+        "Una rotación alta es buena; una duración alta, no."
+      ],
+      "concepto": {
+        "termino": "Rotación de la mercancía",
+        "definicion": "Número de veces que se recupera con las ventas el dinero metido en inventario.",
+        "claves": [
+          "Número de veces",
+          "dinero metido en inventario"
+        ]
+      },
+      "tabla": {
+        "columnas": [
+          "Métrica",
+          "Fórmula",
+          "Qué buscas"
+        ],
+        "filas": [
+          [
+            "Entregas perfectamente recibidas",
+            "Pedidos rechazados / órdenes recibidas × 100",
+            "Que sea bajo"
+          ],
+          [
+            "Rotación",
+            "Ventas acumuladas / inventario promedio",
+            "Que sea alta"
+          ],
+          [
+            "Duración (días)",
+            "Inventario final / ventas promedio × 30",
+            "Que sea baja"
+          ],
+          [
+            "Vejez",
+            "(Dañadas + obsoletas + vencidas) / disponibles × 100",
+            "Que sea baja"
+          ],
+          [
+            "Exactitud",
+            "Valor de la diferencia / valor total × 100",
+            "Que sea bajo"
+          ]
+        ]
+      },
+      "ejemplo": "Vendes 120.000 € al año y tienes de media 20.000 € en stock: rotación de 6. Recuperas el dinero 6 veces.",
+      "ojo": "Antes de decidir si un número es bueno, mira qué hay arriba: si son fallos, quieres que baje.",
+      "rapida": {
+        "pregunta": "Ventas de 50.000 € e inventario medio de 10.000 €. ¿Cuál es la rotación?",
+        "opciones": [
+          "0,2 veces",
+          "40.000 veces",
+          "5 veces"
+        ],
+        "correctas": [
+          2
+        ],
+        "explicacion": "50.000 / 10.000 = 5."
+      },
+      "puente": "Faltan las que miden el dinero y el cumplimiento."
+    },
+    {
+      "id": "t3-1-l5-metricas-costes",
+      "tipo": "tabla",
+      "titulo": "Métricas de costes y despacho",
+      "emoji": "💶",
+      "estado": "completo",
+      "paginas": "103–107",
+      "examen": true,
+      "ideaClave": "El mismo gasto se puede repartir entre unidades, metros o personas: cada reparto responde a una pregunta.",
+      "textoOficial": [],
+      "enCorto": [
+        "Sirven para decidir. Por ejemplo, el coste por unidad almacenada dice si sale mejor guardarlo tú o subcontratarlo."
+      ],
+      "concepto": {
+        "termino": "Nivel de cumplimiento",
+        "definicion": "Parte de los despachos que se entregan a tiempo sobre todos los que se han pedido.",
+        "claves": [
+          "a tiempo",
+          "sobre todos los que se han pedido"
+        ]
+      },
+      "tabla": {
+        "columnas": [
+          "Métrica",
+          "Fórmula",
+          "Para qué sirve"
+        ],
+        "filas": [
+          [
+            "Coste por unidad almacenada",
+            "Coste de almacenamiento / unidades almacenadas",
+            "Decidir si subcontratar"
+          ],
+          [
+            "Coste por unidad despachada",
+            "Coste de operación / unidades despachadas",
+            "Saber cuánto pesa el almacén en cada venta"
+          ],
+          [
+            "Coste por metro cuadrado",
+            "Coste de operación / área de almacenamiento",
+            "Compararse con otros almacenes"
+          ],
+          [
+            "Coste por empleado",
+            "Coste de operación / número de trabajadores",
+            "Conocer el coste del personal"
+          ],
+          [
+            "Cumplimiento en despachos",
+            "Despachos a tiempo / despachos requeridos",
+            "Medir la eficacia de las entregas"
+          ]
+        ]
+      },
+      "ejemplo": "El almacén cuesta 12.000 € al mes y salen 6.000 cajas: 2 € por caja. Si un operador te cobra 1,70 €, hay que pensárselo.",
+      "ojo": "El nombre ya te da el divisor: por unidad, por metro, por empleado.",
+      "rapida": {
+        "pregunta": "Se piden 200 despachos y 190 llegan a tiempo. ¿Cuál es el cumplimiento?",
+        "opciones": [
+          "190 %",
+          "95 %",
+          "5 %"
+        ],
+        "correctas": [
+          1
+        ],
+        "explicacion": "190 / 200 = 0,95."
+      }
+    }
+  ],
+  "resumen": [
+    "Lo que no se mide no se puede controlar.",
+    "El cuadro de mando enseña la situación de un vistazo, con KPI y gráficos.",
+    "Sus objetivos: menos desperdicio, menos tiempo, más flexibilidad y menos coste por unidad.",
+    "Un KPI debe estar ligado a la estrategia, centrarse en el método, llevar a actuar y poder compararse.",
+    "Las métricas miden la calidad de las entregas, el inventario, los costes y el cumplimiento."
+  ],
+  "chuleta": [
+    {
+      "emoji": "🎛️",
+      "concepto": "Cuadro de mando",
+      "clave": "👀 Todo de un vistazo"
+    },
+    {
+      "emoji": "📏",
+      "concepto": "KPI",
+      "clave": "🔑 Indicador clave de desempeño"
+    },
+    {
+      "emoji": "🎯",
+      "concepto": "4 objetivos",
+      "clave": "🗑️ Desperdicio · ⏱️ tiempo · 🤸 flexibilidad · 💶 coste"
+    },
+    {
+      "emoji": "🔄",
+      "concepto": "Rotación",
+      "clave": "🛒 Ventas ➗ inventario medio"
+    },
+    {
+      "emoji": "📅",
+      "concepto": "Duración",
+      "clave": "📦 Inventario final ➗ ventas medias ✖️ 30"
+    },
+    {
+      "emoji": "🥀",
+      "concepto": "Vejez",
+      "clave": "💔 Dañadas, obsoletas y vencidas ➗ disponibles"
+    },
+    {
+      "emoji": "✅",
+      "concepto": "Cumplimiento",
+      "clave": "⏰ A tiempo ➗ pedidos"
+    },
+    {
+      "emoji": "💶",
+      "concepto": "Costes",
+      "clave": "💰 Coste ➗ unidades, m² o empleados"
+    }
+  ],
+  "repaso": [
+    {
+      "id": "t31-5-r1",
+      "tipo": "test",
+      "enunciado": "¿Por qué no bastan las medidas financieras?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Son ilegales"
+        },
+        {
+          "id": "b",
+          "texto": "No enseñan qué competencias hay que potenciar"
+        },
+        {
+          "id": "c",
+          "texto": "Son demasiado baratas"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Hacen falta indicadores del proceso.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t31-5-r2",
+      "tipo": "test",
+      "enunciado": "¿Qué son los servicios de valor añadido de un almacén?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Los descuentos"
+        },
+        {
+          "id": "b",
+          "texto": "Tareas extra como etiquetar, montar o embalar"
+        },
+        {
+          "id": "c",
+          "texto": "Las horas extra"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Van más allá de enviar, recibir y almacenar.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t31-5-r3",
+      "tipo": "test",
+      "enunciado": "¿Cómo se llama compararse con otras organizaciones?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Cross docking"
+        },
+        {
+          "id": "b",
+          "texto": "Picking"
+        },
+        {
+          "id": "c",
+          "texto": "Benchmarking"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "Requiere indicadores estándar.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t31-5-r4",
+      "tipo": "test",
+      "enunciado": "Inventario final 3.000 € y ventas promedio 9.000 € al mes. ¿Duración?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "3 días"
+        },
+        {
+          "id": "b",
+          "texto": "10 días"
+        },
+        {
+          "id": "c",
+          "texto": "30 días"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "3.000 / 9.000 × 30 = 10.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t31-5-r5",
+      "tipo": "test",
+      "enunciado": "¿Qué indica una vejez de inventario alta?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que se vende muy rápido"
+        },
+        {
+          "id": "b",
+          "texto": "Que el personal es mayor"
+        },
+        {
+          "id": "c",
+          "texto": "Exceso de inventario que se queda obsoleto o se estropea"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "Es un mal indicador.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t31-5-r6",
+      "tipo": "test",
+      "enunciado": "Coste de operación 8.000 € y 400 m². ¿Coste por metro cuadrado?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "20 €"
+        },
+        {
+          "id": "b",
+          "texto": "2 €"
+        },
+        {
+          "id": "c",
+          "texto": "200 €"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "8.000 / 400 = 20.",
+      "origen": "nexus"
+    }
+  ]
+}

@@ -1,0 +1,387 @@
+{
+  "id": "t3-1-l2",
+  "numero": 2,
+  "titulo": "Optimización de espacios y volúmenes",
+  "emoji": "📐",
+  "guia": {
+    "aprenderas": [
+      "Tres maneras de almacenar sin pasillos.",
+      "Qué diferencia a la estantería dinámica de la push-back.",
+      "Por qué automatizar ahorra espacio."
+    ],
+    "orden": [
+      "1️⃣ Optimizar en equipo → sin pasillos → móviles y dinámicas → automatizar → truco y test"
+    ],
+    "comoEstudiar": [
+      "En cada solución, pregúntate dónde está el pasillo que se ha quitado."
+    ]
+  },
+  "bloques": [
+    {
+      "id": "t3-1-l2-optimizar",
+      "tipo": "texto",
+      "titulo": "Optimizar sin romper el resto",
+      "emoji": "📐",
+      "estado": "completo",
+      "paginas": "19–20",
+      "ideaClave": "Ahorrar metros no sirve de nada si complica el transporte o los pedidos.",
+      "textoOficial": [],
+      "enCorto": [
+        "El objetivo es doble: bajar los costes logísticos y dar más valor al cliente."
+      ],
+      "concepto": {
+        "termino": "Optimización del espacio",
+        "definicion": "Aprovechar al máximo la superficie y la altura del almacén, coordinado con las demás áreas logísticas.",
+        "claves": [
+          "al máximo",
+          "coordinado con las demás áreas"
+        ]
+      },
+      "escena": "t3-1/optimizar.jpg",
+      "ejemplo": "Apilas más alto y ganas sitio, pero ahora cada pedido tarda el doble. No has optimizado nada.",
+      "ojo": "Desconfía de la respuesta que habla de mejorar el almacén de forma independiente.",
+      "rapida": {
+        "pregunta": "¿Cómo debe tratarse la optimización del almacenamiento?",
+        "opciones": [
+          "Como algo independiente",
+          "Coordinada con otras áreas de la cadena",
+          "Solo como un tema de alquiler"
+        ],
+        "correctas": [
+          1
+        ],
+        "explicacion": "Una mejora aislada puede empeorar el conjunto."
+      },
+      "puente": "La primera idea: quitar pasillos."
+    },
+    {
+      "id": "t3-1-l2-sin-pasillos",
+      "tipo": "tarjetas",
+      "titulo": "Almacenaje sin pasillos",
+      "emoji": "🚫",
+      "estado": "completo",
+      "paginas": "21",
+      "examen": true,
+      "siglas": [
+        "FIFO",
+        "LIFO"
+      ],
+      "ideaClave": "En un pasillo no se guarda nada: cuantos menos, más capacidad.",
+      "textoOficial": [],
+      "enCorto": [
+        "La elección depende de cómo es la mercancía y de los medios que tienes."
+      ],
+      "concepto": {
+        "termino": "Almacenaje sin pasillos",
+        "definicion": "Técnica que reduce al mínimo los pasillos para aprovechar esa superficie.",
+        "claves": [
+          "reduce al mínimo los pasillos"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "🌾",
+          "titulo": "Granel",
+          "textoOficial": [],
+          "enCorto": [
+            "En silos, depósitos o montones al aire libre, si la mercancía aguanta la intemperie."
+          ],
+          "escena": "t3-1/sp-granel.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "🧱",
+          "titulo": "En bloque",
+          "textoOficial": [],
+          "enCorto": [
+            "Unas cargas sobre otras, sin estanterías. Hay que vigilar que nada se quede olvidado en el fondo."
+          ],
+          "escena": "t3-1/sp-bloque.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "🗄️",
+          "titulo": "Compacto",
+          "textoOficial": [],
+          "enCorto": [
+            "Estanterías sin separación. Un satélite lleva los palés hasta el fondo. Drive in para LIFO y drive through para FIFO."
+          ],
+          "escena": "t3-1/sp-compacto.jpg"
+        }
+      ],
+      "ejemplo": "Un trastero lleno hasta la puerta: caben más cosas, pero las del fondo salen las últimas.",
+      "ojo": "Drive through, dos puertas, FIFO. Drive in, una puerta, LIFO.",
+      "rapida": {
+        "pregunta": "¿Cuáles son maneras de almacenar sin pasillos?",
+        "opciones": [
+          "En bloque",
+          "Con un pasillo por palé",
+          "A granel",
+          "Compacto en estanterías fijas"
+        ],
+        "correctas": [
+          0,
+          2,
+          3
+        ],
+        "explicacion": "Las tres primeras son las del tema."
+      },
+      "puente": "Otra opción: que la estantería mueva la carga."
+    },
+    {
+      "id": "t3-1-l2-moviles",
+      "tipo": "tarjetas",
+      "titulo": "Estanterías dinámicas y push-back",
+      "emoji": "🛝",
+      "estado": "completo",
+      "paginas": "22",
+      "examen": true,
+      "siglas": [
+        "FIFO",
+        "LIFO"
+      ],
+      "ideaClave": "Si el palé se desliza solo, te ahorras viajes y pasillos.",
+      "textoOficial": [],
+      "enCorto": [
+        "En la dinámica se carga por detrás y se descarga por delante. En la push-back, todo ocurre por el mismo lado."
+      ],
+      "concepto": {
+        "termino": "Estantería dinámica",
+        "definicion": "La que tiene una base de rodillos con una ligera inclinación para que los palés avancen solos hasta la salida.",
+        "claves": [
+          "rodillos",
+          "ligera inclinación",
+          "avancen solos"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "🛝",
+          "titulo": "Dinámica",
+          "textoOficial": [],
+          "enCorto": [
+            "Entra por un extremo y sale por el otro: FIFO natural y menos manipulación."
+          ],
+          "escena": "t3-1/mov-dinamica.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "👉",
+          "titulo": "Push-back",
+          "textoOficial": [],
+          "enCorto": [
+            "Cada palé empuja al anterior hacia atrás. Solo permite LIFO."
+          ],
+          "escena": "t3-1/mov-push.jpg"
+        }
+      ],
+      "ejemplo": "El expendedor de latas del súper es una dinámica: metes por detrás, coges por delante.",
+      "ojo": "Fíjate en los lados: dos lados, FIFO; un lado, LIFO.",
+      "rapida": {
+        "pregunta": "¿Qué desventaja tiene la push-back?",
+        "opciones": [
+          "Necesita dos pasillos",
+          "No admite palés",
+          "Solo permite LIFO"
+        ],
+        "correctas": [
+          2
+        ],
+        "explicacion": "El último que entra es el primero que sale."
+      },
+      "puente": "Y la última: que no entre casi nadie."
+    },
+    {
+      "id": "t3-1-l2-automatizar",
+      "tipo": "texto",
+      "titulo": "La automatización",
+      "emoji": "🤖",
+      "estado": "completo",
+      "paginas": "23",
+      "ideaClave": "Si nadie tiene que pasar, no hace falta dejar sitio para pasar.",
+      "textoOficial": [],
+      "enCorto": [
+        "Se gana superficie porque desaparece buena parte del tráfico de personas y máquinas."
+      ],
+      "concepto": {
+        "termino": "Automatización del almacén",
+        "definicion": "Hacer que las cargas vayan a su hueco y salgan de él sin que se muevan operarios ni carretillas.",
+        "claves": [
+          "vayan a su hueco y salgan de él"
+        ]
+      },
+      "escena": "t3-1/automatizar.jpg",
+      "ejemplo": "Los aparcamientos robotizados caben en medio solar: el coche se aparca solo y nadie abre puertas.",
+      "ojo": "Aquí la palabra clave es tráfico: automatizar reduce el espacio que ocupa.",
+      "rapida": {
+        "pregunta": "¿Por qué automatizar aprovecha mejor la superficie?",
+        "opciones": [
+          "Porque no hay inventario",
+          "Porque reduce el espacio de tráfico",
+          "Porque los palés encogen"
+        ],
+        "correctas": [
+          1
+        ],
+        "explicacion": "La carga va y vuelve directamente."
+      }
+    }
+  ],
+  "resumen": [
+    "El espacio se optimiza junto con el resto de la cadena, no por separado.",
+    "Sin pasillos se puede almacenar a granel, en bloque o en compacto.",
+    "La estantería dinámica trabaja en FIFO; la push-back, en LIFO.",
+    "Automatizar reduce el espacio de paso porque la carga va a su sitio y vuelve sola."
+  ],
+  "chuleta": [
+    {
+      "emoji": "🤝",
+      "concepto": "Optimizar",
+      "clave": "🔗 Con toda la cadena, nunca por libre"
+    },
+    {
+      "emoji": "🚫",
+      "concepto": "3 formas sin pasillos",
+      "clave": "🌾 Granel · 🧱 bloque · 🗄️ compacto"
+    },
+    {
+      "emoji": "➡️",
+      "concepto": "Drive through",
+      "clave": "🚪🚪 Dos lados ➜ FIFO"
+    },
+    {
+      "emoji": "↩️",
+      "concepto": "Drive in",
+      "clave": "🚪 Un lado ➜ LIFO"
+    },
+    {
+      "emoji": "🛝",
+      "concepto": "Dinámica",
+      "clave": "⬇️ Rodillos e inclinación ➜ FIFO"
+    },
+    {
+      "emoji": "👉",
+      "concepto": "Push-back",
+      "clave": "🔙 Se empuja hacia atrás ➜ LIFO"
+    },
+    {
+      "emoji": "🤖",
+      "concepto": "Automatizar",
+      "clave": "🚶‍♂️🚫 Menos espacio de paso"
+    }
+  ],
+  "repaso": [
+    {
+      "id": "t31-2-r1",
+      "tipo": "test",
+      "enunciado": "¿Qué se consigue al eliminar pasillos?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Más superficie para almacenar"
+        },
+        {
+          "id": "b",
+          "texto": "Más recorridos"
+        },
+        {
+          "id": "c",
+          "texto": "Menos capacidad"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "En los pasillos no se almacena.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t31-2-r2",
+      "tipo": "test",
+      "enunciado": "¿Qué almacenaje no usa estanterías y apila la mercancía?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Dinámico"
+        },
+        {
+          "id": "b",
+          "texto": "Push-back"
+        },
+        {
+          "id": "c",
+          "texto": "En bloque"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "La mercancía tiene que poder remontarse.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t31-2-r3",
+      "tipo": "test",
+      "enunciado": "¿Qué sistema es adecuado para FIFO?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Drive through"
+        },
+        {
+          "id": "b",
+          "texto": "Push-back"
+        },
+        {
+          "id": "c",
+          "texto": "Drive in"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Se carga por un lado y se descarga por el otro.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t31-2-r4",
+      "tipo": "test",
+      "enunciado": "¿Qué tiene la base de una estantería dinámica?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Rodillos con ligera inclinación"
+        },
+        {
+          "id": "b",
+          "texto": "Imanes"
+        },
+        {
+          "id": "c",
+          "texto": "Ruedas con motor"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Los palés avanzan por su peso.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t31-2-r5",
+      "tipo": "test",
+      "enunciado": "¿Qué busca, en conjunto, optimizar el almacén?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Reducir costes logísticos y dar valor al cliente"
+        },
+        {
+          "id": "b",
+          "texto": "Tener más pasillos"
+        },
+        {
+          "id": "c",
+          "texto": "Guardar más tiempo"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Son los dos objetivos.",
+      "origen": "nexus"
+    }
+  ]
+}

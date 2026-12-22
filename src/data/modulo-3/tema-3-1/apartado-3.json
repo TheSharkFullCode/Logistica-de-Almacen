@@ -1,0 +1,293 @@
+{
+  "id": "t3-1-l3",
+  "numero": 3,
+  "titulo": "Estrategias para aumentar la productividad en el almacén",
+  "emoji": "🚀",
+  "guia": {
+    "aprenderas": [
+      "Qué es la productividad y con qué herramientas se mejora.",
+      "Las cinco maneras de aumentarla."
+    ],
+    "orden": [
+      "1️⃣ Qué es → 2️⃣ cinco formas de mejorarla → truco y test"
+    ],
+    "comoEstudiar": [
+      "Piensa siempre en dos cosas: lo que metes y lo que sacas."
+    ]
+  },
+  "bloques": [
+    {
+      "id": "t3-1-l3-productividad",
+      "tipo": "tarjetas",
+      "titulo": "Qué es la productividad",
+      "emoji": "🚀",
+      "estado": "completo",
+      "paginas": "24–26",
+      "examen": true,
+      "ideaClave": "Ser productivo no es correr más: es sacar más con lo mismo.",
+      "textoOficial": [],
+      "enCorto": [
+        "Vale para todas las áreas: ventas, finanzas, producción, mantenimiento o administración.",
+        "El curso da un ejemplo de una fábrica de productos metálicos: el 15 % del coste es mano de obra directa y el 40 %, gastos generales. Hay mucho que mejorar fuera del taller."
+      ],
+      "concepto": {
+        "termino": "Productividad",
+        "definicion": "Relación entre lo que se obtiene y los recursos que se gastan para conseguirlo.",
+        "claves": [
+          "lo que se obtiene",
+          "los recursos que se gastan"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "📋",
+          "titulo": "Métodos",
+          "textoOficial": [],
+          "enCorto": [
+            "Buscar la mejor manera de hacer cada tarea."
+          ],
+          "escena": "t3-1/pro-metodo.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "⏱️",
+          "titulo": "Estudio de tiempos",
+          "textoOficial": [],
+          "enCorto": [
+            "Medir cuánto se tarda para detectar lo que sobra."
+          ],
+          "escena": "t3-1/pro-tiempos.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "💶",
+          "titulo": "Sistema de salarios",
+          "textoOficial": [],
+          "enCorto": [
+            "Pagar de forma que anime a trabajar bien."
+          ],
+          "escena": "t3-1/pro-salario.jpg"
+        }
+      ],
+      "ejemplo": "Preparas 40 pedidos en 8 horas: 5 por hora. Reordenas el carro y haces 48: ya son 6 por hora.",
+      "ojo": "Haz siempre la división: lo que sale entre lo que entra. Si el resultado sube, has mejorado.",
+      "rapida": {
+        "pregunta": "¿Qué instrumentos originan más productividad?",
+        "opciones": [
+          "Sistema de pago de salarios",
+          "Métodos de trabajo",
+          "Estudio de tiempos",
+          "Más reuniones"
+        ],
+        "correctas": [
+          0,
+          1,
+          2
+        ],
+        "explicacion": "Son los tres que nombra el tema."
+      },
+      "puente": "Hay cinco combinaciones que la mejoran."
+    },
+    {
+      "id": "t3-1-l3-cinco-formas",
+      "tipo": "tarjetas",
+      "titulo": "Cinco formas de aumentarla",
+      "emoji": "✋",
+      "estado": "completo",
+      "paginas": "26–32",
+      "examen": true,
+      "ideaClave": "Compara siempre entrada y salida: gana la que mejora la proporción.",
+      "textoOficial": [],
+      "enCorto": [
+        "Con un uso eficiente de materiales, máquinas y personas se fabrica lo mismo a menor coste.",
+        "En los ejemplos, el punto de partida son 10 horas y 100 cajas: 10 cajas por hora."
+      ],
+      "concepto": {
+        "termino": "Aumento de la productividad",
+        "definicion": "Mejora de la proporción entre lo que sale y lo que entra, aunque una de las dos cifras baje.",
+        "claves": [
+          "proporción entre lo que sale y lo que entra"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "1️⃣",
+          "titulo": "Misma entrada, más salida",
+          "textoOficial": [],
+          "enCorto": [
+            "10 horas y 120 cajas: 12 por hora."
+          ]
+        },
+        {
+          "id": "i2",
+          "emoji": "2️⃣",
+          "titulo": "Menos entrada, misma salida",
+          "textoOficial": [],
+          "enCorto": [
+            "8 horas y 100 cajas: 12,5 por hora."
+          ]
+        },
+        {
+          "id": "i3",
+          "emoji": "3️⃣",
+          "titulo": "Menos entrada, más salida",
+          "textoOficial": [],
+          "enCorto": [
+            "8 horas y 120 cajas: 15 por hora. Es la mejor."
+          ]
+        },
+        {
+          "id": "i4",
+          "emoji": "4️⃣",
+          "titulo": "Baja la salida, pero menos que la entrada",
+          "textoOficial": [],
+          "enCorto": [
+            "5 horas y 80 cajas: 16 por hora."
+          ]
+        },
+        {
+          "id": "i5",
+          "emoji": "5️⃣",
+          "titulo": "Sube la salida más rápido que la entrada",
+          "textoOficial": [],
+          "enCorto": [
+            "12 horas y 150 cajas: 12,5 por hora."
+          ]
+        }
+      ],
+      "ejemplo": "Un bar cierra el lunes. Vende un poco menos, pero gasta mucho menos: es más productivo.",
+      "ojo": "No te asustes si la salida baja: lo que cuenta es si la entrada baja más.",
+      "rapida": {
+        "pregunta": "Antes: 10 horas y 100 cajas. Ahora: 6 horas y 72 cajas. ¿Qué ha pasado?",
+        "opciones": [
+          "Ha bajado la productividad",
+          "Ha subido la productividad",
+          "Está igual"
+        ],
+        "correctas": [
+          1
+        ],
+        "explicacion": "100/10 = 10 por hora y 72/6 = 12 por hora."
+      }
+    }
+  ],
+  "resumen": [
+    "Un negocio crece y gana más aumentando su productividad.",
+    "Se apoya en tres herramientas: métodos, estudio de tiempos y sistema de salarios.",
+    "Hay cinco formas de mejorarla, comparando lo que entra y lo que sale."
+  ],
+  "chuleta": [
+    {
+      "emoji": "🚀",
+      "concepto": "Productividad",
+      "clave": "📤 Lo que sale ➗ 📥 lo que entra"
+    },
+    {
+      "emoji": "🧰",
+      "concepto": "3 herramientas",
+      "clave": "📋 Métodos · ⏱️ tiempos · 💶 salarios"
+    },
+    {
+      "emoji": "🏭",
+      "concepto": "Uso eficiente de",
+      "clave": "🪵 Materiales · ⚙️ maquinaria · 👷 personas"
+    },
+    {
+      "emoji": "✅",
+      "concepto": "Las 5 formas",
+      "clave": "📥➖📤⬆️ · 📥⬇️📤➖ · 📥⬇️📤⬆️ · 📥⬇️⬇️📤⬇️ · 📥⬆️📤⬆️⬆️"
+    }
+  ],
+  "repaso": [
+    {
+      "id": "t31-3-r1",
+      "tipo": "test",
+      "enunciado": "¿Cuál es el camino para que un negocio aumente su rentabilidad, según el tema?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Contratar más gente"
+        },
+        {
+          "id": "b",
+          "texto": "Aumentar su productividad"
+        },
+        {
+          "id": "c",
+          "texto": "Aumentar su inventario"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Es la idea central del apartado.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t31-3-r2",
+      "tipo": "test",
+      "enunciado": "Fabricar lo mismo con menos recursos…",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La reduce"
+        },
+        {
+          "id": "b",
+          "texto": "Aumenta la productividad"
+        },
+        {
+          "id": "c",
+          "texto": "No la cambia"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Es entrada más pequeña con la misma salida.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t31-3-r3",
+      "tipo": "test",
+      "enunciado": "¿Dónde se pueden aplicar los métodos y el estudio de tiempos?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Solo en producción"
+        },
+        {
+          "id": "b",
+          "texto": "En todas las áreas del negocio"
+        },
+        {
+          "id": "c",
+          "texto": "Solo en el almacén"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Todas son terreno para mejorar.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t31-3-r4",
+      "tipo": "test",
+      "enunciado": "Pasas de 20 pedidos en 4 horas a 30 en 5. ¿Cuál es la nueva productividad?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4 pedidos por hora"
+        },
+        {
+          "id": "b",
+          "texto": "5 pedidos por hora"
+        },
+        {
+          "id": "c",
+          "texto": "6 pedidos por hora"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "30 / 5 = 6. Antes eran 5.",
+      "origen": "nexus"
+    }
+  ]
+}

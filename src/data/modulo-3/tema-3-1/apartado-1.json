@@ -1,0 +1,770 @@
+{
+  "id": "t3-1-l1",
+  "numero": 1,
+  "titulo": "Características básicas de la gestión de un almacén",
+  "emoji": "🏷️",
+  "guia": {
+    "aprenderas": [
+      "Por qué conviene almacenar lo mínimo.",
+      "Las cuatro formas de clasificar los productos.",
+      "Cómo funciona el sistema ABC y qué se hace con cada clase."
+    ],
+    "orden": [
+      "1️⃣ Almacenar lo justo y clasificar por estado y durabilidad → pausa ☕",
+      "2️⃣ Medida, rotación y ABC → truco y test"
+    ],
+    "comoEstudiar": [
+      "Clasifica lo que tienes en tu cocina: qué caduca, qué ocupa y qué usas a diario."
+    ]
+  },
+  "bloques": [
+    {
+      "id": "t3-1-l1-minimo",
+      "tipo": "texto",
+      "titulo": "Almacenar, pero lo mínimo",
+      "emoji": "📉",
+      "estado": "completo",
+      "paginas": "2",
+      "ideaClave": "Guardar cuesta dinero, pero sin guardar no se puede servir a tiempo.",
+      "textoOficial": [],
+      "enCorto": [
+        "Las cuentas del curso: pagas a 60 días, fabricas en 10 y cobras a 30. Te quedan 20 días para vender: 60 − 10 − 30.",
+        "Si tardas más, ya habrás pagado y todavía no habrás cobrado.",
+        "Solo se libran las empresas que trabajan por encargo y compran cuando lo necesitan."
+      ],
+      "concepto": {
+        "termino": "Almacenar lo justo",
+        "definicion": "Tener la mercancía necesaria para servir en un plazo razonable y nada más, porque cada día guardada cuesta dinero.",
+        "claves": [
+          "plazo razonable",
+          "cada día guardada cuesta dinero"
+        ]
+      },
+      "escena": "t3-1/almacenar-minimo.jpg",
+      "ejemplo": "Pagas a 30 días, fabricas en 5 y cobras a 15: tienes 10 días para vender.",
+      "ojo": "Al plazo de pago réstale lo que tardas en fabricar y en cobrar. Lo que queda es tu margen para vender.",
+      "rapida": {
+        "pregunta": "Pagas a 90 días, fabricas en 20 y cobras a 30. ¿Cuántos días tienes para vender?",
+        "opciones": [
+          "40",
+          "60",
+          "140"
+        ],
+        "correctas": [
+          0
+        ],
+        "explicacion": "90 − 20 − 30 = 40 días."
+      },
+      "puente": "Para guardar bien hay que saber qué tienes entre manos."
+    },
+    {
+      "id": "t3-1-l1-clasificar",
+      "tipo": "tarjetas",
+      "titulo": "Cuatro maneras de clasificar los productos",
+      "emoji": "🏷️",
+      "estado": "completo",
+      "paginas": "3",
+      "examen": true,
+      "ideaClave": "El tipo de producto decide cómo es el almacén.",
+      "textoOficial": [],
+      "enCorto": [
+        "No hay un almacén que valga para todo: cada empresa guarda lo suyo."
+      ],
+      "concepto": {
+        "termino": "Clasificación de productos",
+        "definicion": "Ordenar lo que se almacena según su estado físico, su durabilidad, su unidad de medida o su rotación.",
+        "claves": [
+          "estado físico",
+          "durabilidad",
+          "unidad de medida",
+          "rotación"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "🧊",
+          "titulo": "Por estado físico",
+          "textoOficial": [],
+          "enCorto": [
+            "Sólido, líquido o gas."
+          ],
+          "escena": "t3-1/cla-estado.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "⏳",
+          "titulo": "Por durabilidad",
+          "textoOficial": [],
+          "enCorto": [
+            "Perecedero o no perecedero."
+          ],
+          "escena": "t3-1/cla-durabilidad.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "📏",
+          "titulo": "Por medida",
+          "textoOficial": [],
+          "enCorto": [
+            "Longitud, superficie, peso o capacidad."
+          ],
+          "escena": "t3-1/cla-medida.jpg"
+        },
+        {
+          "id": "i4",
+          "emoji": "🔄",
+          "titulo": "Por rotación",
+          "textoOficial": [],
+          "enCorto": [
+            "Alta, media o baja."
+          ],
+          "escena": "t3-1/cla-rotacion.jpg"
+        }
+      ],
+      "ejemplo": "Una botella de leche es líquida, perecedera, se mide en litros y rota mucho.",
+      "ojo": "Un mismo producto entra en las cuatro clasificaciones a la vez: no son excluyentes.",
+      "rapida": {
+        "pregunta": "¿Qué criterios clasifican los productos de un almacén?",
+        "opciones": [
+          "Rotación de salida",
+          "Color del envase",
+          "Durabilidad",
+          "Estado físico"
+        ],
+        "correctas": [
+          0,
+          2,
+          3
+        ],
+        "explicacion": "El cuarto criterio es la unidad de medida."
+      },
+      "puente": "Empezamos por el estado físico."
+    },
+    {
+      "id": "t3-1-l1-estado",
+      "tipo": "tarjetas",
+      "titulo": "Según el estado físico",
+      "emoji": "🧊",
+      "estado": "completo",
+      "paginas": "3–6",
+      "ideaClave": "Sólido, líquido o gas: cada uno pide un envase y unas precauciones distintas.",
+      "textoOficial": [],
+      "enCorto": [
+        "Los animales vivos se cuentan entre los sólidos: pasan poco tiempo almacenados."
+      ],
+      "concepto": {
+        "termino": "Estado físico",
+        "definicion": "Forma en la que se presenta el producto: sólida, líquida o gaseosa.",
+        "claves": [
+          "sólida, líquida o gaseosa"
+        ]
+      },
+      "disposicion": "desplegable",
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "🪨",
+          "titulo": "Sólidos en bruto",
+          "textoOficial": [],
+          "enCorto": [
+            "A granel: carbón, arena, cereales o sales químicas."
+          ],
+          "escena": "t3-1/est-bruto.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "🪑",
+          "titulo": "Sólidos elaborados",
+          "textoOficial": [],
+          "enCorto": [
+            "Ya fabricados: ventanas, lámparas, muebles o puertas."
+          ],
+          "escena": "t3-1/est-elaborado.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "🥤",
+          "titulo": "Líquidos estables",
+          "textoOficial": [],
+          "enCorto": [
+            "No son volátiles: zumos, leche, lejía, pintura o gasolina, según el curso."
+          ],
+          "escena": "t3-1/est-estable.jpg"
+        },
+        {
+          "id": "i4",
+          "emoji": "⚠️",
+          "titulo": "Líquidos inestables",
+          "textoOficial": [],
+          "enCorto": [
+            "Su composición los hace cambiar de estado, como el ácido nítrico."
+          ],
+          "escena": "t3-1/est-inestable.jpg"
+        },
+        {
+          "id": "i5",
+          "emoji": "💨",
+          "titulo": "Gases",
+          "textoOficial": [],
+          "enCorto": [
+            "De uso industrial sobre todo. A alta presión en envases o canalizados a baja presión, como el gas natural."
+          ],
+          "escena": "t3-1/est-gas.jpg"
+        }
+      ],
+      "ejemplo": "En una droguería, la lejía va en estantería baja y el gas de camping, en una jaula exterior.",
+      "ojo": "Para los sólidos piensa en antes y después de la fábrica: en bruto o elaborado.",
+      "rapida": {
+        "pregunta": "Una puerta de madera ya fabricada es un sólido…",
+        "opciones": [
+          "Elaborado",
+          "Inestable",
+          "En bruto"
+        ],
+        "correctas": [
+          0
+        ],
+        "explicacion": "Su materia prima es sólida y, ya fabricada, también lo es."
+      },
+      "puente": "¿Y cuánto aguanta guardado?"
+    },
+    {
+      "id": "t3-1-l1-durabilidad",
+      "tipo": "tarjetas",
+      "titulo": "Según la durabilidad",
+      "emoji": "⏳",
+      "estado": "completo",
+      "paginas": "7–9",
+      "examen": true,
+      "ideaClave": "Lo que caduca manda: primero sale lo que primero entró.",
+      "textoOficial": [],
+      "enCorto": [
+        "En los no perecederos importan otras cosas: humedad, luz, fragilidad, temperatura o si son peligrosos."
+      ],
+      "concepto": {
+        "termino": "Producto perecedero",
+        "definicion": "El que tiene fecha de caducidad, por lo que hay que cuidar cuánto se guarda, cómo y en qué orden sale.",
+        "claves": [
+          "fecha de caducidad",
+          "en qué orden sale"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "🥶",
+          "titulo": "Congelados",
+          "textoOficial": [],
+          "enCorto": [
+            "A menos de −18 °C, para que duren más."
+          ],
+          "escena": "t3-1/dur-congelado.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "🧊",
+          "titulo": "Refrigerados",
+          "textoOficial": [],
+          "enCorto": [
+            "En cámara de 1 a 8 °C: carne y pescado frescos, lácteos."
+          ],
+          "escena": "t3-1/dur-refrigerado.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "🥬",
+          "titulo": "Frescos",
+          "textoOficial": [],
+          "enCorto": [
+            "En el sitio más fresco, sin cámara: verduras, zumos, embutidos."
+          ],
+          "escena": "t3-1/dur-fresco.jpg"
+        },
+        {
+          "id": "i4",
+          "emoji": "🥫",
+          "titulo": "Temperatura ambiente",
+          "textoOficial": [],
+          "enCorto": [
+            "Conservas, café, cacao y medicamentos."
+          ],
+          "escena": "t3-1/dur-ambiente.jpg"
+        },
+        {
+          "id": "i5",
+          "emoji": "📱",
+          "titulo": "Sujetos a obsolescencia",
+          "textoOficial": [],
+          "enCorto": [
+            "No caducan, pero pierden valor: móviles y moda. Mejor no pasarse de inventario."
+          ],
+          "escena": "t3-1/dur-obsoleto.jpg"
+        }
+      ],
+      "ejemplo": "El abrigo de esta temporada no se pudre, pero en primavera se vende a mitad de precio.",
+      "ojo": "Dos números bastan: −18 para congelar, de 1 a 8 para refrigerar.",
+      "rapida": {
+        "pregunta": "¿A qué temperatura se guardan los refrigerados?",
+        "opciones": [
+          "A temperatura ambiente",
+          "Entre 1 y 8 °C",
+          "A menos de −18 °C"
+        ],
+        "correctas": [
+          1
+        ],
+        "explicacion": "Por debajo de −18 °C van los congelados."
+      },
+      "puente": "Ahora, cuánto ocupa y cuánto se mueve.",
+      "pausa": [
+        {
+          "id": "pz-t31-1-durabilidad-1",
+          "tipo": "test",
+          "enunciado": "¿Por qué se tiene que almacenar?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque guardar es gratis"
+            },
+            {
+              "id": "b",
+              "texto": "Porque así se cobra antes"
+            },
+            {
+              "id": "c",
+              "texto": "Para servir a los clientes en un plazo razonable"
+            }
+          ],
+          "correcta": "c",
+          "explicacion": "Es el motivo principal, aunque conviene guardar lo mínimo.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t31-1-durabilidad-2",
+          "tipo": "test",
+          "enunciado": "Los cereales a granel son…",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Líquidos estables"
+            },
+            {
+              "id": "b",
+              "texto": "Sólidos en bruto"
+            },
+            {
+              "id": "c",
+              "texto": "Sólidos elaborados"
+            }
+          ],
+          "correcta": "b",
+          "explicacion": "Se almacenan y venden a granel.",
+          "origen": "nexus"
+        },
+        {
+          "id": "pz-t31-1-durabilidad-3",
+          "tipo": "test",
+          "enunciado": "Un móvil del año pasado es un producto…",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Refrigerado"
+            },
+            {
+              "id": "b",
+              "texto": "Congelado"
+            },
+            {
+              "id": "c",
+              "texto": "Sujeto a obsolescencia"
+            }
+          ],
+          "correcta": "c",
+          "explicacion": "Pierde valor aunque no caduque.",
+          "origen": "nexus"
+        }
+      ]
+    },
+    {
+      "id": "t3-1-l1-medida-rotacion",
+      "tipo": "tarjetas",
+      "titulo": "Según la medida y la rotación",
+      "emoji": "📏",
+      "estado": "completo",
+      "paginas": "10–15",
+      "ideaClave": "La medida dice cuánto cuesta moverlo; la rotación, dónde colocarlo.",
+      "textoOficial": [],
+      "enCorto": [
+        "Conocer las medidas ayuda a encajar la carga en los palés, calcular tiempos y elegir el transporte.",
+        "Transportar tubos de PVC sale caro porque, en realidad, mueves aire."
+      ],
+      "concepto": {
+        "termino": "Rotación de salida",
+        "definicion": "Frecuencia con la que un producto entra y sale del almacén.",
+        "claves": [
+          "Frecuencia",
+          "entra y sale"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "🚀",
+          "titulo": "Rotación alta",
+          "textoOficial": [],
+          "enCorto": [
+            "Entra y sale mucho: lo que más se vende o lo que más usa la fábrica."
+          ],
+          "escena": "t3-1/rot-alta.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "🚶",
+          "titulo": "Rotación media",
+          "textoOficial": [],
+          "enCorto": [
+            "Lo que no es ni alta ni baja."
+          ],
+          "escena": "t3-1/rot-media.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "🐌",
+          "titulo": "Rotación baja",
+          "textoOficial": [],
+          "enCorto": [
+            "Casi no se mueve: se usa o se vende muy de vez en cuando."
+          ],
+          "escena": "t3-1/rot-baja.jpg"
+        }
+      ],
+      "ejemplo": "En tu cocina, el aceite está a mano y la fondue, en el altillo.",
+      "ojo": "Cuando oigas «PVC», piensa en aire: mucho volumen, poco peso, transporte caro.",
+      "rapida": {
+        "pregunta": "¿Por qué es caro transportar tubos de PVC?",
+        "opciones": [
+          "Porque ocupan mucho y casi todo es aire",
+          "Porque pesan demasiado",
+          "Porque caducan"
+        ],
+        "correctas": [
+          0
+        ],
+        "explicacion": "Se paga por un espacio que va medio vacío."
+      },
+      "puente": "La forma más conocida de usar la rotación es el ABC."
+    },
+    {
+      "id": "t3-1-l1-abc",
+      "tipo": "tabla",
+      "titulo": "El sistema ABC",
+      "emoji": "🔠",
+      "estado": "completo",
+      "paginas": "16–17",
+      "examen": true,
+      "siglas": [
+        "ABC"
+      ],
+      "ideaClave": "Unos pocos productos dan casi todo el valor: son los que más hay que cuidar.",
+      "textoOficial": [],
+      "enCorto": [
+        "Se basa en el principio de Pareto, el 80/20: el 20 % de las personas tenía el 80 % de la riqueza. El PDF lo fecha en 1987, pero Pareto lo planteó hacia 1896.",
+        "Los porcentajes cambian según la empresa. Otra versión del curso reparte el valor en 80, 15 y 5."
+      ],
+      "concepto": {
+        "termino": "Sistema ABC",
+        "definicion": "Método que divide los productos en tres clases según su importancia, medida sobre todo por su valor o sus ventas.",
+        "claves": [
+          "tres clases",
+          "según su importancia"
+        ]
+      },
+      "escena": "t3-1/abc.jpg",
+      "tabla": {
+        "columnas": [
+          "Clase",
+          "Parte del inventario",
+          "Parte de las ventas"
+        ],
+        "filas": [
+          [
+            "A",
+            "15 %",
+            "70 %"
+          ],
+          [
+            "B",
+            "25 %",
+            "20 %"
+          ],
+          [
+            "C",
+            "60 %",
+            "10 %"
+          ]
+        ]
+      },
+      "ejemplo": "En una cafetería, el café y el desayuno dan casi todo el dinero; los 20 tipos de té, muy poco.",
+      "ojo": "Cuidado con el sentido: A es poco inventario y muchas ventas; C, mucho inventario y pocas ventas.",
+      "rapida": {
+        "pregunta": "¿Qué parte de las ventas da el 15 % del inventario de la clase A?",
+        "opciones": [
+          "El 20 %",
+          "El 70 %",
+          "El 10 %"
+        ],
+        "correctas": [
+          1
+        ],
+        "explicacion": "Es la clase que más valor concentra."
+      },
+      "puente": "Cada clase se trata de una manera."
+    },
+    {
+      "id": "t3-1-l1-politicas-abc",
+      "tipo": "tarjetas",
+      "titulo": "Qué hacer con cada clase",
+      "emoji": "🎛️",
+      "estado": "completo",
+      "paginas": "17–18",
+      "examen": true,
+      "ideaClave": "No todo merece el mismo control: gasta tu atención donde está el dinero.",
+      "textoOficial": [],
+      "enCorto": [
+        "El sistema tiene límites: repartir en tres clases es algo arbitrario y las ventas no lo dicen todo. También cuentan el margen y lo que sufre el cliente si falta el producto."
+      ],
+      "concepto": {
+        "termino": "Política de inventario ABC",
+        "definicion": "Reglas distintas de control, reposición y previsión según la clase de cada producto.",
+        "claves": [
+          "según la clase"
+        ]
+      },
+      "items": [
+        {
+          "id": "i1",
+          "emoji": "💎",
+          "titulo": "Productos A",
+          "textoOficial": [],
+          "enCorto": [
+            "Control estricto, zonas más seguras y mejores previsiones. Se reponen cada semana o cada día y no pueden faltar."
+          ],
+          "escena": "t3-1/pol-a.jpg"
+        },
+        {
+          "id": "i2",
+          "emoji": "👀",
+          "titulo": "Productos B",
+          "textoOficial": [],
+          "enCorto": [
+            "Se vigila si suben a A o bajan a C."
+          ],
+          "escena": "t3-1/pol-b.jpg"
+        },
+        {
+          "id": "i3",
+          "emoji": "🤔",
+          "titulo": "Productos C",
+          "textoOficial": [],
+          "enCorto": [
+            "Una sola unidad, y se repone cuando se vende. La pregunta es si merece la pena tenerlo."
+          ],
+          "escena": "t3-1/pol-c.jpg"
+        }
+      ],
+      "ejemplo": "Una ferretería cuenta los taladros cada día. La pieza rara que vende una vez al año la pide cuando se la encargan.",
+      "ojo": "Con los C no preguntes cuántos guardar, sino si hay que guardarlos.",
+      "rapida": {
+        "pregunta": "¿Qué se vigila especialmente en la clase B?",
+        "opciones": [
+          "Si está caducada",
+          "Si evoluciona hacia A o hacia C",
+          "Si es de color"
+        ],
+        "correctas": [
+          1
+        ],
+        "explicacion": "Es la clase intermedia y puede cambiar."
+      }
+    }
+  ],
+  "resumen": [
+    "Hay que almacenar para servir a tiempo, pero lo mínimo posible.",
+    "Los productos se clasifican por estado físico, durabilidad, medida y rotación.",
+    "Los perecederos tienen fecha de caducidad y suelen salir por orden de entrada.",
+    "El sistema ABC separa los pocos productos que dan casi todo el valor.",
+    "A: control estricto. B: vigilar hacia dónde va. C: ni una unidad de más."
+  ],
+  "chuleta": [
+    {
+      "emoji": "📉",
+      "concepto": "Regla general",
+      "clave": "📦 Almacenar lo mínimo · ⏰ pero servir a tiempo"
+    },
+    {
+      "emoji": "🏷️",
+      "concepto": "4 clasificaciones",
+      "clave": "🧊 Estado · ⏳ durabilidad · 📏 medida · 🔄 rotación"
+    },
+    {
+      "emoji": "❄️",
+      "concepto": "Congelado y refrigerado",
+      "clave": "🥶 Menos de −18 °C · 🧊 De 1 a 8 °C"
+    },
+    {
+      "emoji": "📱",
+      "concepto": "Obsolescencia",
+      "clave": "👗 No caduca, pero pierde valor"
+    },
+    {
+      "emoji": "🅰️",
+      "concepto": "Clase A",
+      "clave": "💎 15 % del inventario ➜ 70 % de las ventas"
+    },
+    {
+      "emoji": "🅱️",
+      "concepto": "Clase B",
+      "clave": "👀 25 % ➜ 20 %"
+    },
+    {
+      "emoji": "🇨",
+      "concepto": "Clase C",
+      "clave": "🐌 60 % ➜ 10 %"
+    }
+  ],
+  "repaso": [
+    {
+      "id": "t31-1-r1",
+      "tipo": "test",
+      "enunciado": "¿Qué empresas pueden permitirse no almacenar?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Las que trabajan solo por proyectos o encargos"
+        },
+        {
+          "id": "b",
+          "texto": "Las farmacias"
+        },
+        {
+          "id": "c",
+          "texto": "Los supermercados"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Compran solo cuando lo necesitan.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t31-1-r2",
+      "tipo": "test",
+      "enunciado": "¿A qué temperatura van los congelados?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "A 0 °C exactos"
+        },
+        {
+          "id": "b",
+          "texto": "Entre 1 y 8 °C"
+        },
+        {
+          "id": "c",
+          "texto": "Por debajo de −18 °C"
+        }
+      ],
+      "correcta": "c",
+      "explicacion": "Así se conservan más tiempo.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t31-1-r3",
+      "tipo": "test",
+      "enunciado": "¿Qué producto es de rotación baja?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El más vendido"
+        },
+        {
+          "id": "b",
+          "texto": "El que se vende muy ocasionalmente"
+        },
+        {
+          "id": "c",
+          "texto": "La materia prima principal"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Apenas registra entradas y salidas.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t31-1-r4",
+      "tipo": "test",
+      "enunciado": "¿En qué principio se basa el sistema ABC?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "En el de Pareto"
+        },
+        {
+          "id": "b",
+          "texto": "En el de Gauss"
+        },
+        {
+          "id": "c",
+          "texto": "En el de Wilson"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Es la regla del 80/20.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t31-1-r5",
+      "tipo": "test",
+      "enunciado": "¿Qué clase agrupa el 60 % del inventario y solo el 10 % de las ventas?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La B"
+        },
+        {
+          "id": "b",
+          "texto": "La C"
+        },
+        {
+          "id": "c",
+          "texto": "La A"
+        }
+      ],
+      "correcta": "b",
+      "explicacion": "Mucho volumen y poco valor.",
+      "origen": "nexus"
+    },
+    {
+      "id": "t31-1-r6",
+      "tipo": "test",
+      "enunciado": "¿Qué prioridad tienen los productos A?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que no falten nunca"
+        },
+        {
+          "id": "b",
+          "texto": "Decidir si se eliminan"
+        },
+        {
+          "id": "c",
+          "texto": "Tener una sola unidad"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Una falta de existencias en A sale muy cara.",
+      "origen": "nexus"
+    }
+  ]
+}
