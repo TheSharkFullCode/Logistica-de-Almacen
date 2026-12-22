@@ -1,0 +1,256 @@
+/* Cabecera de la portada: degradado vivo, foto a la derecha, anillo de progreso y profesor. */
+.cabecera {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: var(--espacio-5);
+  padding: var(--espacio-7) var(--espacio-6) 0;
+  border-radius: calc(var(--radio-lg) * 1.4);
+  background: linear-gradient(120deg, #1d4ed8 0%, #4f46e5 45%, #9333ea 100%);
+  color: var(--color-sobre-degradado);
+  box-shadow: 0 18px 40px rgba(79, 70, 229, 0.3);
+}
+
+.fondo {
+  position: absolute;
+  z-index: -1;
+  right: 0;
+  top: 0;
+  width: 62%;
+  height: 100%;
+  object-fit: cover;
+  -webkit-mask-image: linear-gradient(to right, transparent 28%, #000 80%);
+  mask-image: linear-gradient(to right, transparent 28%, #000 80%);
+}
+
+.texto {
+  display: grid;
+  gap: var(--espacio-4);
+  align-content: center;
+  padding-bottom: var(--espacio-7);
+}
+
+.codigo {
+  justify-self: start;
+  padding: var(--espacio-1) var(--espacio-4);
+  border-radius: var(--radio-pildora);
+  background: #fde047;
+  color: var(--color-sobre-blanco);
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-fuerte);
+}
+
+.texto h1 {
+  margin: 0;
+  font-size: clamp(2.1rem, 4.6vw, 3.5rem);
+  line-height: 1.08;
+  text-wrap: balance;
+}
+
+.bienvenida {
+  margin: 0;
+  font-size: var(--texto-lg);
+}
+
+.accion {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--espacio-4) var(--espacio-5);
+  margin-top: var(--espacio-2);
+}
+
+/* 🎯 Anillo de progreso */
+.progreso {
+  display: flex;
+  align-items: center;
+  gap: var(--espacio-3);
+  max-width: 13rem;
+  font-weight: var(--peso-medio);
+  line-height: 1.3;
+}
+
+.anillo {
+  position: relative;
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 6.5rem;
+  height: 6.5rem;
+}
+
+.anillo svg {
+  position: absolute;
+  inset: 0;
+  transform: rotate(-90deg);
+}
+
+.anillo strong {
+  font-size: var(--texto-xl);
+}
+
+.pista,
+.relleno {
+  fill: none;
+  stroke-width: 11;
+}
+
+.pista {
+  stroke: rgba(255, 255, 255, 0.25);
+}
+
+.relleno {
+  stroke: #fde047;
+  stroke-linecap: round;
+  animation: llenar 1.1s ease-out;
+}
+
+@keyframes llenar {
+  from {
+    stroke-dashoffset: 264;
+  }
+}
+
+/* ▶ Botón para seguir */
+.boton {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--espacio-3);
+  padding: var(--espacio-3) var(--espacio-5) var(--espacio-3) var(--espacio-3);
+  border-radius: var(--radio-pildora);
+  background: #ffffff;
+  color: var(--color-sobre-blanco);
+  text-decoration: none;
+  line-height: 1.25;
+  box-shadow: 0 10px 24px rgba(17, 24, 39, 0.28);
+  transition: transform var(--transicion), box-shadow var(--transicion);
+}
+
+.boton:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 30px rgba(17, 24, 39, 0.36);
+}
+
+.boton strong,
+.boton small {
+  display: block;
+}
+
+.boton small {
+  font-size: var(--texto-xs);
+  color: #4b5563;
+}
+
+.play {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  padding-left: 0.2rem;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f97316, #db2777);
+  color: #ffffff;
+}
+
+.flecha {
+  color: #db2777;
+  animation: avanzar 1.4s ease-in-out infinite;
+}
+
+@keyframes avanzar {
+  50% {
+    transform: translateX(5px);
+  }
+}
+
+/* 👷 Profesor con su bocadillo */
+.profesor {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 9.5rem;
+  align-items: end;
+  gap: var(--espacio-4);
+}
+
+.profesor img {
+  width: 9.5rem;
+  height: 20rem;
+  object-fit: cover;
+  filter: drop-shadow(0 10px 16px rgba(17, 24, 39, 0.4));
+}
+
+.bocadillo {
+  position: relative;
+  align-self: center;
+  padding: var(--espacio-4) var(--espacio-5);
+  border-radius: var(--radio-lg);
+  background: var(--color-superficie);
+  color: var(--color-texto);
+  box-shadow: 0 12px 28px rgba(17, 24, 39, 0.28);
+}
+
+.bocadillo::after {
+  content: '';
+  position: absolute;
+  right: -8px;
+  top: 40%;
+  width: 18px;
+  height: 18px;
+  background: inherit;
+  transform: rotate(45deg);
+}
+
+.bocadillo h2 {
+  margin: 0 0 var(--espacio-2);
+  font-size: var(--texto-lg);
+}
+
+.bocadillo p {
+  margin: 0;
+  font-size: var(--texto-sm);
+  color: var(--color-texto-suave);
+}
+
+@media (max-width: 60rem) {
+  .cabecera {
+    grid-template-columns: minmax(0, 1fr);
+    padding: var(--espacio-5) var(--espacio-4) 0;
+  }
+
+  .texto {
+    padding-bottom: 0;
+  }
+
+  .fondo {
+    top: auto;
+    bottom: 0;
+    width: 100%;
+    height: 15rem;
+    -webkit-mask-image: linear-gradient(to bottom, transparent, #000 60%);
+    mask-image: linear-gradient(to bottom, transparent, #000 60%);
+  }
+
+  .profesor {
+    grid-template-columns: minmax(0, 1fr) 6.5rem;
+    gap: var(--espacio-3);
+  }
+
+  .profesor img {
+    width: 6.5rem;
+    height: 13rem;
+  }
+
+  .bocadillo {
+    margin-bottom: var(--espacio-4);
+    padding: var(--espacio-3) var(--espacio-4);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .relleno,
+  .flecha {
+    animation: none;
+  }
+}

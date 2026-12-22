@@ -1,38 +1,204 @@
-/* Estilos de la portada. */
-.datos {
-  margin-top: var(--espacio-5);
+/* Estilos de la portada: datos, módulos, pasos y resumen. */
+.seccion {
+  margin-top: var(--espacio-7);
 }
 
-.modulo {
+.seccion > h2 {
+  font-size: var(--texto-2xl);
+  margin-bottom: var(--espacio-4);
+}
+
+/* ⏱️ Datos del curso: cada uno con su color (texto blanco encima, contraste ≥ 4,5) */
+.datos {
   display: grid;
-  gap: var(--espacio-2);
-  align-content: start;
-  color: var(--color-texto);
-  text-decoration: none;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--espacio-4);
+  margin: var(--espacio-5) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.datos li {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  gap: var(--espacio-3);
+  padding: var(--espacio-4) var(--espacio-5);
+  border-radius: var(--radio-lg);
+  background: linear-gradient(135deg, #0369a1, #0e7490);
+  color: #ffffff;
+  font-weight: var(--peso-medio);
+  line-height: 1.3;
+  box-shadow: var(--sombra);
+}
+
+.datos li:nth-child(2) {
+  background: linear-gradient(135deg, #c2410c, #be185d);
+}
+
+.datos li:nth-child(3) {
+  background: linear-gradient(135deg, #15803d, #0f766e);
+}
+
+.datos strong {
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.datoEmoji {
+  position: absolute;
+  right: var(--espacio-3);
+  font-size: 3.5rem;
+  line-height: 1;
+  opacity: 0.22;
+}
+
+.modulos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(19rem, 100%), 1fr));
+  gap: var(--espacio-5);
+}
+
+/* 🚀 Pasos unidos por flechas */
+.pasos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--espacio-7);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pasos li {
+  --paso: var(--ilu-azul);
+  --paso-fondo: var(--ilu-azul-fondo);
+  position: relative;
+  display: grid;
+  grid-template-columns: 5rem minmax(0, 1fr);
+  align-items: center;
+  gap: var(--espacio-3);
+  padding: var(--espacio-4);
+  border-radius: var(--radio-lg);
+  background: var(--paso-fondo);
+  border: var(--grosor-borde-fuerte) solid color-mix(in srgb, var(--paso) 35%, transparent);
+}
+
+.pasos li:nth-child(2) {
+  --paso: var(--ilu-morado);
+  --paso-fondo: var(--ilu-morado-fondo);
+}
+
+.pasos li:nth-child(3) {
+  --paso: var(--ilu-verde);
+  --paso-fondo: var(--ilu-verde-fondo);
+}
+
+.pasos img {
+  width: 5rem;
+  height: 9rem;
+  object-fit: cover;
+}
+
+.pasoNumero {
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-fuerte);
+  text-transform: uppercase;
+  color: var(--paso);
+}
+
+.pasos h3 {
+  margin: 0 0 var(--espacio-1);
+}
+
+.pasos p {
+  margin: 0;
+  font-size: var(--texto-sm);
+  color: var(--color-texto-suave);
+}
+
+.pasos li:not(:last-child)::after {
+  content: '➜';
+  position: absolute;
+  right: -2.4rem;
+  top: calc(50% - 1rem);
+  font-size: 1.8rem;
+  line-height: 1;
+  color: var(--paso);
+  animation: avanzar 1.4s ease-in-out infinite;
+}
+
+@keyframes avanzar {
+  50% {
+    translate: 6px 0;
+  }
+}
+
+/* 📄 Resumen oficial */
+.resumen {
+  margin-top: var(--espacio-7);
+  border-radius: var(--radio-lg);
   background: var(--color-superficie);
   border: var(--grosor-borde) solid var(--color-borde);
-  border-top: var(--grosor-franja) solid;
-  border-radius: var(--radio-lg);
-  padding: var(--espacio-5);
+  border-left: 6px solid var(--color-acento);
   box-shadow: var(--sombra);
+}
+
+.resumen summary {
+  display: flex;
+  align-items: center;
+  padding: var(--espacio-4) var(--espacio-5);
+  cursor: pointer;
+  list-style: none;
+  font-size: var(--texto-lg);
+  font-weight: var(--peso-fuerte);
+}
+
+.resumen summary::-webkit-details-marker {
+  display: none;
+}
+
+.resumen summary span {
+  margin-left: auto;
+  font-size: 1.8rem;
+  line-height: 1;
+  color: var(--color-acento);
   transition: transform var(--transicion);
 }
 
-.modulo:hover {
-  transform: var(--elevar);
+.resumen[open] summary span {
+  transform: rotate(90deg);
 }
 
-.moduloNumero {
-  font-size: var(--texto-sm);
-  font-weight: var(--peso-medio);
+.resumen p {
+  margin: 0;
+  padding: 0 var(--espacio-5) var(--espacio-4);
+  color: var(--color-texto-suave);
 }
 
-.moduloSemanas {
-  font-size: var(--texto-xs);
-  color: var(--color-texto-tenue);
+@media (max-width: 60rem) {
+  .pasos {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--espacio-6);
+  }
+
+  .pasos li:not(:last-child)::after {
+    content: '⬇';
+    right: calc(50% - 0.9rem);
+    top: auto;
+    bottom: -2rem;
+  }
 }
 
-.resumenTitulo {
-  cursor: pointer;
-  font-weight: var(--peso-medio);
+@media (max-width: 48rem) {
+  .datos {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--espacio-3);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pasos li::after {
+    animation: none;
+  }
 }

@@ -86,3 +86,4 @@
 | 2026-12-22 | T-80 | Tema 3.1 montado: 5 apartados, 30 secciones, 5 pausas, 31 preguntas. Cuentas recalculadas y errores del PDF avisados. |
 | 2026-12-22 | T-81 | Tema 3.2 montado: 3 apartados, 20 secciones, 4 pausas, 17 preguntas. |
 | 2026-12-22 | T-82 | Tema 3.3 montado: 4 apartados, 17 secciones, 3 pausas, 22 preguntas. Temario completo. |
+| 2026-12-22 | T-83 | Portada rediseñada: cabecera con foto, anillo de progreso y profesor; datos en color; módulos con ilustración y sus temas; pasos con flechas. |
