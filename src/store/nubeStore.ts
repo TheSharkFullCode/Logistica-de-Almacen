@@ -17,13 +17,16 @@ export interface EstadoNube {
   nombre: string;
   correo: string;
   guardado: 'al-dia' | 'subiendo' | 'sin-conexion';
+  /** Por qué no se pudo completar el registro (se enseña al pedir otra vez el código). */
+  aviso: string | null;
 }
 
-const FUERA: EstadoNube = { fase: 'fuera', nombre: '', correo: '', guardado: 'al-dia' };
+const FUERA: EstadoNube = { fase: 'fuera', nombre: '', correo: '', guardado: 'al-dia', aviso: null };
 let estado: EstadoNube = { ...FUERA, fase: 'cargando' };
 let alumno: string | null = null;
 let temporizador: ReturnType<typeof setTimeout> | undefined;
 let aplicando = false;
+let registrando = false;
 let version = 0;
 const oyentes = new Set<() => void>();
 
@@ -107,6 +110,8 @@ async function alCambiarSesion(sesion: Session | null) {
     alumno = null;
     return poner(FUERA);
   }
+  // Mientras se registra, crearCuenta pone el código y carga al alumno ella misma.
+  if (registrando) return;
   if (!mismo || estado.fase === 'cargando') await cargarAlumno(sesion);
 }
 
@@ -129,6 +134,19 @@ export const useNube = () =>
     return () => oyentes.delete(avisar);
   }, () => estado);
 
+/** Crea la cuenta y, en el mismo paso, pone el nombre y el código. */
+async function registrar(correo: string, clave: string, nombre: string, codigo: string) {
+  const { data, error } = await supabase.auth.signUp({ email: correo, password: clave, options: { emailRedirectTo: `${window.location.origin}/cuenta` } });
+  if (error) return { error: traducirError(error.message), confirmar: false };
+  if (data.user?.identities?.length === 0) return { error: traducirError('already registered'), confirmar: false };
+  if (!data.session) return { error: null, confirmar: true };
+  sesionActual = data.session;
+  const aviso = await accionesNube.unirse(codigo, nombre);
+  // La cuenta ya existe: si el código falla, solo queda volver a ponerlo.
+  if (aviso) poner({ fase: 'sin-codigo', nombre, correo, aviso });
+  return { error: null, confirmar: false };
+}
+
 /** Cada acción devuelve el mensaje de error, o null si ha ido bien. */
 export const accionesNube = {
   async entrar(correo: string, clave: string): Promise<string | null> {
@@ -136,11 +154,13 @@ export const accionesNube = {
     return error ? traducirError(error.message) : null;
   },
   /** confirmar = true si Supabase ha mandado un correo que hay que abrir antes de entrar. */
-  async crearCuenta(correo: string, clave: string): Promise<{ error: string | null; confirmar: boolean }> {
-    const { data, error } = await supabase.auth.signUp({ email: correo, password: clave, options: { emailRedirectTo: `${window.location.origin}/cuenta` } });
-    if (error) return { error: traducirError(error.message), confirmar: false };
-    if (data.user?.identities?.length === 0) return { error: traducirError('already registered'), confirmar: false };
-    return { error: null, confirmar: !data.session };
+  async crearCuenta(correo: string, clave: string, nombre: string, codigo: string): Promise<{ error: string | null; confirmar: boolean }> {
+    registrando = true;
+    try {
+      return await registrar(correo, clave, nombre, codigo);
+    } finally {
+      registrando = false;
+    }
   },
   async unirse(codigo: string, nombre: string): Promise<string | null> {
     const { data, error } = await supabase.rpc('almacen_unirse', { p_codigo: codigo, p_nombre: nombre });

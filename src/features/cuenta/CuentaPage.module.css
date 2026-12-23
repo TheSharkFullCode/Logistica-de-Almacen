@@ -102,3 +102,72 @@
   background: var(--color-exito-fondo);
   color: var(--color-exito);
 }
+
+/* Con cuenta o sin cuenta. */
+.opciones {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: var(--espacio-4);
+  max-width: 56rem;
+  margin: var(--espacio-6) auto 0;
+}
+
+.opcion {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-4);
+  padding: var(--espacio-5);
+  border-radius: calc(var(--radio-lg) * 1.2);
+  background: var(--color-superficie);
+  border: var(--grosor-borde-fuerte) solid var(--color-borde);
+  box-shadow: var(--sombra);
+}
+
+.destacada {
+  border-color: #a21caf;
+}
+
+.opcion h2 {
+  margin: 0;
+  font-size: var(--texto-lg);
+}
+
+.opcion ul {
+  display: grid;
+  gap: var(--espacio-2);
+  margin: 0 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.despues {
+  max-width: 56rem;
+  margin: var(--espacio-4) auto 0;
+  text-align: center;
+  color: var(--color-texto-suave);
+}
+
+.campoCodigo {
+  display: grid;
+  gap: var(--espacio-2);
+}
+
+.ayudaCodigo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--espacio-2);
+  font-size: var(--texto-sm);
+  color: var(--color-texto-tenue);
+}
+
+.ayudaCodigo button {
+  padding: var(--espacio-1) var(--espacio-3);
+  border: 1px solid var(--color-borde-fuerte);
+  border-radius: var(--radio-pildora);
+  background: transparent;
+  color: var(--color-texto);
+  font: inherit;
+  font-weight: var(--peso-medio);
+  cursor: pointer;
+}

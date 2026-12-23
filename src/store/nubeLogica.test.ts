@@ -40,6 +40,7 @@ describe('datos al salir y al subir', () => {
   });
   it('los errores salen en español', () => {
     expect(traducirError('Invalid login credentials')).toContain('contraseña');
+    expect(traducirError('Signups not allowed for this instance')).toContain('sin cuenta');
     expect(traducirError('algo raro')).toContain('Prueba otra vez');
   });
 });

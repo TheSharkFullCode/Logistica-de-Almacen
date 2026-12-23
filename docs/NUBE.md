@@ -25,12 +25,16 @@ values (encode(extensions.digest('NUEVO-CODIGO', 'sha256'), 'hex'));
 update private.almacen_invitaciones set activa = false;
 ```
 
+El código del curso es público: se enseña en `/cuenta` con «Ver código» y «Activar» (`src/data/cuenta.ts`). Si se cambia en la base de datos, cámbialo también ahí. Para que no entre nadie nuevo: apagar «Allow new users to sign up» en Supabase.
+
+«Confirm email» va apagado: el correo gratuito de Supabase solo escribe a los miembros de la organización.
+
 ## 🧩 Código
 
 - `src/lib/supabase.ts` · conexión (la clave es pública; protegen las reglas RLS).
 - `src/store/nubeLogica.ts` · con qué datos se queda cada alumno al entrar y al salir (con tests).
 - `src/store/nubeStore.ts` · sesión y subida automática 1,5 s después de cada cambio.
-- `src/features/cuenta/` · la página `/cuenta`.
+- `src/features/cuenta/` · la página `/cuenta`: tarjetas «con cuenta» y «sin cuenta», registro en un solo paso y código.
 
 ## 📏 Reglas
 

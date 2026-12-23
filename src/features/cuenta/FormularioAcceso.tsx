@@ -1,10 +1,15 @@
-// Entrar o crear cuenta, con correo y contraseña.
+// Crear cuenta (nombre, correo, contraseña y código, todo de una vez) o entrar.
 import { useState, type FormEvent } from 'react';
 import { accionesNube } from '../../store/nubeStore';
+import CampoCodigo from './CampoCodigo';
 import estilos from './CuentaPage.module.css';
 
-export default function FormularioAcceso() {
-  const [nueva, setNueva] = useState(false);
+interface Props {
+  nueva: boolean;
+  setNueva: (valor: boolean) => void;
+}
+
+export default function FormularioAcceso({ nueva, setNueva }: Props) {
   const [enviando, setEnviando] = useState(false);
   const [aviso, setAviso] = useState<{ mal: boolean; texto: string } | null>(null);
 
@@ -16,7 +21,7 @@ export default function FormularioAcceso() {
     setEnviando(true);
     setAviso(null);
     if (nueva) {
-      const { error, confirmar } = await accionesNube.crearCuenta(correo, clave);
+      const { error, confirmar } = await accionesNube.crearCuenta(correo, clave, String(datos.get('nombre')).trim(), String(datos.get('codigo')));
       if (error) setAviso({ mal: true, texto: error });
       else if (confirmar) {
         setNueva(false);
@@ -36,15 +41,16 @@ export default function FormularioAcceso() {
   return (
     <form className={estilos.formulario} onSubmit={enviar}>
       <div className={estilos.pestanas} role="group" aria-label="Qué quieres hacer">
-        <button type="button" aria-pressed={!nueva} onClick={() => cambiar(false)}>Entrar</button>
         <button type="button" aria-pressed={nueva} onClick={() => cambiar(true)}>Crear cuenta</button>
+        <button type="button" aria-pressed={!nueva} onClick={() => cambiar(false)}>Ya tengo cuenta</button>
       </div>
+      {nueva ? <label>¿Cómo te llamas?<input name="nombre" autoComplete="given-name" maxLength={40} pattern=".*\S.*" required /></label> : null}
       <label>Correo<input name="correo" type="email" autoComplete="email" required /></label>
       <label>Contraseña<input name="clave" type="password" autoComplete={nueva ? 'new-password' : 'current-password'} minLength={nueva ? 8 : undefined} required /></label>
-      {nueva ? <p className={estilos.ayuda}>Mínimo 8 caracteres. Después te pediré el código de invitación.</p> : null}
+      {nueva ? <p className={estilos.ayuda}>Mínimo 8 caracteres.</p> : null}
+      {nueva ? <CampoCodigo /> : null}
       {aviso ? <p role="alert" className={aviso.mal ? estilos.error : estilos.bien}>{aviso.texto}</p> : null}
       <button type="submit" className={estilos.principal} disabled={enviando}>{enviando ? 'Un momento…' : nueva ? 'Crear mi cuenta ➜' : 'Entrar ➜'}</button>
-      <p className={estilos.ayuda}>También puedes estudiar sin cuenta: tu progreso se queda en este navegador y se suma a tu cuenta cuando entres.</p>
     </form>
   );
 }

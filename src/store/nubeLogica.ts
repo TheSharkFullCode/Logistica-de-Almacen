@@ -33,7 +33,8 @@ export const datosAlSalir = ({ progreso }: Datos): Datos => ({ progreso: { ...es
 const ERRORES: [RegExp, string][] = [
   [/invalid login credentials/i, 'El correo o la contraseña no son correctos.'],
   [/email not confirmed/i, 'Falta confirmar tu correo: abre el mensaje que te ha llegado y vuelve a entrar.'],
-  [/already registered/i, 'Ese correo ya tiene cuenta. Usa «Entrar».'],
+  [/already registered/i, 'Ese correo ya tiene cuenta. Pulsa «Ya tengo cuenta».'],
+  [/signups? not allowed|signup.*disabled/i, 'Ahora mismo no se admiten cuentas nuevas. Puedes hacer el curso sin cuenta.'],
   [/password should be|weak password/i, 'Esa contraseña es demasiado fácil. Pon al menos 8 caracteres, con letras y números.'],
   [/rate limit|too many/i, 'Demasiados intentos seguidos. Espera un rato y vuelve a probar.'],
   [/invalid format|email address .* invalid/i, 'Ese correo no es válido.'],
