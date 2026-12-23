@@ -22,7 +22,7 @@ export default function Layout() {
   return (
     <div className={estilos.marco}>
       <header className={estilos.cabecera}>
-        <NavLink to="/" className={estilos.marca}>📦 Almacén & Logística</NavLink>
+        <NavLink to="/" className={estilos.marca}>📦 Logistics</NavLink>
         <nav className={estilos.menu} aria-label="Principal">
           {MENU.map((item) => (
             <NavLink
@@ -36,8 +36,8 @@ export default function Layout() {
           ))}
         </nav>
         <div className={estilos.modos} role="group" aria-label="Cómo quieres ver el curso">
-          <button type="button" aria-pressed={!modoProfesor} onClick={() => acciones.ponerModoProfesor(false)} title="Modo alumno: cada paso se abre al aprobar el anterior">🎓 Alumno</button>
-          <button type="button" aria-pressed={modoProfesor} onClick={() => acciones.ponerModoProfesor(true)} title="Modo desbloqueado: todo abierto, sin restricción">🔓 Desbloqueado</button>
+          <button type="button" aria-pressed={!modoProfesor} onClick={() => acciones.ponerModoProfesor(false)} title="Modo alumno: cada paso se abre al aprobar el anterior" aria-label="Modo alumno">🎓 <span>Alumno</span></button>
+          <button type="button" aria-pressed={modoProfesor} onClick={() => acciones.ponerModoProfesor(true)} title="Modo desbloqueado: todo abierto, sin restricción" aria-label="Modo desbloqueado">🔓 <span>Desbloqueado</span></button>
         </div>
         <NavLink to="/cuenta" className={estilos.cuenta} title={nube.fase === 'dentro' ? 'Tu cuenta' : 'Entra para guardar tu progreso'}>
           👤 <span>{nube.fase === 'dentro' ? nube.nombre : 'Entrar'}</span>

@@ -19,6 +19,7 @@
 }
 
 .marca {
+  font-size: var(--texto-sm);
   font-weight: var(--peso-fuerte);
   color: var(--color-texto);
   text-decoration: none;
@@ -209,6 +210,10 @@
     gap: var(--espacio-2);
   }
 
+  .menu {
+    gap: 0;
+  }
+
   .emojiNav,
   .activo .emojiNav {
     display: none;
@@ -217,6 +222,13 @@
   .enlace {
     font-size: var(--texto-xs);
     padding: var(--espacio-1) var(--espacio-2);
+  }
+}
+
+/* Pantallas justas: los modos, solo con su icono */
+@media (min-width: 48.01rem) and (max-width: 78rem) {
+  .modos button span {
+    display: none;
   }
 }
 
