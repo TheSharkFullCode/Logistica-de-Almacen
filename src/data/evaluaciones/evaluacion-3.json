@@ -263,6 +263,110 @@
       "correcta": "a",
       "explicacion": "La respuesta correcta es «15%»: en el sistema ABC la zona A representa aproximadamente el 15% del volumen de inventario. Ojo: no confundas volumen (pocas unidades) con valor.",
       "origen": "curso"
+    },
+    {
+      "id": "ev3-p11",
+      "tipo": "test",
+      "enunciado": "¿Qué diferencia fundamental existe entre un ERP y un CRM?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El ERP gestiona procesos de negocio internos y el CRM gestiona la relación con los clientes"
+        },
+        {
+          "id": "b",
+          "texto": "El ERP gestiona clientes y el CRM gestiona inventarios"
+        },
+        {
+          "id": "c",
+          "texto": "El ERP solo sirve para finanzas y el CRM solo para ventas"
+        },
+        {
+          "id": "d",
+          "texto": "No hay diferencias significativas"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. Mientras un ERP gestiona los procesos de negocio internos (finanzas, inventarios, producción), un CRM (Customer Relationship Management) permite establecer una relación más cercana con el cliente, conociendo sus necesidades y preferencias.",
+      "origen": "curso"
+    },
+    {
+      "id": "ev3-p12",
+      "tipo": "test",
+      "enunciado": "¿Qué indicador KPI mide la proporción entre las ventas y las existencias promedio, indicando el número de veces que el capital invertido se recupera?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Rotación de la mercancía"
+        },
+        {
+          "id": "b",
+          "texto": "Duración del inventario"
+        },
+        {
+          "id": "c",
+          "texto": "Vejez del inventario"
+        },
+        {
+          "id": "d",
+          "texto": "Exactitud en inventario"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "La rotación divide las ventas entre las existencias medias y dice cuántas veces se recupera lo invertido. La duración, en cambio, dice cuánto tiempo aguanta el inventario que queda.",
+      "origen": "curso"
+    },
+    {
+      "id": "ev3-p13",
+      "tipo": "test",
+      "enunciado": "¿Qué método de valoración de inventarios significa \"First In First Out\" (el primero en entrar es el primero en salir)?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "FIFO"
+        },
+        {
+          "id": "b",
+          "texto": "LIFO"
+        },
+        {
+          "id": "c",
+          "texto": "Precio medio ponderado"
+        },
+        {
+          "id": "d",
+          "texto": "ABC"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. FIFO significa \"First In First Out\", es decir, el primero en entrar es el primero en salir, siendo especialmente útil para productos perecederos o sujetos a obsolescencia.",
+      "origen": "curso"
+    },
+    {
+      "id": "ev3-p14",
+      "tipo": "test",
+      "enunciado": "¿Qué tipo de almacenamiento sin pasillos es crucial para un buen aprovechamiento de superficies, ya que las cargas acuden directamente a su lugar minimizando el espacio de tráfico?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Automatización del almacén"
+        },
+        {
+          "id": "b",
+          "texto": "Almacenamiento compacto"
+        },
+        {
+          "id": "c",
+          "texto": "Estanterías móviles"
+        },
+        {
+          "id": "d",
+          "texto": "Almacenamiento en bloque"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "La pista es que las cargas acuden solas a su lugar: las mueve una máquina, sin operarios ni carretillas, y por eso casi no hace falta espacio de tráfico. Eso es automatizar.",
+      "origen": "curso"
     }
   ],
   "intentos": [

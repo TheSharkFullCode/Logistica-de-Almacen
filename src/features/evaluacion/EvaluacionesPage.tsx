@@ -27,7 +27,7 @@ export default function EvaluacionesPage() {
 
       <section className={estilos.seccion}>
         <h2>🎯 Exámenes del curso</h2>
-        <p>Los mismos tests que en la plataforma.</p>
+        <p>Con las preguntas de la plataforma. El examen final cambia en cada intento.</p>
         <div className={estilos.examenes}>
           {examenes.map((examen) => <TarjetaExamen key={examen.id} examen={examen} />)}
         </div>

@@ -94,3 +94,4 @@
 | 2026-12-22 | T-88 | El curso empieza de cero (progreso v3, limpia lo guardado por versiones viejas), 🎓 modo alumno y 🔓 modo desbloqueado; fuera notas de la plataforma y plan semanal. |
 | 2026-12-22 | T-89 | Mi curso con el progreso real, qué repasar y trucos; resumen completo (`/resumen`), accesos en la portada y materiales rediseñados. |
 | 2026-12-22 | T-90 | ☁️ Supabase: cuentas con código de invitación, progreso y apuntes en la nube (`docs/NUBE.md`). |
+| 2026-12-23 | T-91 | 8 preguntas nuevas de la plataforma repartidas en los exámenes de los módulos (3, 1 y 4). El examen final saca 15 al azar en cada intento (`src/lib/examenFinal.ts`). |

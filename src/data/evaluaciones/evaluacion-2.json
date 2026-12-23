@@ -263,6 +263,32 @@
       "correcta": "a",
       "explicacion": "Correcto. La logística inversa trata de todas aquellas operaciones relacionadas con la reutilización de productos y materias primas, incluyendo la gestión de excedentes y devoluciones.",
       "origen": "curso"
+    },
+    {
+      "id": "ev2-p11",
+      "tipo": "test",
+      "enunciado": "¿Qué tipo de logística se centra en la transformación integral de las estrategias logísticas para crear procesos ambientalmente racionales?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Logística verde"
+        },
+        {
+          "id": "b",
+          "texto": "Logística inversa"
+        },
+        {
+          "id": "c",
+          "texto": "Logística de distribución"
+        },
+        {
+          "id": "d",
+          "texto": "Logística de aprovisionamiento"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. La logística verde o \"Green Logistics\" es la transformación integral de las estrategias logísticas para crear procesos ambientalmente racionales y un uso eficaz de los recursos.",
+      "origen": "curso"
     }
   ],
   "intentos": [

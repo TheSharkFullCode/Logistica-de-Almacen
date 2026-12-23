@@ -263,6 +263,84 @@
       "correcta": "a",
       "explicacion": "«El sistema miniload (en castellano mini-carga) es un sistema AS/RS para el almacenaje de unidades de carga ligeras y de pequeñas dimensiones con alta rotación de referencias.» Ojo: el carrusel horizontal es un sistema rotatorio específico para cajas, no un AS/RS.",
       "origen": "curso"
+    },
+    {
+      "id": "tm1-p11",
+      "tipo": "test",
+      "enunciado": "¿Qué tipo de almacenamiento sin pasillos utiliza estanterías donde los pallets se cargan desde un extremo y se descargan desde otro, permitiendo sistema FIFO?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Drive through"
+        },
+        {
+          "id": "b",
+          "texto": "Drive in"
+        },
+        {
+          "id": "c",
+          "texto": "Push back"
+        },
+        {
+          "id": "d",
+          "texto": "Estanterías móviles"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. El sistema drive through permite el almacenamiento FIFO de manera natural, cargando desde un extremo y descargando desde otro, ahorrando manipulaciones repetidas.",
+      "origen": "curso"
+    },
+    {
+      "id": "tm1-p12",
+      "tipo": "test",
+      "enunciado": "¿Qué tipo de layout de almacén es el más típico, con flujo de materiales que se inicia en la recepción, sigue al almacenamiento y luego a la zona de despacho adyacente a la recepción?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Almacén en forma de U"
+        },
+        {
+          "id": "b",
+          "texto": "Almacén de flujo directo"
+        },
+        {
+          "id": "c",
+          "texto": "Almacén en forma de L"
+        },
+        {
+          "id": "d",
+          "texto": "Almacén en línea recta"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. El almacén en forma de U es el layout más típico, con el flujo de materiales iniciándose en la recepción, siguiendo al almacenamiento y luego a la zona de despacho adyacente a la recepción.",
+      "origen": "curso"
+    },
+    {
+      "id": "tm1-p13",
+      "tipo": "test",
+      "enunciado": "¿Qué tipo de estanterías compactas utilizan un único pasillo de acceso donde la carga y descarga se realizan en el mismo lado siguiendo el orden inverso (LIFO)?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Estanterías drive-in"
+        },
+        {
+          "id": "b",
+          "texto": "Estanterías drive-through"
+        },
+        {
+          "id": "c",
+          "texto": "Estanterías dinámicas"
+        },
+        {
+          "id": "d",
+          "texto": "Estanterías push-back"
+        }
+      ],
+      "correcta": "a",
+      "explicacion": "Correcto. Las estanterías drive-in requieren una sola entrada, con carga y descarga en el mismo lado, siguiendo un orden inverso: último en entrar, primero en salir (LIFO).",
+      "origen": "curso"
     }
   ],
   "intentos": [

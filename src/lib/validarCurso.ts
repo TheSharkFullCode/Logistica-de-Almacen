@@ -85,7 +85,9 @@ export function validarEvaluacion(evaluacion: Evaluacion): string[] {
   ];
   evaluacion.intentos.forEach((intento) => {
     if (intento.sobre !== NOTA_MAXIMA) errores.push(`${evaluacion.id}: el intento del ${intento.fecha} no es sobre ${NOTA_MAXIMA}`);
-    const { nota } = corregir(evaluacion.preguntas, intento.respuestasDadas);
+    // Solo las preguntas de aquel intento: el examen puede haber ganado preguntas después.
+    const suyas = evaluacion.preguntas.filter((p) => p.id in intento.respuestasDadas);
+    const { nota } = corregir(suyas, intento.respuestasDadas);
     if (nota !== intento.nota) {
       errores.push(`${evaluacion.id}: el intento del ${intento.fecha} dice ${intento.nota} y corregido da ${nota}`);
     }

@@ -21,11 +21,15 @@ interface Props {
   alAprobar?: string;
   /** Versión grande (exámenes y actividades): barra de avance, pregunta en grande y opciones A, B, C, D. */
   grande?: boolean;
+  /** Examen al azar: saca otras preguntas al empezar y en cada repetición (en vez de usar siempre las de `preguntas`). */
+  sortear?: () => Pregunta[];
 }
 
 const ordenar = (preguntas: Pregunta[]) => Object.fromEntries(preguntas.map((p) => [p.id, barajar(p.opciones.map((o) => o.id))]));
 
-export default function Cuestionario({ id, preguntas, titulo, alAprobar = '¡Aprobado! 🎉', grande }: Props) {
+export default function Cuestionario({ id, preguntas: fijas, titulo, alAprobar = '¡Aprobado! 🎉', grande, sortear }: Props) {
+  const [sorteadas, setSorteadas] = useState(sortear);
+  const preguntas = sorteadas ?? fijas;
   const mejor = useProgreso().notas[id];
   const superado = mejor !== undefined && aprobado(mejor, fichaCurso.notaMinima);
   const [enJuego, setEnJuego] = useState(!superado);
@@ -44,7 +48,9 @@ export default function Cuestionario({ id, preguntas, titulo, alAprobar = '¡Apr
     setTerminado(true);
   };
   const repetir = () => {
-    setOrden(ordenar(preguntas));
+    const nuevas = sortear?.();
+    setSorteadas(nuevas);
+    setOrden(ordenar(nuevas ?? fijas));
     setIndice(0);
     setRespuestas({});
     setTerminado(false);
